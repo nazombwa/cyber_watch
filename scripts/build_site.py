@@ -87,7 +87,16 @@ def read_json(name, default):
     path = DATA / name
     if not path.exists():
         return default
-    return json.loads(path.read_text(encoding="utf-8"))
+    try:
+        return json.loads(path.read_text(encoding="utf-8-sig"))
+    except json.JSONDecodeError as exc:
+        lines = path.read_text(encoding="utf-8-sig").splitlines()
+        bad = lines[exc.lineno - 1] if 0 < exc.lineno <= len(lines) else ""
+        raise ValueError(
+            f"JSON syntax error in data/{name} at line {exc.lineno}, "
+            f"column {exc.colno}: {exc.msg}.\n"
+            f"Problem line: {bad[:250]!r}"
+        ) from exc
 
 def category(item):
     title = str(item.get("title", ""))
@@ -124,7 +133,9 @@ def eligible_incident(item):
         return True
     if group != "business":
         return False
-    count = leaked_records(item.get("size"))
+    count = item.get("numeric_count")
+    if not isinstance(count, (int, float)) or isinstance(count, bool):
+        count = leaked_records(item.get("size"))
     text = " ".join(str(item.get(k) or "") for k in ("summary", "cause", "status"))
     return count is not None and count >= 10000 and bool(re.search(r"유출|탈취|노출", text))
 
@@ -142,6 +153,8 @@ def main():
             "Create and commit this file before deployment."
         )
     extra = read_json("historical_incidents.json", {"incidents": []})
+    if not isinstance(main_data, dict) or not isinstance(main_data.get("incidents"), list):
+        raise ValueError("Invalid data/incidents.json: incidents must be a list")
     if not isinstance(extra, dict) or not isinstance(extra.get("incidents"), list):
         raise ValueError("Invalid data/historical_incidents.json: 'incidents' must be a list")
     if not extra["incidents"]:
@@ -171,6 +184,8 @@ def main():
     (DEST / "data/incidents.json").write_text(json.dumps(main_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     review = read_json("review_queue.json", {"reviews": []})
+    if not isinstance(review, dict) or not isinstance(review.get("reviews"), list):
+        raise ValueError("Invalid data/review_queue.json: reviews must be a list")
     rows, seen_urls = [], set()
     for entry in review.get("reviews", []):
         title = str(entry.get("title") or "").strip()
