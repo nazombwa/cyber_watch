@@ -1,169 +1,188 @@
-
 #!/usr/bin/env python3
+"""Build a public incident dashboard from reviewed cases and separate article candidates."""
 import json
 import re
 import shutil
+import urllib.request
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 DEST = ROOT / "_site"
 START = "2026-10-01"
+# The previously published site holds the last approved snapshot. No GitHub
+# workflow changes are necessary; the history is carried forward in _site.
+PUBLISHED_STATE_URL = "https://nazombwa.github.io/cyber_watch/data/incident_state.json"
+TRACKED_FIELDS = ("size", "cause", "affected", "impact")
 
-INCIDENT = re.compile(
-    r"해킹|침해사고|사이버.?공격|정보.?유출|개인정보.?유출|"
-    r"유출.?확인|랜섬웨어|비인가.?접근|비정상.?접근|"
-    r"정보.?탈취|서버.?침입|계정.?탈취|데이터.?탈취"
-)
-EXCLUDE = re.compile(
-    r"예방|훈련|모의해킹|세미나|컨퍼런스|좌담회|기고|"
-    r"칼럼|동향|보안 솔루션|보안 강화|대응 전략|수상|"
-    r"주의보|예측|공모전|제품 출시|인터뷰|"
-    r"투자 분야|가이드라인|교육|경진대회"
-)
-OVERSEAS = re.compile(
-    r"일본|미국|영국|프랑스|중국|인도|싱가포르|"
-    r"베트남|러시아|독일|호주|태국|대만|해외|"
-    r"라쿠텐|마넥스|SBI"
-)
-FINANCE = re.compile(
-    r"은행|증권|보험|손보|카드|캐피탈|전자금융|"
-    r"페이코|결제|PG사|온투|투자|금융|예탁결제"
-)
-PUBLIC = re.compile(
-    r"정부|지자체|시청|구청|공단|공사|공공기관|"
-    r"교육청|대학교|한전|한국전력"
-)
 
-def load(name, default):
+def previous_state():
+    """Fetch prior PUBLIC build state. If unavailable, do not invent updates."""
+    try:
+        request = urllib.request.Request(
+            PUBLISHED_STATE_URL, headers={"User-Agent": "CyberWatch-build/1.0", "Cache-Control": "no-cache"}
+        )
+        with urllib.request.urlopen(request, timeout=12) as response:
+            value = json.load(response)
+        if isinstance(value, dict) and isinstance(value.get("incidents"), dict):
+            return value["incidents"], True
+    except Exception as exc:
+        print(f"Previous deployed snapshot unavailable: {exc}; UPDATE detection disabled for this build.")
+    return {}, False
+
+
+def clean_field(value):
+    return " ".join(str(value or "").split())
+
+
+def track_updates(incidents):
+    old, available = previous_state()
+    now = datetime.now(ZoneInfo("Asia/Seoul")).isoformat(timespec="seconds")
+    current = {}
+    changed = 0
+    for entry in incidents:
+        key = str(entry["id"])
+        fields = {field: clean_field(entry.get(field)) for field in TRACKED_FIELDS}
+        past = old.get(key) if available else None
+        # Carry over previously detected updates even after the 72-hour badge expires.
+        change_at = past.get("change_at") if isinstance(past, dict) else None
+        change_fields = past.get("change_fields", []) if isinstance(past, dict) else []
+        if isinstance(past, dict) and isinstance(past.get("fields"), dict):
+            differences = [f for f in TRACKED_FIELDS
+                           if fields[f] != clean_field(past["fields"].get(f))]
+            if differences:
+                change_at = now
+                change_fields = differences
+                changed += 1
+        entry["change_at"] = change_at
+        entry["change_fields"] = change_fields
+        current[key] = {"fields": fields, "change_at": change_at,
+                        "change_fields": change_fields}
+    # Preserve state even for temporarily hidden/removed incidents so they are not
+    # reported as new updates when they reappear later.
+    if available:
+        for key, value in old.items():
+            current.setdefault(key, value)
+    (DEST / "data/incident_state.json").write_text(
+        json.dumps({"version": 1, "built_at": now, "incidents": current},
+                   ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+    print(f"Meaningful incident changes detected: {changed}; prior snapshot available: {available}")
+
+
+INCIDENT = re.compile(r"해킹|침해|사이버.{0,3}공격|정보.{0,3}유출|데이터.{0,3}유출|개인정보|랜섬웨어|비인가|비정상.{0,3}접근|탈취|외부.{0,3}침입")
+NOISE = re.compile(r"세미나|컨퍼런스|포럼|연구보고|백서|신제품|출시|인사발령|투자유치|보안교육|경진대회")
+CATEGORY_RULES = [
+    ("보험", re.compile(r"생명보험|손해보험|보험중개|보험대리점|보험사|손보|생보|GA")),
+    ("증권", re.compile(r"증권|자산운용|투자자문|투자일임")),
+    ("카드", re.compile(r"카드|캐피탈|할부금융|여신전문")),
+    ("은행", re.compile(r"저축은행|인터넷은행|은행|신협|새마을금고|상호금융")),
+    ("기타금융", re.compile(r"금융|전자금융|페이먼츠|결제|PG사|온투|가상자산|보험공제|예탁")),
+    ("공공기관", re.compile(r"정부|지자체|시청|구청|공단|공사|교육청|국립|대학교")),
+]
+
+def read_json(name, default):
     path = DATA / name
     if not path.exists():
         return default
     return json.loads(path.read_text(encoding="utf-8"))
 
-def classify(item):
-    title = item.get("title", "")
-    scope = item.get("scope", "")
-
-    if scope == "보험업권 검토":
+def category(item):
+    title = str(item.get("title", ""))
+    orgs = " ".join(str(o.get("name", "")) for o in item.get("mentioned_organizations", []) if isinstance(o, dict))
+    text = title + " " + orgs
+    for label, regex in CATEGORY_RULES:
+        if regex.search(text):
+            return label
+    if item.get("scope") == "금융권 검토":
+        return "기타금융"
+    if item.get("scope") == "보험업권 검토":
         return "보험"
-    if scope == "금융권 검토":
-        return "기타금융"
-    if scope == "공공기관 검토":
-        return "공공기관"
-
-    if FINANCE.search(title):
-        return "기타금융"
-    if PUBLIC.search(title):
+    if item.get("scope") == "공공기관 검토":
         return "공공기관"
     return "일반기업"
+
+# General businesses appear only when a confirmed leak of at least 10,000 records is documented.
+# Financial and public-sector cases remain eligible regardless of leak count or outcome.
+def leaked_records(size):
+    size = str(size or "")
+    if re.search(r"없음|미확인|불명|조사\s*중|확인\s*중|추정|가능성|대상자|공격\s*시도", size):
+        return None
+    amounts = []
+    for large, small, label in re.findall(r"(\d+)\s*만\s*(\d+)\s*천\s*(명|건|개|계정)", size):
+        amounts.append(int(large) * 10000 + int(small) * 1000)
+    for number, unit, label in re.findall(r"(\d[\d,]*(?:\.\d+)?)\s*(억|만|천)?\s*(명|건|개|계정)", size):
+        factor = {"억": 100000000, "만": 10000, "천": 1000, "": 1}[unit]
+        amounts.append(float(number.replace(",", "")) * factor)
+    return max(amounts) if amounts else None
+
+def eligible_incident(item):
+    group = item.get("group")
+    if group in ("finance", "public"):
+        return True
+    if group != "business":
+        return False
+    count = leaked_records(item.get("size"))
+    text = " ".join(str(item.get(k) or "") for k in ("summary", "cause", "status"))
+    return count is not None and count >= 10000 and bool(re.search(r"유출|탈취|노출", text))
 
 def main():
     if DEST.exists():
         shutil.rmtree(DEST)
-
     (DEST / "data").mkdir(parents=True)
+    shutil.copy2(ROOT / "index.html", DEST / "index.html")
 
-    shutil.copy2(
-        ROOT / "index.html",
-        DEST / "index.html"
-    )
-
-    approved = load("incidents.json", {"incidents": []})
-    (DEST / "data/incidents.json").write_text(
-        json.dumps(approved, ensure_ascii=False, indent=2),
-        encoding="utf-8"
-    )
-
-    raw = load("review_queue.json", {"reviews": []})
-    rows = []
-    seen = set()
-
-    for item in raw.get("reviews", []):
-        title = str(item.get("title", "")).strip()
-        published = str(item.get("published", ""))[:10]
-        url = str(item.get("url", ""))
-
-        if not title or published < START:
+    main_data = read_json("incidents.json", {"incidents": []})
+    extra = read_json("historical_incidents.json", {"incidents": []})
+    merged = []
+    seen_ids = set()
+    for entry in main_data.get("incidents", []) + extra.get("incidents", []):
+        if not isinstance(entry, dict):
             continue
-        if not url.startswith(("https://", "http://")):
+        key = str(entry.get("id", "")).strip()
+        if not key or key in seen_ids:
             continue
-        if not INCIDENT.search(title):
+        seen_ids.add(key)
+        if (entry.get("disclosed") or entry.get("occurred") or "") < START:
             continue
-        if EXCLUDE.search(title):
+        if not eligible_incident(entry):
             continue
-        if OVERSEAS.search(title):
+        merged.append(entry)
+    merged.sort(key=lambda x: (x.get("disclosed") or x.get("occurred") or "", x.get("updated") or "", x.get("id") or ""), reverse=True)
+    track_updates(merged)
+    main_data["incidents"] = merged
+    main_data.setdefault("meta", {})["last_build_note"] = "기존 등록 사고와 추가 검증 사고를 병합. 전체 신고 사고 통계는 아님."
+    (DEST / "data/incidents.json").write_text(json.dumps(main_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    review = read_json("review_queue.json", {"reviews": []})
+    rows, seen_urls = [], set()
+    for entry in review.get("reviews", []):
+        title = str(entry.get("title") or "").strip()
+        published = str(entry.get("published") or "")[:10]
+        url = str(entry.get("url") or "").strip()
+        if published < START or not title or not url.startswith(("http://", "https://")):
             continue
-
-        key = re.sub(
-            r"\s+|[-\[\]·.,…“”\"']",
-            "",
-            title.lower()
-        )
-        key = key.replace("보안뉴스", "")
-        key = key.replace("데일리시큐", "")
-
-        if key in seen:
+        if not INCIDENT.search(title) or NOISE.search(title):
             continue
-        seen.add(key)
-
-        rows.append({
-            "id": item.get("candidate_id", ""),
-            "published": published,
-            "publisher": item.get("publisher", ""),
-            "title": title,
-            "url": url,
-            "category": classify(item),
-            "review_status": "미검증 기사 후보"
-        })
-
-    rows.sort(
-        key=lambda x: (x["published"], x["title"]),
-        reverse=True
-    )
-
-    result = {
-        "meta": {
-            "since": START,
-            "total_reviewed_articles": len(
-                raw.get("reviews", [])
-            ),
-            "candidate_articles": len(rows),
-            "notice": "자동선별 기사 후보. 사고 여부 미검증."
-        },
-        "candidates": rows
-    }
-
-    (DEST / "data/incident_candidates.json").write_text(
-        json.dumps(result, ensure_ascii=False, indent=2),
-        encoding="utf-8"
-    )
-
-    status = load("collection_status.json", {})
-    public_status = {
-        "last_attempt": status.get("last_attempt"),
-        "last_success": status.get("last_success"),
-        "successes": status.get("successes", 0),
-        "candidates_added": status.get("candidates_added", 0),
-        "feed_error_count": len(status.get("failures", []))
-    }
-
-    (DEST / "data/collection_status.json").write_text(
-        json.dumps(
-            public_status,
-            ensure_ascii=False,
-            indent=2
-        ),
-        encoding="utf-8"
-    )
-
+        key = url.split("?")[0]
+        if key in seen_urls:
+            continue
+        seen_urls.add(key)
+        detected_category = category(entry)
+        # Article titles alone cannot prove a 10,000-record leak at a general business.
+        # Keep unverified general-business articles out of the public review list.
+        if detected_category == "일반기업":
+            continue
+        rows.append({"id": entry.get("candidate_id", ""), "published": published,
+                     "title": title, "url": url, "publisher": entry.get("publisher", ""),
+                     "category": detected_category, "review_status": "미검증 기사"})
+    rows.sort(key=lambda x: (x["published"], x["title"]), reverse=True)
+    candidates = {"meta": {"since": START, "source_articles": len(review.get("reviews", [])), "candidate_articles": len(rows), "notice": "기사 후보는 실제 사고 수가 아니며 중복 보도 및 일반 기사를 포함할 수 있습니다."}, "candidates": rows}
+    (DEST / "data/incident_candidates.json").write_text(json.dumps(candidates, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (DEST / ".nojekyll").write_text("", encoding="utf-8")
-
-    print(
-        f"Published {len(approved.get('incidents', []))} "
-        f"registered incidents and {len(rows)} "
-        f"unverified article candidates."
-    )
+    print(f"Built {len(merged)} eligible incidents (finance/public all, general business verified >= 10,000) and {len(rows)} finance/public review candidates.")
 
 if __name__ == "__main__":
     main()
