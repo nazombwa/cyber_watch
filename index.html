@@ -29,10 +29,11 @@ function millis(v){
 }
 function recent(v){const ms=millis(v),age=Date.now()-ms;return Number.isFinite(ms)&&age>=0&&age<72*60*60*1000;}
 function badge(x){
-  // Major field changes take precedence over a new incident announcement.
+  // The first 72 hours after public disclosure always show NEW.
+  // A significant subsequent change shows UPDATE only after that period.
+  if(recent(x.disclosed))return '<span class="pill new">NEW</span>';
   if(recent(x.change_at)&&Array.isArray(x.change_fields)&&x.change_fields.length)
     return '<span class="pill updated">UPDATE</span>';
-  if(recent(x.disclosed))return '<span class="pill new">NEW</span>';
   return '';
 }
 function sortDate(x){return recent(x.change_at)&&Array.isArray(x.change_fields)&&x.change_fields.length?x.change_at:(x.disclosed||x.published||x.occurred||'');}
