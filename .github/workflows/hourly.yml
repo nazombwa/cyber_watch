@@ -1,9 +1,17 @@
 name: Cyber Watch Hourly
 
 on:
-  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'data/incidents.json'
+      - 'data/feeds.json'
+      - 'scripts/**'
+      - '.github/workflows/hourly.yml'
   schedule:
     - cron: '17 * * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -11,34 +19,55 @@ permissions:
   id-token: write
 
 concurrency:
-  group: cyber-watch-deploy
+  group: cyber-watch-pages
   cancel-in-progress: false
 
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
-
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           persist-credentials: true
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
-
+          python-version: '3.12'
+      - name: Validate approved incidents
+        run: python scripts/validate.py
       - name: Collect new articles
+        id: collect
+        continue-on-error: true
         run: python scripts/collect.py
-
+      - name: Triage review candidates
+        run: python scripts/triage.py
+      - name: Save candidates and review queue to repository
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          git config user.name 'cyber-watch-bot'
+          git config user.email 'cyber-watch-bot@users.noreply.github.com'
+          git add data/candidates.json data/collection_status.json data/review_queue.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: update article review queue [skip ci]'
+            git push origin HEAD:main
+          fi
       - name: Build website
         run: python scripts/build_site.py
-
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-
       - name: Deploy GitHub Pages
+        id: deployment
         uses: actions/deploy-pages@v4
+      - name: Report collection error after publishing
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo 'RSS 수집 실패: 기존 승인 사고 페이지는 배포했지만 수집 상태를 점검해야 합니다.'
+          exit 1
