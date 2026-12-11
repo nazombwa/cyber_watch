@@ -1,0 +1,37 @@
+name: Cyber Watch Historical Search
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cyber-watch-pages
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Search October 1 onward in Boannews and DailySecu
+        run: python scripts/search_collect.py --backfill
+      - name: Classify article candidates
+        run: python scripts/triage.py
+      - name: Save review queue
+        run: |
+          git config user.name 'cyber-watch-bot'
+          git config user.email 'cyber-watch-bot@users.noreply.github.com'
+          git add data/candidates.json data/review_queue.json data/collection_status.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: historical search article candidates [skip ci]'
+            git push origin HEAD:main
+          fi
