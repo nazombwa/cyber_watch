@@ -73,7 +73,10 @@ def track_updates(incidents):
 
 
 INCIDENT = re.compile(r"해킹|침해|사이버.{0,3}공격|정보.{0,3}유출|데이터.{0,3}유출|개인정보|랜섬웨어|비인가|비정상.{0,3}접근|탈취|외부.{0,3}침입")
-NOISE = re.compile(r"세미나|컨퍼런스|포럼|연구보고|백서|신제품|출시|인사발령|투자유치|보안교육|경진대회")
+NOISE = re.compile(r"세미나|컨퍼런스|포럼|연구보고|백서|신제품|출시|인사발령|투자유치|보안교육|경진대회|카드뉴스|칼럼|좌담회|보안 이슈 결산|예측|대회|주의보|정책|지침|대응 가이드|연쇄 해킹 종합|종합분석|보고서|모의해킹|훈련|투자 분야|수상|해킹 공격.*경고")
+FOREIGN = re.compile(r"일본|미국|영국|중국|프랑스|인도 |브라질|유럽 |하버드|바이낸스|라쿠텐|마넥스|폴리마켓|FBI|아르케아")
+EXPLICIT_FINANCE = re.compile(r"(?:KB|NH|BNK|Sh|DB|OK|KIS)?[가-힣A-Za-z0-9·]+(?:은행|증권|보험|손보|생보|카드|캐피탈|저축은행|금융투자협회|금융보안원|금융결제원|예탁결제원|거래소)|페이코|이나인페이|웰컴페이먼츠|NHN KCP|KIS정보통신|비트썸|빗썸|코인원|고팍스|한국조폐공사")
+EXPLICIT_PUBLIC = re.compile(r"한국전력|한전ON|교육청|국립|부산대학교|순천대학교|한국해양대학교|한국조폐공사|박물관|정부 정보공개포털")
 CATEGORY_RULES = [
     ("보험", re.compile(r"생명보험|손해보험|보험중개|보험대리점|보험사|손보|생보|GA")),
     ("증권", re.compile(r"증권|자산운용|투자자문|투자일임")),
@@ -159,10 +162,13 @@ def main():
         raise ValueError("Invalid data/historical_incidents.json: 'incidents' must be a list")
     if not extra["incidents"]:
         raise ValueError("data/historical_incidents.json contains no historical incidents")
-    print(f"Source incidents: current={len(main_data.get('incidents', []))}, historical={len(extra['incidents'])}")
+    additions = read_json("verified_additions.json", {"incidents": []})
+    if not isinstance(additions, dict) or not isinstance(additions.get("incidents"), list):
+        raise ValueError("Invalid data/verified_additions.json: incidents must be a list")
+    print(f"Source incidents: current={len(main_data.get('incidents', []))}, historical={len(extra['incidents'])}, newly_verified={len(additions['incidents'])}")
     merged = []
     seen_ids = set()
-    for entry in main_data.get("incidents", []) + extra.get("incidents", []):
+    for entry in main_data.get("incidents", []) + extra.get("incidents", []) + additions.get("incidents", []):
         if not isinstance(entry, dict):
             continue
         key = str(entry.get("id", "")).strip()
@@ -193,7 +199,10 @@ def main():
         url = str(entry.get("url") or "").strip()
         if published < START or not title or not url.startswith(("http://", "https://")):
             continue
-        if not INCIDENT.search(title) or NOISE.search(title):
+        if not INCIDENT.search(title) or NOISE.search(title) or FOREIGN.search(title):
+            continue
+        # A generic mention of finance/public in a security column is not an incident.
+        if not EXPLICIT_FINANCE.search(title) and not EXPLICIT_PUBLIC.search(title):
             continue
         key = url.split("?")[0]
         if key in seen_urls:
