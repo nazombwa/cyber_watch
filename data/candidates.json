@@ -5,10 +5,10 @@
     "failed_feeds": [],
     "new_candidates": 33,
     "note": "후보 기사 목록. 검증된 사고로 자동 게시하지 않습니다.",
-    "search_last_attempt": "2026-12-11T11:09+09:00",
+    "search_last_attempt": "2026-12-11T11:25+09:00",
     "search_requests_succeeded": 44,
     "search_errors": [],
-    "search_added": 847,
+    "search_added": 0,
     "historical_search_attempted": true,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
