@@ -5,10 +5,10 @@
     "failed_feeds": [],
     "new_candidates": 33,
     "note": "후보 기사 목록. 검증된 사고로 자동 게시하지 않습니다.",
-    "search_last_attempt": "2026-12-11T11:25+09:00",
+    "search_last_attempt": "2026-12-11T11:33+09:00",
     "search_requests_succeeded": 44,
     "search_errors": [],
-    "search_added": 0,
+    "search_added": 7,
     "historical_search_attempted": true,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -1212,6 +1212,18 @@
       "source_verified": true
     },
     {
+      "id": "4dce0a469e0e6f3e",
+      "publisher": "데일리시큐",
+      "title": "일본 109시네마즈, 회원 기록 170만 건 추가 유출 우려…전 극장 휴관 연장 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qWHVDZmZwVS1rZEhrOEhpUUNWNW1hX2NSR3h6bHZMSmRCcE5lVDNpZENVakhxN09zc1BRQ3JZMnU2b1RrUW5MVjF3Ui1RajNlazN5Nk1LNzJmd1FWWFcyeVdIN0F5V19rcGVFUw?oc=5",
+      "published": "2026-12-08",
+      "priority": "기타",
+      "excerpt": "일본 109시네마즈, 회원 기록 170만 건 추가 유출 우려…전 극장 휴관 연장 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
       "id": "870b9d104fa2e46b",
       "publisher": "보안뉴스",
       "title": "한국산업은행, 퇴직연금·뱅킹 해킹 확인... 고객 정보 13종 유출 - 보안뉴스",
@@ -1507,6 +1519,18 @@
       "published": "2026-12-06",
       "priority": "기타",
       "excerpt": "애저 API 관리 결함, 노르웨이 에너지 기업 공격에 악용…노출된 비밀키 교체해야 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "c8c6e4aff096b164",
+      "publisher": "데일리시큐",
+      "title": "일본 홋코쿠은행 방문예약 정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKM2FlOUhxeXhRa2pCRFFSNWtLOGNrdkxwb3haX3BHYmhsajh4dWZDT0NnalVkWmdaNlpuZnZMSkRQZTY4dGtDakdwSk03T3d5UHZxbHpOV242cjdNd19XZDJwZjU1d2xKdU1uYw?oc=5",
+      "published": "2026-12-06",
+      "priority": "금융관련",
+      "excerpt": "일본 홋코쿠은행 방문예약 정보 유출 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -1891,6 +1915,18 @@
       "published": "2026-11-30",
       "priority": "기타",
       "excerpt": "KT스카이라이프 해킹…고객 휴대전화번호·관리번호 7만여 건 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "e2fc174cf0a8c598",
+      "publisher": "데일리시큐",
+      "title": "엔키화이트햇, 공모가 1만6500원 확정…AI 모의해킹 기술로 코스닥 입성 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrUVJoanJpV2hnYkpvS1BKSGR0YTBNTVA5YkF4RmFnZ3hoX280WlJUWjdobV9ZVVQ3RzhLOUdCVUpUc2I0eVU1cF9Hdm16UEFZYU1Sd2pFclJpWktlT2xmeHd0RnFRZHJoSlpDUQ?oc=5",
+      "published": "2026-11-30",
+      "priority": "기타",
+      "excerpt": "엔키화이트햇, 공모가 1만6500원 확정…AI 모의해킹 기술로 코스닥 입성 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -2436,6 +2472,18 @@
       "source_verified": true
     },
     {
+      "id": "a49f1d7c76e85c50",
+      "publisher": "데일리시큐",
+      "title": "페스카로, ‘CO-SHOW AutoHack 2026’서 실차 기반 풀체인 해킹 과제 출제 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hbENIa0VqZEtlQXVJOWVia2RDVG04WTRXQ0NwbGZpeFlPYkVJUzRmeF9iOXNIa2xyRXpXVDJTNlpqZ2JXNDV0Ui1fSTIzNnpkOVRLSEM4b2RfQWNfc3Z1dzl3VTdlNnRpMHFkSQ?oc=5",
+      "published": "2026-11-26",
+      "priority": "기타",
+      "excerpt": "페스카로, ‘CO-SHOW AutoHack 2026’서 실차 기반 풀체인 해킹 과제 출제 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
       "id": "e64b196f8786788d",
       "publisher": "보안뉴스",
       "title": "더존비즈온 해킹에 보안기업도 유출 피해 우려... 이스트시큐리티 유출 가능성 - 보안뉴스",
@@ -2731,6 +2779,18 @@
       "published": "2026-11-25",
       "priority": "금융관련",
       "excerpt": "하나저축은행 해킹…고객 552명 주민등록번호 등 개인신용정보 유출 확인 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "898cc33ad31a4942",
+      "publisher": "데일리시큐",
+      "title": "논문·과제 유사도 검사 서비스 터니틴 해킹…제출물 유출 여부 미공개 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pVWtoeUVtUy1SclpCQmszVlNRYUlZbzMzdVF2TVF5b0twc1ctZDZiemllVWo5d2xRQVk1dGFnZHFNUzdUVnM1Y0dhQUpXYkoxbWhtUWFxaGc3MkJmNlpjWTRTczZoWnZJSm92QQ?oc=5",
+      "published": "2026-11-25",
+      "priority": "기타",
+      "excerpt": "논문·과제 유사도 검사 서비스 터니틴 해킹…제출물 유출 여부 미공개 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -6612,6 +6672,18 @@
       "source_verified": true
     },
     {
+      "id": "5562ffad9d5d750a",
+      "publisher": "데일리시큐",
+      "title": "오픈소스 코드 저장소 관리 플랫폼 기티아, 관리자 계정 탈취 가능한 취약점 주의 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55bU9BQXN3Wk9NZUJPajFmaFFRSlBabDU5LUhUamhacEFCdUFxY0NpSTdTMWVnbGJEYzFsc2tmZ20yQ3FTbmVPaHNpT21SY09XLVNNTm15VVlwRTZWbEdNV0lpRWdJaUszNGpmOQ?oc=5",
+      "published": "2026-11-02",
+      "priority": "기타",
+      "excerpt": "오픈소스 코드 저장소 관리 플랫폼 기티아, 관리자 계정 탈취 가능한 취약점 주의 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
       "id": "25002142e69beb4b",
       "publisher": "보안뉴스",
       "title": "[배종찬의 보안 빅데이터] 북한 지뢰도발보다 더 경악할 북한 사이버 해킹 - 보안뉴스",
@@ -10243,6 +10315,18 @@
       "published": "2026-10-06",
       "priority": "기타",
       "excerpt": "스틸리언, 자체 테스트서 AI 에이전트 기반 웹·API 공격 방어 확인 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "55c09a697af2eebf",
+      "publisher": "데일리시큐",
+      "title": "에버스핀, 전북대에 웹 보안 솔루션 ‘에버세이프 웹’ 공급...자동화 공격 대응 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tMmxNOGtGUkNqTmhMSlljNDczclRBV0dtME9PaFY1UkRBc0tBV0p5R0VETXRUV2tvOGNZLWhJZHRYY2ozYnkzdWtPSnNsUXhfbWtmZXhVdFUyZDJBT3VvSHVXNk9GVU15OVllWQ?oc=5",
+      "published": "2026-10-06",
+      "priority": "기타",
+      "excerpt": "에버스핀, 전북대에 웹 보안 솔루션 ‘에버세이프 웹’ 공급...자동화 공격 대응 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
