@@ -1,35 +1,230 @@
-<!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#081726"><title>금융권 사이버 사고 상황판</title>
-<style>
-:root{font-family:system-ui,-apple-system,'Pretendard','Malgun Gothic',sans-serif;color:#ecf5ff;background:#081625;font-synthesis:none}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse 1000px 530px at 68% 0,#173851 0,transparent 70%),#081625}button,input{font:inherit}button{cursor:pointer}a{color:#8ddfeb}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #71dbef;outline-offset:2px}.layout{max-width:1500px;margin:auto;padding:30px 30px 75px}.top{display:flex;justify-content:space-between;align-items:start;gap:15px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:2.5px;color:#57d8ec}.top h1{font-size:clamp(27px,3vw,39px);letter-spacing:-1.5px;margin:9px 0 8px}.subtitle{color:#9ab5cb;font-size:14px}.right-meta{text-align:right;color:#a6c3d7;font-size:12px;line-height:1.8}.live{display:inline-flex;gap:8px;align-items:center;border:1px solid #285568;border-radius:30px;padding:5px 12px;color:#83e3de;margin-bottom:9px}.live:before{content:'';width:7px;height:7px;background:#3be4b0;border-radius:50%}.notice{margin:22px 0 16px;padding:11px 15px;background:#10293c;border:1px solid #24485a;border-radius:12px;color:#b7d0dc;font-size:12px}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.metric{background:#10283b;border:1px solid #25465b;border-radius:17px;padding:19px 20px;position:relative;overflow:hidden}.metric:after{content:'';position:absolute;right:-25px;top:-32px;width:100px;height:100px;border:2px solid #29495d;border-radius:50%}.metric span{font-size:12px;color:#9eb8c9}.metric strong{display:block;margin-top:12px;font-size:34px;letter-spacing:-1px}.metric small{font-size:11px;color:#718fa4}.metric.primary{background:linear-gradient(120deg,#14425c,#0b3045);border-color:#32718a}.metric.primary strong{color:#6be1f0}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:31px 0 15px}.section-head h2{font-size:19px;margin:0;letter-spacing:-.4px}.section-head p{margin:0;color:#8ba9c0;font-size:12px}.spotlight{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:13px}.spot-card{border:1px solid #28495c;background:#10283b;border-radius:17px;padding:20px;text-align:left;color:#ecf5ff;min-height:224px;position:relative;transition:.2s}.spot-card:hover,.incident:hover{border-color:#5aafc8;transform:translateY(-2px);background:#14344a}.spot-card.featured{background:linear-gradient(145deg,#1f4b5b,#113047);border-color:#4b899a}.pill{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.7px;border:1px solid #376a7f;color:#81dcec;background:#143a4d;padding:5px 9px;border-radius:20px}.pill.orange{border-color:#966a43;color:#ffd39b;background:#513a2b}.pill.green{border-color:#397465;color:#87e4be;background:#154339}.spot-card h3{font-size:21px;margin:17px 0 7px}.spot-card p{color:#b5cad7;font-size:13px;line-height:1.55;margin:0 0 16px}.spot-card .foot{display:flex;justify-content:space-between;align-items:end;gap:6px;margin-top:auto}.spot-card .foot strong{color:#f2f7ff;font-size:14px}.spot-card .foot span{color:#8caabc;font-size:12px}.spot-card .meta{font-size:11px;color:#81cfe3;margin:0 0 8px}.spot-card .link{position:absolute;right:18px;top:18px;color:#99dfe9}.two{display:grid;grid-template-columns:1.12fr .88fr;gap:17px;margin-top:19px}.panel{background:#102438;border:1px solid #254357;border-radius:18px;padding:21px}.panel h2{font-size:18px;margin:0 0 5px}.panel .sub{font-size:12px;color:#8da8bc;margin-bottom:21px}.map-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.sector{position:relative;background:#163347;border:1px solid #2c566b;border-radius:14px;min-height:105px;text-align:left;color:#e7f3fd;padding:16px;overflow:hidden}.sector:hover{background:#20445a}.sector .n{font-size:31px;font-weight:850;display:block;margin-top:7px}.sector .t{font-size:13px;color:#b9d1dd}.sector .orb{width:83px;height:83px;position:absolute;right:-22px;top:5px;border-radius:50%;background:radial-gradient(circle,#3fc1d09a,transparent 70%)}.sector:nth-child(2) .orb{background:radial-gradient(circle,#f1a86475,transparent 70%)}.sector:nth-child(3) .orb{background:radial-gradient(circle,#9faff080,transparent 70%)}.sector:nth-child(4) .orb{background:radial-gradient(circle,#7cd4a080,transparent 70%)}.sector.wide{grid-column:span 2;min-height:73px;display:flex;align-items:center;justify-content:space-between}.sector.wide .n{margin:0}.feed{display:flex;flex-direction:column;gap:8px}.feed-item{display:flex;gap:14px;background:#152f42;border:1px solid #27485b;color:#e5f4ff;text-align:left;border-radius:12px;padding:13px 14px;align-items:center}.feed-item:hover{background:#1b3b50}.date{font-size:12px;color:#7ed8e5;font-weight:750;min-width:43px}.feed-item .data{flex:1;min-width:0}.feed-item .data strong{font-size:13px}.feed-item .data div{font-size:12px;color:#9cb6c7;margin-top:3px}.feed-item .arrow{color:#83b6c7}.filters{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:16px}.tab{border:1px solid #355266;background:#122b3e;color:#aac3d3;border-radius:30px;padding:9px 15px;font-size:12px}.tab.active{color:#071c2a;background:#78d7e7;border-color:#78d7e7;font-weight:800}.search{margin-left:auto;background:#10283a;color:#e9faff;border:1px solid #33536a;padding:10px 14px;border-radius:9px;width:220px}.incident-list{display:grid;gap:9px}.incident{width:100%;display:grid;grid-template-columns:160px 130px 1fr 190px 22px;align-items:center;gap:12px;border-radius:12px;border:1px solid #29475b;background:#10283b;padding:17px;text-align:left;color:#f4f9ff;transition:.2s}.incident strong{font-size:14px}.incident .meta{color:#9bb9ca;font-size:12px}.incident .cause{color:#d6e9f2;font-size:12px;line-height:1.4}.incident .scale{font-weight:800;font-size:14px;color:#a0e4ed}.table-head{display:grid;grid-template-columns:160px 130px 1fr 190px 22px;gap:12px;padding:0 17px 8px;color:#849fb4;font-size:11px}.empty{text-align:center;padding:36px;color:#91b3c7}.disclaimer{margin-top:21px;color:#7593a9;font-size:11px;line-height:1.7}.overlay{position:fixed;inset:0;background:#0009;z-index:5;display:none;justify-content:flex-end}.overlay.open{display:flex}.drawer{height:100%;width:min(550px,100%);background:#10283b;border-left:1px solid #356176;padding:30px 27px;overflow:auto;box-shadow:-20px 0 70px #0007}.drawer .close{float:right;background:#1e4559;border:0;border-radius:10px;color:white;padding:8px 13px}.drawer h2{margin:28px 0 9px;font-size:27px}.drawer .detail-sub{color:#84d7e6;font-size:13px}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:22px 0}.detail-box{background:#193648;border-radius:11px;padding:15px}.detail-box small{display:block;color:#8facbd;margin-bottom:9px}.detail-box strong{font-size:14px;line-height:1.5}.drawer h3{font-size:15px;margin-top:25px}.drawer p{font-size:13px;line-height:1.8;color:#bed2df}.source{display:block;background:#193648;border:1px solid #356176;margin:8px 0;border-radius:11px;padding:13px;text-decoration:none}.source .pub{display:block;font-size:11px;color:#85b5c7;margin-bottom:6px}.source .headline{font-size:13px;color:#b3edf4;line-height:1.45}.muted{color:#8caabc}.tooltip{font-size:12px;color:#8caabc}.footer{margin-top:24px;border-top:1px solid #25475a;padding-top:15px;color:#7da0b8;font-size:11px}@media(max-width:980px){.spotlight{grid-template-columns:1fr 1fr}.spot-card.featured{grid-column:span 2}.two{grid-template-columns:1fr}.incident,.table-head{grid-template-columns:125px 110px 1fr 150px 18px}.metrics{grid-template-columns:repeat(2,1fr)}}@media(max-width:650px){.layout{padding:19px 13px 40px}.top{flex-direction:column}.right-meta{text-align:left}.metrics{gap:8px}.metric{padding:14px}.metric strong{font-size:27px}.spotlight{grid-template-columns:1fr}.spot-card.featured{grid-column:span 1}.spot-card{min-height:165px}.panel{padding:15px}.section-head{align-items:start;flex-direction:column}.incident{grid-template-columns:1fr auto;gap:7px}.incident .meta,.incident .cause{grid-column:1 / -1}.incident .scale{grid-row:1;grid-column:2}.incident .end-arrow{display:none}.table-head{display:none}.search{margin:8px 0 0;width:100%}.sector{padding:13px}.drawer{padding:20px}}
 
-/* Compact briefing layout, responsive first */
-.layout{max-width:1320px}.top h1{font-size:clamp(25px,3vw,34px)}.notice{margin:16px 0 14px}.metric{padding:15px 17px}.metric strong{font-size:31px;margin-top:5px}.metric small{display:block;margin-top:3px}.section-head{margin:25px 0 11px}.spotlight{grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}.spot-card{min-height:195px;padding:16px;display:flex;flex-direction:column}.spot-card h3{font-size:19px;margin:14px 0 11px}.spot-top{display:flex;justify-content:space-between;gap:4px;align-items:center}.spot-date{font-size:11px;color:#8fb7c6}.mini-facts{display:grid;grid-template-columns:1fr 1.1fr;gap:9px}.mini-facts div{min-width:0}.mini-facts span,.cause-line span{display:block;font-size:10px;color:#90adbd;margin-bottom:5px}.mini-facts strong{display:block;font-size:12px;line-height:1.4;overflow-wrap:anywhere}.cause-line{border-top:1px solid #2c4c5e;margin-top:13px;padding-top:10px}.cause-line strong{font-size:11px;line-height:1.4;color:#c5d8e4;font-weight:500;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}.spot-link{margin-top:auto;padding-top:9px;text-align:right;color:#81dcec;font-size:11px}.spot-card.featured{grid-column:auto}.top .right-meta{flex-shrink:0}
-@media(max-width:1050px){.spotlight{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:650px){.layout{padding:16px 13px 34px}.top{gap:7px}.eyebrow{font-size:9px;letter-spacing:1.8px}.top h1{font-size:26px;letter-spacing:-1px;margin:6px 0}.subtitle{font-size:12px}.right-meta{display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:10px;line-height:1.3}.right-meta .live{margin:0;padding:4px 8px;font-size:10px}.right-meta>div:last-child{display:none}.notice{font-size:10px;padding:9px 11px;margin:12px 0}.metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.metric{padding:11px 12px;border-radius:12px;min-height:95px}.metric:after{width:65px;height:65px;right:-30px}.metric span{font-size:10px}.metric strong{font-size:26px;margin-top:4px}.metric small{font-size:9px}.section-head{margin:21px 0 11px}.section-head h2{font-size:17px}.section-head p{font-size:10px}.spotlight{display:flex;flex-direction:column;gap:9px}.spot-card{min-height:0;padding:14px 15px;border-radius:13px}.spot-card h3{font-size:18px;margin:9px 0 10px}.mini-facts{grid-template-columns:1fr 1.45fr}.mini-facts strong{font-size:13px}.cause-line{margin-top:9px;padding-top:9px;display:flex;gap:10px;align-items:baseline}.cause-line span{flex:0 0 49px;margin:0}.cause-line strong{flex:1;font-size:11px;-webkit-line-clamp:1}.spot-link{padding-top:7px;font-size:10px}.two{gap:11px;margin-top:16px}.panel h2{font-size:16px}.panel .sub{margin-bottom:12px}.sector{min-height:82px}.sector.wide{min-height:65px}.sector .n{font-size:24px}.feed-item{padding:10px}.filters{gap:6px}.tab{font-size:11px;padding:8px 11px}.incident{padding:13px}.incident .cause{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden}.incident .scale{font-size:12px}.disclaimer,.footer{font-size:10px}.drawer h2{font-size:23px}}
-</style></head>
-<body><main class="layout"><header class="top"><div><div class="eyebrow">CYBER INCIDENT WATCH · KOREA</div><h1>금융권 사이버 사고 상황판</h1><div class="subtitle">2026.10.01 이후 · 보험업권 우선</div></div><div class="right-meta"><div class="live" id="status">초기 자료 표시 중</div><div id="stamp">초기 데이터: 2026.12.11</div><div>기사 후보 수집: 시간별 실행 설정 · 검증된 사고만 공개</div></div></header>
-<div class="notice" id="disclaimer">10월 1일 이후 보도 사례 중 선별 수록 · 전체 사고 통계 아님</div>
-<section class="metrics"><div class="metric primary"><span>10월 이후 금융권 누적</span><strong id="count-all">—</strong><small>수록·검증된 사례</small></div><div class="metric"><span>보험업권 직접 관련</span><strong id="count-insurance">—</strong><small>보험사 · GA · 수탁사</small></div><div class="metric"><span>최근 7일 신규 공개</span><strong id="count-week">—</strong><small>금융권</small></div><div class="metric"><span>최근 7일 주요 변경</span><strong id="count-updates">—</strong><small>후속 보도 기준</small></div></section>
-<div class="section-head"><h2>⚡ 최근 사고</h2><p>누르면 발생일·유출규모·원인·기사 확인</p></div><section class="spotlight" id="spotlight"></section>
-<section class="two"><div class="panel"><h2>업권별 사고 현황</h2><div class="sub">업권별 사고 확인 · 클릭하면 해당 업권만 표시</div><div class="map-grid" id="map"></div></div><div class="panel"><h2>주요 사고 업데이트</h2><div class="sub">동일 사고의 후속 정보는 별도 업데이트로 표시</div><div class="feed" id="feed"></div></div></section>
-<div class="section-head"><h2>10월 이후 사고 목록</h2><p>발생일 우선 · 불명확하면 공개일 기준</p></div><div class="filters" id="filters"><button class="tab active" data-filter="all">전체</button><button class="tab" data-filter="insurance">보험업권</button><button class="tab" data-filter="finance">금융회사·유관기관</button><button class="tab" data-filter="public">공공기관</button><button class="tab" data-filter="business">일반기업</button><input class="search" id="search" placeholder="기관명·사고원인 검색" aria-label="사고 검색"></div><div class="table-head"><div>회사명 / 업권</div><div>발생·인지일</div><div>사고 원인 및 주요 내용</div><div>유출규모</div><div></div></div><div class="incident-list" id="list"></div>
-<div class="footer">정보 출처: 각 사고별 표시된 언론보도. 미확인 사실은 추정하지 않습니다. 외부 공개 전 콘텐츠 이용조건 및 표시 내용 검토가 필요합니다. <span id="footer-stamp"></span></div></main>
-<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="사고 상세"><article class="drawer" id="drawer"><button class="close" id="close">닫기 ✕</button><div id="detail"></div></article></div>
-<script>
-const START='2026-10-01';let DB={meta:{},incidents:[]},filter='all',sectorFilter='',search='';const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const fmt=s=>s?String(s).replaceAll('-','.'): '알 수 없음';const isInsurance=x=>x.sector==='보험'||x.sector==='GA'||x.sector==='보험수탁'||x.group==='insurance';const recent=(s,days)=>{if(!s)return false;const base=new Date();const y=base.getFullYear(),m=base.getMonth(),d=base.getDate();const today=new Date(y,m,d);const stamp=new Date(s+'T00:00:00+09:00');const diff=(today-stamp)/864e5;return diff>=0&&diff<=days;};const ordering=x=>x.occurred||x.disclosed||'';
-function openIncident(id){const x=DB.incidents.find(i=>i.id===id);if(!x)return;$('detail').innerHTML=`<div class="eyebrow">INCIDENT REPORT · ${esc(x.sector)}</div><h2>${esc(x.name)}</h2><div class="detail-sub">${esc(x.status)} · 최종 내용 확인 ${fmt(x.updated)}</div><div class="detail-grid"><div class="detail-box"><small>사고 발생/인지일</small><strong>${fmt(x.occurred)}<br><span class="muted">${esc(x.date_type||'')}</span></strong></div><div class="detail-box"><small>최초 공개일</small><strong>${fmt(x.disclosed)}</strong></div><div class="detail-box"><small>유출규모</small><strong>${esc(x.size||'알 수 없음')}</strong></div><div class="detail-box"><small>사고원인</small><strong>${esc(x.cause||'알 수 없음')}</strong></div></div><h3>사고 개요</h3><p>${esc(x.summary)}</p><h3>유출 또는 영향 정보</h3><p>${esc(x.impact||'알 수 없음')}</p><h3>관련 기사</h3>${(x.articles||[]).map(a=>`<a class="source" target="_blank" rel="noopener noreferrer" href="${esc(a.url)}"><span class="pub">${esc(a.publisher)} · ${fmt(a.date)} · 원문 열기 ↗</span><span class="headline">${esc(a.title)}</span></a>`).join('')||'<p>등록 기사 없음</p>'}<h3>보험업권 관점의 참고사항</h3><p>${esc(x.insurance_note||'별도 분석 없음')}</p><h3>변경 이력</h3>${(x.updates||[]).map(u=>`<p><b>${fmt(u.date)} · ${esc(u.label)}</b><br>${esc(u.text)}</p>`).join('')}`;$('overlay').classList.add('open');document.body.style.overflow='hidden';}
-function close(){ $('overlay').classList.remove('open');document.body.style.overflow='';}
-$('close').addEventListener('click',close);$('overlay').addEventListener('click',e=>{if(e.target===$('overlay'))close();});document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
-function render(){let items=DB.incidents.filter(x=>(x.disclosed||x.occurred||'')>=START).slice().sort((a,b)=>ordering(b).localeCompare(ordering(a)));let fin=items.filter(x=>x.group==='finance'||isInsurance(x));$('count-all').textContent=fin.length;$('count-insurance').textContent=items.filter(isInsurance).length;$('count-week').textContent=fin.filter(x=>recent(x.disclosed,7)).length;$('count-updates').textContent=fin.flatMap(x=>(x.updates||[]).filter(u=>u.type==='UPDATE')).filter(u=>recent(u.date,7)).length;
-let focus=items.slice().sort((a,b)=>((b.updated||b.disclosed).localeCompare(a.updated||a.disclosed))).slice(0,4);
-$('spotlight').innerHTML=focus.map((x,i)=>{const latest=(x.updates||[]).slice().sort((a,b)=>b.date.localeCompare(a.date))[0];const isUpdate=latest?.type==='UPDATE';const when=x.occurred?fmt(x.occurred).slice(5):'발생일 미확인';return `<button class="spot-card ${i===0?'featured':''}" data-id="${esc(x.id)}"><div class="spot-top"><span class="pill ${isUpdate?'':'orange'}">${isUpdate?'변경':'신규'}</span><span class="spot-date">${fmt(x.updated||x.disclosed).slice(5)} · ${esc(x.sector)}</span></div><h3>${esc(x.name)}</h3><div class="mini-facts"><div><span>발생·인지</span><strong>${when}</strong></div><div><span>유출규모</span><strong>${esc(x.size||'알 수 없음')}</strong></div></div><div class="cause-line"><span>사고원인</span><strong>${esc(x.cause||'알 수 없음')}</strong></div><span class="spot-link">상세 · 기사 ↗</span></button>`}).join('')||'<div class="empty">등록된 사고 없음</div>';
-const sectors=['보험','GA·보험수탁','은행·증권','카드·전자금융','기타 금융'];const countSector=s=>items.filter(x=>s==='보험'?x.sector==='보험':s==='GA·보험수탁'?['GA','보험수탁'].includes(x.sector):s==='은행·증권'?['은행','증권'].includes(x.sector):s==='카드·전자금융'?['카드','전자금융업','온투업'].includes(x.sector):!( ['보험','GA','보험수탁','은행','증권','카드','전자금융업','온투업'].includes(x.sector))&&x.group==='finance').length;$('map').innerHTML=sectors.map((s,i)=>`<button class="sector ${i===4?'wide':''}" data-sector="${esc(s)}"><div><span class="t">${esc(s)}</span><span class="n">${countSector(s)}</span></div><span class="orb"></span></button>`).join('');
-let updateRows=items.flatMap(x=>(x.updates||[]).map(u=>({...u,id:x.id,name:x.name}))).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,6);$('feed').innerHTML=updateRows.map(u=>`<button class="feed-item" data-id="${esc(u.id)}"><span class="date">${fmt(u.date).slice(5)}</span><div class="data"><strong>${esc(u.name)} <span class="pill ${u.type==='UPDATE'?'orange':'green'}">${esc(u.type)}</span></strong><div>${esc(u.label)}</div></div><span class="arrow">↗</span></button>`).join('');
-let view=items.filter(x=>filter==='all'||(filter==='insurance'&&isInsurance(x))||(filter==='finance'&&(x.group==='finance'||isInsurance(x)))||filter===x.group||filter===x.sector);if(sectorFilter)view=view.filter(x=>sectorFilter==='보험'?x.sector==='보험':sectorFilter==='GA·보험수탁'?['GA','보험수탁'].includes(x.sector):sectorFilter==='은행·증권'?['은행','증권'].includes(x.sector):sectorFilter==='카드·전자금융'?['카드','전자금융업','온투업'].includes(x.sector):x.group==='finance'&&!['보험','GA','보험수탁','은행','증권','카드','전자금융업','온투업'].includes(x.sector));if(search)view=view.filter(x=>[x.name,x.sector,x.cause,x.summary].some(v=>String(v||'').toLowerCase().includes(search)));$('list').innerHTML=view.map(x=>`<button class="incident" data-id="${esc(x.id)}"><div><strong>${esc(x.name)}</strong><div class="meta">${esc(x.sector)}</div></div><div class="meta">${fmt(x.occurred)}<div>${esc(x.date_type||'')}</div>${x.occurred?'':`<div>공개: ${fmt(x.disclosed)}</div>`}</div><div class="cause">${esc(x.cause||'알 수 없음')}</div><div class="scale">${esc(x.size||'알 수 없음')}</div><span class="end-arrow">↗</span></button>`).join('')||'<div class="empty">해당하는 사고가 없습니다.</div>';
-$('spotlight').querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>openIncident(b.dataset.id));$('feed').querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>openIncident(b.dataset.id));$('list').querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>openIncident(b.dataset.id));$('map').querySelectorAll('[data-sector]').forEach(b=>b.onclick=()=>{let s=b.dataset.sector;sectorFilter=s;filter='all';document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t.dataset.filter===filter));$('list').scrollIntoView({behavior:'smooth'});render();});
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>금융권 사이버 사고 상황판</title>
+<style>
+:root{font-family:Arial,"Malgun Gothic",sans-serif;color:#eaf5ff;background:#081827}
+*{box-sizing:border-box}
+body{margin:0;background:#081827}
+main{max-width:1200px;margin:auto;padding:25px 18px}
+header{display:flex;justify-content:space-between;gap:15px;align-items:start}
+.logo{font-size:11px;letter-spacing:2px;color:#70d8ef;font-weight:bold}
+h1{font-size:30px;margin:12px 0 8px}
+.sub{font-size:13px;color:#9cb8cb}
+.status{font-size:11px;color:#69dfbd;text-align:right}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:25px 0}
+.stat{background:#102c40;border:1px solid #25465d;border-radius:13px;padding:19px}
+.stat small{display:block;color:#adc5d6;font-size:12px}
+.stat strong{display:block;font-size:34px;margin-top:9px}
+h2{font-size:19px;margin:25px 0 15px}
+.filters{display:flex;gap:7px;overflow:auto;padding:3px 0 12px}
+.filters button{background:#122b3d;border:1px solid #345269;color:#bfd4e2;padding:10px 15px;border-radius:24px;white-space:nowrap;cursor:pointer}
+.filters button.active{background:#1586a3;color:white}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.incident{background:#112b3d;border:1px solid #2b4b61;border-radius:15px;padding:17px;cursor:pointer;text-align:left;color:inherit;width:100%}
+.incident:hover{border-color:#63d8ee}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.tag{font-size:11px;color:#72d9ee;background:#173e50;padding:5px 8px;border-radius:7px}
+.date{font-size:12px;color:#a2bac9}
+.company{font-size:20px;font-weight:bold;margin:13px 0}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.info small{display:block;color:#92aec2;font-size:11px;margin-bottom:4px}
+.info b{font-size:13px}
+.cause{border-top:1px solid #2e4b60;margin-top:14px;padding-top:12px;font-size:13px;line-height:1.6}
+.more{text-align:right;color:#70d8ef;font-size:12px;margin-top:11px}
+.note{color:#849eb2;font-size:11px;line-height:1.7;margin-top:25px}
+.overlay{position:fixed;inset:0;background:#000b;display:none;z-index:10;align-items:center;justify-content:center;padding:15px}
+.overlay.show{display:flex}
+.modal{background:#112a3d;border:1px solid #3a6078;border-radius:16px;width:100%;max-width:580px;max-height:90vh;overflow:auto;padding:24px}
+.close{float:right;background:#29475b;color:white;border:0;border-radius:8px;padding:8px 13px;cursor:pointer}
+.detail{line-height:1.8;color:#c7d9e6;font-size:14px}
+.detail b{color:#fff}
+.article{display:block;color:#79dff6;text-decoration:none;background:#19394d;border-radius:9px;padding:12px;margin:8px 0}
+.empty{text-align:center;color:#99b5c7;padding:30px}
+@media(max-width:650px){
+main{padding:20px 13px}
+h1{font-size:24px}
+.logo{font-size:9px}
+.status{font-size:10px}
+.stats{gap:7px;margin:20px 0}
+.stat{padding:12px 9px}
+.stat small{font-size:10px;line-height:1.4}
+.stat strong{font-size:26px}
+h2{font-size:17px}
+.list{grid-template-columns:1fr}
+.incident{padding:15px}
+.company{font-size:19px}
 }
-document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{filter=t.dataset.filter;sectorFilter='';document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b===t));render();}));$('search').addEventListener('input',e=>{search=e.target.value.trim().toLowerCase();render();});
-async function load(){try{let r=await fetch('./data/incidents.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);DB=await r.json();render();$('status').textContent='공개 자료 조회 정상';$('stamp').textContent='공개 사고 자료 검토 기준: '+fmt(DB.meta.last_verified_update||DB.meta.as_of);$('footer-stamp').textContent=DB.meta.coverage||'';try{let rs=await fetch('./data/collection_status.json?ts='+Date.now(),{cache:'no-store'});if(rs.ok){let st=await rs.json();$('footer-stamp').textContent+=' | RSS 마지막 성공: '+(st.last_success||'없음');}}catch(_){}}catch(e){$('status').textContent='데이터 조회 오류';$('disclaimer').textContent='data/incidents.json 조회 실패: 웹서버 환경에서 실행해주세요. (file:// 직접 열기 불가)';$('spotlight').innerHTML='<div class="empty">데이터 파일을 읽을 수 없습니다.</div>';console.error(e);}}
-load();setInterval(load,5*60*1000);
-</script></body></html>
+</style>
+</head>
+<body>
+<main>
+<header>
+<div>
+<div class="logo">CYBER INCIDENT WATCH · KOREA</div>
+<h1>금융권 사이버 사고 상황판</h1>
+<div class="sub">2026.10.01 이후 주요 침해사고 현황</div>
+</div>
+<div class="status" id="status">● 데이터 확인 중</div>
+</header>
+
+<section class="stats">
+<div class="stat"><small>금융권 누적</small><strong id="total">-</strong></div>
+<div class="stat"><small>보험업권 관련</small><strong id="insurance">-</strong></div>
+<div class="stat"><small>최근 7일 공개</small><strong id="recent">-</strong></div>
+</section>
+
+<h2>⚡ 최근 사고 · 주요 업데이트</h2>
+<div class="list" id="latest"></div>
+
+<h2>업권별 사고 현황</h2>
+<div class="filters" id="filters">
+<button class="active" data-type="all">전체</button>
+<button data-type="insurance">보험·GA</button>
+<button data-type="finance">기타 금융권</button>
+<button data-type="public">공공기관</button>
+<button data-type="corporate">일반기업</button>
+</div>
+<div class="list" id="all-list"></div>
+
+<div class="note" id="footer">
+2026년 10월 1일 이후 선별 수록한 공개 보도 기준입니다.
+전체 사고 통계가 아니며 미확인 정보는 추정하지 않습니다.
+</div>
+</main>
+
+<div class="overlay" id="overlay">
+<div class="modal">
+<button class="close" id="close">닫기 ✕</button>
+<div id="detail"></div>
+</div>
+</div>
+
+<script>
+const START="2026-10-01";
+let incidents=[];
+let currentFilter="all";
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({
+"&":"&amp;","<":"&lt;",">":"&gt;",
+'"':"&quot;","'":"&#39;"
+}[c]));
+const format=d=>d?d.replaceAll("-","."):"알 수 없음";
+
+function insurance(x){
+return ["보험","GA","보험수탁"].includes(x.sector) ||
+x.editorial_relevance==="보험업권 직접 관련";
+}
+function relevant(x){
+return (x.disclosed||x.occurred||"")>=START;
+}
+function sortDate(x){
+return x.updated||x.disclosed||x.occurred||"";
+}
+function recent(x){
+const d=x.disclosed;
+if(!d)return false;
+const days=(new Date()-new Date(d+"T00:00:00+09:00"))/86400000;
+return days>=0&&days<7;
+}
+function card(x){
+const tag=esc(x.sector||"기타");
+const when=x.occurred||x.disclosed;
+const badge=x.updated&&x.updated>x.disclosed?"UPDATE":"NEW";
+return `<button class="incident" data-id="${esc(x.id)}">
+<div class="top"><span class="tag">${badge} · ${tag}</span>
+<span class="date">${format(sortDate(x))}</span></div>
+<div class="company">${esc(x.name)}</div>
+<div class="info">
+<div><small>${esc(x.date_type||"발생·인지일")}</small><b>${format(when)}</b></div>
+<div><small>유출규모</small><b>${esc(x.size||"알 수 없음")}</b></div>
+</div>
+<div class="cause"><small style="color:#8facbf">사고원인</small><div>${esc(x.cause||"알 수 없음")}</div></div>
+<div class="more">상세 · 기사 확인 ↗</div>
+</button>`;
+}
+function showList(el,rows){
+$(el).innerHTML=rows.length?rows.map(card).join(""):
+'<div class="empty">등록된 사고가 없습니다.</div>';
+$(el).querySelectorAll("[data-id]").forEach(b=>{
+b.onclick=()=>detail(b.dataset.id);
+});
+}
+function render(){
+const all=incidents.filter(relevant);
+const finance=all.filter(x=>x.group==="finance"||insurance(x));
+$("total").textContent=finance.length;
+$("insurance").textContent=all.filter(insurance).length;
+$("recent").textContent=finance.filter(recent).length;
+
+const latest=all.slice().sort((a,b)=>sortDate(b).localeCompare(sortDate(a)));
+showList("latest",latest.slice(0,4));
+
+let rows=all.filter(x=>{
+if(currentFilter==="all")return true;
+if(currentFilter==="insurance")return insurance(x);
+if(currentFilter==="finance")return x.group==="finance"&&!insurance(x);
+if(currentFilter==="public")return x.group==="public";
+if(currentFilter==="corporate")return x.group==="corporate";
+return true;
+}).sort((a,b)=>(b.occurred||b.disclosed||"").localeCompare(a.occurred||a.disclosed||""));
+showList("all-list",rows);
+}
+function detail(id){
+const x=incidents.find(i=>i.id===id);
+if(!x)return;
+const links=(x.articles||[]).filter(a=>/^https?:\/\//.test(a.url||"")).map(a=>
+`<a class="article" target="_blank" rel="noopener noreferrer" href="${esc(a.url)}">${esc(a.publisher)} · ${esc(a.title)} ↗</a>`).join("");
+$("detail").innerHTML=`
+<h2>${esc(x.name)}</h2>
+<div class="detail">
+<p><b>업권</b> ${esc(x.sector)}</p>
+<p><b>발생·인지일</b> ${format(x.occurred)} (${esc(x.date_type||"기준 미상")})</p>
+<p><b>최초 공개일</b> ${format(x.disclosed)}</p>
+<p><b>최근 업데이트</b> ${format(x.updated)}</p>
+<p><b>유출규모</b> ${esc(x.size||"알 수 없음")}</p>
+<p><b>사고원인</b> ${esc(x.cause||"알 수 없음")}</p>
+<p><b>사고내용</b><br>${esc(x.summary||"알 수 없음")}</p>
+<p><b>보험업권 참고사항</b><br>${esc(x.insurance_note||"별도 참고사항 없음")}</p>
+<h3>관련 기사</h3>
+${links||"기사 링크 없음"}
+</div>`;
+$("overlay").classList.add("show");
+}
+$("close").onclick=()=>$("overlay").classList.remove("show");
+$("overlay").onclick=e=>{
+if(e.target===$("overlay"))$("overlay").classList.remove("show");
+};
+document.addEventListener("keydown",e=>{
+if(e.key==="Escape")$("overlay").classList.remove("show");
+});
+document.querySelectorAll("[data-type]").forEach(b=>{
+b.onclick=()=>{
+currentFilter=b.dataset.type;
+document.querySelectorAll("[data-type]").forEach(z=>z.classList.remove("active"));
+b.classList.add("active");
+render();
+};
+});
+async function load(){
+try{
+const response=await fetch("./data/incidents.json?t="+Date.now(),{cache:"no-store"});
+if(!response.ok)throw Error(response.status);
+const data=await response.json();
+incidents=Array.isArray(data.incidents)?data.incidents:[];
+$("status").textContent="● 공개 자료 조회 정상";
+render();
+}catch(e){
+$("status").textContent="● 데이터 조회 오류";
+$("latest").innerHTML='<div class="empty">사고 데이터를 불러오지 못했습니다.</div>';
+}
+}
+load();
+setInterval(load,300000);
+</script>
+</body>
+</html>
