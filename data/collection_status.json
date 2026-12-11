@@ -1,16 +1,7 @@
 {
-  "last_attempt": "2026-12-11T10:01+09:00",
-  "last_success": null,
-  "successes": 0,
-  "failures": [
-    {
-      "publisher": "보안뉴스",
-      "message": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-    },
-    {
-      "publisher": "보안뉴스",
-      "message": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-    }
-  ],
-  "candidates_added": 0
+  "last_attempt": "2026-12-11T10:55+09:00",
+  "last_success": "2026-12-11T10:55+09:00",
+  "successes": 2,
+  "failures": [],
+  "candidates_added": 22
 }

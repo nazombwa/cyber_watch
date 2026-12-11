@@ -1,0 +1,365 @@
+{
+  "meta": {
+    "generated_at": "2026-12-11T10:55+09:00",
+    "candidate_count": 22,
+    "counts": {
+      "보험업권 검토": 0,
+      "금융권 검토": 5,
+      "공공기관 검토": 2,
+      "기타 검토": 15
+    },
+    "notice": "제목·RSS 요약 기반 검토 목록. 실제 사고 여부·회사명·원인·피해규모는 확인되지 않았습니다. 공개 JSON에 자동 반영하지 않습니다."
+  },
+  "reviews": [
+    {
+      "candidate_id": "17f237dd2c07529e",
+      "published": "2026-12-10",
+      "publisher": "보안뉴스",
+      "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147913",
+      "scope": "금융권 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보",
+        "정보유출"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "60be6d8e334b12bc",
+      "published": "2026-12-10",
+      "publisher": "보안뉴스",
+      "title": "상시평가 해킹 이어 오발송까지... 금융보안원 내부 통제 도마",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147906",
+      "scope": "금융권 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "1e9cbc131e891429",
+      "published": "2026-12-09",
+      "publisher": "보안뉴스",
+      "title": "“유출은 끝이 아니라 시작”... 다크웹 시장서 탈취 데이터 지속 거래",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147889",
+      "scope": "금융권 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "25708b0c5a6b077a",
+      "published": "2026-12-09",
+      "publisher": "보안뉴스",
+      "title": "[카드뉴스] \"올리브영 790명 유출, 일반 고객은 45명뿐?\"… 해킹 아닌 '시스템 권한 오류'의 전말",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147872",
+      "scope": "금융권 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "08378bdf57670279",
+      "published": "2026-12-08",
+      "publisher": "보안뉴스",
+      "title": "증권사 이어 한국예탁결제원도... 배당금·상속 조회 창구 타깃",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147860",
+      "scope": "금융권 검토",
+      "suggested_action": "기존 사고 후속 여부 검토",
+      "possible_existing_incidents": [
+        {
+          "incident_id": "kd-20261208",
+          "name": "한국예탁결제원"
+        }
+      ],
+      "keyword_evidence": [
+        "해킹",
+        "침해",
+        "사이버 공격"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "32316d5d7e26fd42",
+      "published": "2026-12-10",
+      "publisher": "보안뉴스",
+      "title": "개인정보위, 중소기업에 유출 예방 기술 지원",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147914",
+      "scope": "공공기관 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "e00b8cb73035f01f",
+      "published": "2026-12-10",
+      "publisher": "보안뉴스",
+      "title": "랜섬웨어 지급 금지, 레드팀 면책... 영국, 수차례 미룬 국가 사이버 행동계획 공개",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147895",
+      "scope": "공공기관 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "랜섬웨어"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "9cb0b18732c72cef",
+      "published": "2026-12-11",
+      "publisher": "보안뉴스",
+      "title": "공개형 AI도 해킹 실력 최첨단급... 영국 AISI, 키미·미토스 5 비교 시험",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147901",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "b1610d7c9548b142",
+      "published": "2026-12-11",
+      "publisher": "보안뉴스",
+      "title": "파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147871",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "0abbfeae4680c3e7",
+      "published": "2026-12-10",
+      "publisher": "보안뉴스",
+      "title": "대법원 포털 우회 접근... 비공개 판례 데이터 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147918",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "37057a644bbe365b",
+      "published": "2026-12-10",
+      "publisher": "보안뉴스",
+      "title": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147917",
+      "scope": "기타 검토",
+      "suggested_action": "기존 사고 후속 여부 검토",
+      "possible_existing_incidents": [
+        {
+          "incident_id": "lotteon-20261205",
+          "name": "롯데ON"
+        }
+      ],
+      "keyword_evidence": [
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "d670c9cbd495e14f",
+      "published": "2026-12-10",
+      "publisher": "보안뉴스",
+      "title": "초등교사 45만명 개인정보 유출... 교육 콘텐츠 기업 아이스크림미디어 과징금 17억원",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147911",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "43be80e09b108449",
+      "published": "2026-12-09",
+      "publisher": "보안뉴스",
+      "title": "“에이전트 3개가 역할분담”... S2W, AI 모의해킹 플랫폼 ‘아트라’ 출시",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147875",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "7492de2d66c1a9d1",
+      "published": "2026-12-09",
+      "publisher": "보안뉴스",
+      "title": "고영테크놀로지 기술자료 유출됐나... 해커, 협상 안 하자 데이터 공개",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147859",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "랜섬웨어"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "837a210868931e7a",
+      "published": "2026-12-09",
+      "publisher": "보안뉴스",
+      "title": "웅진프리드라이프 해킹 정황... 개인정보 유출 가능성",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147890",
+      "scope": "기타 검토",
+      "suggested_action": "기존 사고 후속 여부 검토",
+      "possible_existing_incidents": [
+        {
+          "incident_id": "woongjin-life-20261207",
+          "name": "웅진프리드라이프"
+        }
+      ],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "91a3d2f10b4a661d",
+      "published": "2026-12-09",
+      "publisher": "보안뉴스",
+      "title": "[배종찬의 보안 빅데이터] LG에너지솔루션 ‘해킹 셧다운’의 뼈아픈 경고",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147877",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "랜섬웨어",
+        "사이버공격",
+        "사이버 공격"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "a2b082ae0bf389bf",
+      "published": "2026-12-09",
+      "publisher": "보안뉴스",
+      "title": "SOOP, 해킹으로 개인정보 유출... SQL인젝션에 당했다",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147887",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "a4034f6cab4b6f47",
+      "published": "2026-12-09",
+      "publisher": "보안뉴스",
+      "title": "“침투부터 유출, 30분이면 충분했다... 보안 체계 전반 점검해야”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147893",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "b303c0e53693dac3",
+      "published": "2026-12-09",
+      "publisher": "보안뉴스",
+      "title": "웅진씽크빅, 개인정보 추가 유출 확인... 정보시스템 API 탈취 공격",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147892",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "bfa0af652a5efe75",
+      "published": "2026-12-09",
+      "publisher": "보안뉴스",
+      "title": "경찰청-KISA, 병원 노린 랜섬웨어 ‘나이트스파이어’ 주의보",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147884",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "랜섬웨어"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "db6fb054fc6d3cf1",
+      "published": "2026-12-09",
+      "publisher": "보안뉴스",
+      "title": "오내피플, 가족친화인증 재인증 획득 및 2029년까지 자격 유지",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147878",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "cb3889e306594bfc",
+      "published": "2026-12-08",
+      "publisher": "보안뉴스",
+      "title": "공장 멈춘 LG엔솔... “멀티클라우드 등 ‘집중화’ 위험 재고해야\"",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147858",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "침해"
+      ],
+      "verification": "미검증"
+    }
+  ]
+}
