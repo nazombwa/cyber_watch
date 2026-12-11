@@ -1,16 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T10:55+09:00",
-    "candidate_count": 22,
+    "generated_at": "2026-12-11T11:03+09:00",
+    "candidate_count": 55,
     "counts": {
       "보험업권 검토": 0,
-      "금융권 검토": 5,
-      "공공기관 검토": 2,
-      "기타 검토": 15
+      "금융권 검토": 8,
+      "공공기관 검토": 10,
+      "기타 검토": 37
     },
     "notice": "제목·RSS 요약 기반 검토 목록. 실제 사고 여부·회사명·원인·피해규모는 확인되지 않았습니다. 공개 JSON에 자동 반영하지 않습니다."
   },
   "reviews": [
+    {
+      "candidate_id": "7e81f86b92bcb182",
+      "published": "2026-12-11",
+      "publisher": "데일리시큐",
+      "title": "NHN 자회사 와플랫도 해킹, AI 노인 돌봄 서비스 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210166",
+      "scope": "금융권 검토",
+      "suggested_action": "기존 사고 후속 여부 검토",
+      "possible_existing_incidents": [
+        {
+          "incident_id": "payco-20261129",
+          "name": "NHN페이코"
+        }
+      ],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
     {
       "candidate_id": "17f237dd2c07529e",
       "published": "2026-12-10",
@@ -25,6 +47,40 @@
         "유출",
         "개인정보",
         "정보유출"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "1dc34aaffc45278c",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "국민성장펀드, AI 보안 6대 주력 투자 분야로 선정…사이버 위협 탐지·산업보안 기업 지원",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210154",
+      "scope": "금융권 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "4fe62cab5ea939fb",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "NHN페이코 570만 명 개인정보 유출 사건…손해배상 공동소송 진행",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210128",
+      "scope": "금융권 검토",
+      "suggested_action": "기존 사고 후속 여부 검토",
+      "possible_existing_incidents": [
+        {
+          "incident_id": "payco-20261129",
+          "name": "NHN페이코"
+        }
+      ],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
       ],
       "verification": "미검증"
     },
@@ -111,6 +167,99 @@
       "verification": "미검증"
     },
     {
+      "candidate_id": "384087be81c28d76",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "개인정보위, 해킹 대응 예산 삭감 논란에 해명…“사고 대응에 119억원 투입”",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210118",
+      "scope": "공공기관 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "5dd3d7bfc7396603",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "국가안보실, AI 해킹 대응 국가 전략 공개…독자적 사이버보안 AI 모델 개발",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210136",
+      "scope": "공공기관 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "랜섬웨어",
+        "사이버 공격"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "69521f8397b611b0",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "정부, 사이버보안 특화 AI에 1,200억원 규모 투자 추진…AI 보안 서비스 보급에 500억원",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210138",
+      "scope": "공공기관 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "사이버 공격"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "c4575d3451ecf490",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "잇단 개인정보 유출에 정부, 사전 예방 예산 137% 확대…73억원 투입",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210119",
+      "scope": "공공기관 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "cc1e7b6fb6eafed6",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "지니언스, AI 해킹 위협 확산 속 EDR 공공 조달 시장 1위…점유율 49.6%",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210125",
+      "scope": "공공기관 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "사이버 공격"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "dc5cf4346a7ea3c1",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "중기부, AI 공급기업 선정 시 정보보안 평가 15% 반영 추진…NHN클라우드 이용 산하기관 4곳 점검",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210139",
+      "scope": "공공기관 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
       "candidate_id": "e00b8cb73035f01f",
       "published": "2026-12-10",
       "publisher": "보안뉴스",
@@ -125,11 +274,120 @@
       "verification": "미검증"
     },
     {
+      "candidate_id": "ffb8b5179465c337",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "엔피코어, 인도네시아 마케팅 포럼 AMS서 AI 사칭 공격·계정 탈취 대응책 발표",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210135",
+      "scope": "공공기관 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "계정 탈취"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "14fd585f9aaa29f9",
+      "published": "2026-12-09",
+      "publisher": "데일리시큐",
+      "title": "[2026 정보보호산업인의 밤] 배경훈 부총리 “정부가 보안기업 VVIP 고객 될 것”…김진수 회장, K-보안 국가 전략산업 육성 촉구",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210116",
+      "scope": "공공기관 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "0f65477cd02efd5c",
+      "published": "2026-12-11",
+      "publisher": "데일리시큐",
+      "title": "MS 웹서버 대규모 해킹…3,247대 침해 확인, 랜섬웨어 공격까지 확산",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210159",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "침해",
+        "랜섬웨어"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "3f7684b4becbb34a",
+      "published": "2026-12-11",
+      "publisher": "데일리시큐",
+      "title": "NHN클라우드 해킹 여파 인크로스도 피해…SK텔레콤 ‘티딜’ 고객 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210163",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "421b90944738bff2",
+      "published": "2026-12-11",
+      "publisher": "데일리시큐",
+      "title": "숭실대, 클라우드 사업자 해킹으로 31,718명 개인정보 유출…추가 피해 조사 중",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210161",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "72a30319f1790802",
+      "published": "2026-12-11",
+      "publisher": "데일리시큐",
+      "title": "일본 NHN테코러스 해킹 피해 확산…사이게임즈 데이터 유출·게임 5종 AWS 이전, 이메일 서비스도 중단",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210164",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
       "candidate_id": "9cb0b18732c72cef",
       "published": "2026-12-11",
       "publisher": "보안뉴스",
       "title": "공개형 AI도 해킹 실력 최첨단급... 영국 AISI, 키미·미토스 5 비교 시험",
       "url": "https://www.boannews.com/news/articleView.html?idxno=147901",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "a3ec3dadc7bb7827",
+      "published": "2026-12-11",
+      "publisher": "데일리시큐",
+      "title": "[긴급] 포티넷 포티매니저 인증 우회 취약점 실제 악용…긴급 조치 필요",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210160",
       "scope": "기타 검토",
       "suggested_action": "신규 사고 여부 검토",
       "possible_existing_incidents": [],
@@ -153,6 +411,64 @@
       "verification": "미검증"
     },
     {
+      "candidate_id": "c8f8974e25007f56",
+      "published": "2026-12-11",
+      "publisher": "데일리시큐",
+      "title": "공영장례 지원단체 나눔과나눔 해킹…유족 주민번호·가족관계증명서 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210165",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "e59caf64241d1224",
+      "published": "2026-12-11",
+      "publisher": "데일리시큐",
+      "title": "엔키화이트햇, 코스닥 상장…AI 모의해킹 자동화·글로벌 시장 공략 본격화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210162",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "f44a67bed5379392",
+      "published": "2026-12-11",
+      "publisher": "보안뉴스",
+      "title": "LG CNS·LG엔솔·LG전자 침해조사 민관합동조사단 구성",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147941",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "침해"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "0062c0bc1cb68db9",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "파이오링크, 네트워크 기반 제로트러스트 스위치 ‘티프론트 ZT’ 신제품(NEP) 지정",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210132",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "침해"
+      ],
+      "verification": "미검증"
+    },
+    {
       "candidate_id": "0abbfeae4680c3e7",
       "published": "2026-12-10",
       "publisher": "보안뉴스",
@@ -165,6 +481,36 @@
         "해킹",
         "유출",
         "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "17a3fc698d04d40a",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "아이스크림미디어 해킹으로 개인정보 45만 건 유출…과징금 17억 2,200만 원",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210127",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "285e4ef8ac2877cb",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "[박나룡 보안칼럼] 지금의 한계, 정보보호의 새로운 전환점 필요",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210134",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
       ],
       "verification": "미검증"
     },
@@ -190,6 +536,161 @@
       "verification": "미검증"
     },
     {
+      "candidate_id": "37b2a540d3a3c29a",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "“공장 폐쇄망도 더 이상 안전지대 아니다”…국내 산업설비망서 랜섬웨어·이상 통신 발견",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210143",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "랜섬웨어",
+        "사이버 공격"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "5b9fd848bf7b15c2",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "내년 2월 개인정보 본인전송요구권 민간 전 분야 확대…기업 대응 준비해야",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210155",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "60b3f71cf1f756b5",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "[단독] 서울시 통합건강증진사업지원단 해킹, 탈퇴 회원 포함 2,832명 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210124",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "7724741546607f5c",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "인증 없이 웹서버 해킹 가능한 MS 닷넷 취약점…위험도 9.8",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210121",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "8898d4f9f793109d",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "점포라인 랜섬웨어 공격 추정, 회원·공인중개사 개인정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210126",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "랜섬웨어",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "9706c5acd4e5a998",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "롯데온 해킹, 회원 714만 명 개인정보 유출…환불계좌·공동현관 비밀번호까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210157",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "a4fd99d054242326",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "원격접속 솔루션 팀뷰어, 위험도 10점 만점 해킹 취약점 발견…긴급 패치 필요",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210122",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "ac921c425a5e6a5e",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "코웨이 해킹으로 고객 7만 8,000명 개인정보 유출…모바일 주문 시스템 인증 취약점 악용",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210158",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "b756689b265f6315",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210117",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "c2a34284640d38c2",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "싸이터, 선박 사이버보안 기술 ‘싸이터-TM’으로 과기정통부 장관상 수상",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210141",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증"
+    },
+    {
       "candidate_id": "d670c9cbd495e14f",
       "published": "2026-12-10",
       "publisher": "보안뉴스",
@@ -202,6 +703,18 @@
         "유출",
         "개인정보"
       ],
+      "verification": "미검증"
+    },
+    {
+      "candidate_id": "ddb26e1dace2f1d5",
+      "published": "2026-12-10",
+      "publisher": "데일리시큐",
+      "title": "2027년 보안 위협 대응 열쇠 ‘허가된 권한’ 통제...AI 에이전트 노린 공격 증가할 것",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210133",
+      "scope": "기타 검토",
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [],
       "verification": "미검증"
     },
     {
