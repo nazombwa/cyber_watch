@@ -1,1 +1,289 @@
-
+{
+  "meta": {
+    "scope": "2026-10 이후 최초 공개·확인 사고, 금융/공공 또는 일반 1만건 이상",
+    "count": 14,
+    "source": "기관 공지 또는 언론보도 검증 후 선별"
+  },
+  "incidents": [
+    {
+      "id": "kdb-20261203",
+      "name": "한국산업은행",
+      "sector": "은행",
+      "group": "finance",
+      "status": "기관 공지 또는 언론 보도로 확인",
+      "occurred": "2026-12-03",
+      "disclosed": "2026-12-07",
+      "updated": "2026-12-07",
+      "size": "고객 216명(잠정)",
+      "cause": "퇴직연금·뱅킹 사이트 로그인 인증 우회 취약점 악용",
+      "summary": "개인신용정보 유출. 금전 피해는 확인되지 않았으며 피해 범위 조사 진행.",
+      "articles": [
+        {
+          "publisher": "연합뉴스",
+          "title": "산업은행 해킹에 216명 정보 유출",
+          "url": "https://www.yna.co.kr/view/AKR20261207138200002"
+        }
+      ]
+    },
+    {
+      "id": "krx-20261127",
+      "name": "한국거래소",
+      "sector": "금융유관기관",
+      "group": "finance",
+      "status": "기관 공지 또는 언론 보도로 확인",
+      "occurred": "2026-11-27",
+      "disclosed": "2026-11-30",
+      "updated": "2026-11-30",
+      "size": "공시담당자 등 138명",
+      "cause": "상장공시시스템 악성코드 삽입",
+      "summary": "성명과 회사 전화번호 유출 확인.",
+      "articles": [
+        {
+          "publisher": "연합뉴스",
+          "title": "한국거래소 상장공시시스템 해킹",
+          "url": "https://www.yna.co.kr/view/AKR20261130045652008"
+        }
+      ]
+    },
+    {
+      "id": "kofia-20261127",
+      "name": "금융투자협회",
+      "sector": "금융유관기관",
+      "group": "finance",
+      "status": "기관 공지 또는 언론 보도로 확인",
+      "occurred": "2026-11-27",
+      "disclosed": "2026-11-30",
+      "updated": "2026-11-30",
+      "size": "피해 여부 및 규모 알 수 없음",
+      "cause": "금융투자협회 시스템에 대한 외부 해킹 공격 시도",
+      "summary": "금융감독원에 신고. 실제 침해·유출 여부 조사 중이며 정보유출 확정 사례가 아님.",
+      "articles": [
+        {
+          "publisher": "연합뉴스",
+          "title": "금융투자협회 해킹 시도 확인",
+          "url": "https://www.yna.co.kr/view/AKR20261130075900008"
+        }
+      ]
+    },
+    {
+      "id": "eninepay-20261127",
+      "name": "이나인페이",
+      "sector": "전자금융업",
+      "group": "finance",
+      "status": "기관 공지 또는 언론 보도로 확인",
+      "occurred": null,
+      "disclosed": "2026-11-27",
+      "updated": "2026-11-27",
+      "size": "자금 약 25억원 탈취 정황(잠정)",
+      "cause": "해외송금업체 대상 반복적인 외부 해킹 공격",
+      "summary": "90여 차례 공격과 자금 탈취 피해가 보도됐으며 정확한 피해 금액은 금융당국 조사 중.",
+      "articles": [
+        {
+          "publisher": "연합뉴스",
+          "title": "국내 송금업체 해킹으로 약 25억원 피해",
+          "url": "https://www.yna.co.kr/view/AKR20261127162500002"
+        }
+      ]
+    },
+    {
+      "id": "suhyup-bank-20261125",
+      "name": "Sh수협은행",
+      "sector": "은행",
+      "group": "finance",
+      "status": "기관 공지 또는 언론 보도로 확인",
+      "occurred": "2026-11-25",
+      "disclosed": "2026-11-27",
+      "updated": "2026-11-27",
+      "size": "고객 54명",
+      "cause": "본인정보 조회 서비스에 실명번호 무작위 대입",
+      "summary": "고객 성명·주소·연락처 등 유출 확인. 국립부경대 등록금 시스템 사고와 별개의 사고.",
+      "articles": [
+        {
+          "publisher": "이데일리",
+          "title": "수협은행 고객 54명 개인정보 유출",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01856486645649984"
+        }
+      ]
+    },
+    {
+      "id": "amc-insurance-20261105",
+      "name": "에이엠씨손해보험중개",
+      "sector": "보험중개",
+      "group": "finance",
+      "status": "기관 공지 또는 언론 보도로 확인",
+      "occurred": "2026-11-05",
+      "disclosed": "2026-11-20",
+      "updated": "2026-11-20",
+      "size": "알 수 없음",
+      "cause": "보험금 청구 앱 AMC air 청구목록·회원 명단 파일에 대한 외부 다운로드",
+      "summary": "2026년 11월 5~15일 사이 외부 다운로드 기록 확인. 주민등록번호·치료정보 등이 포함될 수 있다고 공지.",
+      "articles": [
+        {
+          "publisher": "에이엠씨손해보험중개",
+          "title": "AMC air 개인정보 유출 사실 안내",
+          "url": "https://www.amcgeneral.co.kr/notice/amc-air"
+        }
+      ]
+    },
+    {
+      "id": "scnu-20261124",
+      "name": "국립순천대학교",
+      "sector": "국립대학교",
+      "group": "public",
+      "status": "기관 공지 또는 언론 보도로 확인",
+      "occurred": null,
+      "disclosed": "2026-11-24",
+      "updated": "2026-11-24",
+      "size": "알 수 없음",
+      "cause": "구 향림통시스템 비정상 외부 접근",
+      "summary": "대학이 개인정보 유출 정황을 확인하고 신고 및 이용자 통지.",
+      "articles": [
+        {
+          "publisher": "국립순천대학교",
+          "title": "개인정보 침해사고 안내 및 유출 여부 조회",
+          "url": "https://stis.scnu.ac.kr/privacy/privacy.html"
+        }
+      ]
+    },
+    {
+      "id": "jeonbuk-edu-bus-20261115",
+      "name": "전북특별자치도교육청",
+      "sector": "교육청",
+      "group": "public",
+      "status": "기관 공지 또는 언론 보도로 확인",
+      "occurred": "2026-11-15",
+      "disclosed": "2026-11-17",
+      "updated": "2026-11-17",
+      "size": "보호자 연락처 약 9,900건(보도 기준)",
+      "cause": "통학차량 관리시스템에 대한 외부 침해",
+      "summary": "학생·보호자 관련 8개 항목의 개인정보 유출 확인. 정확한 정보주체 수는 조사 중.",
+      "articles": [
+        {
+          "publisher": "전북특별자치도교육청",
+          "title": "통학차량 관리시스템 개인정보 유출 안내",
+          "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000002&dataSid=1213759&menuCd=DOM_000000103001000000"
+        }
+      ]
+    },
+    {
+      "id": "komsco-chak-20261113",
+      "name": "한국조폐공사",
+      "sector": "공공기관",
+      "group": "public",
+      "status": "기관 공지 또는 언론 보도로 확인",
+      "occurred": null,
+      "disclosed": "2026-11-13",
+      "updated": "2026-11-13",
+      "size": "이용자 3,083명",
+      "cause": "지역사랑상품권 착(chak) 서비스 API 인증 취약점 악용",
+      "summary": "이름·생년월일·연락처·계좌번호 등 일부 개인정보 유출.",
+      "articles": [
+        {
+          "publisher": "연합뉴스",
+          "title": "조폐공사 착 정보 유출 사고",
+          "url": "https://www.yna.co.kr/view/AKR20261116074700063"
+        }
+      ]
+    },
+    {
+      "id": "kmou-research-20261114",
+      "name": "국립한국해양대학교",
+      "sector": "국립대학교",
+      "group": "public",
+      "status": "기관 공지 또는 언론 보도로 확인",
+      "occurred": "2026-11-14",
+      "disclosed": "2026-11-16",
+      "updated": "2026-11-16",
+      "size": "사용자 정보 1,359건(중복 계정 포함)",
+      "cause": "연구행정통합시스템 rERP 외부 불법접근",
+      "summary": "연구행정시스템 사용자 개인정보 유출. 학교가 공지한 1,359건은 사람 수가 아닌 계정 기준.",
+      "articles": [
+        {
+          "publisher": "국립한국해양대학교",
+          "title": "rERP 침해사고 발생 및 개인정보 유출 안내",
+          "url": "https://www.kmou.ac.kr/sanhak/na/ntt/selectNttInfo.do?currPage=1&mi=5992&nttSn=10381418"
+        }
+      ]
+    },
+    {
+      "id": "pusan-univ-research-20261114",
+      "name": "부산대학교",
+      "sector": "국립대학교",
+      "group": "public",
+      "status": "기관 공지 또는 언론 보도로 확인",
+      "occurred": "2026-11-14",
+      "disclosed": "2026-11-19",
+      "updated": "2026-11-19",
+      "size": "계정정보 500건",
+      "cause": "산학협력단 연구비관리시스템 외부 침해",
+      "summary": "산학협력단 연구비관리시스템에서 직원번호 또는 학번, 성명 등 정보 유출.",
+      "articles": [
+        {
+          "publisher": "연합뉴스",
+          "title": "부산 대학가 연구비관리시스템 해킹",
+          "url": "https://www.yna.co.kr/view/AKR20261119069700051"
+        }
+      ]
+    },
+    {
+      "id": "pknu-tuition-20261023",
+      "name": "국립부경대학교",
+      "sector": "국립대학교",
+      "group": "public",
+      "status": "기관 공지 또는 언론 보도로 확인",
+      "occurred": null,
+      "disclosed": "2026-10-23",
+      "updated": "2026-10-23",
+      "size": "학생·교직원 5,108명",
+      "cause": "수협은행 캠퍼스e모아 등록금 수납관리시스템 비인가 접근",
+      "summary": "학생 5,106명과 직원 2명의 개인정보 유출. 이후 발생한 수협은행 고객 54명 사고와 구분.",
+      "articles": [
+        {
+          "publisher": "국립부경대학교",
+          "title": "개인정보 유출 사실 안내 및 사과문",
+          "url": "https://www.pknu.ac.kr/main/163?action=view&no=726725"
+        }
+      ]
+    },
+    {
+      "id": "yeungnam-20261116",
+      "name": "영남대학교",
+      "sector": "교육기관",
+      "group": "business",
+      "status": "기관 공지 또는 언론 보도로 확인",
+      "occurred": "2026-11-16",
+      "disclosed": "2026-11-17",
+      "updated": "2026-11-17",
+      "size": "계정 31,432건(중복 제거)",
+      "cause": "도서관 전자책·취업 홈페이지 외부 침해",
+      "summary": "사립대학교. 학교 발표 기준 31,432건의 계정 개인정보 유출. 일반기관 1만건 이상 기준 충족.",
+      "articles": [
+        {
+          "publisher": "영남대학교",
+          "title": "도서관 ebook 및 취업 홈페이지 개인정보 유출 안내",
+          "url": "https://www.yu.ac.kr/main/intro/yu-news.do?articleNo=232557685&mode=view"
+        }
+      ]
+    },
+    {
+      "id": "hansung-20261116",
+      "name": "한성대학교",
+      "sector": "교육기관",
+      "group": "business",
+      "status": "기관 공지 또는 언론 보도로 확인",
+      "occurred": "2026-11-16",
+      "disclosed": "2026-11-16",
+      "updated": "2026-11-16",
+      "size": "웹메일 계정 약 25,000건",
+      "cause": "종합정보시스템 외부 공격으로 웹메일 계정 정보 유출",
+      "summary": "사립대학교. 성명·학번·사번·웹메일 주소·암호화 비밀번호 등이 유출. 일반기관 1만건 이상 기준 충족.",
+      "articles": [
+        {
+          "publisher": "한성대학교",
+          "title": "개인정보 유출 사실 안내 및 사과문",
+          "url": "https://www.hansung.edu/bbs/hansung/2127/226103/artclView.do"
+        }
+      ]
+    }
+  ]
+}
