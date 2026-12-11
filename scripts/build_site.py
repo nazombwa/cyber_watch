@@ -53,7 +53,15 @@ def track_updates(incidents):
             differences = [f for f in TRACKED_FIELDS
                            if fields[f] != clean_field(past["fields"].get(f))]
             if differences:
-                change_at = now
+                # Use the date that the substantive update became public, not
+                # the date this build happened. Historical data corrections
+                # must not create a spurious NEW/UPDATE badge today.
+                announced_day = str(entry.get("updated") or entry.get("disclosed") or "")[:10]
+                if re.fullmatch(r"\d{4}-\d{2}-\d{2}", announced_day):
+                    change_at = announced_day + "T00:00:00+09:00"
+                else:
+                    # Missing source date: do not claim a dated UPDATE.
+                    change_at = None
                 change_fields = differences
                 changed += 1
         entry["change_at"] = change_at
