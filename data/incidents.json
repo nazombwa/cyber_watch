@@ -12,6 +12,7 @@
       "name": "롯데ON",
       "sector": "일반기업",
       "group": "business",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": "2026-12-05",
       "disclosed": "2026-12-10",
       "updated": "2026-12-11",
@@ -19,7 +20,11 @@
       "cause": "비정상 시스템 호출을 통한 불법 로그인. 구체적 취약점 미확인",
       "summary": "비정상 로그인으로 고객정보 유출. 보도상 약 714만 명 영향.",
       "articles": [
-        {"publisher":"보안뉴스","title":"롯데ON 개인정보 714만명 유출","url":"https://www.boannews.com/news/articleView.html?idxno=147917"}
+        {
+          "publisher": "보안뉴스",
+          "title": "롯데ON 개인정보 714만명 유출",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147917"
+        }
       ]
     },
     {
@@ -27,6 +32,7 @@
       "name": "서울시 통합건강증진사업지원단",
       "sector": "공공수탁기관",
       "group": "public",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": null,
       "disclosed": "2026-12-09",
       "updated": "2026-12-10",
@@ -34,7 +40,11 @@
       "cause": "관리자 계정 접속 후 데이터베이스·백업파일 탈취",
       "summary": "회원 및 탈퇴회원 개인정보 유출 사실 공지.",
       "articles": [
-        {"publisher":"데일리시큐","title":"서울시 통합건강증진사업지원단 해킹","url":"https://www.dailysecu.com/news/articleView.html?idxno=210124"}
+        {
+          "publisher": "데일리시큐",
+          "title": "서울시 통합건강증진사업지원단 해킹",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210124"
+        }
       ]
     },
     {
@@ -42,6 +52,7 @@
       "name": "사이먼글로벌보험중개",
       "sector": "보험중개",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": null,
       "disclosed": "2026-12-03",
       "updated": "2026-12-10",
@@ -49,7 +60,11 @@
       "cause": "단체보험 앱 인증절차 취약점 악용",
       "summary": "2025년 침해 정황을 2026년 11월 말 인지한 뒤 공개.",
       "articles": [
-        {"publisher":"데일리시큐","title":"사이먼글로벌보험중개 해킹","url":"https://www.dailysecu.com/news/articleView.html?idxno=209980"}
+        {
+          "publisher": "데일리시큐",
+          "title": "사이먼글로벌보험중개 해킹",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=209980"
+        }
       ]
     },
     {
@@ -57,6 +72,7 @@
       "name": "삼성화재",
       "sector": "보험",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": "2026-12-08",
       "disclosed": "2026-12-10",
       "updated": "2026-12-10",
@@ -64,7 +80,11 @@
       "cause": "임직원 VDI 외부 비정상 접근. 상세 경로 알 수 없음",
       "summary": "업무용 VDI에 비정상 접근 확인. 회사는 개인정보 유출이 없다고 발표.",
       "articles": [
-        {"publisher":"연합뉴스","title":"삼성화재 업무시스템 외부침해","url":"https://www.yna.co.kr/view/AKR20261210054300002"}
+        {
+          "publisher": "연합뉴스",
+          "title": "삼성화재 업무시스템 외부침해",
+          "url": "https://www.yna.co.kr/view/AKR20261210054300002"
+        }
       ]
     },
     {
@@ -72,6 +92,7 @@
       "name": "한국예탁결제원",
       "sector": "금융유관기관",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": "2026-12-08",
       "disclosed": "2026-12-08",
       "updated": "2026-12-09",
@@ -79,7 +100,11 @@
       "cause": "증권대행 홈페이지 외부 침입. 침투 원인 조사 중",
       "summary": "주소와 성명, 일부 암호화된 실명번호 유출 정황 추가 확인.",
       "articles": [
-        {"publisher":"보안뉴스","title":"한국예탁결제원 홈페이지 침해","url":"https://www.boannews.com/news/articleView.html?idxno=147860"}
+        {
+          "publisher": "보안뉴스",
+          "title": "한국예탁결제원 홈페이지 침해",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147860"
+        }
       ]
     },
     {
@@ -87,6 +112,7 @@
       "name": "SOOP(숲)",
       "sector": "일반기업",
       "group": "business",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": "2026-12-06",
       "disclosed": "2026-12-09",
       "updated": "2026-12-09",
@@ -94,7 +120,11 @@
       "cause": "숲토어 제휴관리 기능 SQL 인젝션 취약점 악용",
       "summary": "커머스 서비스 데이터베이스 비정상 접근 및 일부 회원정보 유출.",
       "articles": [
-        {"publisher":"보안뉴스","title":"SOOP SQL 인젝션 해킹","url":"https://www.boannews.com/news/articleView.html?idxno=147887"}
+        {
+          "publisher": "보안뉴스",
+          "title": "SOOP SQL 인젝션 해킹",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147887"
+        }
       ]
     },
     {
@@ -102,6 +132,7 @@
       "name": "웅진프리드라이프",
       "sector": "일반기업",
       "group": "business",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": "2026-12-07",
       "disclosed": "2026-12-09",
       "updated": "2026-12-09",
@@ -109,7 +140,11 @@
       "cause": "외부 비정상 접근. 구체적 원인 미확인",
       "summary": "상조업체에 비정상 접근 정황이 발견됐으며 개인정보 유출 여부 조사 중.",
       "articles": [
-        {"publisher":"보안뉴스","title":"웅진프리드라이프 해킹 정황","url":"https://www.boannews.com/news/articleView.html?idxno=147890"}
+        {
+          "publisher": "보안뉴스",
+          "title": "웅진프리드라이프 해킹 정황",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147890"
+        }
       ]
     },
     {
@@ -117,6 +152,7 @@
       "name": "NHN페이코",
       "sector": "전자금융업",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": "2026-11-29",
       "disclosed": "2026-12-08",
       "updated": "2026-12-08",
@@ -124,7 +160,11 @@
       "cause": "인프라 취약점 악용 및 관리자 권한 탈취(보도 기준)",
       "summary": "인프라 공격 이후 개인회원과 가맹점회원 개인정보 유출.",
       "articles": [
-        {"publisher":"보안뉴스","title":"NHN페이코 대규모 개인정보 유출","url":"https://www.boannews.com/news/articleView.html?idxno=147856"}
+        {
+          "publisher": "보안뉴스",
+          "title": "NHN페이코 대규모 개인정보 유출",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147856"
+        }
       ]
     },
     {
@@ -132,6 +172,7 @@
       "name": "현대카드",
       "sector": "카드",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": null,
       "disclosed": "2026-12-08",
       "updated": "2026-12-08",
@@ -139,7 +180,11 @@
       "cause": "로그인 없는 적립률 조회 화면 대상 비정상 조회",
       "summary": "가맹점주 개인정보 유출 보도. AI 활용 여부는 미확인.",
       "articles": [
-        {"publisher":"보안뉴스","title":"현대카드 가맹점주 정보유출","url":"https://www.boannews.com/news/articleView.html?idxno=147861"}
+        {
+          "publisher": "보안뉴스",
+          "title": "현대카드 가맹점주 정보유출",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147861"
+        }
       ]
     },
     {
@@ -147,6 +192,7 @@
       "name": "한화생명",
       "sector": "보험",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": "2026-11-30",
       "disclosed": "2026-12-01",
       "updated": "2026-12-06",
@@ -154,7 +200,11 @@
       "cause": "다이렉트 홈페이지 비인가 접근. 구체적 취약점 미확인",
       "summary": "고객 169명과 보험설계사 119명 개인정보 유출.",
       "articles": [
-        {"publisher":"데일리시큐","title":"한화생명 288명 정보유출","url":"https://www.dailysecu.com/news/articleView.html?idxno=209878"}
+        {
+          "publisher": "데일리시큐",
+          "title": "한화생명 288명 정보유출",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=209878"
+        }
       ]
     },
     {
@@ -162,6 +212,7 @@
       "name": "NH투자증권",
       "sector": "증권",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": null,
       "disclosed": "2026-12-01",
       "updated": "2026-12-06",
@@ -169,7 +220,11 @@
       "cause": "외부 침해. 구체적 경로 알 수 없음",
       "summary": "임직원·협력사 5,042명과 고객 60명의 개인정보 유출 보도.",
       "articles": [
-        {"publisher":"데일리시큐","title":"NH투자증권 개인정보 유출","url":"https://www.dailysecu.com/news/articleView.html?idxno=209878"}
+        {
+          "publisher": "데일리시큐",
+          "title": "NH투자증권 개인정보 유출",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=209878"
+        }
       ]
     },
     {
@@ -177,6 +232,7 @@
       "name": "삼성증권",
       "sector": "증권",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": "2026-11-21",
       "disclosed": "2026-11-23",
       "updated": "2026-12-04",
@@ -184,7 +240,11 @@
       "cause": "고객의 소리(VOC) 시스템 침해. 최초 침투경로 미확인",
       "summary": "VOC 첨부파일에 포함된 개인정보가 유출됐으며 후속 조사에서 규모 확대.",
       "articles": [
-        {"publisher":"데일리시큐","title":"삼성증권 해킹 피해 확대","url":"https://www.dailysecu.com/news/articleView.html?idxno=209963"}
+        {
+          "publisher": "데일리시큐",
+          "title": "삼성증권 해킹 피해 확대",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=209963"
+        }
       ]
     },
     {
@@ -192,6 +252,7 @@
       "name": "삼성화재",
       "sector": "보험",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": "2026-11-12",
       "disclosed": "2026-12-02",
       "updated": "2026-12-02",
@@ -199,7 +260,11 @@
       "cause": "상담업무 수탁업체 메타엠 시스템 침해",
       "summary": "메타엠 해킹 관련 후속 조사에서 삼성화재 고객 휴대전화번호 18건 유출 확인.",
       "articles": [
-        {"publisher":"연합뉴스","title":"삼성화재 수탁업체 해킹사고","url":"https://www.yna.co.kr/view/AKR20261202141800002"}
+        {
+          "publisher": "연합뉴스",
+          "title": "삼성화재 수탁업체 해킹사고",
+          "url": "https://www.yna.co.kr/view/AKR20261202141800002"
+        }
       ]
     },
     {
@@ -207,6 +272,7 @@
       "name": "한국전력공사",
       "sector": "공공기관",
       "group": "public",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": null,
       "disclosed": "2026-11-22",
       "updated": "2026-11-26",
@@ -214,7 +280,11 @@
       "cause": "전자조달시스템 등 침해 정황. 구체적 경로 조사 중",
       "summary": "한전ON 및 전자조달 이용자 관련 조사·대응 대상 규모.",
       "articles": [
-        {"publisher":"데일리시큐","title":"한국전력 개인정보 유출 후속 보도","url":"https://www.dailysecu.com/news/articleView.html?idxno=209766"}
+        {
+          "publisher": "데일리시큐",
+          "title": "한국전력 개인정보 유출 후속 보도",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=209766"
+        }
       ]
     },
     {
@@ -222,6 +292,7 @@
       "name": "예별손해보험",
       "sector": "보험",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": null,
       "disclosed": "2026-11-23",
       "updated": "2026-11-23",
@@ -229,7 +300,11 @@
       "cause": "보험중개 수탁사 시스템 취약점 악용",
       "summary": "엘케이보험중개 침해로 보험계약 관련 피보험자 66명 정보 유출.",
       "articles": [
-        {"publisher":"보안뉴스","title":"예별손보 고객 66명 개인정보 유출","url":"https://www.boannews.com/news/articleView.html?idxno=147448"}
+        {
+          "publisher": "보안뉴스",
+          "title": "예별손보 고객 66명 개인정보 유출",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147448"
+        }
       ]
     },
     {
@@ -237,6 +312,7 @@
       "name": "미래에셋생명",
       "sector": "보험",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": "2026-10-24",
       "disclosed": "2026-10-26",
       "updated": "2026-11-18",
@@ -244,7 +320,11 @@
       "cause": "웹셸 업로드 취약점 악용 가능성(최종 원인 미확인)",
       "summary": "10월 침해사고로 고객 개인·신용정보 유출. 11월 5일 기준 10,418명.",
       "articles": [
-        {"publisher":"보안뉴스","title":"미래에셋생명 1만418명 정보유출","url":"https://www.boannews.com/news/articleView.html?idxno=147356"}
+        {
+          "publisher": "보안뉴스",
+          "title": "미래에셋생명 1만418명 정보유출",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147356"
+        }
       ]
     },
     {
@@ -252,6 +332,7 @@
       "name": "미래에셋자산운용",
       "sector": "자산운용",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": null,
       "disclosed": "2026-10-28",
       "updated": "2026-10-28",
@@ -259,7 +340,11 @@
       "cause": "일부 웹 시스템 비정상 조회",
       "summary": "외부 비정상 접근 정황을 확인했으며 일반 투자자 정보 유출은 없다고 설명.",
       "articles": [
-        {"publisher":"보안뉴스","title":"미래에셋자산운용 등 침해사고","url":"https://www.boannews.com/news/articleView.html?idxno=146818"}
+        {
+          "publisher": "보안뉴스",
+          "title": "미래에셋자산운용 등 침해사고",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=146818"
+        }
       ]
     },
     {
@@ -267,6 +352,7 @@
       "name": "빗썸",
       "sector": "가상자산",
       "group": "business",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": null,
       "disclosed": "2026-10-28",
       "updated": "2026-10-28",
@@ -274,7 +360,11 @@
       "cause": "사내 모바일 그룹웨어 비인가 접근",
       "summary": "그룹웨어 침해 정황 공개. 거래시스템과 분리 운영이라고 설명.",
       "articles": [
-        {"publisher":"보안뉴스","title":"빗썸 그룹웨어 침해사고","url":"https://www.boannews.com/news/articleView.html?idxno=146818"}
+        {
+          "publisher": "보안뉴스",
+          "title": "빗썸 그룹웨어 침해사고",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=146818"
+        }
       ]
     },
     {
@@ -282,6 +372,7 @@
       "name": "KB국민은행",
       "sector": "은행",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": "2026-10-02",
       "disclosed": "2026-10-02",
       "updated": "2026-10-27",
@@ -289,7 +380,11 @@
       "cause": "직원용 모바일 업무지원 시스템 외부 접근",
       "summary": "최초 119명에서 추가 2,091명이 확인돼 총 2,210명 유출.",
       "articles": [
-        {"publisher":"보안뉴스","title":"KB국민은행 정보유출 규모 확대","url":"https://www.boannews.com/news/articleView.html?idxno=146769"}
+        {
+          "publisher": "보안뉴스",
+          "title": "KB국민은행 정보유출 규모 확대",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=146769"
+        }
       ]
     },
     {
@@ -297,6 +392,7 @@
       "name": "예가람저축은행",
       "sector": "저축은행",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": "2026-09-30",
       "disclosed": "2026-10-03",
       "updated": "2026-10-03",
@@ -304,7 +400,11 @@
       "cause": "개인정보 서버 비인가 접근",
       "summary": "9월 30일 침해 인지, 10월 공개. 피해 규모는 추정치.",
       "articles": [
-        {"publisher":"보안뉴스","title":"예가람저축은행 고객 정보유출","url":"https://www.boannews.com/news/articleView.html?idxno=146186"}
+        {
+          "publisher": "보안뉴스",
+          "title": "예가람저축은행 고객 정보유출",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=146186"
+        }
       ]
     },
     {
@@ -312,6 +412,7 @@
       "name": "신한은행",
       "sector": "은행",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": null,
       "disclosed": "2026-10-01",
       "updated": "2026-10-02",
@@ -319,7 +420,11 @@
       "cause": "대출 관련 서비스 인증·권한 검증 허점 보도. 최종 원인 미확인",
       "summary": "대출 관련 고객정보 유출이 10월 초 공개.",
       "articles": [
-        {"publisher":"보안뉴스","title":"신한은행 등 금융권 침해사고","url":"https://www.boannews.com/news/articleView.html?idxno=146184"}
+        {
+          "publisher": "보안뉴스",
+          "title": "신한은행 등 금융권 침해사고",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=146184"
+        }
       ]
     },
     {
@@ -327,6 +432,7 @@
       "name": "하나은행",
       "sector": "은행",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": null,
       "disclosed": "2026-10-02",
       "updated": "2026-10-02",
@@ -334,7 +440,11 @@
       "cause": "비인가 접근 보도. 상세 원인 미확인",
       "summary": "고객 89명의 개인정보 유출 보도.",
       "articles": [
-        {"publisher":"보안뉴스","title":"하나은행 고객 정보유출","url":"https://www.boannews.com/news/articleView.html?idxno=146184"}
+        {
+          "publisher": "보안뉴스",
+          "title": "하나은행 고객 정보유출",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=146184"
+        }
       ]
     },
     {
@@ -342,6 +452,7 @@
       "name": "BNK부산은행",
       "sector": "은행",
       "group": "finance",
+      "status": "언론 보도 기반·세부사항 확인 필요",
       "occurred": null,
       "disclosed": "2026-10-02",
       "updated": "2026-10-02",
@@ -349,7 +460,11 @@
       "cause": "비인가 접근 보도. 상세 원인 미확인",
       "summary": "외주직원 개인정보 유출 보도.",
       "articles": [
-        {"publisher":"보안뉴스","title":"BNK부산은행 개인정보 유출","url":"https://www.boannews.com/news/articleView.html?idxno=146184"}
+        {
+          "publisher": "보안뉴스",
+          "title": "BNK부산은행 개인정보 유출",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=146184"
+        }
       ]
     }
   ]
