@@ -82,7 +82,7 @@ def main():
         except Exception as exc:
             failures.append({'publisher':feed['publisher'],'message':str(exc)[:200]})
     now = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).isoformat(timespec='minutes')
-    result = {'metadata':{'last_attempt':now,'successful_feeds':successes,'failed_feeds':failures,'new_candidates':added,'note':'후보 기사 목록. 검증된 사고로 자동 게시하지 않습니다.'},'candidates':sorted(by_id.values(),key=lambda r:r.get('published',''),reverse=True)[:500]}
+    result = {'metadata':{'last_attempt':now,'successful_feeds':successes,'failed_feeds':failures,'new_candidates':added,'note':'후보 기사 목록. 검증된 사고로 자동 게시하지 않습니다.'},'candidates':sorted(by_id.values(),key=lambda r:r.get('published',''),reverse=True)[:2500]}
     write_json_atomic('candidates.json', result)
     status = read_json('collection_status.json', {})
     status.update({'last_attempt':now,'last_success':now if successes else status.get('last_success'),'successes':successes,'failures':failures,'candidates_added':added})
