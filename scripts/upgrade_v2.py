@@ -1,0 +1,16 @@
+import json
+from pathlib import Path
+p=Path(__file__).resolve().parents[1]
+f=p/'data/incidents.json'
+d=json.loads(f.read_text(encoding='utf8'))
+d['meta'].update({'as_of':'2026-12-11','sources':'보안뉴스 및 공개된 근거 기사','coverage':'선별 확인된 보도 사례. 전수조사 및 전체 금융권 사고 통계 아님','last_verified_update':'2026-12-11'})
+for x in d['incidents']:
+    x['insurance_note']={'kd-20261208':'금융 유관기관의 외부 조회 서비스 침해 사례로 보험업권의 대외 조회 화면 점검에 참고할 수 있습니다.','payco-20261129':'전자금융 서비스 및 클라우드·관리자 권한 관리 측면에서 참고할 사례입니다.','hyundai-card-20261208':'인증이 없는 조회 화면의 개인정보 노출 가능성을 점검하는 데 참고할 사례입니다.'}[x['id']]
+    x['editorial_relevance']='금융권 공통 참고'
+new=[
+{'id':'lotteon-20261205','name':'롯데ON','sector':'일반기업','group':'business','occurred':'2026-12-05','date_type':'회사 공지상 사고 발생일','disclosed':'2026-12-10','updated':'2026-12-11','size':'약 714만 명','numeric_count':7140000,'count_unit':'고객','cause':'비정상 시스템 호출을 통한 불법 로그인 (구체적 취약점 확인되지 않음)','summary':'롯데ON은 12월 5일 비정상적인 시스템 호출을 통한 불법 로그인으로 고객정보가 유출됐다고 공지했습니다. 보도상 영향 대상은 약 714만 명입니다.','impact':'회원 정보 및 일부 환불계좌·배송지 정보 등 (고객별 노출 항목은 다를 수 있음)','status':'회사 공지 인용 보도','importance':3,'tags':['인증·조회','계정연계'],'editorial_relevance':'보험업권 참고 사례','insurance_note':'통합 로그인·외부 제휴 연계 서비스에서 대량 고객정보가 노출될 수 있다는 점을 참고할 사례입니다.','articles':[{'publisher':'보안뉴스','title':'롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함','date':'2026-12-11','url':'https://www.boannews.com/news/articleView.html?idxno=147917'}],'updates':[{'date':'2026-12-11','type':'NEW','label':'대규모 유출 보도','text':'회사 공지를 인용해 약 714만 명 대상 고객정보 유출을 보도.'}]},
+{'id':'soop-20261206','name':'SOOP(숲)','sector':'일반기업','group':'business','occurred':'2026-12-06','date_type':'회사 발표상 사고 발생일','disclosed':'2026-12-09','updated':'2026-12-09','size':'알 수 없음','numeric_count':None,'cause':'숲토어 제휴관리 기능의 SQL 인젝션 취약점 악용 (회사 설명 인용)','summary':'SOOP의 커머스 서비스 관련 기능에 비정상적인 데이터베이스 접근이 발생해 일부 회원정보가 유출됐다고 보도됐습니다.','impact':'회원·주문 관련 정보, 일부 제휴 API 접근·갱신 토큰 등','status':'회사 발표 인용 보도','importance':2,'tags':['외부접점','SQL 인젝션','API'],'editorial_relevance':'보험업권 참고 사례','insurance_note':'보험사 외부접점, 제휴 API, 인증 토큰 관리 및 입력값 검증의 중요성을 보여주는 사례입니다.','articles':[{'publisher':'보안뉴스','title':'SOOP, 해킹으로 개인정보 유출... SQL인젝션에 당했다','date':'2026-12-09','url':'https://www.boannews.com/news/articleView.html?idxno=147887'}],'updates':[{'date':'2026-12-09','type':'NEW','label':'SQL 인젝션 통한 유출 보도','text':'제휴관리 기능 취약점 악용 및 인증 토큰 유출 내용 공개.'}]},
+{'id':'woongjin-life-20261207','name':'웅진프리드라이프','sector':'일반기업','group':'business','occurred':'2026-12-07','date_type':'비정상 접근 인지일','disclosed':'2026-12-09','updated':'2026-12-09','size':'유출 여부 조사 중','numeric_count':None,'cause':'비정상적 외부 접근 정황 (구체적 원인 확인되지 않음)','summary':'상조업체 웅진프리드라이프는 12월 7일 비정상적 외부 접근을 확인했다고 밝혔으며, 보도 시점에 실제 개인정보 유출 여부는 확인되지 않았습니다.','impact':'개인정보 유출 여부 확인 중','status':'유출 여부 미확인','importance':1,'tags':['외부접점','조사중'],'editorial_relevance':'보험업권 참고 사례','insurance_note':'대량의 고객 정보를 취급하는 유관 서비스의 침해 인지·통지·복구 사례로 참고할 수 있습니다. 보험회사나 GA 사고는 아닙니다.','articles':[{'publisher':'보안뉴스','title':'웅진프리드라이프 해킹 정황... 개인정보 유출 가능성','date':'2026-12-09','url':'https://www.boannews.com/news/articleView.html?idxno=147890'}],'updates':[{'date':'2026-12-09','type':'NEW','label':'외부 접근 정황 발표','text':'유출 여부는 조사 중이라고 안내.'}]}
+]
+d['incidents']+=new
+f.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf8')

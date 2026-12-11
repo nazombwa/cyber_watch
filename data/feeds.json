@@ -1,0 +1,7 @@
+{
+  "feeds": [
+    {"publisher":"보안뉴스","url":"https://www.boannews.com/rss/S1N2.xml","enabled":true},
+    {"publisher":"보안뉴스","url":"https://www.boannews.com/rss/allArticle.xml","enabled":true},
+    {"publisher":"디지털데일리","url":"","enabled":false,"note":"공식 피드 주소 및 자동 수집 이용조건 확인 후 활성화"}
+  ]
+}
