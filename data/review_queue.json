@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T11:33+09:00",
-    "candidate_count": 909,
+    "generated_at": "2026-12-11T13:57+09:00",
+    "candidate_count": 913,
     "counts": {
       "보험업권 검토": 12,
       "금융권 검토": 101,
       "공공기관 검토": 45,
-      "기타 검토": 751
+      "기타 검토": 755
     },
     "notice": "회사명과 사고유형은 제목·RSS 요약 기반 검색 힌트입니다. 사고 여부·당사자·유출규모·원인은 확인되지 않았으며 공개 JSON을 변경하지 않습니다."
   },
@@ -3115,6 +3115,24 @@
       "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
     },
     {
+      "candidate_id": "2eb5aa19e870d10e",
+      "published": "2026-12-11",
+      "publisher": "데일리시큐",
+      "title": "랜섬웨어 조직 메타인크립터, 국내 기업 2곳 해킹 주장…총 100만 달러 요구",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210167",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "랜섬웨어"
+      ],
+      "verification": "미검증",
+      "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
+    },
+    {
       "candidate_id": "3f7684b4becbb34a",
       "published": "2026-12-11",
       "publisher": "데일리시큐",
@@ -3226,6 +3244,23 @@
       "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
     },
     {
+      "candidate_id": "86910991eb59bd04",
+      "published": "2026-12-11",
+      "publisher": "데일리시큐",
+      "title": "티오리 ‘진트’ 팀, 글로벌 클라우드 해킹 대회 ‘제로데이 클라우드 2026’ 3위 입상",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210168",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증",
+      "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
+    },
+    {
       "candidate_id": "9a41129b3240591f",
       "published": "2026-12-11",
       "publisher": "데일리시큐",
@@ -3243,6 +3278,26 @@
       "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
     },
     {
+      "candidate_id": "9c2eb6d379c53e43",
+      "published": "2026-12-11",
+      "publisher": "보안뉴스",
+      "title": "美 의원, “FBI 해킹에 판사·백악관 직원 신원조사 자료도 유출”... 파텔 국장 출석 요구",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147928",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
+    },
+    {
       "candidate_id": "9cb0b18732c72cef",
       "published": "2026-12-11",
       "publisher": "보안뉴스",
@@ -3255,6 +3310,24 @@
       "possible_existing_incidents": [],
       "keyword_evidence": [
         "해킹"
+      ],
+      "verification": "미검증",
+      "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
+    },
+    {
+      "candidate_id": "a00c818938755e5e",
+      "published": "2026-12-11",
+      "publisher": "보안뉴스",
+      "title": "대사관 주거비·급여 보내던 시스템 멈춰... 미국 국무부, 사이버 침해 인정",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147864",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "침해",
+        "사이버 공격"
       ],
       "verification": "미검증",
       "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
