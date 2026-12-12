@@ -1,16 +1,36 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T17:15+09:00",
-    "candidate_count": 922,
+    "generated_at": "2026-12-12T09:51+09:00",
+    "candidate_count": 927,
     "counts": {
-      "보험업권 검토": 12,
-      "금융권 검토": 102,
+      "보험업권 검토": 13,
+      "금융권 검토": 103,
       "공공기관 검토": 47,
-      "기타 검토": 761
+      "기타 검토": 764
     },
     "notice": "회사명과 사고유형은 제목·RSS 요약 기반 검색 힌트입니다. 사고 여부·당사자·유출규모·원인은 확인되지 않았으며 공개 JSON을 변경하지 않습니다."
   },
   "reviews": [
+    {
+      "candidate_id": "b241a6994b12d34d",
+      "published": "2026-12-11",
+      "publisher": "데일리시큐",
+      "title": "[단독] 글로벌금융판매 해킹…고객 보험계약 정보·설계사 주민번호·계좌정보 유출 정황",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210192",
+      "scope": "보험업권 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보",
+        "무단 접속"
+      ],
+      "verification": "미검증",
+      "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
+    },
     {
       "candidate_id": "df623f53e84e9773",
       "published": "2026-12-01",
@@ -343,6 +363,58 @@
         "침해",
         "개인정보",
         "취약점 악용"
+      ],
+      "verification": "미검증",
+      "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
+    },
+    {
+      "candidate_id": "aec184568a867943",
+      "published": "2026-12-11",
+      "publisher": "보안뉴스",
+      "title": "[2026 웹방화벽 리포트] AI·API 공격 파고 맞서 진화하는 웹방화벽... 이제 웹 보안 지능형 플랫폼",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147883",
+      "scope": "금융권 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [
+        {
+          "name": "신한은행",
+          "category": "은행"
+        },
+        {
+          "name": "KB국민은행",
+          "category": "은행"
+        },
+        {
+          "name": "하나은행",
+          "category": "은행"
+        }
+      ],
+      "suggested_action": "기존 사고 후속 여부 검토",
+      "possible_existing_incidents": [
+        {
+          "incident_id": "kb-bank-20261002",
+          "name": "KB국민은행"
+        },
+        {
+          "incident_id": "yegaram-20260930",
+          "name": "예가람저축은행"
+        },
+        {
+          "incident_id": "shinhan-20261001",
+          "name": "신한은행"
+        },
+        {
+          "incident_id": "hana-bank-20261002",
+          "name": "하나은행"
+        },
+        {
+          "incident_id": "bnk-busan-20261002",
+          "name": "BNK부산은행"
+        }
+      ],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
       ],
       "verification": "미검증",
       "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
@@ -3241,6 +3313,25 @@
       "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
     },
     {
+      "candidate_id": "3ac821f0105437ec",
+      "published": "2026-12-11",
+      "publisher": "데일리시큐",
+      "title": "네슬레 해킹 공식 확인…스위스로 이전된 한국 네스프레소 고객정보는 안전한가",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210191",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
+    },
+    {
       "candidate_id": "3f7684b4becbb34a",
       "published": "2026-12-11",
       "publisher": "데일리시큐",
@@ -3511,6 +3602,25 @@
       "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
     },
     {
+      "candidate_id": "b9c9c950d855db77",
+      "published": "2026-12-11",
+      "publisher": "데일리시큐",
+      "title": "기업 ESG 보고서 작성 플랫폼 해킹… 퀀티파이드이에스지 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210193",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
+    },
+    {
       "candidate_id": "c0785340e3780ee3",
       "published": "2026-12-11",
       "publisher": "데일리시큐",
@@ -3671,6 +3781,26 @@
       "possible_existing_incidents": [],
       "keyword_evidence": [
         "침해"
+      ],
+      "verification": "미검증",
+      "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
+    },
+    {
+      "candidate_id": "f91e8b6bf3283a23",
+      "published": "2026-12-11",
+      "publisher": "데일리시큐",
+      "title": "CU 고객센터 해킹으로 개인정보 497건 유출…BGF리테일, 시스템 가동 중단",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210190",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
       ],
       "verification": "미검증",
       "review_note": "언급된 회사는 사고 당사자일 수도, 단순 관련기관일 수도 있습니다. 본문 및 공식자료 확인 전 공개 금지."
