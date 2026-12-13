@@ -1,16 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T15:00+09:00",
-    "candidate_count": 985,
+    "generated_at": "2026-12-14T06:12+09:00",
+    "candidate_count": 995,
     "counts": {
-      "보험업권 검토": 16,
-      "금융권 검토": 121,
+      "보험업권 검토": 17,
+      "금융권 검토": 123,
       "공공기관 검토": 49,
-      "기타 검토": 799
+      "기타 검토": 806
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
   "reviews": [
+    {
+      "candidate_id": "739c09983c6c73c0",
+      "published": "2026-12-13",
+      "publisher": "데일리시큐",
+      "title": "그린피스도 메타엠 해킹 피해…위탁업무 종료 2년 지나도록 상담 이력 남아 있었다",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210214",
+      "scope": "보험업권 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [
+        {
+          "name": "메타엠",
+          "category": "보험업무 수탁사 후보"
+        }
+      ],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
     {
       "candidate_id": "8616ac2b228c972c",
       "published": "2026-12-12",
@@ -420,6 +444,42 @@
         }
       ],
       "keyword_evidence": [],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "4b00c9764889b10a",
+      "published": "2026-12-13",
+      "publisher": "보안뉴스",
+      "title": "직원 사칭한 해커에 클라우드 기록 털려... 미국 텍사스 은행, 고객정보 유출에 금전 협박까지",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147899",
+      "scope": "금융권 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "고객정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "2381760ce3f8f918",
+      "published": "2026-12-13",
+      "publisher": "보안뉴스",
+      "title": "직원 사칭한 해커에 클라우드 기록 털려... 미국 텍사스 은행, 고객정보 유출에 금전 협박까지 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aVWEwRkRoczJ2dW5FU0ZLTXJwUVlvMWQ1NFZ3ek9rS0ZOWEdKaXhzX1k1c01zVk5mMTc4cmRPTEdRR0tYSS1FekJTS0dTU21JWFFnX3R0X2ZPd1pEOG56ZXFiOUZjcFQ2aENB?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "고객정보"
+      ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
@@ -4124,6 +4184,134 @@
       "keyword_evidence": [
         "유출",
         "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "4c097d5389fcebd3",
+      "published": "2026-12-13",
+      "publisher": "보안뉴스",
+      "title": "식약처, 공공데이터 개방 과정서 개인정보 118건 노출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147965",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "e9a6e3527024860f",
+      "published": "2026-12-13",
+      "publisher": "보안뉴스",
+      "title": "한국정보보호학회 송년회 성료... 2027년 학회장 이정현 교수 추대",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147966",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "396f6aa3cf2e141d",
+      "published": "2026-12-13",
+      "publisher": "데일리시큐",
+      "title": "[긴급] MS ‘NemesIIS’ 악용 전 세계 3,395대 서버 피해…한국 제약기업 기밀자료 유출 정황도",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210215",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "랜섬웨어",
+        "사이버공격",
+        "취약점 악용"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "229319b7926051c8",
+      "published": "2026-12-13",
+      "publisher": "데일리시큐",
+      "title": "나이스정보통신, 해킹으로 개인정보 4만5,980건 유출…임직원 ID·비밀번호까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210213",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "78f8bc8824015075",
+      "published": "2026-12-13",
+      "publisher": "보안뉴스",
+      "title": "식약처, 공공데이터 개방 과정서 개인정보 118건 노출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96NkpOTGRoTEtGWUkxWFhtZ2hDZW1INTlrV05iYUQ4cFRjSjdmcktsU29rcUZncjBwNTB6Rk80TVVDallRUXhGdzJia2NPXzdpX1VMTFNsV282bVR0R1NOcDZJTDluTExpN0g4?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "aaf200bd7683b636",
+      "published": "2026-12-13",
+      "publisher": "데일리시큐",
+      "title": "나이스정보통신, 해킹으로 개인정보 4만5,980건 유출…임직원 ID·비밀번호까지 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8waklHdUFFX3R2VU1hZ2pnOVJVSFBoRmQ2MnBCZ3RzQmZ4WUJrVkd4d2pIUVZoOXQ3ajBMZnFOT3lQcGR0dVVpM3Q5aTZONVoyVjlWZmtuNkVsTThOLWs0Vk9pRkRjZU5vVk5Lbg?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "1328a7abe53dd6c1",
+      "published": "2026-12-13",
+      "publisher": "데일리시큐",
+      "title": "[긴급] MS ‘NemesIIS’ 악용 전 세계 3,395대 서버 피해…한국 제약기업 기밀자료 유출 정황도 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mNTVuYmxtVkRTZmVISlI3S191V3hDU1ppLU5QRjRFRHEyakFEZmt6MU9HdUgzM24zcHZxTUZ0S3luYmtUYXZoNXAwMHByU0lhNXFwbmVueXdzaVJyQ3hKQWIxamZZUngyYkZmUQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."

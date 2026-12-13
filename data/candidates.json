@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-13T15:00+09:00",
+    "last_attempt": "2026-12-14T06:12+09:00",
     "successful_feeds": 4,
     "failed_feeds": [],
-    "new_candidates": 10,
+    "new_candidates": 6,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -11,38 +11,38 @@
       {
         "source": "https://www.boannews.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 15
+        "matching_articles": 16
       },
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 25
+        "matching_articles": 27
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 34
+        "matching_articles": 33
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 20
+        "matching_articles": 19
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 32
+        "matching_articles": 29
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 20
+        "matching_articles": 21
       }
     ],
-    "search_last_attempt": "2026-12-13T15:00+09:00",
+    "search_last_attempt": "2026-12-14T06:12+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 10,
+    "search_added": 4,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -261,6 +261,120 @@
       "published": "2026-12-13",
       "priority": "기타",
       "excerpt": "보이저엑스, 12일 개인정보 유출 추가 공지…현금영수증 발급정보까지 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "4c097d5389fcebd3",
+      "publisher": "보안뉴스",
+      "title": "식약처, 공공데이터 개방 과정서 개인정보 118건 노출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147965",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "식품의약품안전처가 공공데이터를 외부에 개방하는 과정에서 개인정보 118건이 유출된 사실을 확인했다.13일 식약처에 따르면 지난 8일 식의약데이터 포털을 통해 오픈 응용프로그램 인터페이스(API) 형태로 제공하던 의료제품 행정처분 정보의 처분 사유 항목에 개인정보가 섞여 들어가 민간 플랫폼에 게시된 것으로 확인됐다.오픈API는 외부 서비스나 프로그램이 공공데이터를 연계해 활용할 수 있도록 지원하는 개방 방식이다. 이번에 노출된 정보는 이름과 소속 등 총 118건에 달한다.식약처는 이 같은 내용의 공지문을 홈페이지에 올리고 사과했다.",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4b00c9764889b10a",
+      "publisher": "보안뉴스",
+      "title": "직원 사칭한 해커에 클라우드 기록 털려... 미국 텍사스 은행, 고객정보 유출에 금전 협박까지",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147899",
+      "published": "2026-12-13",
+      "priority": "금융관련",
+      "excerpt": "미국 텍사스의 인터내셔널뱅크오브커머스(International Bank of Commerce)가 직원을 사칭한 해커에게 고객 정보를 빼앗기고 금전 협박까지 받았다. 은행 지주회사 인터내셔널뱅크셰어스(International Bancshares)는 8일 미국 증권거래위원회(SEC)에 이 같은 사실을 공시했다.회사는 11월 26일 해커가 먼저 연락해 오고서야 사고를 인지했다. 해커는 고객 정보를 손에 넣었다며 이를 공개하지 않는 대가로 돈을 요구했다. 공시에 따르면 해커는 회사 직원을 사칭해 다른 직원과 연락을 주고받으며 은행·고객 정",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e9a6e3527024860f",
+      "publisher": "보안뉴스",
+      "title": "한국정보보호학회 송년회 성료... 2027년 학회장 이정현 교수 추대",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147966",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "한국정보보호학회(회장 김호원)가 올해 학술대회 흥행과 함께 산업 현장 전반에서 높아진 보안 수요를 확인하며 2027년 새 집행부 체제로 전환한다.12월 11일 열린 정기총회 및 송년회에서 김호원 회장을 비롯한 참석자들은 내년도 사이버 위협이 가상 공간을 넘어 제조·OT 등 물리적 인프라 영역으로 확산될 것으로 내다보며 산·학·연·관의 긴밀한 대응을 강조했다.김호원 회장은 인사말을 통해 “최근 조선소와 제조 현장을 직접 방문했더니, 과거와 달리 양자내성암호와 제로트러스트, 해킹 대응 방안을 묻는 등 분위기가 크게 달라졌다”고 전했다.",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "396f6aa3cf2e141d",
+      "publisher": "데일리시큐",
+      "title": "[긴급] MS ‘NemesIIS’ 악용 전 세계 3,395대 서버 피해…한국 제약기업 기밀자료 유출 정황도",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210215",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "마이크로소프트의 웹 서비스 환경에서 발견된 치명적인 원격 코드 실행 취약점 ‘네메시스(NemesIIS·CVE-2026-142748)’를 악용한 사이버공격이 전 세계로 확산하고 있다.보안 패치가 공개된 지 나흘 만에 3,395대의 서버에서 취약점 악용 피해가 관측됐으며, AI 기반 공격 자동화 도구를 활용한 침투와 랜섬웨어 공격까지 확인됐다. 국내에서도 한 제약기업의 기밀문서 약 5.5GB가 탈취된 정황이 해외 보안기업의 분석을 통해 드러났다.■ 패치 공개 직후 대규모 공격…랜섬웨어 감염까지NemesIIS는 MS 닷넷 프레임워크 기반",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "739c09983c6c73c0",
+      "publisher": "데일리시큐",
+      "title": "그린피스도 메타엠 해킹 피해…위탁업무 종료 2년 지나도록 상담 이력 남아 있었다",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210214",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "국제환경단체 그린피스의 국내 후원자 개인정보가 과거 후원 안내 업무를 위탁했던 메타엠의 해킹 사고로 유출됐다. 특히 위탁업무가 종료된 지 2년 이상 지났음에도 수탁업체 시스템에 후원자 상담 이력이 남아 있었던 것으로 확인되면서 개인정보 위탁업무 종료 후 파기 및 관리·감독 문제가 드러났다.재단법인 그린피스는 12월 11일 개인정보 유출 안내 공지를 통해 과거 후원 증액 안내 업무를 위탁했던 메타엠의 상담 시스템이 해킹돼 후원자 15명의 개인정보가 외부로 유출됐다고 밝혔다.■ 위탁업무 종료 후에도 상담 이력 남아 있어그린피스는 202",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "229319b7926051c8",
+      "publisher": "데일리시큐",
+      "title": "나이스정보통신, 해킹으로 개인정보 4만5,980건 유출…임직원 ID·비밀번호까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210213",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "나이스정보통신이 외부 해킹 공격으로 가맹점과 본사, 대리점 임직원의 개인정보 총 45,980건이 유출됐다고 13일 공식 발표했다. 가맹점 부가서비스인 머니플러스와 단말기 출고관리 시스템(SAPERP)이 침해됐으며, 본사 및 대리점 임직원의 아이디와 비밀번호까지 유출된 것으로 확인됐다.■ 가맹점·단말기 출고관리 시스템 침해…개인정보 45,980건 유출나이스정보통신의 개인정보 유출 안내 및 사과문에 따르면 외부 공격자는 지난 9일 오후 11시 28분경부터 머니플러스와 단말기 출고관리 시스템에 비정상적으로 접근했다.회사는 10일 오전 6",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "78f8bc8824015075",
+      "publisher": "보안뉴스",
+      "title": "식약처, 공공데이터 개방 과정서 개인정보 118건 노출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96NkpOTGRoTEtGWUkxWFhtZ2hDZW1INTlrV05iYUQ4cFRjSjdmcktsU29rcUZncjBwNTB6Rk80TVVDallRUXhGdzJia2NPXzdpX1VMTFNsV282bVR0R1NOcDZJTDluTExpN0g4?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "식약처, 공공데이터 개방 과정서 개인정보 118건 노출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "2381760ce3f8f918",
+      "publisher": "보안뉴스",
+      "title": "직원 사칭한 해커에 클라우드 기록 털려... 미국 텍사스 은행, 고객정보 유출에 금전 협박까지 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aVWEwRkRoczJ2dW5FU0ZLTXJwUVlvMWQ1NFZ3ek9rS0ZOWEdKaXhzX1k1c01zVk5mMTc4cmRPTEdRR0tYSS1FekJTS0dTU21JWFFnX3R0X2ZPd1pEOG56ZXFiOUZjcFQ2aENB?oc=5",
+      "published": "2026-12-13",
+      "priority": "금융관련",
+      "excerpt": "직원 사칭한 해커에 클라우드 기록 털려... 미국 텍사스 은행, 고객정보 유출에 금전 협박까지 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "aaf200bd7683b636",
+      "publisher": "데일리시큐",
+      "title": "나이스정보통신, 해킹으로 개인정보 4만5,980건 유출…임직원 ID·비밀번호까지 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8waklHdUFFX3R2VU1hZ2pnOVJVSFBoRmQ2MnBCZ3RzQmZ4WUJrVkd4d2pIUVZoOXQ3ajBMZnFOT3lQcGR0dVVpM3Q5aTZONVoyVjlWZmtuNkVsTThOLWs0Vk9pRkRjZU5vVk5Lbg?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "나이스정보통신, 해킹으로 개인정보 4만5,980건 유출…임직원 ID·비밀번호까지 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "1328a7abe53dd6c1",
+      "publisher": "데일리시큐",
+      "title": "[긴급] MS ‘NemesIIS’ 악용 전 세계 3,395대 서버 피해…한국 제약기업 기밀자료 유출 정황도 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mNTVuYmxtVkRTZmVISlI3S191V3hDU1ppLU5QRjRFRHEyakFEZmt6MU9HdUgzM24zcHZxTUZ0S3luYmtUYXZoNXAwMHByU0lhNXFwbmVueXdzaVJyQ3hKQWIxamZZUngyYkZmUQ?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "[긴급] MS ‘NemesIIS’ 악용 전 세계 3,395대 서버 피해…한국 제약기업 기밀자료 유출 정황도 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
