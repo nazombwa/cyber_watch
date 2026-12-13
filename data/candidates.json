@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-13T00:18+09:00",
+    "last_attempt": "2026-12-13T15:00+09:00",
     "successful_feeds": 4,
     "failed_feeds": [],
-    "new_candidates": 18,
+    "new_candidates": 10,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -16,37 +16,255 @@
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 24
+        "matching_articles": 25
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 30
+        "matching_articles": 34
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 19
+        "matching_articles": 20
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 27
+        "matching_articles": 32
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 23
+        "matching_articles": 20
       }
     ],
-    "search_last_attempt": "2026-12-13T00:18+09:00",
+    "search_last_attempt": "2026-12-13T15:00+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 20,
+    "search_added": 10,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
   "candidates": [
+    {
+      "id": "7045aa455f660ff3",
+      "publisher": "보안뉴스",
+      "title": "클라우드플레어, 저작권 차단 명령에 벨기에에서 1.1.1.1 철수",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147933",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "클라우드플레어가 2027년 1월 2일부터 벨기에에서 공개 도메인네임시스템(DNS) 서비스 ‘1.1.1.1’ 제공을 중단한다고 10일(현지시각) 밝혔다. 저작권 침해 사이트를 DNS에서 차단하라는 벨기에 법원 명령을 따르지 않으면 하루 10만유로씩 벌금을 물어야 하기 때문이다.DNS는 웹 주소를 컴퓨터가 쓰는 IP 주소로 바꿔 주는 인터넷 전화번호부다. 1.1.1.1은 클라우드플레어가 무료로 운영하는 공개 DNS로, 개인정보 보호와 속도를 앞세운다.브뤼셀 프랑스어권 상사법원은 저작권자인 다즌(DAZN)과 더트웰프스플레이어(The 12",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "18d3d6161e68ad91",
+      "publisher": "데일리시큐",
+      "title": "보이저엑스, 12일 개인정보 유출 추가 공지…현금영수증 발급정보까지 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210211",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "인공지능 기업 보이저엑스가 운영하는 손글씨 글꼴 제작 서비스 온글잎(Ownglyph)의 개인정보 유출과 관련해 추가 피해 대상과 유출 항목이 확인됐다. 온글잎 홈페이지 이용자뿐 아니라 2023년 갤럭시 S23 출시 행사와 와디즈 펀딩을 통해 글꼴을 제작한 일부 이용자도 개인정보가 유출됐거나 유출됐을 가능성이 있는 것으로 파악됐다.보이저엑스는 지난 10일 최초 개인정보 유출 공지에 이어 12일 추가 안내문을 게시하고 새롭게 확인된 피해 사실을 공개했다.◆ 현금영수증 발급정보까지 유출 확인이번 사고로 유출됐거나 유출됐을 가능성이 있는",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "9cc46812ff0a33a5",
+      "publisher": "데일리시큐",
+      "title": "식약처, 공공데이터 API서 개인정보 118건 유출…민간 플랫폼으로까지 확산",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210210",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "식품의약품안전처(식약처)가 공공데이터 개방 과정에서 개인정보 118건을 유출한 사실이 확인됐다. 해당 개인정보는 오픈API(Open API)를 통해 민간 플랫폼으로 전달돼 외부에 공개됐다.식약처는 개인정보 유출 안내문을 통해 지난 8일 식의약데이터포털에서 오픈API 방식으로 제공하는 의료제품 행정처분 정보의 처분사유에 개인정보가 포함돼 민간 플랫폼에 공개된 사실을 발견했다고 밝혔다.유출된 개인정보는 성명과 소속 등 총 118건이다.식약처는 사고 인지 직후 의료제품 행정처분 정보에서 위반내용 항목을 삭제하고 해당 민간 플랫폼에 공개된",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "27d368252fb5ddba",
+      "publisher": "데일리시큐",
+      "title": "깃허브, 5월 해킹으로 복사된 내부 저장소 약 4,300개…초기 집계보다 500개 늘어",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210209",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "깃허브(GitHub)가 지난 5월 발생한 침해사고를 조사한 결과, 공격자가 복사한 회사 내부 저장소가 약 4,300개로 확인됐다. 지난 5월 공개한 초기 추산치 약 3,800개보다 500개가량 늘었다. 깃허브는 12월 10일 최종 조사 결과를 공개하고 영향이 확인된 기업 고객에게 개별 통지했다.최초 침해는 5월 18일 발생했다. 깃허브 직원이 사용하는 개발 환경에서 비주얼 스튜디오 코드(Visual Studio Code)용 확장 프로그램 ‘Nx Console’의 악성 버전 18.95.0을 통해 인증 토큰이 탈취됐다. 공격자는 이 토",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "02ffced041ae98f1",
+      "publisher": "데일리시큐",
+      "title": "라이언에어 결제 위탁사 해킹…승객 약 50만 명 이름·예약번호 노출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210208",
+      "published": "2026-12-13",
+      "priority": "금융관련",
+      "excerpt": "유럽 저비용항공사 라이언에어(Ryanair)의 결제 위탁업체에서 승객 약 50만 명의 개인정보가 노출됐다. 라이언에어는 12월 11일 결제 처리업체 에이펙스(APEXX)가 침해를 받아 승객의 이름과 연락처, 항공편 예약번호가 영향을 받았다고 밝혔다.라이언에어가 고객에게 보낸 통지문에 따르면 외부인이 에이펙스 데이터베이스에 접근한 시점은 12월 3일 전후다. 항공사는 자사 정보시스템에서는 침해가 발생하지 않았으며, 이번에 노출된 자료에 결제정보와 여권 정보는 포함되지 않았다고 설명했다.항공사는 에이펙스를 통한 결제 처리를 중지하고 피",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "8448ecdd971a4ea5",
+      "publisher": "데일리시큐",
+      "title": "풀무원 해킹, 57만 명 개인정보 유출…공동현관 비밀번호도 5,800건",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210207",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "종합식품기업 풀무원이 해킹 공격을 받아 공식 온라인 쇼핑몰 샵풀무원 고객 약 57만 명의 개인정보가 유출됐다. 유출 항목에는 이름과 전화번호, 주소, 암호화된 비밀번호뿐 아니라 배송 과정에서 사용되는 공동현관 비밀번호까지 포함됐다. 개인정보를 악용한 금융사기는 물론 주거 안전과 관련한 2차 피해까지 우려되는 상황이다.풀무원은 12일 이우봉 대표이사 명의의 사과문과 개인정보 유출 사실 안내문을 공식 홈페이지에 게시했다.◆ 외부 공격자 시스템 무단 접근…휴면 회원 정보까지 유출풀무원은 지난 9일 오후 8시 32분경 외부 공격자의 불법적",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a6994833cc762bad",
+      "publisher": "데일리시큐",
+      "title": "명품 플랫폼 머스트잇, 개인 판매자 주민등록번호 4년 6개월간 노출 가능성…API 보안관리 허점",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210206",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "온라인 명품 거래 플랫폼 머스트잇(MUST’IT)의 개인 판매자 주민등록번호가 약 4년 6개월 동안 다른 이용자에게 노출될 수 있는 상태였던 것으로 확인됐다. 판매자 정보를 제공하는 API에 개인정보를 가리는 마스킹 처리가 누락된 것이 원인이다.머스트잇은 11일 공식 홈페이지를 통해 개인 판매자의 개인정보 노출 가능성을 공지하고 사과했다.◆ 2022년 6월부터 주민등록번호 조회 가능한 상태머스트잇의 공지에 따르면 개인정보가 노출될 수 있었던 기간은 2022년 6월 20일부터 2026년 12월 8일까지다.개인 판매자가 가입할 당시 사",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3f5265170d68a471",
+      "publisher": "데일리시큐",
+      "title": "극동대 해킹 여파…보안 점검 과정서 교내 인터넷·정보시스템 접속 장애",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210205",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "극동대학교가 해킹 피해에 따른 보안 조치와 시스템 점검을 진행하는 과정에서 교내 인터넷과 일부 정보시스템의 접속 장애가 발생했다.극동대는 11일 오전 9시 57분 공식 홈페이지 공지를 통해 10일 오후 6시부터 교내 유·무선 인터넷 및 일부 정보시스템의 접속 장애가 발생했다고 밝혔다.앞서 데일리시큐는 10일 극동대학교의 해킹 피해 사실을 보도한 바 있다. 이번 추가 공지를 통해 침해사고 여파가 교내 정보시스템 운영에도 영향을 미친 것으로 파악됐다.대학 측은 시스템 점검을 진행하고 있으며 구체적인 장애 범위와 정상화 시점은 공개하지",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e6a55867a01b4b90",
+      "publisher": "데일리시큐",
+      "title": "[단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210204",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "언론중재위원회가 해킹 공격을 받아 전자신청시스템에 저장된 개인정보가 유출됐을 가능성이 있는 것으로 확인됐다. 유출 가능성이 있는 정보에는 언론분쟁 조정 신청인과 신청대리인, 피신청인의 개인정보뿐 아니라 주민등록증, 운전면허증, 여권, 가족관계증명서 사본 등 신분확인 문서까지 포함돼 있다.언론중재위원회의 공식 개인정보 유출 가능성 안내문에 따르면 외부 공격자는 12월 10일 오전 1시 22분경 시스템 운영체제 취약점을 악용해 전자신청시스템 서버에 무단으로 접속했다. 이후 악성 프로그램을 실행하고 데이터베이스를 조회한 정황이 확인됐다.",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a074a652f0fcc1b1",
+      "publisher": "데일리시큐",
+      "title": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보·정산계좌 유출 등 공식 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210203",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "세종로컬푸드의 회원 및 생산자 관리 시스템을 위탁 운영하는 재단법인 행복ICT가 해킹 피해를 입은 가운데 농가의 개인정보와 농산물 판매대금 정산계좌 정보가 실제 유출된 것으로 확인됐다. 당초 개인정보 유출 가능성을 공지했던 세종로컬푸드와 행복ICT는 11일 공동 명의의 추가 공지를 통해 생산자 정보 유출 사실을 공식화했다.◆ 농가 대표자 개인정보부터 정산계좌 정보까지 유출데일리시큐가 세종로컬푸드 공식 홈페이지의 추가 공지를 확인한 결과, 양측은 12월 4일 발생한 개인정보 유출 정황에 대한 자체 분석을 진행해 8일 오후 9시 실제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "797c496dd3cf1e0a",
+      "publisher": "보안뉴스",
+      "title": "결함 공개 직후 미끼 서버에 날아든 악성 요청... 이반티 ITSM 겨냥 공격 시도 포착 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWmh5Y3RkQTNFZjlxRzA3OElZQldtODZmS1Zub1hueFQwNEJ6WTE2NVFXVDBTb2FVZEJ6TEFNZlc5SWVnWE5TSWNLZU04dnkzWVA4Vmg3RUhIMkVzam5tOFhzMl91VzBDVWFr?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "결함 공개 직후 미끼 서버에 날아든 악성 요청... 이반티 ITSM 겨냥 공격 시도 포착 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "74e6ba5ebea0a545",
+      "publisher": "데일리시큐",
+      "title": "극동대 해킹 여파…보안 점검 과정서 교내 인터넷·정보시스템 접속 장애 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWM241MndrSTVuYWNBeUNwWHVtcUlaelhJRnNtV1psanRoTHRHWlpKcVlwUWotSmpmUTV0N3pFYUhlTEdFeWt1OU91LWh0dFh4WlEyVW42M25ObHg1a1JBdzNwZ2ZxdExRQllTYw?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "극동대 해킹 여파…보안 점검 과정서 교내 인터넷·정보시스템 접속 장애 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "bcce768cb8d10f16",
+      "publisher": "데일리시큐",
+      "title": "[단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aUlJEMHc2ZTdoei1GbWN3eUllcGktbTFQTWdrc3lZSGJpbTV3TWx5ZWY1QkU0allwNTl6czhjcEgwTFo1UnR6NGtOY0otRk1rMUkySFdTMXpfLVp0UjFFbDBac3JyQW1WSnFmTw?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "[단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "e8ba0ab3e7afe12d",
+      "publisher": "데일리시큐",
+      "title": "깃허브, 5월 해킹으로 복사된 내부 저장소 약 4,300개…초기 집계보다 500개 늘어 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHVkt4SkpqQ0lSTkszQkdIZC1jc3FQbk0yTW9xUDYyNVFyZnpEYmZXTU5WWEZKSXVaT3A5SWo0Sm9ZMFlCTm5nbmZQbHpPVUJndWhReVNDX096MmNoMEF6V1JtdUIwLVV3QV9mOA?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "깃허브, 5월 해킹으로 복사된 내부 저장소 약 4,300개…초기 집계보다 500개 늘어 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "d969c220ac3e7fff",
+      "publisher": "데일리시큐",
+      "title": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보·정산계좌 유출 등 공식 확인 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CTTlHTWVJcEg2M0ZQN0N1ZWRKbzJtVFFsS0hNX1NxS0RmNmZtam5uaEppellRbVNNUVIyRllqWEJndm9qZ1p5TlFJU1VyTWxuLWpuRVJMaWpSMWF3b1kyVGNsbzNBa05DNW1vMA?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보·정산계좌 유출 등 공식 확인 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "f13b015a1fb72187",
+      "publisher": "데일리시큐",
+      "title": "풀무원 해킹, 57만 명 개인정보 유출…공동현관 비밀번호도 5,800건 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41TWtUV1F5TFItYVBxRGFOVHBmOXRfTGNOZkhhaGlIV0NoMWZLeGE1d1kzSkVDbHZCT0U2OWxfZjY4aWtwYlB3UWUyNlJoTTJoT0R3bDNmajYxN1daSEFJT0J0SHJyQ09pTkJXMQ?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "풀무원 해킹, 57만 명 개인정보 유출…공동현관 비밀번호도 5,800건 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "636899545cb50978",
+      "publisher": "데일리시큐",
+      "title": "라이언에어 결제 위탁사 해킹…승객 약 50만 명 이름·예약번호 노출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pa0FGRWtZSjVmaGZEb1NtUWxGQmozZXo4Z3ZxazNlRVVVMXg0YmdoUDNFcU02SVVYcW53X1Y3QUVSYjRQQjhTdUlBcGZtMU1nVVFYbEJFOW5BWHRSeDNIQWZYOGlJOEtSQ2FZeQ?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "라이언에어 결제 위탁사 해킹…승객 약 50만 명 이름·예약번호 노출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "7bccb96638359a56",
+      "publisher": "데일리시큐",
+      "title": "식약처, 공공데이터 API서 개인정보 118건 유출…민간 플랫폼으로까지 확산 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkdkZ6NEdTSlI0c3VOUmFuZk5jRHY2anREOXh4NXVsajh2R09wYmdneDdHMkU0aGw0V3JQeEowR1dybEVxNktFVmxEamxMUk52RldrazZwZTRRMFY1Nmdka2tjQnRTcDJCWGNIbw?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "식약처, 공공데이터 API서 개인정보 118건 유출…민간 플랫폼으로까지 확산 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "efdc9db966748f8b",
+      "publisher": "데일리시큐",
+      "title": "보이저엑스, 12일 개인정보 유출 추가 공지…현금영수증 발급정보까지 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HSVppTmVDRnpBYWtiLXNaSzBabkRpSXdrR1FDVGs3LTJ5clFrcWl3ZjVXbmdieWRwdGE5eDkzWWhVak04dEhXS3VqN2ZpWEx1VWdmR2o4MUdqcWhCOVdjVlhXUFY1RlZYQmZZUg?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "보이저엑스, 12일 개인정보 유출 추가 공지…현금영수증 발급정보까지 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
     {
       "id": "7326d2fd39013bab",
       "publisher": "보안뉴스",
@@ -342,6 +560,18 @@
       "published": "2026-12-12",
       "priority": "금융관련",
       "excerpt": "일본 라쿠텐증권, 자산정보 유출 고객에 1인당 2,000엔 지급…약 271만 건 대상 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "d7aba3bbb4a1d375",
+      "publisher": "보안뉴스",
+      "title": "패치 하루 만에 공격 시도 잇따라... 마이크로소프트 ASP.NET 결함 ‘NemesIIS’ 노려 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqWm9ld3NJdVlKVE5od0hUUGlhRWp5QUVzeHctSXNEeTgtejg0ZDFVSEV3ZHhpZVRSQTVjNk5wVUI1QWhxMFhULTMzaHZQNTU3ck9TWlAzVzNVcm9JUWt3a21wS1JxNFdhcXpV?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "패치 하루 만에 공격 시도 잇따라... 마이크로소프트 ASP.NET 결함 ‘NemesIIS’ 노려 보안뉴스",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
