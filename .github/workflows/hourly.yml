@@ -36,10 +36,11 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
-      - name: Checkout repository
+      - name: Checkout with complete history
         uses: actions/checkout@v4
         with:
           persist-credentials: true
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -65,10 +66,10 @@ jobs:
       - name: Triage articles
         run: python scripts/triage.py
 
-      - name: Build and update persistent registry
+      - name: Build persistent incident registry
         run: python scripts/build_site.py
 
-      - name: Save registry and news collection in main branch
+      - name: Persist incident registry and collection
         run: |
           git config user.name 'cyber-watch-bot'
           git config user.email 'cyber-watch-bot@users.noreply.github.com'
@@ -82,7 +83,7 @@ jobs:
           done
 
           if ! git diff --cached --quiet; then
-            git commit -m 'chore: persist cyber incidents and articles [skip ci]'
+            git commit -m 'chore: persist cyber incident registry [skip ci]'
             git push origin HEAD:main
           fi
 
@@ -100,4 +101,6 @@ jobs:
 
       - name: Report collector failure
         if: steps.collect.outcome == 'failure' && steps.search.outcome == 'failure'
-        run: exit 1
+        run: |
+          echo 'Both collection methods failed.'
+          exit 1
