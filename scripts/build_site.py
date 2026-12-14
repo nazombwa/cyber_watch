@@ -1,1097 +1,806 @@
 
 #!/usr/bin/env python3
-"""Persistent finance/public cyber incident registry and website builder."""
+"""Persistent cyber-watch registry: finance/public only."""
 
-import hashlib
 import json
 import re
+import hashlib
 import shutil
+import subprocess
 import urllib.request
 
-from datetime import date, datetime
+from datetime import datetime, date
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "data"
-SITE = ROOT / "_site"
+DATA = ROOT / 'data'
+SITE = ROOT / '_site'
+REG = DATA / 'registered_incidents.json'
 
-REGISTRY = DATA / "registered_incidents.json"
+SOURCES = [
+    'incidents.json',
+    'historical_incidents.json',
+    'verified_additions.json',
+    'registered_incidents.json'
+]
 
-PUBLISHED = (
-    "https://nazombwa.github.io/"
-    "cyber_watch/data/incidents.json"
-)
+START = '2026-10-01'
+NOW = lambda: datetime.now(
+    ZoneInfo('Asia/Seoul')
+).isoformat(timespec='seconds')
 
-PRIOR_STATE = (
-    "https://nazombwa.github.io/"
-    "cyber_watch/data/incident_state.json"
-)
+URL = 'https://nazombwa.github.io/cyber_watch/data/'
 
-SINCE = "2026-10-01"
-KST = ZoneInfo("Asia/Seoul")
-
-TRACKED = ("size", "cause", "affected", "impact")
-
-UNKNOWN = {
-    "",
-    "알 수 없음",
-    "미확인",
-    "불명",
-    "조사 중",
-    "확인 중",
-    "해당 없음",
-}
-
-EVENT = re.compile(
-    r"개인정보.{0,14}(?:유출|탈취)|"
-    r"고객정보.{0,14}(?:유출|탈취)|"
-    r"회원정보.{0,14}(?:유출|탈취)|"
-    r"정보.{0,16}유출|"
-    r"(?:해킹|랜섬웨어|침해사고|"
-    r"사이버공격|사이버 공격)"
-    r".{0,18}(?:발생|피해|확인|당해|당했다)|"
-    r"(?:피해|발생|확인)"
-    r".{0,12}(?:해킹|랜섬웨어|침해사고)"
-)
-
-NEGATIVE = re.compile(
-    r"가능성|의혹|우려|추정|조사\s*중|"
-    r"확인\s*중|예상|예방|훈련|모의해킹|"
-    r"취약점|경고|주의보|가이드|대응법|"
-    r"세미나|컨퍼런스|칼럼|통계|백서|"
-    r"보안 강화|유출\s*없|유출되지"
-)
-
-FOREIGN_SUBJECT = re.compile(
-    r"^(?:\[[^]]+\]\s*)?"
-    r"(?:싱가포르|일본|미국|영국|중국|"
-    r"프랑스|독일|인도|베트남|홍콩|"
-    r"대만|호주|태국|창이공항)"
+PUBLIC = re.compile(
+    r'대학교|교육청|국립|공립|공사|공단|'
+    r'정부|시청|구청|군청|도청|한국전력'
 )
 
 FINANCE = re.compile(
-    r"은행|증권|생명보험|손해보험|"
-    r"보험중개|보험대리점|보험|손보|"
-    r"생보|금융판매|카드|캐피탈|"
-    r"자산운용|금융보안원|금융투자협회|"
-    r"예탁결제원|금융결제원|페이먼츠|"
-    r"가상자산|결제대행|전자금융"
+    r'은행|증권|보험|손보|생보|카드|캐피탈|'
+    r'금융판매|금융투자협회|금융보안원|'
+    r'페이먼츠|결제원|예탁결제원|'
+    r'자산운용|가상자산|보험중개'
 )
 
-PUBLIC = re.compile(
-    r"교육청|대학교|시청|구청|도청|"
-    r"군청|공단|공사|국립|한국전력|"
-    r"정부|공공기관"
+EVENT = re.compile(
+    r'정보.{0,15}(유출|탈취)|'
+    r'해킹.{0,15}(발생|피해|확인|당해)|'
+    r'랜섬웨어.{0,15}(발생|피해)|침해사고'
+)
+
+BAD = re.compile(
+    r'가능성|의혹|우려|추정|조사\s*중|'
+    r'확인\s*중|예방|훈련|취약점|경고|'
+    r'주의보|가이드|세미나|컨퍼런스|'
+    r'칼럼|통계|백서|유출\s*없'
+)
+
+FOREIGN = re.compile(
+    r'^(?:\[[^]]+\]\s*)?'
+    r'(싱가포르|창이공항|일본|미국|영국|'
+    r'중국|프랑스|독일|홍콩|대만|'
+    r'태국|베트남|인도|호주)'
 )
 
 COUNT = re.compile(
-    r"(?<!\d)(\d[\d,]*(?:\.\d+)?)"
-    r"\s*(억|만|천)?"
-    r"\s*(?:여|여명|여건|가량)?"
-    r"\s*(명|건|계정)(?![가-힣])"
+    r'(\d[\d,]*(?:\.\d+)?)\s*'
+    r'(억|만|천)?\s*(명|건|계정)'
 )
 
-LEAK = re.compile(r"유출|탈취|노출")
+EXCLUDE = {
+    '롯데온', '롯데on', 'lotteon',
+    'soop', '숲',
+    '풀무원', '기아샵', '강남언니',
+    '메타엠', 'metam'
+}
 
 
-def now():
-    return datetime.now(KST).isoformat(
-        timespec="seconds"
-    )
-
-
-def read(path, default=None):
-    if not path.is_file():
-        return default
-
-    return json.loads(
-        path.read_text(encoding="utf-8-sig")
-    )
-
-
-def remote_json(url, required=False):
-    try:
-        req = urllib.request.Request(
-            url,
-            headers={
-                "User-Agent": "cyber-watch-registry/1.0",
-                "Cache-Control": "no-cache",
-            },
-        )
-
-        with urllib.request.urlopen(
-            req, timeout=15
-        ) as response:
-            return json.load(response)
-
-    except Exception as exc:
-        print(
-            "Previous publication unavailable:",
-            exc
-        )
-
-        if required:
-            raise RuntimeError(
-                "First registry creation requires "
-                "the previously published incidents.json. "
-                "Aborting to avoid losing existing incidents."
-            ) from exc
-
+def read(path):
+    if not path.exists():
         return None
 
-
-def key(name):
-    text = re.sub(
-        r"[^0-9a-z가-힣]",
-        "",
-        str(name or "").casefold()
+    obj = json.loads(
+        path.read_text(encoding='utf-8-sig')
     )
 
-    aliases = {
-        "에이엠씨손해보험": "에이엠씨손해보험중개",
-        "롯데온": "롯데on",
-        "lotteon": "롯데on",
-    }
+    if (
+        not isinstance(obj, dict)
+        or not isinstance(obj.get('incidents'), list)
+    ):
+        raise ValueError(
+            'Invalid incidents JSON: ' + str(path)
+        )
 
-    return aliases.get(text, text)
+    return obj
 
 
-def day(value):
-    s = str(value or "")[:10]
+def norm(text):
+    s = re.sub(
+        r'[^0-9a-z가-힣]',
+        '',
+        str(text or '').casefold()
+    )
+
+    return {
+        '에이엠씨손해보험': '에이엠씨손해보험중개',
+        '롯데on': '롯데온',
+        'lotteon': '롯데온'
+    }.get(s, s)
+
+
+def valid(value):
+    s = str(value or '')[:10]
 
     try:
         date.fromisoformat(s)
-
-        today = datetime.now(
-            KST
-        ).date().isoformat()
-
-        return s if SINCE <= s <= today else ""
-
     except ValueError:
-        return ""
+        return ''
+
+    today = datetime.now(
+        ZoneInfo('Asia/Seoul')
+    ).date().isoformat()
+
+    return s if START <= s <= today else ''
 
 
-def allowed(row):
-    name = key(row.get("name"))
+def normalize(item):
+    x = dict(item)
+    name = str(x.get('name') or '')
+    group = str(x.get('group') or '').lower()
 
-    # Explicitly excluded contractor.
-    if name in ("메타엠", "metam"):
-        return False
+    # Never publish excluded general businesses.
+    if norm(name) in EXCLUDE:
+        return None
 
-    group = str(
-        row.get("group") or ""
-    ).lower()
+    if norm(name) == '에이엠씨손해보험중개':
+        x.update(
+            name='에이엠씨손해보험중개',
+            group='finance',
+            sector='보험'
+        )
 
-    if group in ("finance", "public"):
-        return True
+    elif group == 'business':
+        sector = str(x.get('sector') or '')
 
-    if group == "business":
-        s = str(row.get("sector") or "")
-        n = str(row.get("name") or "")
-
-        return bool(
-            re.search(
-                r"가상자산|암호화폐", s
+        if (
+            re.search(r'가상자산|암호화폐', sector)
+            or name in (
+                '빗썸', '업비트', '코인원',
+                '코빗', '고팍스'
             )
-            or re.search(
-                r"대학교|교육청|국립", n
+        ):
+            x.update(
+                group='finance',
+                sector='기타금융'
             )
-        )
 
-    return False
-
-
-def normalize(row):
-    item = dict(row)
-    n = key(item.get("name"))
-
-    if n == "에이엠씨손해보험중개":
-        item.update(
-            name="에이엠씨손해보험중개",
-            group="finance",
-            sector="보험",
-        )
-
-        aliases = (
-            item.get("aliases") or []
-        ) + [
-            "에이엠씨손해보험",
-            "에이엠씨손해보험중개",
-        ]
-
-        item["aliases"] = list(
-            dict.fromkeys(aliases)
-        )
-
-    elif item.get("group") == "business":
-        s = str(item.get("sector") or "")
-
-        financial = bool(
-            re.search(
-                r"가상자산|암호화폐", s
+        elif PUBLIC.search(name):
+            x.update(
+                group='public',
+                sector='공공기관'
             )
+
+        else:
+            return None
+
+    elif group not in ('finance', 'public'):
+        return None
+
+    # Existing frontend recognizes "카드사".
+    if (
+        x['group'] == 'finance'
+        and (
+            x.get('sector') == '카드'
+            or name.endswith('카드')
         )
+    ):
+        x['sector'] = '카드사'
 
-        item["group"] = (
-            "finance" if financial else "public"
-        )
-
-        item["sector"] = (
-            "기타금융"
-            if financial
-            else "공공기관"
-        )
-
-    return item
+    return x
 
 
-def related(existing, incoming):
-    """Check organization, date and incident evidence."""
-
-    first = key(existing.get("name"))
-
-    names = [
-        incoming.get("name", ""),
-        *(incoming.get("aliases") or []),
+def urls(x):
+    return [
+        a for a in (x.get('articles') or [])
+        if isinstance(a, dict) and a.get('url')
     ]
 
-    if first not in {
-        key(x) for x in names
-    }:
+
+def related(a, b):
+    if str(a.get('id')) == str(b.get('id')):
+        return True
+
+    if norm(a.get('name')) != norm(b.get('name')):
         return False
 
-    a = day(
-        existing.get("disclosed")
-        or existing.get("occurred")
+    old_urls = {x['url'] for x in urls(a)}
+    new_urls = {x['url'] for x in urls(b)}
+
+    if old_urls & new_urls:
+        return True
+
+    da = valid(
+        a.get('disclosed') or a.get('occurred')
+    )
+    db = valid(
+        b.get('disclosed') or b.get('occurred')
     )
 
-    b = day(
-        incoming.get("disclosed")
-        or incoming.get("occurred")
-    )
-
-    if not a or not b:
+    if not da or not db:
         return False
 
     gap = abs(
         (
-            date.fromisoformat(a)
-            - date.fromisoformat(b)
+            date.fromisoformat(da)
+            - date.fromisoformat(db)
         ).days
     )
 
     if gap > 21:
         return False
 
-    old_urls = {
-        x.get("url")
-        for x in existing.get(
-            "articles", []
-        )
-        if isinstance(x, dict)
-    }
-
-    new_urls = {
-        x.get("url")
-        for x in incoming.get(
-            "articles", []
-        )
-        if isinstance(x, dict)
-    }
-
-    if old_urls & new_urls:
-        return True
-
-    if (
-        existing.get("auto_registered")
-        or incoming.get("auto_registered")
-    ):
-        return True
-
-    return first == "에이엠씨손해보험중개"
-
-
-def articles_merge(target, source):
-    target.setdefault("articles", [])
-
-    seen = {
-        x.get("url")
-        for x in target["articles"]
-        if isinstance(x, dict)
-    }
-
-    for article in source.get(
-        "articles"
-    ) or []:
-
-        if not isinstance(article, dict):
-            continue
-
-        url = article.get("url")
-
-        if url and url not in seen:
-            target["articles"].append(
-                article
-            )
-            seen.add(url)
-
-
-def enrich(target, fresh):
-    """Preserve known values during source merging."""
-
-    articles_merge(target, fresh)
-
-    for field in (
-        "size",
-        "cause",
-        "affected",
-        "impact",
-        "summary",
-    ):
-        old = str(
-            target.get(field) or ""
-        ).strip()
-
-        new = str(
-            fresh.get(field) or ""
-        ).strip()
-
-        if (
-            old in UNKNOWN
-            and new not in UNKNOWN
-        ):
-            target[field] = fresh[field]
-
-    target["aliases"] = list(
-        dict.fromkeys(
-            (target.get("aliases") or [])
-            + (fresh.get("aliases") or [])
-        )
+    return bool(
+        a.get('auto_registered')
+        or b.get('auto_registered')
+        or norm(a.get('name'))
+        == '에이엠씨손해보험중개'
     )
 
 
-def add_record(records, incoming):
-    if not isinstance(incoming, dict):
-        return False
-
-    if not incoming.get("id"):
-        return False
-
-    if not day(
-        incoming.get("disclosed")
-        or incoming.get("occurred")
+def add(rows, raw):
+    if (
+        not isinstance(raw, dict)
+        or not raw.get('id')
+        or not valid(
+            raw.get('disclosed') or raw.get('occurred')
+        )
     ):
         return False
 
-    incoming = normalize(incoming)
+    item = normalize(raw)
 
-    if not allowed(incoming):
+    if item is None:
         return False
 
-    for current in records:
-        same_id = (
-            str(current.get("id"))
-            == str(incoming["id"])
-        )
+    for old in rows:
+        if not related(old, item):
+            continue
 
-        if same_id or related(
-            current, incoming
+        seen = {a['url'] for a in urls(old)}
+        old.setdefault('articles', [])
+
+        for article in urls(item):
+            if article['url'] not in seen:
+                old['articles'].append(article)
+                seen.add(article['url'])
+
+        for field in (
+            'size', 'cause', 'affected',
+            'impact', 'summary'
         ):
-            enrich(current, incoming)
-            return False
+            unknown = (
+                '', '알 수 없음',
+                '미확인', '불명'
+            )
 
-    records.append(incoming)
+            if (
+                str(old.get(field) or '') in unknown
+                and item.get(field)
+            ):
+                old[field] = item[field]
+
+        return False
+
+    rows.append(item)
     return True
 
 
-def category(name):
+def remote(filename):
+    try:
+        req = urllib.request.Request(
+            URL + filename,
+            headers={
+                'User-Agent': 'CyberWatch/2',
+                'Cache-Control': 'no-cache'
+            }
+        )
+
+        with urllib.request.urlopen(
+            req, timeout=10
+        ) as f:
+            return json.load(f)
+
+    except Exception as e:
+        print('Remote history unavailable:', e)
+        return None
+
+
+def history(rows):
+    try:
+        commits = subprocess.check_output(
+            [
+                'git', 'log', '-n', '80',
+                '--format=%H', '--', 'data'
+            ],
+            cwd=ROOT,
+            text=True
+        ).splitlines()
+
+    except Exception as e:
+        print('Git history unavailable:', e)
+        return
+
+    restored = 0
+
+    for commit in commits:
+        for filename in SOURCES:
+            try:
+                blob = subprocess.check_output(
+                    [
+                        'git', 'show',
+                        f'{commit}:data/{filename}'
+                    ],
+                    cwd=ROOT,
+                    stderr=subprocess.DEVNULL,
+                    timeout=4
+                )
+
+                obj = json.loads(
+                    blob.decode('utf-8-sig')
+                )
+
+                for item in obj.get('incidents', []):
+                    if add(rows, item):
+                        restored += 1
+
+            except (
+                subprocess.CalledProcessError,
+                UnicodeError,
+                ValueError,
+                TimeoutError
+            ):
+                pass
+
+    print(
+        'Restored from git history:',
+        restored
+    )
+
+
+def restore_hyundai(rows):
+    if any(
+        norm(x.get('name')) == '현대카드'
+        for x in rows
+    ):
+        return
+
+    # Verified Yonhap report, December 8, 2026.
+    add(rows, {
+        'id': 'verified-hyundaicard-20261208',
+        'name': '현대카드',
+        'group': 'finance',
+        'sector': '카드사',
+        'occurred': '2026-12-06',
+        'disclosed': '2026-12-08',
+        'updated': '2026-12-08',
+        'size': '가맹점주 개인정보 약 80만 건(유출 정황)',
+        'numeric_count': 800000,
+        'cause': (
+            '가맹점별 적립률 조회 페이지에서 '
+            '대량 정보 조회'
+        ),
+        'summary': (
+            '2026-12-08 현대카드가 약 80만 건의 '
+            '가맹점주 개인정보 유출 정황을 확인하고 '
+            '당국에 신고했다고 보도됨.'
+        ),
+        'articles': [{
+            'publisher': '연합뉴스',
+            'title': (
+                '현대카드, 해킹으로 가맹점주 '
+                '개인정보 80여만건 유출'
+            ),
+            'date': '2026-12-08',
+            'url': (
+                'https://www.yna.co.kr/view/'
+                'AKR20261208178900002?input=1195m'
+            )
+        }]
+    })
+
+    print('Verified Hyundai Card incident restored')
+
+
+def classify(name):
     if re.search(
-        r"보험|손보|생보|금융판매|손해사정",
+        r'보험|손보|생보|금융판매|손해사정',
         name
     ):
-        return "보험"
+        return '보험'
 
-    if re.search(
-        r"증권|자산운용", name
-    ):
-        return "증권"
+    if re.search(r'카드|캐피탈', name):
+        return '카드사'
 
-    if re.search(
-        r"카드|캐피탈", name
-    ):
-        return "카드"
+    if re.search(r'증권|자산운용', name):
+        return '증권'
 
-    if "은행" in name:
-        return "은행"
+    if '은행' in name:
+        return '은행'
 
-    return "기타금융"
+    return '기타금융'
 
 
-def organization(review):
-    title = str(
-        review.get("title") or ""
-    )
+def ingest(rows):
+    path = DATA / 'review_queue.json'
 
-    scope = str(
-        review.get("scope") or ""
-    )
+    if not path.exists():
+        return
 
-    if scope not in (
-        "보험업권 검토",
-        "금융권 검토",
-        "공공기관 검토",
-    ):
-        return None
+    reviews = json.loads(
+        path.read_text(encoding='utf-8-sig')
+    ).get('reviews', [])
 
-    # MetaM: excluded from automatic registration.
-    if (
-        "메타엠" in title
-        or re.search(
-            r"(?<![a-z])metam(?![a-z])",
-            title,
-            re.I
-        )
-    ):
-        return None
-
-    # Insurance broker canonical name.
-    if "에이엠씨손해보험" in title:
-        return (
-            "에이엠씨손해보험중개",
-            "finance",
-            "보험",
-        )
-
-    matches = (
-        review.get("mentioned_organizations")
-        or []
-    )
-
-    matches = sorted(
-        (
-            x for x in matches
-            if isinstance(x, dict)
-        ),
-        key=lambda x: len(
-            str(x.get("name") or "")
-        ),
-        reverse=True,
-    )
-
-    for x in matches:
-        name = str(
-            x.get("name") or ""
-        ).strip()
-
-        if (
-            len(key(name)) < 3
-            or key(name) not in key(title)
-        ):
-            continue
-
-        if (
-            PUBLIC.search(name)
-            and scope == "공공기관 검토"
-        ):
-            return (
-                name, "public", "공공기관"
-            )
-
-        if (
-            FINANCE.search(name)
-            and scope != "공공기관 검토"
-        ):
-            return (
-                name,
-                "finance",
-                category(name),
-            )
-
-    # Fallback only for explicitly named institutions.
-    cleaned = re.sub(
-        r"^(?:\[[^]]{1,25}\]\s*)+",
-        "",
-        title
-    )
-
-    pattern = re.compile(
-        r"^([가-힣A-Za-z0-9·]{2,30}?"
-        r"(?:저축은행|은행|증권|"
-        r"손해보험중개|손해보험|생명보험|"
-        r"보험|손보|생보|캐피탈|카드|"
-        r"금융판매|대학교|교육청|"
-        r"시청|구청|공단|공사))"
-    )
-
-    match = pattern.match(cleaned)
-
-    if not match:
-        return None
-
-    name = match.group(1)
-
-    if name.startswith(
-        (
-            "국내",
-            "해외",
-            "여러",
-            "주요",
-            "일부",
-            "전체",
-            "대형",
-            "복수",
-        )
-    ):
-        return None
-
-    if PUBLIC.search(name):
-        if scope == "공공기관 검토":
-            return (
-                name, "public", "공공기관"
-            )
-
-        return None
-
-    if FINANCE.search(name):
-        if scope != "공공기관 검토":
-            return (
-                name,
-                "finance",
-                category(name),
-            )
-
-    return None
-
-
-def count_from_headline(title):
-    """Get a leak quantity only when tied to leak wording."""
-
-    positions = [
-        m.start()
-        for m in LEAK.finditer(title)
-    ]
-
-    if not positions:
-        return None
-
-    found = []
-
-    factors = {
-        "억": 100000000,
-        "만": 10000,
-        "천": 1000,
-        None: 1,
-    }
-
-    for match in COUNT.finditer(title):
-        distance = min(
-            abs(match.start() - p)
-            for p in positions
-        )
-
-        if distance > 32:
-            continue
-
-        number = float(
-            match.group(1).replace(",", "")
-        )
-
-        value = int(
-            number * factors[match.group(2)]
-        )
-
-        if value > 0:
-            found.append(
-                (value, match.group(3))
-            )
-
-    return max(found) if found else None
-
-
-def update_size(target, title, published, article):
-    """Update confirmed leak quantity without losing existing figures."""
-
-    amount = count_from_headline(title)
-
-    if not amount or NEGATIVE.search(title):
-        return False
-
-    count, unit = amount
-
-    old_count = target.get("numeric_count")
-
-    if not isinstance(
-        old_count, (int, float)
-    ):
-        size_match = COUNT.search(
-            str(target.get("size") or "")
-        )
-
-        if size_match:
-            factors = {
-                "억": 100000000,
-                "만": 10000,
-                "천": 1000,
-                None: 1,
-            }
-
-            old_count = int(
-                float(
-                    size_match.group(1).replace(
-                        ",", ""
-                    )
-                ) * factors[size_match.group(2)]
-            )
-
-        else:
-            old_count = None
-
-    old_day = day(
-        target.get("size_confirmed_at")
-        or target.get("updated")
-        or target.get("disclosed")
-    )
-
-    # Do not replace with an older report.
-    if (
-        old_count is not None
-        and published < (old_day or published)
-    ):
-        return False
-
-    if old_count == count:
-        return False
-
-    # A reduction needs explicit correction evidence.
-    if (
-        old_count is not None
-        and count < old_count
-        and not re.search(
-            r"정정|최종|확정|재산정", title
-        )
-    ):
-        return False
-
-    target["numeric_count"] = count
-    target["size"] = (
-        f"보도 기준 {count:,}{unit}"
-    )
-
-    target["size_confirmed_at"] = published
-    target["updated"] = published
-
-    target["change_at"] = (
-        published + "T00:00:00+09:00"
-    )
-
-    target["change_fields"] = ["size"]
-    target["size_source_url"] = article["url"]
-
-    return True
-
-
-def ingest_news(records):
-    data = read(
-        DATA / "review_queue.json",
-        {"reviews": []}
-    ) or {}
-
-    reviews = data.get("reviews") or []
-
-    known_urls = {
-        a.get("url")
-        for row in records
-        for a in row.get("articles") or []
-        if isinstance(a, dict)
+    seen = {
+        a['url']
+        for row in rows
+        for a in urls(row)
     }
 
     added = 0
-    updated = 0
-    linked = 0
 
-    sorted_reviews = sorted(
+    reviews = sorted(
         (
-            x for x in reviews
-            if isinstance(x, dict)
+            r for r in reviews
+            if isinstance(r, dict)
         ),
-        key=lambda x: str(
-            x.get("published") or ""
-        ),
+        key=lambda r: str(
+            r.get('published') or ''
+        )
     )
 
-    for review in sorted_reviews:
-        title = str(
-            review.get("title") or ""
-        ).strip()
-
-        url = str(
-            review.get("url") or ""
-        ).strip()
-
-        published = day(
-            review.get("published")
-        )
-
-        if not published:
-            continue
-
-        if not url.startswith(
-            ("https://", "http://")
-        ):
-            continue
-
-        if url in known_urls:
-            continue
+    for r in reviews:
+        title = str(r.get('title') or '')
+        link = str(r.get('url') or '')
+        day = valid(r.get('published'))
 
         if (
-            not EVENT.search(title)
-            or NEGATIVE.search(title)
-            or FOREIGN_SUBJECT.search(title)
+            not day
+            or not link.startswith(
+                ('http://', 'https://')
+            )
+            or link in seen
+            or BAD.search(title)
+            or FOREIGN.search(title)
+            or not EVENT.search(title)
         ):
             continue
 
-        org = organization(review)
+        names = [
+            str(o.get('name') or '')
+            for o in (
+                r.get('mentioned_organizations') or []
+            )
+            if isinstance(o, dict)
+        ]
+
+        if '현대카드' in title:
+            names.insert(0, '현대카드')
+
+        if '에이엠씨손해보험' in title:
+            names.insert(
+                0, '에이엠씨손해보험중개'
+            )
+
+        if any(
+            word in title
+            for word in (
+                '메타엠', 'MetaM',
+                '롯데온', '롯데ON', 'SOOP'
+            )
+        ):
+            continue
+
+        names.sort(key=len, reverse=True)
+
+        org = next(
+            (
+                n for n in names
+                if (
+                    norm(n) not in EXCLUDE
+                    and norm(n) in norm(title)
+                    and (
+                        FINANCE.search(n)
+                        or PUBLIC.search(n)
+                    )
+                )
+            ),
+            None
+        )
 
         if not org:
             continue
 
-        name, group, sector = org
-
-        if key(name) in (
-            "메타엠",
-            "metam",
-        ):
-            continue
-
-        article = {
-            "publisher": (
-                review.get("publisher") or "언론"
-            ),
-            "title": title,
-            "url": url,
-            "date": published,
-        }
-
-        sample = {
-            "name": name,
-            "disclosed": published,
-            "auto_registered": True,
-            "articles": [article],
-        }
-
-        existing = next(
-            (
-                row for row in records
-                if related(row, sample)
-            ),
-            None,
+        group = (
+            'finance'
+            if FINANCE.search(org)
+            else 'public'
         )
 
-        if existing:
-            existing.setdefault(
-                "articles", []
-            ).append(article)
+        article = {
+            'publisher': r.get('publisher') or '언론',
+            'title': title,
+            'url': link,
+            'date': day
+        }
 
-            linked += 1
+        record = {
+            'id': 'news-' + hashlib.sha256(
+                (norm(org) + day).encode()
+            ).hexdigest()[:14],
+            'name': org,
+            'group': group,
+            'sector': (
+                classify(org)
+                if group == 'finance'
+                else '공공기관'
+            ),
+            'disclosed': day,
+            'updated': day,
+            'size': '알 수 없음',
+            'cause': '알 수 없음',
+            'summary': (
+                '기사 제목 기반 자동 등록 · '
+                '세부 내용 미검증'
+            ),
+            'status': (
+                '자동 등록 · 원문 확인 필요'
+            ),
+            'articles': [article],
+            'auto_registered': True
+        }
 
-            if update_size(
-                existing,
-                title,
-                published,
-                article,
-            ):
-                updated += 1
-
-        else:
-            uid = hashlib.sha256(
-                (
-                    key(name) + "|" + published
-                ).encode("utf-8")
-            ).hexdigest()[:14]
-
-            row = {
-                "id": "news-auto-" + uid,
-                "name": name,
-                "group": group,
-                "sector": sector,
-                "occurred": None,
-                "disclosed": published,
-                "updated": published,
-                "size": "알 수 없음",
-                "cause": "알 수 없음",
-                "summary": (
-                    "언론기사 제목 기반 자동 등록. "
-                    "사고 상세 정보는 원문 검증 전입니다."
-                ),
-                "status": (
-                    "기사 제목 기반 자동 등록 "
-                    "· 상세 미검증"
-                ),
-                "articles": [article],
-                "auto_registered": True,
-            }
-
-            update_size(
-                row,
-                title,
-                published,
-                article,
-            )
-
-            records.append(row)
+        if add(rows, record):
             added += 1
 
-        known_urls.add(url)
+        target = next(
+            (
+                x for x in rows
+                if related(x, record)
+            ),
+            None
+        )
 
-    print(
-        f"NEWS: added={added}, "
-        f"follow_ups={linked}, "
-        f"size_changes={updated}"
-    )
+        nums = []
+
+        for m in COUNT.finditer(title):
+            context = title[
+                max(0, m.start() - 30):
+                m.end() + 30
+            ]
+
+            if not re.search(
+                r'유출|탈취',
+                context
+            ):
+                continue
+
+            factor = {
+                '억': 100000000,
+                '만': 10000,
+                '천': 1000,
+                None: 1
+            }[m.group(2)]
+
+            nums.append(
+                int(
+                    float(
+                        m.group(1).replace(',', '')
+                    ) * factor
+                )
+            )
+
+        if target and nums:
+            number = max(nums)
+            old = target.get('numeric_count')
+
+            if not isinstance(
+                old, (int, float)
+            ):
+                oldmatch = COUNT.search(
+                    str(
+                        target.get('size') or ''
+                    )
+                )
+
+                if oldmatch:
+                    factor = {
+                        '억': 100000000,
+                        '만': 10000,
+                        '천': 1000,
+                        None: 1
+                    }[oldmatch.group(2)]
+
+                    old = int(
+                        float(
+                            oldmatch.group(1).replace(
+                                ',', ''
+                            )
+                        ) * factor
+                    )
+                else:
+                    old = None
+
+            if (
+                old is None
+                or number > old
+                or (
+                    number < old
+                    and re.search(
+                        r'정정|최종|확정|재산정',
+                        title
+                    )
+                )
+            ):
+                target.update(
+                    size=f'보도 기준 {number:,}건',
+                    numeric_count=number,
+                    updated=day,
+                    change_at=(
+                        day + 'T00:00:00+09:00'
+                    ),
+                    change_fields=['size']
+                )
+
+        seen.add(link)
+
+    print('New news incidents:', added)
 
 
-def write_json(path, data):
+def write(path, obj):
     path.parent.mkdir(
         parents=True,
-        exist_ok=True,
+        exist_ok=True
     )
 
     path.write_text(
         json.dumps(
-            data,
+            obj,
             ensure_ascii=False,
-            indent=2,
-        ) + "\n",
-        encoding="utf-8",
+            indent=2
+        ) + '\n',
+        encoding='utf-8'
     )
 
 
 def main():
-    registered = read(REGISTRY)
+    rows = []
 
-    # First run: recover the previously published incidents.
-    if registered is None:
-        deployed = remote_json(
-            PUBLISHED,
-            required=True,
-        )
+    # Load all saved and verified incidents.
+    for filename in SOURCES:
+        obj = read(DATA / filename)
 
-        if (
-            not isinstance(deployed, dict)
-            or not isinstance(
-                deployed.get("incidents"), list
-            )
-        ):
-            raise ValueError(
-                "Previously published incidents.json "
-                "is invalid. Initialization aborted."
-            )
+        if obj:
+            for item in obj['incidents']:
+                add(rows, item)
 
-        records = []
+    # Recover cases retained on the prior website.
+    old = remote('incidents.json')
 
-        for row in deployed["incidents"]:
-            add_record(records, row)
+    if isinstance(old, dict):
+        for item in old.get('incidents', []):
+            add(rows, item)
 
-        print(
-            "INITIALIZED registry from "
-            f"published website: {len(records)}"
-        )
+    # Recover past committed records.
+    history(rows)
 
-    else:
-        if (
-            not isinstance(registered, dict)
-            or not isinstance(
-                registered.get("incidents"), list
-            )
-        ):
-            raise ValueError(
-                "registered_incidents.json "
-                "has invalid structure"
-            )
+    # Restore independently verified card incident.
+    restore_hyundai(rows)
 
-        records = []
+    before = len(rows)
 
-        for row in registered["incidents"]:
-            add_record(records, row)
+    # New article reports may add or update cases.
+    ingest(rows)
 
-        print(
-            "LOADED persisted registry: "
-            f"{len(records)} records"
-        )
-
-    # Merge the approved historical sources.
-    for filename in (
-        "incidents.json",
-        "historical_incidents.json",
-        "verified_additions.json",
-    ):
-        source = read(
-            DATA / filename,
-            {"incidents": []},
-        )
-
-        if (
-            not isinstance(source, dict)
-            or not isinstance(
-                source.get("incidents"), list
-            )
-        ):
-            raise ValueError(
-                "Invalid source data: " + filename
-            )
-
-        for row in source["incidents"]:
-            add_record(records, row)
-
-    before_count = len(records)
-
-    # Add new cases and update known quantities.
-    ingest_news(records)
-
-    # Apply exclusions to persisted records too.
-    records = [
-        normalize(row)
-        for row in records
-        if allowed(row)
-    ]
-
-    records.sort(
-        key=lambda row: (
+    rows.sort(
+        key=lambda x: (
             str(
-                row.get("disclosed")
-                or row.get("occurred")
-                or ""
+                x.get('disclosed')
+                or x.get('occurred')
+                or ''
             ),
-            str(row.get("updated") or ""),
+            str(x.get('updated') or '')
         ),
-        reverse=True,
+        reverse=True
     )
 
-    built = now()
+    if len(rows) < before:
+        raise RuntimeError(
+            'Unexpected reduction of registered incidents'
+        )
 
-    # Permanent registry: committed by GitHub Actions.
-    write_json(
-        REGISTRY,
-        {
-            "version": 1,
-            "built_at": built,
-            "incidents": records,
-        },
-    )
+    built = NOW()
 
-    # Build the public website.
+    write(REG, {
+        'version': 3,
+        'built_at': built,
+        'incidents': rows
+    })
+
+    # Build public website.
     if SITE.exists():
         shutil.rmtree(SITE)
 
-    (SITE / "data").mkdir(
+    (SITE / 'data').mkdir(
         parents=True
     )
 
     shutil.copy2(
-        ROOT / "index.html",
-        SITE / "index.html",
+        ROOT / 'index.html',
+        SITE / 'index.html'
     )
 
-    public = read(
-        DATA / "incidents.json",
-        {"meta": {}},
-    )
+    prev = remote('incident_state.json')
 
-    public["incidents"] = records
-
-    public.setdefault(
-        "meta", {}
-    )["built_at"] = built
-
-    public["meta"]["last_build_note"] = (
-        "누적 보존 · 신규 사고 추가 · "
-        "근거 있는 유출 규모 변경만 갱신 · "
-        "금융/공공만 표시"
-    )
-
-    write_json(
-        SITE / "data/incidents.json",
-        public,
-    )
-
-    old_state = remote_json(
-        PRIOR_STATE
-    ) or {}
-
-    old_items = (
-        old_state.get("incidents", {})
-        if isinstance(old_state, dict)
+    oldstate = (
+        prev.get('incidents', {})
+        if isinstance(prev, dict)
         else {}
     )
 
-    snapshot = {}
+    state = {}
 
-    for row in records:
-        rid = str(row["id"])
-
-        fields = {
-            field: str(
-                row.get(field) or ""
-            ).strip()
-            for field in TRACKED
-        }
-
-        past = (
-            old_items.get(rid, {})
-            if isinstance(old_items, dict)
+    for x in rows:
+        older = (
+            oldstate.get(str(x['id']), {})
+            if isinstance(oldstate, dict)
             else {}
         )
 
         if (
-            not row.get("change_at")
-            and isinstance(past, dict)
+            not x.get('change_at')
+            and isinstance(older, dict)
         ):
-            row["change_at"] = (
-                past.get("change_at")
+            x['change_at'] = older.get(
+                'change_at'
+            )
+            x['change_fields'] = older.get(
+                'change_fields', []
             )
 
-            row["change_fields"] = (
-                past.get("change_fields", [])
+        state[str(x['id'])] = {
+            'fields': {
+                k: str(x.get(k) or '')
+                for k in (
+                    'size', 'cause',
+                    'affected', 'impact'
+                )
+            },
+            'change_at': x.get('change_at'),
+            'change_fields': x.get(
+                'change_fields', []
             )
-
-        snapshot[rid] = {
-            "fields": fields,
-            "change_at": row.get("change_at"),
-            "change_fields": row.get(
-                "change_fields", []
-            ),
         }
 
-    # Include inherited NEW/UPDATE metadata.
-    write_json(
-        SITE / "data/incidents.json",
-        public,
-    )
-
-    write_json(
-        SITE / "data/incident_state.json",
+    write(
+        SITE / 'data/incident_state.json',
         {
-            "version": 1,
-            "built_at": built,
-            "incidents": snapshot,
-        },
+            'version': 3,
+            'built_at': built,
+            'incidents': state
+        }
     )
 
-    (
-        SITE / ".nojekyll"
-    ).write_text(
-        "",
-        encoding="utf-8",
+    source = read(
+        DATA / 'incidents.json'
+    ) or {'meta': {}}
+
+    meta = source.get('meta') or {}
+    meta['built_at'] = built
+
+    write(
+        SITE / 'data/incidents.json',
+        {
+            'meta': meta,
+            'incidents': rows
+        }
+    )
+
+    (SITE / '.nojekyll').write_text(
+        '',
+        encoding='utf-8'
     )
 
     print(
-        f"PUBLISHED: {len(records)} incidents, "
-        f"previously {before_count}; "
-        f"KST={built}"
+        'Published:', len(rows),
+        'Hyundai Card:',
+        any(
+            norm(x.get('name')) == '현대카드'
+            for x in rows
+        )
     )
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()
