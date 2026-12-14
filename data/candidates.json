@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-14T18:33+09:00",
+    "last_attempt": "2026-12-14T18:59+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 142,
+    "new_candidates": 14,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -16,7 +16,7 @@
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 28
+        "matching_articles": 29
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
@@ -49,10 +49,10 @@
         "matching_articles": 26
       }
     ],
-    "search_last_attempt": "2026-12-14T18:33+09:00",
+    "search_last_attempt": "2026-12-14T18:59+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 20,
+    "search_added": 2,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -639,6 +639,52 @@
       "source_verified": true
     },
     {
+      "id": "0095dbab9167dfb8",
+      "publisher": "보안뉴스",
+      "title": "[단독] 엠로클라우드, 해킹으로 공급사 정보 유출 정황... “닷새간 운영 중단”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147994",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "공급망 관리 기업 엠로의 클라우드 기반 구매포털 ‘엠로클라우드’가 해킹 사고를 당해 협력사 정보가 유출된 정황이 확인됐다14일 소프트웨어 및 보안 업계에 따르면 엠로클라우드 사고로 공급사들 정보가 유출된 정황이 발견되고, 보안 점검을 이유로 서비스가 닷새간 중단됐다. 취재에 따르면 엠로는 9일 ‘엠로클라우드’ 도메인에 ‘개인정보 유출 가능성에 대한 안내 및 사과’라는 제목의 공식 공지문을 게시했다가 복구를 완료했다며 공지문을 내렸다. 하지만 복구 안내 후에도 현재 접속이 원활하지 않다는 게 이용자들 목소리다.엠로클라우드",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2a8118e6f8fb14ad",
+      "publisher": "보안뉴스",
+      "title": "이명수 안랩 A-FRIST팀장 ‘KISA 원장 표창’ 수상... 랜섬웨어-APT 연계 밝혀내",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147992",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "안랩 침해사고 대응·위협 인텔리전스 전담 조직 ‘에이-퍼스트’(A-FIRST)팀이 국가·산업 보안 역량 강화에 기여한 공로를 인정받아 한국인터넷진흥원(KISA) 원장 표창을 받았다. 안랩(대표 강석균)은 11일 서울 여의도 국회의원회관에서 열린 ‘제17회 시큐어코리아 2026 컨퍼런스’에서 이명수 A-FIRST팀장이 ‘KISA 원장 표창’을 수상했다고 14일 밝혔다. 이 팀장은 A-FIRST팀을 이끌며 국가 배후 APT 해킹 조직과 랜섬웨어 연계 정황을 분석하는 등 인공지능(AI) 기반 신종 위협에 대한 대응 정보를 제공한 공로를",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "f2de1cf4d683f83c",
+      "publisher": "보안뉴스",
+      "title": "이명수 안랩 A-FRIST팀장 ‘KISA 원장 표창’ 수상... 랜섬웨어-APT 연계 밝혀내 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QTXEwQnlETHVHbjZaZGdqNHlPV0lPa3ZCUGM5WXhkXzh5WWlFU1RHbGNyeU9PSkVpU05hNHpfVzRYdGw4WmdyN3ZtTkJ2ak50VjVjcGhMVmNhejB6VmQyOEs1MGIzaFp6UXhj?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "이명수 안랩 A-FRIST팀장 ‘KISA 원장 표창’ 수상... 랜섬웨어-APT 연계 밝혀내 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "00247d1495e57558",
+      "publisher": "보안뉴스",
+      "title": "[단독] 엠로클라우드, 해킹으로 공급사 정보 유출 정황... “닷새간 운영 중단” - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nVEpiYkdyMzRVT1pSWHRvV1NsTEtEdXNjbmFIb25LMGwzN0h4azBFbENVazJaZzh4TkttTkg4c3RVbUc5N3JfSjdSV2w0MWtqUFl5T2JTUnh4WFJBc2k4STAyWlNhMENPdTFF?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "[단독] 엠로클라우드, 해킹으로 공급사 정보 유출 정황... “닷새간 운영 중단” 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
       "id": "7045aa455f660ff3",
       "publisher": "보안뉴스",
       "title": "클라우드플레어, 저작권 차단 명령에 벨기에에서 1.1.1.1 철수",
@@ -1055,6 +1101,17 @@
       "published": "2026-12-13",
       "priority": "기타",
       "excerpt": "풀무원, 고객 57만명 정보 유출…침해 경로 차단·보안 강화 스트레이트뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "adb104d9e3297d16",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 고객 57만명 개인정보 유출, 긴급 보안조치 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXYmNIX21TeTRPWmM0ZFlNZmVXX0dsUVhIMDhnUWdSY2lWbWM2YUJMZ0ZKS2xEdVhvZF9rSFlaWTZ4b1YxMU4wbm5LZTZkWWRTSnlvQVBwYkVfbktZdUZjRA?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "풀무원 고객 57만명 개인정보 유출, 긴급 보안조치 뉴시스",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -1777,6 +1834,28 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "0f9e9611a8f25b88",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원도 뚫렸다…고객 57만명 개인정보 유출, 공동현관 비밀번호 5800건 노출 - https://www.moneystorm.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aY0U4NmFVMjFtTDRKbnJQUGxNUUhPSUt5b1NXVHhrWVE5TmRaTGFIcmpQZllBRkFIcmFIbnFfTmgyVXp6YVFQdlhtelJhdEY2cUhSZkdjeDdBSmhlUDFVblYxRkQ0U183WVE?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "풀무원도 뚫렸다…고객 57만명 개인정보 유출, 공동현관 비밀번호 5800건 노출 https://www.moneystorm.kr/",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c1922edd271b90d5",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원도 털렸다…고객 57만명 개인정보 유출 - SBS Biz",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfWlFrRmRHWjkxTzZnV2FnWFRjRHhjUzRXOERqZWxrQ2hZV212VWxpc2d4aVRMOHFkbmkwREpKRGY5RXFpdnhIbzBIZ0dfa1k0WlFv0gFYQVVfeXFMTzVyUm5vci02VDhnQ05QdVgwRHUtUVlySlNWNnhkNUtkdG9qWDZiQ2tFRl8zYnlYQjFvSEk0cWNHWXIwb2JFNXgyV0ZqRThLdEFQOVVJd1Z3NA?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "풀무원도 털렸다…고객 57만명 개인정보 유출 SBS Biz",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "b1610d7c9548b142",
       "publisher": "보안뉴스",
       "title": "파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행",
@@ -2458,6 +2537,17 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "1e9bf676eab96cc8",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 714만명 개인정보 유출…집 주소·공동현관 비밀번호까지 노출 우려 - 지이코노미",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IcU5VRHp1d3FSejRMN2M0aTNyaUtHVThFRTZGT0p4NTYtQW5NWTBuSW0wWGJiYV93VGRXR19nZWoxcE5oRHpDcmdGZG1vNDlCY3VIcW1IaHlxeXRVajNUNjBWcGk?oc=5",
+      "published": "2026-12-11",
+      "priority": "기타",
+      "excerpt": "롯데온, 714만명 개인정보 유출…집 주소·공동현관 비밀번호까지 노출 우려 지이코노미",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "0abbfeae4680c3e7",
       "publisher": "보안뉴스",
       "title": "대법원 포털 우회 접근... 비공개 판례 데이터 유출",
@@ -3124,6 +3214,61 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "db491d1516499e4a",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온 개인회원 714만명 개인정보 '유출' - 세이프타임즈",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PMTAwOTNzQk9GNXRFZWprSlNhSmlJRHR6SkI4TTVhVGdaSDdudFNwWFpDNHQ4bmd2OVUwODRxZWNtSDZUV3B4VFpSd2RwY0dUMmNSdWRBdUp1U1NlaGMxZlN2ZDQzUm5IRVRlYVVjWTJ0d0nSAXNBVV95cUxNTzEwMDkzc0JPRjV0RWVqa0pTYUppSUR0ekpCOE01YVRnWkg3bnRTcFhaQzR0OG5ndjlVMDg0cWVjbUg2VFdweFRaUndkcGNHVDJjUnVkQXVKdVNTZWhjMWZTdmQ0M1JuSEVUZWFVY1kydHdJ?oc=5",
+      "published": "2026-12-10",
+      "priority": "기타",
+      "excerpt": "롯데온 개인회원 714만명 개인정보 '유출' 세이프타임즈",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5443088e60fd61ee",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온 회원 714만명 개인정보 유출…378만명은 다른 정보도 노출 - 인더스트리뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54NnVOT0JueU9LUE5ITVZHZE5SM1BXckp1RnV4QlZEQng4TnlSanc2X2l4eUl2OGtodnpnbzFrWGRIX3BmMkpqWFFubU5HeWFxVUNPUElPUF9VRzlJTWFGblo1M0stZVRBWjV2MTFvMGw4QQ?oc=5",
+      "published": "2026-12-10",
+      "priority": "기타",
+      "excerpt": "롯데온 회원 714만명 개인정보 유출…378만명은 다른 정보도 노출 인더스트리뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a7ca1b3007f024e1",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 고객 714만명 개인정보 유출…환불계좌 유출 가능성도 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05bngxZ1ZKR1VYSTJBa3VLQ1ZXQ0RnM3JyM1BRcldmZVhjejR4ZHhxVUYzR1FCeERla2ptZTMzTW1nRFE2a0s3QXBJS1h4bUd4bjZxcDg0anFRZjRJczVv?oc=5",
+      "published": "2026-12-10",
+      "priority": "기타",
+      "excerpt": "롯데온, 고객 714만명 개인정보 유출…환불계좌 유출 가능성도 뉴스1",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2493a6b88a5b67c7",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50MkExMnRuS0pZRnBiNW5MSkxXbUdpWmhoVmltT1ZNWjF0LVVQOTkyb0hmZnJvbm1OSkhjajlkYnNMSlZXX3lGSDFzUTZIYl96c3ZoekJpdTgyUFAxRjFoTNIBYEFVX3lxTE50MkExMnRuS0pZRnBiNW5MSkxXbUdpWmhoVmltT1ZNWjF0LVVQOTkyb0hmZnJvbm1OSkhjajlkYnNMSlZXX3lGSDFzUTZIYl96c3ZoekJpdTgyUFAxRjFoTA?oc=5",
+      "published": "2026-12-10",
+      "priority": "금융관련",
+      "excerpt": "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지 연합뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "55c73e09422cbde5",
+      "publisher": "구글뉴스 검색",
+      "title": "초등교사 정보 45만건 유출… 아이스크림미디어 과징금 17억 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWjBPSzQ1SXJCOGgwSnpMLTlTcmdqRDR4aVJVWW9RUUFWa2JxNXl2ZjB3UkVERVY0VmVfS05tUzVaSFVFM3BhT3FrcnhwSUtTMUJEUG92b3EwWFhieDdFS2tKMDFNT2RzeG5GZnhDRGo0NV9aRWdEQXh5aEVpQkRNbHFpeV9sVlNiY3ZZQnBrUEg?oc=5",
+      "published": "2026-12-10",
+      "priority": "기타",
+      "excerpt": "초등교사 정보 45만건 유출… 아이스크림미디어 과징금 17억 조선일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "b303c0e53693dac3",
       "publisher": "보안뉴스",
       "title": "웅진씽크빅, 개인정보 추가 유출 확인... 정보시스템 API 탈취 공격",
@@ -3583,6 +3728,39 @@
       "published": "2026-12-09",
       "priority": "금융관련",
       "excerpt": "NHN페이코 해킹 파장…이미 탈퇴한 회원 개인정보도 유출 확인 전남일보|진일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "32e6d2602a457372",
+      "publisher": "구글뉴스 검색",
+      "title": "활성회원의 3배 털린 '역대급 해킹유출' NHN페이코…기관·경영진 중징계 가능성 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCRnUtOGFVT3pvLUxWUU0wNV83RFJKOWhnYXJhdDlEQ0s5dVU2ZzBxbTVacWtIQ0RTUmFzRHVzLUo0aEdzQVVOXzFuNy1xVzZOWm9vOEVGZGJEQWdhLTFBMdIBeEFVX3lxTE9tUHBXYXJRZFlEMUZhRGhFOE00Z3JGdnRDcHhjamNyQnN2SnJkRFBfVUxJR1gwb3ZjSm44cXViNTdINHg2WGxmV256MmVPUjJXVExCbFlHSVJGXzNTV1V3Z2lQV050TDhKZWJweExUNC1hUUE1bk0zTw?oc=5",
+      "published": "2026-12-09",
+      "priority": "금융관련",
+      "excerpt": "활성회원의 3배 털린 '역대급 해킹유출' NHN페이코…기관·경영진 중징계 가능성 뉴시스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c336919e754fcc66",
+      "publisher": "구글뉴스 검색",
+      "title": "NHN페이코 개인정보 약 606만명 유출…금감원 현장점검 착수 - 논객닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13TE41TjVEU2g3NHpVTk5GV2xZQUNTa2FqLU5kSUVpaXo3VDhpODFQaE9pNXZkMjJIcVBnLThad2JSUlBHaG1NeXRlajNmaXpmOURGMUh5RTlJZDg1bGNKUUoyMXV1eExF0gFrQVVfeXFMUE5JRDFqTzhrY2ZiZEZXM2FZUW1pZ0dRRU5yVm5fNVJKSDM3UkRubzJWZXNYdExaZll0ZUtkZy1ITURaTnZQci03QmRLa2l0ZW1OXzcxZld2bHdlVW9FRlliQndRMng2OTI0SUU?oc=5",
+      "published": "2026-12-09",
+      "priority": "금융관련",
+      "excerpt": "NHN페이코 개인정보 약 606만명 유출…금감원 현장점검 착수 논객닷컴",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5abc348271fb42b4",
+      "publisher": "구글뉴스 검색",
+      "title": "현대카드 80만명 정보 유출…'핵심 전산망' 밖 보안 사각지대 노출 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LSWU3Q0FXUnNzUzlNOWg4WHdjOEFtcG5fTEM5dHZGaXFvQXVXeEozb2xuNGNFVlRqVzU0UE82WkpCWlM0aG45SlJKcnJDMUJkWHlWNURhems5dVBC?oc=5",
+      "published": "2026-12-09",
+      "priority": "금융관련",
+      "excerpt": "현대카드 80만명 정보 유출…'핵심 전산망' 밖 보안 사각지대 노출 뉴스핌",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
