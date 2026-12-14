@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-14T20:09+09:00",
+    "last_attempt": "2026-12-14T20:17+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 1,
+    "new_candidates": 4,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -49,7 +49,7 @@
         "matching_articles": 26
       }
     ],
-    "search_last_attempt": "2026-12-14T20:09+09:00",
+    "search_last_attempt": "2026-12-14T20:17+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
     "search_added": 0,
@@ -1955,6 +1955,17 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "c5e6f41bb8e9ddfc",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호도 - 핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYT3VjZEM2V2tCdkJDMkNkLV9adXp0dEtyZDgwVGhYVzhmVlRGZDlqVU9aX3B0WXJ6cGlMeGF0RmJIRnE1SE5rR2wwaFZZZXIwMjhxZzdUcnJFbHZjdmk0Vm8yU2NqaEkxX1ZxUXA4S3VFdEZPNWk00gF3QVVfeXFMUFhPdWNkQzZXa0J2QkMyQ2QtX1p1enR0S3JkODBUaFhXOGZWVEZkOWpVT1pfcHRZcnpwaUx4YXRGYkhGcTVITmtHbDBoVlllcjAyOHFnN1RyckVsdmN2aTRWbzJTY2poSTFfVnFRcDhLdUV0Rk81aTQ?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호도 핀포인트뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "b1610d7c9548b142",
       "publisher": "보안뉴스",
       "title": "파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행",
@@ -2643,6 +2654,28 @@
       "published": "2026-12-11",
       "priority": "기타",
       "excerpt": "롯데온, 714만명 개인정보 유출…집 주소·공동현관 비밀번호까지 노출 우려 지이코노미",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "fe34533a7ecd3f65",
+      "publisher": "구글뉴스 검색",
+      "title": "싱가포르 창이공항 해킹…승객 170만명 개인정보 유출 - 솔루션뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tcDE3UUxJREZ6ZVBUZG5JVXZrUXVpR0pma0xTNVJxaUUwZ3BCZmF1dnc2NlRaMjZjdlRoa0hfLS02NHphdzI1Q0VIMzFrWjlPVWdQYkFYdmxjTVdGUEsxMW9YYkkzSEt3QW9n?oc=5",
+      "published": "2026-12-11",
+      "priority": "기타",
+      "excerpt": "싱가포르 창이공항 해킹…승객 170만명 개인정보 유출 솔루션뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "8466e052232aecb5",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온서 회원 714만명 개인정보 유출…민감정보 유출 우려 확산 - 더퍼블릭",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmaFk3bE9MdDBXSGRTZHcyTFctMjl2eHprTU9wVWt5M2xhR0xfa19HdDl1SjlUek1Xd2t6SDkwMWZCY3N4UkYzNTRDR2dRSjNHQVVnVXNVaXA4MjFZVkg4Q21SOEp6U08wcW1JbWVUONIBb0FVX3lxTFBmaFk3bE9MdDBXSGRTZHcyTFctMjl2eHprTU9wVWt5M2xhR0xfa19HdDl1SjlUek1Xd2t6SDkwMWZCY3N4UkYzNTRDR2dRSjNHQVVnVXNVaXA4MjFZVkg4Q21SOEp6U08wcW1JbWVUOA?oc=5",
+      "published": "2026-12-11",
+      "priority": "기타",
+      "excerpt": "롯데온서 회원 714만명 개인정보 유출…민감정보 유출 우려 확산 더퍼블릭",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -3419,6 +3452,17 @@
       "published": "2026-12-10",
       "priority": "금융관련",
       "excerpt": "롯데온, 해킹으로 회원 714만명 개인정보 유출…코웨이는 7만8천명 금융소비자뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7fda86f758e06155",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 고객 714만명 개인정보 유출 - 뉴스저널리즘",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZZktNSk04ZFdjc2lHUUViVFB6bjg1dGliTXNXeVI5eE9IZU5EWlExNmdvSHdpcUt2YXZ4QmUzeDBfaVJidC1vQ2VDSzJ5UTJtenNhVDBtUWt3WWNKZS0tQnY5eEdrSng3b3BZ?oc=5",
+      "published": "2026-12-10",
+      "priority": "기타",
+      "excerpt": "롯데온, 고객 714만명 개인정보 유출 뉴스저널리즘",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },

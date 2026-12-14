@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T20:09+09:00",
-    "candidate_count": 1188,
+    "generated_at": "2026-12-14T20:17+09:00",
+    "candidate_count": 1192,
     "counts": {
       "보험업권 검토": 17,
       "금융권 검토": 151,
       "공공기관 검토": 54,
-      "기타 검토": 966
+      "기타 검토": 970
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -7373,6 +7373,24 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "c5e6f41bb8e9ddfc",
+      "published": "2026-12-12",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호도 - 핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYT3VjZEM2V2tCdkJDMkNkLV9adXp0dEtyZDgwVGhYVzhmVlRGZDlqVU9aX3B0WXJ6cGlMeGF0RmJIRnE1SE5rR2wwaFZZZXIwMjhxZzdUcnJFbHZjdmk0Vm8yU2NqaEkxX1ZxUXA4S3VFdEZPNWk00gF3QVVfeXFMUFhPdWNkQzZXa0J2QkMyQ2QtX1p1enR0S3JkODBUaFhXOGZWVEZkOWpVT1pfcHRZcnpwaUx4YXRGYkhGcTVITmtHbDBoVlllcjAyOHFnN1RyckVsdmN2aTRWbzJTY2poSTFfVnFRcDhLdUV0Rk81aTQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "b1610d7c9548b142",
       "published": "2026-12-11",
       "publisher": "보안뉴스",
@@ -8388,6 +8406,43 @@
       "publisher": "구글뉴스 검색",
       "title": "롯데온, 714만명 개인정보 유출…집 주소·공동현관 비밀번호까지 노출 우려 - 지이코노미",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IcU5VRHp1d3FSejRMN2M0aTNyaUtHVThFRTZGT0p4NTYtQW5NWTBuSW0wWGJiYV93VGRXR19nZWoxcE5oRHpDcmdGZG1vNDlCY3VIcW1IaHlxeXRVajNUNjBWcGk?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "fe34533a7ecd3f65",
+      "published": "2026-12-11",
+      "publisher": "구글뉴스 검색",
+      "title": "싱가포르 창이공항 해킹…승객 170만명 개인정보 유출 - 솔루션뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tcDE3UUxJREZ6ZVBUZG5JVXZrUXVpR0pma0xTNVJxaUUwZ3BCZmF1dnc2NlRaMjZjdlRoa0hfLS02NHphdzI1Q0VIMzFrWjlPVWdQYkFYdmxjTVdGUEsxMW9YYkkzSEt3QW9n?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "8466e052232aecb5",
+      "published": "2026-12-11",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온서 회원 714만명 개인정보 유출…민감정보 유출 우려 확산 - 더퍼블릭",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmaFk3bE9MdDBXSGRTZHcyTFctMjl2eHprTU9wVWt5M2xhR0xfa19HdDl1SjlUek1Xd2t6SDkwMWZCY3N4UkYzNTRDR2dRSjNHQVVnVXNVaXA4MjFZVkg4Q21SOEp6U08wcW1JbWVUONIBb0FVX3lxTFBmaFk3bE9MdDBXSGRTZHcyTFctMjl2eHprTU9wVWt5M2xhR0xfa19HdDl1SjlUek1Xd2t6SDkwMWZCY3N4UkYzNTRDR2dRSjNHQVVnVXNVaXA4MjFZVkg4Q21SOEp6U08wcW1JbWVUOA?oc=5",
       "scope": "기타 검토",
       "incident_language": "정보유출 언급 · 사실관계 확인 필요",
       "mentioned_organizations": [],
@@ -9490,6 +9545,24 @@
       "possible_existing_incidents": [],
       "keyword_evidence": [
         "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "7fda86f758e06155",
+      "published": "2026-12-10",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 고객 714만명 개인정보 유출 - 뉴스저널리즘",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZZktNSk04ZFdjc2lHUUViVFB6bjg1dGliTXNXeVI5eE9IZU5EWlExNmdvSHdpcUt2YXZ4QmUzeDBfaVJidC1vQ2VDSzJ5UTJtenNhVDBtUWt3WWNKZS0tQnY5eEdrSng3b3BZ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
         "유출",
         "개인정보"
       ],
