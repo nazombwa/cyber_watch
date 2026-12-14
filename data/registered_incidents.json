@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "built_at": "2026-12-14T20:08:17+09:00",
+  "built_at": "2026-12-14T20:09:16+09:00",
   "incidents": [
     {
       "id": "global-financial-sales-20261211",
@@ -619,6 +619,11 @@
           "publisher": "한국경제",
           "title": "거래소 이어 금투협도 뚫렸다…16명 개인정보 유출",
           "url": "https://www.hankyung.com/article/2026113095936"
+        },
+        {
+          "publisher": "연합뉴스",
+          "title": "금융투자협회 해킹 시도 확인",
+          "url": "https://www.yna.co.kr/view/AKR20261130075900008"
         }
       ]
     },
