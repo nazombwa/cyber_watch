@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "built_at": "2026-12-14T20:53:04+09:00",
+  "version": 5,
+  "built_at": "2026-12-14T21:55:38+09:00",
   "incidents": [
     {
       "id": "global-financial-sales-20261211",
@@ -33,7 +33,9 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXcFZiTmpNTmRNSzR6RkVpSks0WjZNS1lVaGNLWnRsSUdxNzZtYzdGOHJCMlUxTFhydkNDVzdybVNTMjNGVlFtTGtiLTV4TGRFeXFzMVlqNWQyOEpDa0RYYkdZaXMwSDFlbWNFSg?oc=5"
         }
       ],
-      "reviewed_on": "2026-12-12"
+      "reviewed_on": "2026-12-12",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "news-auto-bf3dbd9d2a164b",
@@ -54,6 +56,54 @@
           "date": "2026-12-10",
           "url": "https://www.dailysecu.com/news/articleView.html?idxno=210117"
         }
+      ],
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "samsung-fire-vdi-20261208",
+      "name": "삼성화재",
+      "sector": "보험",
+      "group": "finance",
+      "occurred": "2026-12-08",
+      "date_type": "인지일",
+      "disclosed": "2026-12-10",
+      "updated": "2026-12-10",
+      "size": "개인정보 유출 없음(회사 조사 발표)",
+      "numeric_count": null,
+      "cause": "임직원 VDI 시스템 외부 비정상 접근; 상세 침투 경로 알 수 없음",
+      "summary": "임직원 업무용 VDI에 외부 비정상 접근을 확인. 회사는 정밀조사 결과 개인정보 유출이 없다고 발표.",
+      "impact": "침해 정황, 회사 조사상 정보유출 없음",
+      "status": "회사 발표 인용",
+      "importance": 2,
+      "tags": [
+        "VDI",
+        "침해사고",
+        "유출 없음"
+      ],
+      "articles": [
+        {
+          "publisher": "연합뉴스",
+          "title": "삼성화재, 임직원 업무시스템 외부침해 확인…정보 유출 없어",
+          "date": "2026-12-10",
+          "url": "https://www.yna.co.kr/view/AKR20261210054300002"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-10",
+          "type": "NEW",
+          "label": "침해 정황 공개",
+          "text": "비정상 접근 확인 및 회사 발표 기준 정보 유출 없음"
+        }
+      ],
+      "insurance_note": "",
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-12-10T00:00:00+09:00",
+      "change_fields": [
+        "size",
+        "cause",
+        "impact"
       ]
     },
     {
@@ -111,7 +161,12 @@
         }
       ],
       "insurance_note": "금융 유관기관의 외부 조회 서비스 침해 사례로 보험업권의 대외 조회 화면 점검에 참고할 수 있습니다.",
-      "editorial_relevance": "금융권 공통 참고"
+      "editorial_relevance": "금융권 공통 참고",
+      "change_at": "2026-12-09T00:00:00+09:00",
+      "change_fields": [
+        "cause",
+        "impact"
+      ]
     },
     {
       "id": "hyundai-card-20261208",
@@ -181,7 +236,58 @@
         }
       ],
       "insurance_note": "인증이 없는 조회 화면의 개인정보 노출 가능성을 점검하는 데 참고할 사례입니다.",
-      "editorial_relevance": "금융권 공통 참고"
+      "editorial_relevance": "금융권 공통 참고",
+      "change_at": "2026-12-08T00:00:00+09:00",
+      "change_fields": [
+        "size",
+        "cause",
+        "impact"
+      ]
+    },
+    {
+      "id": "payco-20261129",
+      "name": "NHN페이코",
+      "sector": "기타금융",
+      "group": "finance",
+      "occurred": "2026-11-29",
+      "date_type": "최초 공격일",
+      "disclosed": "2026-12-08",
+      "updated": "2026-12-08",
+      "size": "개인회원 약 570만·가맹점회원 약 36만",
+      "numeric_count": 6060000,
+      "count_unit": "회원 정보(개인·가맹점)",
+      "cause": "이용 인프라 취약점 악용·관리자 권한 탈취 후 악성코드 설치 (보도 기준)",
+      "summary": "11월 29일 인프라 공격, 12월 5일 개인정보 유출. 회사 발표를 인용한 보도에서는 개인회원 약 570만, 가맹점회원 약 36만 관련 정보를 설명함.",
+      "impact": "회원 개인정보 일부",
+      "status": "회사 발표 인용",
+      "importance": 3,
+      "tags": [
+        "수탁·클라우드",
+        "관리자권한"
+      ],
+      "articles": [
+        {
+          "publisher": "보안뉴스",
+          "title": "NHN클라우드 데이터센터 해킹에 NHN페이코도 570만명 대규모 유출사고",
+          "date": "2026-12-08",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147856"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-08",
+          "type": "NEW",
+          "label": "대규모 유출 공개",
+          "text": "개인회원 및 가맹점회원 정보 유출 보도."
+        }
+      ],
+      "insurance_note": "전자금융 서비스 및 클라우드·관리자 권한 관리 측면에서 참고할 사례입니다.",
+      "editorial_relevance": "금융권 공통 참고",
+      "change_at": "2026-12-08T00:00:00+09:00",
+      "change_fields": [
+        "cause",
+        "impact"
+      ]
     },
     {
       "id": "kdb-20261203",
@@ -207,7 +313,32 @@
           "date": "2026-12-07",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4a1FCczVBSldFQXVjdkNFVDlCSGRMd1pMeEFub0l5X21IYXk5TVFyUVR2WnZFaFIxc1BEeW9FZ2V2YVBYZGh3dHV1ZmNPdTdqVTZMTmRoWTV0WDdCSy14X25aVTBocFRCdGlJ?oc=5"
         }
-      ]
+      ],
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "busan-facilities-20261204",
+      "name": "부산시설공단",
+      "sector": "공공기관",
+      "group": "public",
+      "status": "공식 공지 또는 언론 보도로 사고·노출 사실 확인 (피해규모는 출처 기준)",
+      "occurred": "2026-12-04",
+      "disclosed": "2026-12-07",
+      "updated": "2026-12-07",
+      "size": "유출 여부 미확정 (안내 문자 대상 약 22,000명)",
+      "cause": "구형 주차정보시스템 악성코드 감염",
+      "summary": "12월 4일 공영주차장 과거 주차정보시스템 악성코드에 의한 개인정보 유출 의심 정황 인지. 약 2만2천 명 안내는 확정 유출 규모가 아님.",
+      "articles": [
+        {
+          "publisher": "뉴시스",
+          "title": "부산시설공단 침해·개인정보 관련 근거",
+          "url": "https://www.newsis.com/view/NISX20261208_0003899786"
+        }
+      ],
+      "reviewed_on": "2026-12-11",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "simon-global-2025",
@@ -245,7 +376,104 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고"
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-12-10T00:00:00+09:00",
+      "change_fields": [
+        "impact"
+      ]
+    },
+    {
+      "id": "samsung-fire-meta-m-20261112",
+      "name": "삼성화재",
+      "sector": "보험",
+      "group": "finance",
+      "occurred": "2026-11-12",
+      "date_type": "수탁업체 침해일",
+      "disclosed": "2026-12-02",
+      "updated": "2026-12-02",
+      "size": "고객 휴대전화번호 18건",
+      "numeric_count": null,
+      "cause": "상담업무 위탁업체 메타엠 시스템 침해",
+      "summary": "메타엠 상담콜 시스템 해킹으로 삼성화재 고객 휴대전화번호 18건이 유출된 사실이 후속 포렌식에서 확인.",
+      "impact": "고객 휴대전화번호",
+      "status": "회사 발표 인용",
+      "importance": 2,
+      "tags": [
+        "수탁사",
+        "개인정보"
+      ],
+      "articles": [
+        {
+          "publisher": "연합뉴스",
+          "title": "삼성화재, 위탁업체 해킹사고로 고객 휴대전화번호 18건 유출",
+          "date": "2026-12-02",
+          "url": "https://www.yna.co.kr/view/AKR20261202141800002"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-02",
+          "type": "UPDATE",
+          "label": "수탁사 사고 유출 확인",
+          "text": "고객 휴대전화번호 18건 유출"
+        }
+      ],
+      "insurance_note": "",
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-12-02T00:00:00+09:00",
+      "change_fields": [
+        "cause",
+        "impact"
+      ]
+    },
+    {
+      "id": "hanwha-life-20261130",
+      "name": "한화생명",
+      "sector": "보험",
+      "group": "finance",
+      "occurred": "2026-11-30",
+      "date_type": "인지일",
+      "disclosed": "2026-12-01",
+      "updated": "2026-12-06",
+      "size": "288명",
+      "numeric_count": null,
+      "cause": "다이렉트 홈페이지 비인가 접근; 구체적 악용 취약점 알 수 없음",
+      "summary": "고객 169명과 보험설계사 119명 개인정보 유출.",
+      "impact": "자세한 내용은 원문 기사 참조",
+      "status": "언론 보도 내용 확인 / 최종 조사 결과 미확인",
+      "importance": 0,
+      "tags": [
+        "언론보도"
+      ],
+      "articles": [
+        {
+          "publisher": "데일리시큐",
+          "title": "NH투자증권 5,102명·한화생명 288명 개인정보 유출",
+          "date": "2026-12-06",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=209878"
+        },
+        {
+          "publisher": "보안뉴스",
+          "title": "한화생명 개인정보 288명 유출... 고객·보험설계사 정보 빠져나가",
+          "date": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0welY3VEdxMTA4R1JwM09GQWNUNEpwQ1gzdUtPRlEyenRxb1M5bWtOVTNIX2REVlFRQ000WnBpZWlUa2c5Vk5Md1JQR2pra2FCdW1xRDNEUVRqS3pXYi1aMTFMdEt4aXBQOGFR?oc=5"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-12-06",
+          "type": "UPDATE",
+          "label": "최신 관련 보도",
+          "text": "고객 169명과 보험설계사 119명 개인정보 유출."
+        }
+      ],
+      "insurance_note": "",
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-12-06T00:00:00+09:00",
+      "change_fields": [
+        "cause",
+        "impact"
+      ]
     },
     {
       "id": "nh-invest-20261201",
@@ -289,7 +517,13 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고"
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-12-04T00:00:00+09:00",
+      "change_fields": [
+        "size",
+        "cause",
+        "impact"
+      ]
     },
     {
       "id": "krx-20261127",
@@ -309,7 +543,9 @@
           "title": "한국거래소 상장공시시스템 해킹",
           "url": "https://www.yna.co.kr/view/AKR20261130045652008"
         }
-      ]
+      ],
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "kofia-20261127",
@@ -339,6 +575,11 @@
           "title": "금융투자협회 해킹 시도 확인",
           "url": "https://www.yna.co.kr/view/AKR20261130075900008"
         }
+      ],
+      "change_at": "2026-11-30T00:00:00+09:00",
+      "change_fields": [
+        "size",
+        "cause"
       ]
     },
     {
@@ -365,7 +606,31 @@
           "date": "2026-11-27",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JYy1jOWdrLUlVU0E5ZnVGd0JIdC1xSXByV1o5RzVnQ2JOd0RJNE5sZlpHb1M3QjVjaW1iLVlpTzRJWFRZa2M4UjVINWtNZ25yMG1xWG4xSkFzaTJPQzI1YVhDZ1ZfTHdOWkxF?oc=5"
         }
-      ]
+      ],
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "eninepay-20261127",
+      "name": "이나인페이",
+      "sector": "기타금융",
+      "group": "finance",
+      "status": "기관 공지 또는 언론 보도로 확인",
+      "occurred": null,
+      "disclosed": "2026-11-27",
+      "updated": "2026-11-27",
+      "size": "자금 약 25억원 탈취 정황(잠정)",
+      "cause": "해외송금업체 대상 반복적인 외부 해킹 공격",
+      "summary": "90여 차례 공격과 자금 탈취 피해가 보도됐으며 정확한 피해 금액은 금융당국 조사 중.",
+      "articles": [
+        {
+          "publisher": "연합뉴스",
+          "title": "국내 송금업체 해킹으로 약 25억원 피해",
+          "url": "https://www.yna.co.kr/view/AKR20261127162500002"
+        }
+      ],
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "korea-invest-savings-20261122",
@@ -391,7 +656,9 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kdExkX3JIUkZUQXhZSUpuSnduZ216cXhidzZvVmRTcVFZVm95T1hDUUVnUUNMWFVscWRoR2s1ZWtpeHlFX3RWVmZIdTlfb0lnYjhTU3BYVnJwM0NWSXdkNFFUVWJpNWd6dWl3?oc=5"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "welcome-payments-202611",
@@ -411,7 +678,9 @@
           "url": "https://www.etnews.com/20261124000100"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "scnu-20261124",
@@ -437,7 +706,53 @@
           "date": "2026-11-25",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RcmcyU2RTMUp2ci1lWmJnMExkdnVYV3YtY3dKNU13a2dTTWJEcDFPNjJVbjUwRENad2RQUkNTTlNOc1dKblJnNkRlU21rOEtlYmh5eU9XSk4xUTMyMjBfSlI3UGJGMWRMcEMwMA?oc=5"
         }
-      ]
+      ],
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "nhn-kcp-20261117",
+      "name": "NHN KCP",
+      "sector": "기타금융",
+      "group": "finance",
+      "occurred": "2026-11-17",
+      "disclosed": "2026-11-24",
+      "updated": "2026-11-24",
+      "size": "매출전표 160건 조회",
+      "cause": "고객용 조회 페이지 비정상 접근",
+      "summary": "전자지급결제대행 업무의 매출전표 비정상 조회 사고. 고객 인원 수는 알 수 없음.",
+      "articles": [
+        {
+          "publisher": "전자신문",
+          "title": "침해사고 관련 보도·공식 발표",
+          "url": "https://www.etnews.com/20261124000100"
+        }
+      ],
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "kis-information-20261118",
+      "name": "KIS정보통신",
+      "sector": "기타금융",
+      "group": "finance",
+      "occurred": "2026-11-18",
+      "disclosed": "2026-11-24",
+      "updated": "2026-11-24",
+      "size": "알 수 없음",
+      "cause": "VAN 업무지원 서비스 외부 비정상 접근",
+      "summary": "VAN 서비스 관련 정보유출 보도. 정확한 피해 규모는 개별 확인 필요.",
+      "articles": [
+        {
+          "publisher": "전자신문",
+          "title": "침해사고 관련 보도·공식 발표",
+          "url": "https://www.etnews.com/20261124000100"
+        }
+      ],
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "samsung-sec-20261121",
@@ -493,7 +808,13 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고"
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-12-04T00:00:00+09:00",
+      "change_fields": [
+        "size",
+        "cause",
+        "impact"
+      ]
     },
     {
       "id": "yebyeol-20261123",
@@ -537,7 +858,12 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고"
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-11-23T00:00:00+09:00",
+      "change_fields": [
+        "cause",
+        "impact"
+      ]
     },
     {
       "id": "korea-electric-20261122",
@@ -599,7 +925,12 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고"
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-11-26T00:00:00+09:00",
+      "change_fields": [
+        "cause",
+        "impact"
+      ]
     },
     {
       "id": "news-auto-199e33545a1d86",
@@ -653,7 +984,9 @@
       "aliases": [
         "에이엠씨손해보험",
         "에이엠씨손해보험중개"
-      ]
+      ],
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "news-auto-b02134ce739f08",
@@ -703,7 +1036,9 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12OVhXRzg1d1NPLUF6RTE3TXowQlFkNV94Rm40WGxmNHBaaXp1U19mS1FyaEpMdjZoRlluc285cTlSNXVULXRPczhhM3hJZWdyTWNwUVRKODI3QlEtZU4yRmw1SWRaa0lGSUg5Sg?oc=5"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "pusan-univ-research-20261114",
@@ -723,7 +1058,9 @@
           "title": "부산 대학가 연구비관리시스템 해킹",
           "url": "https://www.yna.co.kr/view/AKR20261119069700051"
         }
-      ]
+      ],
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "news-auto-6d8a805761c078",
@@ -750,6 +1087,28 @@
       "change_fields": []
     },
     {
+      "id": "yellow-umbrella-20261111",
+      "name": "노란우산(중소기업중앙회)",
+      "sector": "기타금융",
+      "group": "finance",
+      "occurred": "2026-11-11",
+      "disclosed": "2026-11-18",
+      "updated": "2026-11-18",
+      "size": "약 36만2천 명",
+      "cause": "노란우산 홈페이지 외부 비인가 접근",
+      "summary": "중기중앙회가 외부 정밀조사를 통해 유출 규모 확대 발표.",
+      "articles": [
+        {
+          "publisher": "연합뉴스",
+          "title": "침해사고 관련 보도·공식 발표",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261118064351030"
+        }
+      ],
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
+    },
+    {
       "id": "jeonbuk-edu-bus-20261115",
       "name": "전북특별자치도교육청",
       "sector": "공공기관",
@@ -767,7 +1126,9 @@
           "title": "통학차량 관리시스템 개인정보 유출 안내",
           "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000002&dataSid=1213759&menuCd=DOM_000000103001000000"
         }
-      ]
+      ],
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "yeungnam-20261116",
@@ -793,7 +1154,9 @@
           "date": "2026-11-17",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55RXZ6LXF5MnFTczN3UW1GUmlQdDZlTEdtTTBYcTM3TldIYUZpWm5naWZoa19fTlhaR3BDUllGX0dwSWtkSVJ0bFp0dFdlMi1LM1BOdENGUzhpR0FyN2VJR2xTV1dUejdySGctZA?oc=5"
         }
-      ]
+      ],
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "kumoh-rerp-20261114",
@@ -814,7 +1177,9 @@
           "url": "https://www.kumoh.ac.kr/iacf/sub06_01.do?articleNo=582641&mode=view"
         }
       ],
-      "reviewed_on": "2026-12-11"
+      "reviewed_on": "2026-12-11",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "news-auto-01bfb65a005ed6",
@@ -862,7 +1227,9 @@
           "title": "rERP 침해사고 발생 및 개인정보 유출 안내",
           "url": "https://www.kmou.ac.kr/sanhak/na/ntt/selectNttInfo.do?currPage=1&mi=5992&nttSn=10381418"
         }
-      ]
+      ],
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "hansung-20261116",
@@ -882,7 +1249,9 @@
           "title": "개인정보 유출 사실 안내 및 사과문",
           "url": "https://www.hansung.edu/bbs/hansung/2127/226103/artclView.do"
         }
-      ]
+      ],
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "hknu-rerp-20261114",
@@ -903,7 +1272,9 @@
           "url": "https://fund.hknu.ac.kr/bbs/sanhak/350/100097/artclView.do"
         }
       ],
-      "reviewed_on": "2026-12-11"
+      "reviewed_on": "2026-12-11",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "coinone-metam-20261112",
@@ -924,7 +1295,9 @@
           "url": "https://coinone.co.kr/info/notice/5950"
         }
       ],
-      "reviewed_on": "2026-12-11"
+      "reviewed_on": "2026-12-11",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "kb-capital-20261110",
@@ -956,7 +1329,9 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvdDNkQ3NzSmJLdl9lcTdMN0NXNjIwdTZjc1ljVmFUeTdYWU1ldW9oVlB0V0dCdlk1clNGamFSak1jd29pbGRwQ09STGlDZHphQ2tTdUxpTFRjQlAzTW9nNGw3OU9YYU5sa3gwZg?oc=5"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "komsco-chak-20261113",
@@ -988,7 +1363,32 @@
           "date": "2026-11-15",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44N2djYzB1aTU0VWpXcDdpME1WR3VzbUw1U3VtV3RjYUtNVGs1OXBFZjNkY0x3ZEFQUmhjZVhzd2x2NmxwZkZwSWFTUGNwc0oyc3Fuc3ZtX0twUXdIVDJfSmhRY2FQMV81cHFz?oc=5"
         }
-      ]
+      ],
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "flybit-20261101",
+      "name": "플라이빗(한국디지털거래소)",
+      "sector": "기타금융",
+      "group": "finance",
+      "status": "공식 공지 또는 언론 보도로 사고·노출 사실 확인 (피해규모는 출처 기준)",
+      "occurred": "2026-11-01",
+      "disclosed": "2026-11-12",
+      "updated": "2026-11-12",
+      "size": "고객 40명",
+      "cause": "사내 그룹웨어 비인가 접근",
+      "summary": "11월 1일 사내 그룹웨어에 비인가 접근이 발생했으며, 11월 5일 유출 사고가 확인돼 고객 40명 개인정보가 노출된 것으로 보도됐다.",
+      "articles": [
+        {
+          "publisher": "연합뉴스",
+          "title": "플라이빗(한국디지털거래소) 침해·개인정보 관련 근거",
+          "url": "https://www.yna.co.kr/view/AKR20261112168500002"
+        }
+      ],
+      "reviewed_on": "2026-12-11",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "fsec-20261109",
@@ -1008,7 +1408,9 @@
           "url": "https://www.fsec.or.kr/bbs/detail?bbsNo=12146&menuNo=66"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "mirae-asset-sec-20261104",
@@ -1040,7 +1442,9 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2eV93VzloclNBcDcwb1VLclg4SndiQWlWYjg4Y2VCeGt6TS1QYnExNGtmTVEtbE9hd3dHZS1kalBrRlhTZW1uMEdwcmxXcGRaaEw1Y3ZvOGpxeF9CbUhTQXFEUW1qT25UWVBN?oc=5"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "gov-infoportal-20261104",
@@ -1061,7 +1465,9 @@
           "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148975083&pWiseMinistry=ministryNews&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98&repCode_F="
         }
       ],
-      "reviewed_on": "2026-12-11"
+      "reviewed_on": "2026-12-11",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "news-auto-711bb37f30e32f",
@@ -1145,7 +1551,9 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqUUFzbFB3TnY5NDZYVUJzZUlWRE9nTzJzcUt0R1psNG9CZWdSVWRXdDZGa2VlTkU2NmwxSzE0LW5nVkgydG5YSmJCZkxxMHpybVZfTzdQdldjdkV2ZEZoal9aS04tRENsNUxyUQ?oc=5"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "mirae-asset-mgmt-20261028",
@@ -1183,7 +1591,12 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고"
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-10-28T00:00:00+09:00",
+      "change_fields": [
+        "size",
+        "impact"
+      ]
     },
     {
       "id": "bithumb-20261027",
@@ -1221,7 +1634,9 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고"
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "daishin-sec-20261017",
@@ -1247,7 +1662,76 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SekUxblBqT2lNV21ONFhVd19oVHRSeE1YZkRoSzUzN1djVlRoZjZWVkFNcUZvRGIwM25LSmlLbm1qRTF6VUdzLTF5UkRibk91a0RsU3otcXRXUk0tcl9VR01palNFZ3o3QTI4?oc=5"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "mirae-life-20261024",
+      "name": "미래에셋생명",
+      "sector": "보험",
+      "group": "finance",
+      "occurred": "2026-10-24",
+      "date_type": "발생일(후속 보도)",
+      "disclosed": "2026-10-26",
+      "updated": "2026-11-18",
+      "size": "10,418명",
+      "numeric_count": null,
+      "cause": "웹셸 업로드 취약점 악용 가능성(보안뉴스 취재 기반, 공식 최종 조사 여부 미확인)",
+      "summary": "10월 침해사고로 고객 개인·신용정보 유출. 11월 5일 기준 대상자 10,418명 집계.",
+      "impact": "자세한 내용은 원문 기사 참조",
+      "status": "언론 보도 내용 확인 / 최종 조사 결과 미확인",
+      "importance": 0,
+      "tags": [
+        "언론보도"
+      ],
+      "articles": [
+        {
+          "publisher": "보안뉴스",
+          "title": "미래에셋생명 개인정보 유출 규모 1만418명",
+          "date": "2026-11-18",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147356"
+        },
+        {
+          "publisher": "보안뉴스",
+          "title": "미래에셋생명 개인정보 유출 규모 1만418명... 금융당국 신고",
+          "date": "2026-11-18",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkZHJTRGNwdFhKM3RkdHk2dXFtRExndWdTbVZCUVpLYW16Q3VrVzMtaTl2cVBadnpTbHhUaEZONnhsN2pjcFlIdTZ5WS1UNi1QOW5YTjhJRS11T0VrbmJqczlndXZoeldSblNB?oc=5"
+        },
+        {
+          "publisher": "보안뉴스",
+          "title": "[단독] 미래에셋생명 유출사고, ‘웹셸’ 업로드 취약점 때문?",
+          "date": "2026-10-30",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iYXd0SXhrWFlKRm9JVm9LMHROdmczXzdSM2t4MHM2M01KZm5uLWhYVU5PRmxTZTQ5X295YzEzRUQ2ckJJSXlGRHhRWFZ5TVMxSFhfY1FjUU5DdWZUZkZWUEhBQ2dMVVA5eDJR?oc=5"
+        },
+        {
+          "publisher": "데일리시큐",
+          "title": "미래에셋생명, 사이버 침해사고로 고객 개인·신용정보 유출 확인…피해 규모 조사 중",
+          "date": "2026-10-27",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRcVhFaWJ4OVg2ak9FVTBJN2doY0tKb0l4ZkxlaDZYNGtJNFZpRUdwZVE1MEhhakRyZnNLaGVQSlZJMXZ1aWdIMDRTMGpzODhCUEpMdnp6dFpfX3Jiemctdl9BaWVSQVhYa1c2dQ?oc=5"
+        },
+        {
+          "publisher": "보안뉴스",
+          "title": "미래에셋생명, 사이버 침해사고로 개인정보 유출... “전사적 비상대응 가동”",
+          "date": "2026-10-26",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1UHR5dGJ1X2NkcENGTG4xMFhDQnJGc0gyM2tadW9Fb2F1Ty1nUEdRWGxoS2hIT2xBaklreFU3eHM1ano1R1dPbXNRRUo3OW5WaFJyOVB0SVR1U0pTX1UzXzBsZy00ajF2bnZR?oc=5"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-11-18",
+          "type": "UPDATE",
+          "label": "최신 관련 보도",
+          "text": "10월 침해사고로 고객 개인·신용정보 유출. 11월 5일 기준 대상자 10,418명 집계."
+        }
+      ],
+      "insurance_note": "",
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-11-18T00:00:00+09:00",
+      "change_fields": [
+        "cause",
+        "impact"
+      ]
     },
     {
       "id": "news-auto-96f17dbe9235ea",
@@ -1268,7 +1752,9 @@
           "date": "2026-10-25",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoc3FWNjM4V2x1LVVpY2tNdG0xOFpsc0VmTmRWbWxQTzhZNVNoWmtlWGJmOGpkNWJpckRmaE1xclBKeDNtYlZuVkpxUUM4Y1habG10dGdxbmRBZHgwLVAxYW9TckpXWlQyN3BNZA?oc=5"
         }
-      ]
+      ],
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "pknu-tuition-20261023",
@@ -1288,7 +1774,9 @@
           "title": "개인정보 유출 사실 안내 및 사과문",
           "url": "https://www.pknu.ac.kr/main/163?action=view&no=726725"
         }
-      ]
+      ],
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "kepco-employee-20261001",
@@ -1309,7 +1797,9 @@
           "url": "https://www.yna.co.kr/amp/view/AKR20261023033900003"
         }
       ],
-      "reviewed_on": "2026-12-11"
+      "reviewed_on": "2026-12-11",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "ok-savings-deposit-20261015",
@@ -1330,7 +1820,9 @@
           "title": "OK저축은행서 또 해킹, 고객 268명 정보 추가 유출",
           "url": "https://www.yna.co.kr/view/AKR20261016153800002"
         }
-      ]
+      ],
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "ok-savings-202610",
@@ -1367,7 +1859,12 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JQTNRaERreXVJOG1RM1dITUlQV0hTa05fckE1d3dIQk5lSTFmUThvMl9Sa09qbTVQTFczNmpNYjhJSEtpM1ZFaTFEWnk1alRJN0ZxOEhCcXNnQmpwcVpINU82QXNfRnN0NmRN?oc=5"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": "2026-10-15T00:00:00+09:00",
+      "change_fields": [
+        "size",
+        "cause"
+      ]
     },
     {
       "id": "db-savings-202610",
@@ -1392,7 +1889,12 @@
           "url": "https://www.news1.kr/finance/general-finance/6322233"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": "2026-10-16T00:00:00+09:00",
+      "change_fields": [
+        "size",
+        "cause"
+      ]
     },
     {
       "id": "welcome-savings-202610",
@@ -1412,7 +1914,9 @@
           "url": "https://www.fsc.go.kr/no010101/87927"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "kdb-capital-202610",
@@ -1432,7 +1936,141 @@
           "url": "https://www.fsc.go.kr/no010101/87927"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "pfct-202610",
+      "name": "PFCT(피에프씨테크놀로지스)",
+      "sector": "기타금융",
+      "group": "finance",
+      "occurred": null,
+      "disclosed": "2026-10-14",
+      "updated": "2026-10-14",
+      "size": "알 수 없음",
+      "cause": "금융위원회가 침해사고 발생 기업으로 공개. 구체적 침투 원인은 알 수 없음",
+      "summary": "금융위원회 2026년 10월 14일 발표의 16개 금융사 명단에 포함. 회사별 최초 사고일·유출규모는 이 발표만으로 확정할 수 없음.",
+      "articles": [
+        {
+          "publisher": "금융위원회",
+          "title": "침해사고 관련 보도·공식 발표",
+          "url": "https://www.fsc.go.kr/no010101/87927"
+        }
+      ],
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "mouda-202610",
+      "name": "모우다",
+      "sector": "기타금융",
+      "group": "finance",
+      "occurred": null,
+      "disclosed": "2026-10-14",
+      "updated": "2026-10-14",
+      "size": "알 수 없음",
+      "cause": "금융위원회가 침해사고 발생 기업으로 공개. 구체적 침투 원인은 알 수 없음",
+      "summary": "금융위원회 2026년 10월 14일 발표의 16개 금융사 명단에 포함. 회사별 최초 사고일·유출규모는 이 발표만으로 확정할 수 없음.",
+      "articles": [
+        {
+          "publisher": "금융위원회",
+          "title": "침해사고 관련 보도·공식 발표",
+          "url": "https://www.fsc.go.kr/no010101/87927"
+        }
+      ],
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "brightfix-202610",
+      "name": "브라이트픽스",
+      "sector": "기타금융",
+      "group": "finance",
+      "occurred": null,
+      "disclosed": "2026-10-14",
+      "updated": "2026-10-14",
+      "size": "알 수 없음",
+      "cause": "금융위원회가 침해사고 발생 기업으로 공개. 구체적 침투 원인은 알 수 없음",
+      "summary": "금융위원회 2026년 10월 14일 발표의 16개 금융사 명단에 포함. 회사별 최초 사고일·유출규모는 이 발표만으로 확정할 수 없음.",
+      "articles": [
+        {
+          "publisher": "금융위원회",
+          "title": "침해사고 관련 보도·공식 발표",
+          "url": "https://www.fsc.go.kr/no010101/87927"
+        }
+      ],
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "streami-202610",
+      "name": "스트리미(고팍스 운영사)",
+      "sector": "기타금융",
+      "group": "finance",
+      "occurred": null,
+      "disclosed": "2026-10-14",
+      "updated": "2026-10-14",
+      "size": "알 수 없음",
+      "cause": "금융위원회가 침해사고 발생 기업으로 공개. 구체적 침투 원인은 알 수 없음",
+      "summary": "금융위원회 2026년 10월 14일 발표의 16개 금융사 명단에 포함. 회사별 최초 사고일·유출규모는 이 발표만으로 확정할 수 없음.",
+      "articles": [
+        {
+          "publisher": "금융위원회",
+          "title": "침해사고 관련 보도·공식 발표",
+          "url": "https://www.fsc.go.kr/no010101/87927"
+        }
+      ],
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "prabang-202610",
+      "name": "프라뱅",
+      "sector": "기타금융",
+      "group": "finance",
+      "occurred": null,
+      "disclosed": "2026-10-14",
+      "updated": "2026-10-14",
+      "size": "알 수 없음",
+      "cause": "금융위원회가 침해사고 발생 기업으로 공개. 구체적 침투 원인은 알 수 없음",
+      "summary": "금융위원회 2026년 10월 14일 발표의 16개 금융사 명단에 포함. 회사별 최초 사고일·유출규모는 이 발표만으로 확정할 수 없음.",
+      "articles": [
+        {
+          "publisher": "금융위원회",
+          "title": "침해사고 관련 보도·공식 발표",
+          "url": "https://www.fsc.go.kr/no010101/87927"
+        }
+      ],
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "kf-community-202610",
+      "name": "새마을금고중앙회",
+      "sector": "기타금융",
+      "group": "finance",
+      "occurred": null,
+      "disclosed": "2026-10-14",
+      "updated": "2026-10-14",
+      "size": "알 수 없음",
+      "cause": "금융위원회가 침해사고 발생 기업으로 공개. 구체적 침투 원인은 알 수 없음",
+      "summary": "금융위원회 2026년 10월 14일 발표의 16개 금융사 명단에 포함. 회사별 최초 사고일·유출규모는 이 발표만으로 확정할 수 없음.",
+      "articles": [
+        {
+          "publisher": "금융위원회",
+          "title": "침해사고 관련 보도·공식 발표",
+          "url": "https://www.fsc.go.kr/no010101/87927"
+        }
+      ],
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "knuh-records-20261008",
@@ -1453,7 +2091,9 @@
           "url": "https://www.yna.co.kr/view/AKR20261008117400063"
         }
       ],
-      "reviewed_on": "2026-12-11"
+      "reviewed_on": "2026-12-11",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "cnuh-records-20261008",
@@ -1474,7 +2114,9 @@
           "url": "https://www.yna.co.kr/view/AKR20261008117400063"
         }
       ],
-      "reviewed_on": "2026-12-11"
+      "reviewed_on": "2026-12-11",
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "yegaram-20260930",
@@ -1524,7 +2166,11 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고"
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-10-03T00:00:00+09:00",
+      "change_fields": [
+        "impact"
+      ]
     },
     {
       "id": "hyundai-capital-202610",
@@ -1555,7 +2201,12 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wbjhtYlNWZmJjSjRlSDFmQWg3YjhHVUNVd2dXYm1tY3BJNGtDaGZWdmtvUFloWmoyZHdNY0gyRzBhRTkwdTRoX2xWLUdXSGx6Z21kYXRWa2dPQVhVR2RTNHRQMXlTSTFZOThJ?oc=5"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
+      "change_at": "2026-10-03T00:00:00+09:00",
+      "change_fields": [
+        "size",
+        "cause"
+      ]
     },
     {
       "id": "kb-bank-20261002",
@@ -1605,7 +2256,11 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고"
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-10-27T00:00:00+09:00",
+      "change_fields": [
+        "impact"
+      ]
     },
     {
       "id": "hana-bank-20261002",
@@ -1649,7 +2304,12 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고"
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-10-02T00:00:00+09:00",
+      "change_fields": [
+        "cause",
+        "impact"
+      ]
     },
     {
       "id": "bnk-busan-20261002",
@@ -1693,7 +2353,12 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고"
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-10-02T00:00:00+09:00",
+      "change_fields": [
+        "cause",
+        "impact"
+      ]
     },
     {
       "id": "news-auto-e9ae9c02166bbe",
@@ -1785,7 +2450,12 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고"
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-10-02T00:00:00+09:00",
+      "change_fields": [
+        "cause",
+        "impact"
+      ]
     }
   ]
 }

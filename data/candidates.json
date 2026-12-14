@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-14T20:53+09:00",
+    "last_attempt": "2026-12-14T21:55+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
     "new_candidates": 2,
@@ -49,7 +49,7 @@
         "matching_articles": 26
       }
     ],
-    "search_last_attempt": "2026-12-14T20:53+09:00",
+    "search_last_attempt": "2026-12-14T21:55+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
     "search_added": 0,
@@ -703,6 +703,17 @@
       "published": "2026-12-14",
       "priority": "기타",
       "excerpt": "풀무원까지…식품업계 개인정보 유출 줄줄이 터졌다 뉴시스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "346027b9d1feeaf3",
+      "publisher": "구글뉴스 검색",
+      "title": "법무부 ‘전자여행허가’ 신청 외국인 1.2만명 개인정보 유출… 유관 홈페이지도 공격 받아 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcU04Q3ctZmI3TmEyaHZtMkxyWGxSdm0tVHl4THJEcm0xcTRNZVN3c2dCRFI1dmx5S3JFMTV2WVFrbkNxZjVMQ0ZibmNSdFYxSkRUU1FsTU45TXozLU9yNWNzZE1oX3ZpZmZNNGVYRjNzc0QxNFNvLWtxWnVqQVE1SUtNd9IBlwFBVV95cUxPUExqalBTUXItUXZBclJveE5YYkNqODNNeWtxX3pIVzdJQXlWQTVaV2VwNmVzb0ZiYlFqWl9KbGNEbC1SbFo0V2lDaHV1NHJ0NkdQQXpJYzg5NG9QeDZTTEZjNE9BR0hRVGotQldRWWg3MnJmR1hicW9lM1lRNnFDQWxBOF9FSTREZ0lHV1Q3WkNiZ2xBalgw?oc=5",
+      "published": "2026-12-14",
+      "priority": "금융관련",
+      "excerpt": "법무부 ‘전자여행허가’ 신청 외국인 1.2만명 개인정보 유출… 유관 홈페이지도 공격 받아 Chosunbiz",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -1984,6 +1995,17 @@
       "published": "2026-12-12",
       "priority": "기타",
       "excerpt": "‘현관 비번’까지 털렸다…풀무원 온라인몰 57만명 개인정보 유출 서울신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "98a82dbe1181f6a5",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 고객 57만명 정보 유출...공동현관 비밀번호도 털려 - 글로벌경제신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZTW0tTVh4Nzd3NWxyZHZudEY5MkFWUHhVWkt5X0w2SzBUbEt2ZGFUdVdJTkJoeXJrenlDdW9LbW55dVNFdktiX3lpQTFXX29MdVhmbDRycENwcTRkLUowdkFUQTIzdWpjeGxnajZEM07SAXBBVV95cUxOWU1tLU1YeDc3dzVscmR2bnRGOTJBVlB4VVpLeV9MNkswVGxLdmRhVHVXSU5CaHlya3p5Q3VvS21ueXVTRXZLYl95aUExV19vTHVYZmw0cnBDcHE0ZC1KMHZBVEEyM3VqY3hsZ2o2RDNO?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "풀무원 고객 57만명 정보 유출...공동현관 비밀번호도 털려 글로벌경제신문",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
