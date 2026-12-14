@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-14T21:55+09:00",
+    "last_attempt": "2026-12-15T07:44+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 2,
+    "new_candidates": 8,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -49,7 +49,7 @@
         "matching_articles": 26
       }
     ],
-    "search_last_attempt": "2026-12-14T21:55+09:00",
+    "search_last_attempt": "2026-12-15T07:44+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
     "search_added": 0,
@@ -714,6 +714,50 @@
       "published": "2026-12-14",
       "priority": "금융관련",
       "excerpt": "법무부 ‘전자여행허가’ 신청 외국인 1.2만명 개인정보 유출… 유관 홈페이지도 공격 받아 Chosunbiz",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ebb43d30810a02cc",
+      "publisher": "구글뉴스 검색",
+      "title": "국가기관도 해킹에 속수무책…외국인 1.2만명 정보 유출 - 법치뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0anY1YmpvLVdyd1Qxc1NlejdLYV9JajNVcnV2dHZ6TmJ0QVdmd0lZcXZOWEVEVDJ5c2xuTTNmNm5LaGRZN1g2RlVScVcyWmVGZlJCYWtJS015X2NNLS1RUWY1NkrSAWhBVV95cUxNdXcxMHltRG1iNmVhci1nd0hvM0lwUmlBbExqZGhUZmZKMFBsOVZ4YnRFcm5aWjRBUUZkMzBIYi1pSDJsWkVvc3VEdEMyU1pSMGpqZTFEMWdELTZ6Wksxbm8waks4alA2Ug?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "국가기관도 해킹에 속수무책…외국인 1.2만명 정보 유출 법치뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "97065440b65f90d3",
+      "publisher": "구글뉴스 검색",
+      "title": "법무부 ‘K-ETA 해킹’에 외국인 1.2만명 개인정보 유출 - 천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3UUNGbjI4c01vTGNpQ3lnNmhUNEY2aTd5UGFVX3pPR0ZEeGdqRk1UeUIyT21BcHg5b3RNYTZ6SG41ODZtNnpwaDJKN1lNdUhVS25oQWd1WmI1ZHJVcFlDV05Ta3NMb0N3SlE?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "법무부 ‘K-ETA 해킹’에 외국인 1.2만명 개인정보 유출 천지일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "dba5d7944e6a57e0",
+      "publisher": "구글뉴스 검색",
+      "title": "한미사이언스 고객 개인정보 유출...사칭 피해 주의 당부 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdkZuM0hRem9HZTcySWd4aVlBZktBZzJaWVllNnF5bEZKeWpjdWo4azNyZXZsNWk4QVlic3NBZF9Gam5IZzNkSFg2S1FQZWs5RHpFeGZOejFld1NNUmY3MEhUN3oxZ2RuQkxKWFpMRVZXWF9zcFU5YmwtbHhFbXl5VDAySQ?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "한미사이언스 고객 개인정보 유출...사칭 피해 주의 당부 조선일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "bd6e4fdd36655927",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온 714만명 개인정보 유출…공동소송 참여자 모집 - 세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FZGJVbjZOYlpad2plX2NNNEdsa3FFS21vUUZnVWk3T25nUkpIOXJoSTFFakZtQWNST0pJcTRJcFRQaV85Yi1DYlFKYjJsY3hKM3hlN3QzLUI?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "롯데온 714만명 개인정보 유출…공동소송 참여자 모집 세계일보",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -3507,6 +3551,39 @@
       "published": "2026-12-10",
       "priority": "기타",
       "excerpt": "롯데온, 고객 714만명 개인정보 유출 뉴스저널리즘",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "93de239dd742c3fb",
+      "publisher": "구글뉴스 검색",
+      "title": "또 털린 내 개인정보…이번엔 롯데온 714만명, 환불계좌까지 유출 가능성 - 주간조선",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDOXZQUVZ6cWZ0VEd4N09XNE5USUNYbWk0bE9CR0w3NTdZeUh2NmlGeHROWnZyUnFVTDRFcFpKMG5ZOUlseExIQjh4bXN3YnBTY0w0WWtsS2dTclZtN05idFpOUXZnQzhna3hJ?oc=5",
+      "published": "2026-12-10",
+      "priority": "기타",
+      "excerpt": "또 털린 내 개인정보…이번엔 롯데온 714만명, 환불계좌까지 유출 가능성 주간조선",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "cce807cd6e818e48",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 고객 714만명 개인정보 유출…공동현관 비밀번호 포함 가능성 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iQ1V5LW9VWlFsdC10aWxSeVFlem5lSFEtYm96Zm5NdkVDV3RpQ25SX3ZPU21xeU1zblRfeHFlenhTVE4yWVhoNjd4eXA5ZXROT1FGMnlrRkhUdw?oc=5",
+      "published": "2026-12-10",
+      "priority": "기타",
+      "excerpt": "롯데온, 고객 714만명 개인정보 유출…공동현관 비밀번호 포함 가능성 파이낸셜뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0c1a0f6dadd1b0bb",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 714만명 고객 개인정보 유출…주소ㆍ계좌 정보도 포함 - MTN 머니투데이방송",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wVDV1aWlYVHQwY25xTjhiX05HVHNVUnNiOHdzUWMxUmFKNkEySW93cWVlTTZzTU1rNFVibU42OVI5b0xGeWxlY1BNTzV1SDVLVW13bU1GQm9DZXBhZXpJ?oc=5",
+      "published": "2026-12-10",
+      "priority": "기타",
+      "excerpt": "롯데온, 714만명 고객 개인정보 유출…주소ㆍ계좌 정보도 포함 MTN 머니투데이방송",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -14044,6 +14121,17 @@
       "publisher": "데일리시큐",
       "title": "[단독 후속] 데일리시큐 19일 최초 보도한 한국전력 해킹, 152만 명 개인정보 유출로 확인…다크웹 게시물과 DB 유통 가능성 조사해야",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=209657",
+      "published": "",
+      "priority": "기타",
+      "excerpt": "",
+      "review_status": "검토 대기",
+      "discovery_method": "데일리시큐 최근 기사 목록"
+    },
+    {
+      "id": "f318d7f99d2d04cd",
+      "publisher": "데일리시큐",
+      "title": "[이슈] 랜섬웨어 조직 '하이플록' \"삼성그룹, 1TB 탈취·내부 시스템 암호화\" 주장...최근 반복적으로 보안이슈 발생하는 삼성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209659",
       "published": "",
       "priority": "기타",
       "excerpt": "",
