@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T20:17+09:00",
-    "candidate_count": 1192,
+    "generated_at": "2026-12-14T20:53+09:00",
+    "candidate_count": 1194,
     "counts": {
       "보험업권 검토": 17,
       "금융권 검토": 151,
       "공공기관 검토": 54,
-      "기타 검토": 970
+      "기타 검토": 972
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -6235,6 +6235,24 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "af769db3e33f2df0",
+      "published": "2026-12-13",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호까지 - 메디컬투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNR0pzR0FxWXAxT0FPZ1lHOEEtcHV1bEpzZEhsTGc5SVd6OGZ0QlNaMmFCZl9JMGU0a2FxaEYzSy1IOURYZ2NacHdHY1NreS0wT2RSQXFqYTd0SnBXeUdPcWl2RXJYYnN2clFHQw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "7326d2fd39013bab",
       "published": "2026-12-12",
       "publisher": "보안뉴스",
@@ -7378,6 +7396,24 @@
       "publisher": "구글뉴스 검색",
       "title": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호도 - 핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYT3VjZEM2V2tCdkJDMkNkLV9adXp0dEtyZDgwVGhYVzhmVlRGZDlqVU9aX3B0WXJ6cGlMeGF0RmJIRnE1SE5rR2wwaFZZZXIwMjhxZzdUcnJFbHZjdmk0Vm8yU2NqaEkxX1ZxUXA4S3VFdEZPNWk00gF3QVVfeXFMUFhPdWNkQzZXa0J2QkMyQ2QtX1p1enR0S3JkODBUaFhXOGZWVEZkOWpVT1pfcHRZcnpwaUx4YXRGYkhGcTVITmtHbDBoVlllcjAyOHFnN1RyckVsdmN2aTRWbzJTY2poSTFfVnFRcDhLdUV0Rk81aTQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "8fd9f91083b1010a",
+      "published": "2026-12-12",
+      "publisher": "구글뉴스 검색",
+      "title": "‘현관 비번’까지 털렸다…풀무원 온라인몰 57만명 개인정보 유출 - 서울신문",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mWEh4dDZlSjJqaXpWVDRNbERKeFlvRVBNYWVQWDd2WGZLMDAwbU9PWUZUUEc4RlpST0JnSVlGeUJ2RWE1M196VWx5N0E0bGRna0FzbVpmZndsc3JTVmZ0akhqN3lhdmtrR1AxcXdDMA?oc=5",
       "scope": "기타 검토",
       "incident_language": "정보유출 언급 · 사실관계 확인 필요",
       "mentioned_organizations": [],

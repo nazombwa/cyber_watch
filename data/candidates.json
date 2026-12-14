@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-14T20:17+09:00",
+    "last_attempt": "2026-12-14T20:53+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 4,
+    "new_candidates": 2,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -49,7 +49,7 @@
         "matching_articles": 26
       }
     ],
-    "search_last_attempt": "2026-12-14T20:17+09:00",
+    "search_last_attempt": "2026-12-14T20:53+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
     "search_added": 0,
@@ -1171,6 +1171,17 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "af769db3e33f2df0",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호까지 - 메디컬투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNR0pzR0FxWXAxT0FPZ1lHOEEtcHV1bEpzZEhsTGc5SVd6OGZ0QlNaMmFCZl9JMGU0a2FxaEYzSy1IOURYZ2NacHdHY1NreS0wT2RSQXFqYTd0SnBXeUdPcWl2RXJYYnN2clFHQw?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호까지 메디컬투데이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "7326d2fd39013bab",
       "publisher": "보안뉴스",
       "title": "풀무원, 고객 개인정보 유출... ‘공동현관 비밀번호’도",
@@ -1962,6 +1973,17 @@
       "published": "2026-12-12",
       "priority": "기타",
       "excerpt": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호도 핀포인트뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "8fd9f91083b1010a",
+      "publisher": "구글뉴스 검색",
+      "title": "‘현관 비번’까지 털렸다…풀무원 온라인몰 57만명 개인정보 유출 - 서울신문",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mWEh4dDZlSjJqaXpWVDRNbERKeFlvRVBNYWVQWDd2WGZLMDAwbU9PWUZUUEc4RlpST0JnSVlGeUJ2RWE1M196VWx5N0E0bGRna0FzbVpmZndsc3JTVmZ0akhqN3lhdmtrR1AxcXdDMA?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "‘현관 비번’까지 털렸다…풀무원 온라인몰 57만명 개인정보 유출 서울신문",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
