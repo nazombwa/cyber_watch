@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "built_at": "2026-12-14T18:59:02+09:00",
+  "version": 3,
+  "built_at": "2026-12-14T20:08:17+09:00",
   "incidents": [
     {
       "id": "global-financial-sales-20261211",
@@ -33,53 +33,7 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXcFZiTmpNTmRNSzR6RkVpSks0WjZNS1lVaGNLWnRsSUdxNzZtYzdGOHJCMlUxTFhydkNDVzdybVNTMjNGVlFtTGtiLTV4TGRFeXFzMVlqNWQyOEpDa0RYYkdZaXMwSDFlbWNFSg?oc=5"
         }
       ],
-      "reviewed_on": "2026-12-12",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
-    },
-    {
-      "id": "lotteon-20261205",
-      "name": "롯데ON",
-      "sector": "공공기관",
-      "group": "public",
-      "occurred": "2026-12-05",
-      "date_type": "회사 공지상 사고 발생일",
-      "disclosed": "2026-12-10",
-      "updated": "2026-12-11",
-      "size": "약 714만 명",
-      "numeric_count": 7140000,
-      "count_unit": "고객",
-      "cause": "비정상 시스템 호출을 통한 불법 로그인 (구체적 취약점 확인되지 않음)",
-      "summary": "롯데ON은 12월 5일 비정상적인 시스템 호출을 통한 불법 로그인으로 고객정보가 유출됐다고 공지했습니다. 보도상 영향 대상은 약 714만 명입니다.",
-      "impact": "회원 정보 및 일부 환불계좌·배송지 정보 등 (고객별 노출 항목은 다를 수 있음)",
-      "status": "회사 공지 인용 보도",
-      "importance": 3,
-      "tags": [
-        "인증·조회",
-        "계정연계"
-      ],
-      "editorial_relevance": "보험업권 참고 사례",
-      "insurance_note": "통합 로그인·외부 제휴 연계 서비스에서 대량 고객정보가 노출될 수 있다는 점을 참고할 사례입니다.",
-      "articles": [
-        {
-          "publisher": "보안뉴스",
-          "title": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
-          "date": "2026-12-11",
-          "url": "https://www.boannews.com/news/articleView.html?idxno=147917"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-12-11",
-          "type": "NEW",
-          "label": "대규모 유출 보도",
-          "text": "회사 공지를 인용해 약 714만 명 대상 고객정보 유출을 보도."
-        }
-      ],
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "reviewed_on": "2026-12-12"
     },
     {
       "id": "samsung-fire-vdi-20261208",
@@ -119,14 +73,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-12-10T00:00:00+09:00",
-      "change_fields": [
-        "size",
-        "cause",
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     },
     {
       "id": "seoul-health-20261209",
@@ -164,13 +111,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-12-10T00:00:00+09:00",
-      "change_fields": [
-        "cause",
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     },
     {
       "id": "soop-20261206",
@@ -312,13 +253,7 @@
         }
       ],
       "insurance_note": "금융 유관기관의 외부 조회 서비스 침해 사례로 보험업권의 대외 조회 화면 점검에 참고할 수 있습니다.",
-      "editorial_relevance": "금융권 공통 참고",
-      "change_at": "2026-12-09T00:00:00+09:00",
-      "change_fields": [
-        "cause",
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "금융권 공통 참고"
     },
     {
       "id": "payco-20261129",
@@ -358,18 +293,12 @@
         }
       ],
       "insurance_note": "전자금융 서비스 및 클라우드·관리자 권한 관리 측면에서 참고할 사례입니다.",
-      "editorial_relevance": "금융권 공통 참고",
-      "change_at": "2026-12-08T00:00:00+09:00",
-      "change_fields": [
-        "cause",
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "금융권 공통 참고"
     },
     {
       "id": "hyundai-card-20261208",
       "name": "현대카드",
-      "sector": "카드",
+      "sector": "카드사",
       "group": "finance",
       "occurred": null,
       "date_type": "발생일 미확인",
@@ -434,14 +363,7 @@
         }
       ],
       "insurance_note": "인증이 없는 조회 화면의 개인정보 노출 가능성을 점검하는 데 참고할 사례입니다.",
-      "editorial_relevance": "금융권 공통 참고",
-      "change_at": "2026-12-08T00:00:00+09:00",
-      "change_fields": [
-        "size",
-        "cause",
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "금융권 공통 참고"
     },
     {
       "id": "kdb-20261203",
@@ -467,10 +389,7 @@
           "date": "2026-12-07",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4a1FCczVBSldFQXVjdkNFVDlCSGRMd1pMeEFub0l5X21IYXk5TVFyUVR2WnZFaFIxc1BEeW9FZ2V2YVBYZGh3dHV1ZmNPdTdqVTZMTmRoWTV0WDdCSy14X25aVTBocFRCdGlJ?oc=5"
         }
-      ],
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      ]
     },
     {
       "id": "busan-facilities-20261204",
@@ -491,10 +410,7 @@
           "url": "https://www.newsis.com/view/NISX20261208_0003899786"
         }
       ],
-      "reviewed_on": "2026-12-11",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "reviewed_on": "2026-12-11"
     },
     {
       "id": "simon-global-2025",
@@ -532,12 +448,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-12-10T00:00:00+09:00",
-      "change_fields": [
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     },
     {
       "id": "samsung-fire-meta-m-20261112",
@@ -576,13 +487,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-12-02T00:00:00+09:00",
-      "change_fields": [
-        "cause",
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     },
     {
       "id": "hanwha-life-20261130",
@@ -626,13 +531,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-12-06T00:00:00+09:00",
-      "change_fields": [
-        "cause",
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     },
     {
       "id": "nh-invest-20261201",
@@ -676,14 +575,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-12-04T00:00:00+09:00",
-      "change_fields": [
-        "size",
-        "cause",
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     },
     {
       "id": "krx-20261127",
@@ -703,10 +595,7 @@
           "title": "한국거래소 상장공시시스템 해킹",
           "url": "https://www.yna.co.kr/view/AKR20261130045652008"
         }
-      ],
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      ]
     },
     {
       "id": "kofia-20261127",
@@ -731,13 +620,7 @@
           "title": "거래소 이어 금투협도 뚫렸다…16명 개인정보 유출",
           "url": "https://www.hankyung.com/article/2026113095936"
         }
-      ],
-      "change_at": "2026-11-30T00:00:00+09:00",
-      "change_fields": [
-        "size",
-        "cause"
-      ],
-      "aliases": []
+      ]
     },
     {
       "id": "eninepay-20261127",
@@ -757,10 +640,7 @@
           "title": "국내 송금업체 해킹으로 약 25억원 피해",
           "url": "https://www.yna.co.kr/view/AKR20261127162500002"
         }
-      ],
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      ]
     },
     {
       "id": "suhyup-bank-20261125",
@@ -786,10 +666,7 @@
           "date": "2026-11-27",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JYy1jOWdrLUlVU0E5ZnVGd0JIdC1xSXByV1o5RzVnQ2JOd0RJNE5sZlpHb1M3QjVjaW1iLVlpTzRJWFRZa2M4UjVINWtNZ25yMG1xWG4xSkFzaTJPQzI1YVhDZ1ZfTHdOWkxF?oc=5"
         }
-      ],
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      ]
     },
     {
       "id": "korea-invest-savings-20261122",
@@ -815,10 +692,7 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kdExkX3JIUkZUQXhZSUpuSnduZ216cXhidzZvVmRTcVFZVm95T1hDUUVnUUNMWFVscWRoR2s1ZWtpeHlFX3RWVmZIdTlfb0lnYjhTU3BYVnJwM0NWSXdkNFFUVWJpNWd6dWl3?oc=5"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "nhn-kcp-20261117",
@@ -838,10 +712,7 @@
           "url": "https://www.etnews.com/20261124000100"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "kis-information-20261118",
@@ -861,10 +732,7 @@
           "url": "https://www.etnews.com/20261124000100"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "welcome-payments-202611",
@@ -884,10 +752,7 @@
           "url": "https://www.etnews.com/20261124000100"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "scnu-20261124",
@@ -907,10 +772,7 @@
           "title": "개인정보 침해사고 안내 및 유출 여부 조회",
           "url": "https://stis.scnu.ac.kr/privacy/privacy.html"
         }
-      ],
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      ]
     },
     {
       "id": "samsung-sec-20261121",
@@ -966,14 +828,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-12-04T00:00:00+09:00",
-      "change_fields": [
-        "size",
-        "cause",
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     },
     {
       "id": "yebyeol-20261123",
@@ -1017,13 +872,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-11-23T00:00:00+09:00",
-      "change_fields": [
-        "cause",
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     },
     {
       "id": "korea-electric-20261122",
@@ -1085,13 +934,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-11-26T00:00:00+09:00",
-      "change_fields": [
-        "cause",
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     },
     {
       "id": "news-auto-199e33545a1d86",
@@ -1141,13 +984,7 @@
           "date": "2026-11-20",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3UDFzY3lfRWdVSV9HRU04Zlg0LTRsckJRQ2RCaThUOGNUREM0RjdsYkZDTkc1WnFZbzJOelRWWi03TW4xNGVmVnJlYTBxWTdUYy1xUHhyRGlfMldyTjNTVnMxbElPZTdGNmZ6ag?oc=5"
         }
-      ],
-      "aliases": [
-        "에이엠씨손해보험",
-        "에이엠씨손해보험중개"
-      ],
-      "change_at": null,
-      "change_fields": []
+      ]
     },
     {
       "id": "news-auto-b02134ce739f08",
@@ -1197,10 +1034,7 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12OVhXRzg1d1NPLUF6RTE3TXowQlFkNV94Rm40WGxmNHBaaXp1U19mS1FyaEpMdjZoRlluc285cTlSNXVULXRPczhhM3hJZWdyTWNwUVRKODI3QlEtZU4yRmw1SWRaa0lGSUg5Sg?oc=5"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "pusan-univ-research-20261114",
@@ -1220,10 +1054,7 @@
           "title": "부산 대학가 연구비관리시스템 해킹",
           "url": "https://www.yna.co.kr/view/AKR20261119069700051"
         }
-      ],
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      ]
     },
     {
       "id": "yellow-umbrella-20261111",
@@ -1243,10 +1074,7 @@
           "url": "https://www.yna.co.kr/amp/view/AKR20261118064351030"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "news-auto-6d8a805761c078",
@@ -1290,10 +1118,7 @@
           "title": "통학차량 관리시스템 개인정보 유출 안내",
           "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000002&dataSid=1213759&menuCd=DOM_000000103001000000"
         }
-      ],
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      ]
     },
     {
       "id": "yeungnam-20261116",
@@ -1313,10 +1138,7 @@
           "title": "도서관 ebook 및 취업 홈페이지 개인정보 유출 안내",
           "url": "https://www.yu.ac.kr/main/intro/yu-news.do?articleNo=232557685&mode=view"
         }
-      ],
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      ]
     },
     {
       "id": "kumoh-rerp-20261114",
@@ -1337,10 +1159,7 @@
           "url": "https://www.kumoh.ac.kr/iacf/sub06_01.do?articleNo=582641&mode=view"
         }
       ],
-      "reviewed_on": "2026-12-11",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "reviewed_on": "2026-12-11"
     },
     {
       "id": "kmou-research-20261114",
@@ -1360,10 +1179,7 @@
           "title": "rERP 침해사고 발생 및 개인정보 유출 안내",
           "url": "https://www.kmou.ac.kr/sanhak/na/ntt/selectNttInfo.do?currPage=1&mi=5992&nttSn=10381418"
         }
-      ],
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      ]
     },
     {
       "id": "hansung-20261116",
@@ -1383,10 +1199,7 @@
           "title": "개인정보 유출 사실 안내 및 사과문",
           "url": "https://www.hansung.edu/bbs/hansung/2127/226103/artclView.do"
         }
-      ],
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      ]
     },
     {
       "id": "hknu-rerp-20261114",
@@ -1407,10 +1220,7 @@
           "url": "https://fund.hknu.ac.kr/bbs/sanhak/350/100097/artclView.do"
         }
       ],
-      "reviewed_on": "2026-12-11",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "reviewed_on": "2026-12-11"
     },
     {
       "id": "coinone-metam-20261112",
@@ -1431,10 +1241,7 @@
           "url": "https://coinone.co.kr/info/notice/5950"
         }
       ],
-      "reviewed_on": "2026-12-11",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "reviewed_on": "2026-12-11"
     },
     {
       "id": "kb-capital-20261110",
@@ -1466,10 +1273,7 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvdDNkQ3NzSmJLdl9lcTdMN0NXNjIwdTZjc1ljVmFUeTdYWU1ldW9oVlB0V0dCdlk1clNGamFSak1jd29pbGRwQ09STGlDZHphQ2tTdUxpTFRjQlAzTW9nNGw3OU9YYU5sa3gwZg?oc=5"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "komsco-chak-20261113",
@@ -1501,10 +1305,7 @@
           "date": "2026-11-15",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44N2djYzB1aTU0VWpXcDdpME1WR3VzbUw1U3VtV3RjYUtNVGs1OXBFZjNkY0x3ZEFQUmhjZVhzd2x2NmxwZkZwSWFTUGNwc0oyc3Fuc3ZtX0twUXdIVDJfSmhRY2FQMV81cHFz?oc=5"
         }
-      ],
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      ]
     },
     {
       "id": "flybit-20261101",
@@ -1525,10 +1326,7 @@
           "url": "https://www.yna.co.kr/view/AKR20261112168500002"
         }
       ],
-      "reviewed_on": "2026-12-11",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "reviewed_on": "2026-12-11"
     },
     {
       "id": "fsec-20261109",
@@ -1548,10 +1346,7 @@
           "url": "https://www.fsec.or.kr/bbs/detail?bbsNo=12146&menuNo=66"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "mirae-asset-sec-20261104",
@@ -1583,10 +1378,7 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2eV93VzloclNBcDcwb1VLclg4SndiQWlWYjg4Y2VCeGt6TS1QYnExNGtmTVEtbE9hd3dHZS1kalBrRlhTZW1uMEdwcmxXcGRaaEw1Y3ZvOGpxeF9CbUhTQXFEUW1qT25UWVBN?oc=5"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "gov-infoportal-20261104",
@@ -1607,10 +1399,7 @@
           "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148975083&pWiseMinistry=ministryNews&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98&repCode_F="
         }
       ],
-      "reviewed_on": "2026-12-11",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "reviewed_on": "2026-12-11"
     },
     {
       "id": "news-auto-711bb37f30e32f",
@@ -1666,10 +1455,7 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqUUFzbFB3TnY5NDZYVUJzZUlWRE9nTzJzcUt0R1psNG9CZWdSVWRXdDZGa2VlTkU2NmwxSzE0LW5nVkgydG5YSmJCZkxxMHpybVZfTzdQdldjdkV2ZEZoal9aS04tRENsNUxyUQ?oc=5"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "mirae-asset-mgmt-20261028",
@@ -1707,13 +1493,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-10-28T00:00:00+09:00",
-      "change_fields": [
-        "size",
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     },
     {
       "id": "bithumb-20261027",
@@ -1751,10 +1531,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     },
     {
       "id": "daishin-sec-20261017",
@@ -1780,10 +1557,7 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SekUxblBqT2lNV21ONFhVd19oVHRSeE1YZkRoSzUzN1djVlRoZjZWVkFNcUZvRGIwM25LSmlLbm1qRTF6VUdzLTF5UkRibk91a0RsU3otcXRXUk0tcl9VR01palNFZ3o3QTI4?oc=5"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "mirae-life-20261024",
@@ -1845,13 +1619,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-11-18T00:00:00+09:00",
-      "change_fields": [
-        "cause",
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     },
     {
       "id": "pknu-tuition-20261023",
@@ -1871,10 +1639,7 @@
           "title": "개인정보 유출 사실 안내 및 사과문",
           "url": "https://www.pknu.ac.kr/main/163?action=view&no=726725"
         }
-      ],
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      ]
     },
     {
       "id": "kepco-employee-20261001",
@@ -1895,10 +1660,7 @@
           "url": "https://www.yna.co.kr/amp/view/AKR20261023033900003"
         }
       ],
-      "reviewed_on": "2026-12-11",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "reviewed_on": "2026-12-11"
     },
     {
       "id": "ok-savings-deposit-20261015",
@@ -1919,10 +1681,7 @@
           "title": "OK저축은행서 또 해킹, 고객 268명 정보 추가 유출",
           "url": "https://www.yna.co.kr/view/AKR20261016153800002"
         }
-      ],
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      ]
     },
     {
       "id": "ok-savings-202610",
@@ -1959,13 +1718,7 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JQTNRaERreXVJOG1RM1dITUlQV0hTa05fckE1d3dIQk5lSTFmUThvMl9Sa09qbTVQTFczNmpNYjhJSEtpM1ZFaTFEWnk1alRJN0ZxOEhCcXNnQmpwcVpINU82QXNfRnN0NmRN?oc=5"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": "2026-10-15T00:00:00+09:00",
-      "change_fields": [
-        "size",
-        "cause"
-      ],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "db-savings-202610",
@@ -1990,13 +1743,7 @@
           "url": "https://www.news1.kr/finance/general-finance/6322233"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": "2026-10-16T00:00:00+09:00",
-      "change_fields": [
-        "size",
-        "cause"
-      ],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "welcome-savings-202610",
@@ -2016,10 +1763,7 @@
           "url": "https://www.fsc.go.kr/no010101/87927"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "kdb-capital-202610",
@@ -2039,10 +1783,7 @@
           "url": "https://www.fsc.go.kr/no010101/87927"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "pfct-202610",
@@ -2062,10 +1803,7 @@
           "url": "https://www.fsc.go.kr/no010101/87927"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "mouda-202610",
@@ -2085,10 +1823,7 @@
           "url": "https://www.fsc.go.kr/no010101/87927"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "brightfix-202610",
@@ -2108,10 +1843,7 @@
           "url": "https://www.fsc.go.kr/no010101/87927"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "streami-202610",
@@ -2131,10 +1863,7 @@
           "url": "https://www.fsc.go.kr/no010101/87927"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "prabang-202610",
@@ -2154,10 +1883,7 @@
           "url": "https://www.fsc.go.kr/no010101/87927"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "kf-community-202610",
@@ -2177,10 +1903,7 @@
           "url": "https://www.fsc.go.kr/no010101/87927"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "knuh-records-20261008",
@@ -2201,10 +1924,7 @@
           "url": "https://www.yna.co.kr/view/AKR20261008117400063"
         }
       ],
-      "reviewed_on": "2026-12-11",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "reviewed_on": "2026-12-11"
     },
     {
       "id": "cnuh-records-20261008",
@@ -2225,10 +1945,7 @@
           "url": "https://www.yna.co.kr/view/AKR20261008117400063"
         }
       ],
-      "reviewed_on": "2026-12-11",
-      "change_at": null,
-      "change_fields": [],
-      "aliases": []
+      "reviewed_on": "2026-12-11"
     },
     {
       "id": "yegaram-20260930",
@@ -2278,12 +1995,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-10-03T00:00:00+09:00",
-      "change_fields": [
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     },
     {
       "id": "hyundai-capital-202610",
@@ -2314,13 +2026,7 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wbjhtYlNWZmJjSjRlSDFmQWg3YjhHVUNVd2dXYm1tY3BJNGtDaGZWdmtvUFloWmoyZHdNY0gyRzBhRTkwdTRoX2xWLUdXSGx6Z21kYXRWa2dPQVhVR2RTNHRQMXlTSTFZOThJ?oc=5"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": "2026-10-03T00:00:00+09:00",
-      "change_fields": [
-        "size",
-        "cause"
-      ],
-      "aliases": []
+      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중"
     },
     {
       "id": "kb-bank-20261002",
@@ -2370,12 +2076,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-10-27T00:00:00+09:00",
-      "change_fields": [
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     },
     {
       "id": "hana-bank-20261002",
@@ -2419,13 +2120,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-10-02T00:00:00+09:00",
-      "change_fields": [
-        "cause",
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     },
     {
       "id": "bnk-busan-20261002",
@@ -2469,13 +2164,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-10-02T00:00:00+09:00",
-      "change_fields": [
-        "cause",
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     },
     {
       "id": "news-auto-e9ae9c02166bbe",
@@ -2567,13 +2256,7 @@
         }
       ],
       "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-10-02T00:00:00+09:00",
-      "change_fields": [
-        "cause",
-        "impact"
-      ],
-      "aliases": []
+      "editorial_relevance": "관련 업권 참고"
     }
   ]
 }
