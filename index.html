@@ -7,373 +7,907 @@
 <meta name="theme-color" content="#081827">
 <title>금융권 사이버 사고 상황판</title>
 <style>
-:root{font-family:system-ui,"Malgun Gothic",sans-serif;color:#e9f4ff;background:#081827}
+:root{
+  font-family:system-ui,"Malgun Gothic",sans-serif;
+  color:#e9f4ff;
+  background:#081827;
+}
 *{box-sizing:border-box}
-body{margin:0;background:linear-gradient(145deg,#102c40,#081827 45%)}
+body{
+  margin:0;
+  background:linear-gradient(145deg,#102c40,#081827 45%);
+}
 button,input{font:inherit}
 button{cursor:pointer}
 a{color:#8ce0ef}
-.wrap{max-width:1080px;margin:auto;padding:22px 14px 70px}
-h1{font-size:clamp(25px,4.8vw,36px);margin:10px 0 5px;letter-spacing:-.7px}
+.wrap{
+  max-width:1080px;
+  margin:auto;
+  padding:22px 14px 70px;
+}
+h1{
+  font-size:clamp(25px,4.8vw,36px);
+  margin:10px 0 5px;
+  letter-spacing:-.7px;
+}
 .sub{font-size:13px;color:#b0c8d8}
 .muted{font-size:12px;color:#95acbc}
-.panel{background:#112b3d;border:1px solid #2b4b5f;border-radius:15px;padding:17px;margin-top:16px}
-.heading{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-bottom:14px}
+.panel{
+  background:#112b3d;
+  border:1px solid #2b4b5f;
+  border-radius:15px;
+  padding:17px;
+  margin-top:16px;
+}
+.heading{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  align-items:baseline;
+  margin-bottom:14px;
+}
 .heading h2{font-size:17px;margin:0}
-.titleline{display:flex;justify-content:space-between;gap:12px;align-items:start}
+.titleline{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  align-items:start;
+}
 .tiny{font-size:11px;color:#80d3d8}
 .bars{display:grid;gap:13px}
-.bar{width:100%;display:grid;grid-template-columns:71px 1fr 34px;align-items:center;gap:11px;background:none;border:0;color:#eaf5ff;text-align:left;padding:2px 0}
+.bar{
+  width:100%;
+  display:grid;
+  grid-template-columns:71px 1fr 34px;
+  align-items:center;
+  gap:11px;
+  background:none;
+  border:0;
+  color:#eaf5ff;
+  text-align:left;
+  padding:2px 0;
+}
 .bar span{font-size:13px}
-.track{height:12px;background:#234357;border-radius:25px;overflow:hidden}
-.fill{height:100%;width:0;background:linear-gradient(90deg,#35abc7,#7ce3e7);border-radius:25px}
-.bar b{text-align:right;font-size:15px}
-.item{width:100%;border:1px solid #2b4b5f;border-radius:13px;background:#112d40;padding:14px;color:#e9f4ff;text-align:left}
+.track{
+  height:12px;
+  background:#234357;
+  border-radius:25px;
+  overflow:hidden;
+}
+.fill{
+  height:100%;
+  background:linear-gradient(90deg,#35abc7,#7ce3e7);
+  border-radius:25px;
+}
+.bar b{
+  text-align:right;
+  font-size:15px;
+}
+
+/* 보험업권 전용 강조 */
+.bar.insurance span,
+.bar.insurance b{
+  color:#ffd56d;
+  font-weight:900;
+}
+.bar.insurance .track{
+  background:#4c4027;
+}
+.bar.insurance .fill{
+  background:linear-gradient(90deg,#d69b30,#ffe28a);
+}
+.item.insurance{
+  border:2px solid #d6a641;
+  background:linear-gradient(145deg,#263829,#192e36 65%);
+  box-shadow:0 0 0 1px rgba(255,213,109,.07);
+}
+.item.insurance:hover{
+  border-color:#ffdf83;
+}
+.item.insurance .name{
+  color:#ffe098;
+}
+.item.insurance .cause{
+  border-top-color:#73623b;
+}
+.pill.insurance{
+  background:#4a3820;
+  border-color:#d8ac54;
+  color:#ffe098;
+  font-weight:900;
+}
+.insurance-tag{
+  font-size:10px;
+  font-weight:800;
+  color:#ffdf83;
+  margin-bottom:7px;
+  letter-spacing:.3px;
+}
+.modal-insurance{
+  border-color:#d6a641;
+}
+.modal-insurance h2{
+  color:#ffe098;
+}
+/* 보험업권 강조 끝 */
+
+.item{
+  width:100%;
+  border:1px solid #2b4b5f;
+  border-radius:13px;
+  background:#112d40;
+  padding:14px;
+  color:#e9f4ff;
+  text-align:left;
+}
 .item:hover{border-color:#8bdeeb}
-.top{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.name{font-size:17px;font-weight:800}
-.pill{font-size:10px;color:#8be3f2;border:1px solid #2f6c80;background:#173b4c;padding:4px 8px;border-radius:20px}
-.pill.new{color:#103326;background:#8cf4c4;border-color:#8cf4c4;font-weight:800}
-.pill.updated{color:#102b45;background:#9bd6ff;border-color:#9bd6ff;font-weight:800}
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:13px 0}
-.facts small{display:block;color:#94afc0;font-size:11px;margin-bottom:4px}
+.top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.name{
+  font-size:17px;
+  font-weight:800;
+  flex:1;
+  min-width:0;
+}
+.pill{
+  display:inline-flex;
+  align-items:center;
+  font-size:10px;
+  color:#8be3f2;
+  border:1px solid #2f6c80;
+  background:#173b4c;
+  padding:4px 8px;
+  border-radius:20px;
+  white-space:nowrap;
+}
+.pill.new{
+  color:#103326;
+  background:#8cf4c4;
+  border-color:#8cf4c4;
+  font-weight:800;
+}
+.pill.updated{
+  color:#102b45;
+  background:#9bd6ff;
+  border-color:#9bd6ff;
+  font-weight:800;
+}
+.facts{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:9px;
+  margin:13px 0;
+}
+.facts small{
+  display:block;
+  color:#94afc0;
+  font-size:11px;
+  margin-bottom:4px;
+}
 .facts b{font-size:12px}
-.cause{border-top:1px solid #305064;padding-top:10px;font-size:12px;color:#bbd3e1;line-height:1.5}
-.link{font-size:12px;color:#78deeb;margin-top:8px;text-align:right}
-.filters{display:flex;gap:7px;overflow:auto;margin:10px 0}
-.filters button{border:1px solid #34546b;color:#c1d6e3;background:#122c40;padding:8px 11px;border-radius:20px;white-space:nowrap;font-size:12px}
-.filters button.active{background:#68d1e2;color:#07202e;font-weight:800;border-color:#68d1e2}
-.search{width:100%;padding:12px;background:#102b3e;border:1px solid #33556b;color:#e9f4ff;border-radius:10px;margin-bottom:13px}
-.note{font-size:11px;color:#91aebe;line-height:1.7;margin:13px 0}
-.count{color:#86d6e4;font-size:12px}
-.empty{padding:24px;color:#a6bfcb;text-align:center}
-.shade{display:none;position:fixed;inset:0;background:#000a;z-index:10;padding:12px;justify-content:center;align-items:center}
+.cause{
+  border-top:1px solid #305064;
+  padding-top:10px;
+  font-size:12px;
+  color:#bbd3e1;
+  line-height:1.5;
+}
+.link{
+  font-size:12px;
+  color:#78deeb;
+  margin-top:8px;
+  text-align:right;
+}
+.filters{
+  display:flex;
+  gap:7px;
+  overflow:auto;
+  margin:10px 0;
+}
+.filters button{
+  border:1px solid #34546b;
+  color:#c1d6e3;
+  background:#122c40;
+  padding:8px 11px;
+  border-radius:20px;
+  white-space:nowrap;
+  font-size:12px;
+}
+.filters button.active{
+  background:#68d1e2;
+  color:#07202e;
+  font-weight:800;
+  border-color:#68d1e2;
+}
+.filters button.insurance-filter{
+  border-color:#a78543;
+  color:#ffe098;
+}
+.filters button.insurance-filter.active{
+  background:#e8bc60;
+  color:#302108;
+  border-color:#e8bc60;
+}
+.search{
+  width:100%;
+  padding:12px;
+  background:#102b3e;
+  border:1px solid #33556b;
+  color:#e9f4ff;
+  border-radius:10px;
+  margin-bottom:13px;
+}
+.note{
+  font-size:11px;
+  color:#91aebe;
+  line-height:1.7;
+  margin:13px 0;
+}
+.count{
+  color:#86d6e4;
+  font-size:12px;
+}
+.empty{
+  padding:24px;
+  color:#a6bfcb;
+  text-align:center;
+}
+.shade{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:#000a;
+  z-index:10;
+  padding:12px;
+  justify-content:center;
+  align-items:center;
+}
 .shade.on{display:flex}
-.modal{background:#122e43;border:1px solid #43647a;padding:22px;max-height:90vh;overflow:auto;border-radius:16px;width:min(600px,100%)}
-.close{float:right;background:#2b4e63;color:#fff;border:0;border-radius:8px;padding:8px 12px}
-.modal p{font-size:13px;line-height:1.7;color:#c1d6e3}
-.source{display:block;padding:12px;background:#1a3b50;border-radius:9px;margin:8px 0;word-break:break-word}
-.source span{display:block;color:#a2becd;font-size:11px;margin-bottom:4px}
-.pagination{display:flex;justify-content:center;align-items:center;gap:15px;margin-top:17px}
-.pagination button{border:1px solid #3d6677;background:#153c50;color:#fff;padding:9px 13px;border-radius:9px}
+.modal{
+  background:#122e43;
+  border:1px solid #43647a;
+  padding:22px;
+  max-height:90vh;
+  overflow:auto;
+  border-radius:16px;
+  width:min(600px,100%);
+}
+.close{
+  float:right;
+  background:#2b4e63;
+  color:#fff;
+  border:0;
+  border-radius:8px;
+  padding:8px 12px;
+}
+.modal p{
+  font-size:13px;
+  line-height:1.7;
+  color:#c1d6e3;
+}
+.source{
+  display:block;
+  padding:12px;
+  background:#1a3b50;
+  border-radius:9px;
+  margin:8px 0;
+  word-break:break-word;
+}
+.source span{
+  display:block;
+  color:#a2becd;
+  font-size:11px;
+  margin-bottom:4px;
+}
+.pagination{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:15px;
+  margin-top:17px;
+}
+.pagination button{
+  border:1px solid #3d6677;
+  background:#153c50;
+  color:#fff;
+  padding:9px 13px;
+  border-radius:9px;
+}
 .pagination button:disabled{opacity:.3}
 @media(min-width:720px){
- .wrap{padding:36px 25px}
- .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
- .panel{padding:21px}
+  .wrap{padding:36px 25px}
+  .grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+  }
+  .panel{padding:21px}
 }
 </style>
 </head>
 <body>
+
 <main class="wrap">
- <div class="titleline">
-  <div>
-   <h1>금융권 사이버 사고 상황판</h1>
-   <div class="sub">2026년 10월 이후 언론기사 취합 (by YEO)</div>
-  </div>
-  <div class="tiny" id="stamp">데이터 불러오는 중</div>
- </div>
 
- <section class="panel">
+  <div class="titleline">
+    <div>
+      <h1>금융권 사이버 사고 상황판</h1>
+      <div class="sub">
+        2026년 10월 이후 언론기사 취합 (by YEO)
+      </div>
+    </div>
+    <div class="tiny" id="stamp">
+      데이터 불러오는 중
+    </div>
+  </div>
+
+  <section class="panel">
+    <div class="heading">
+      <h2>업권별 사고 현황</h2>
+      <span class="muted">등록 사례 기준</span>
+    </div>
+    <div class="bars" id="bars"></div>
+    <div class="note">
+      금융권 사고만 그래프에 집계합니다.
+      보험업권은 금색으로 강조 표시합니다.
+      막대를 누르면 해당 업권의 사고를 볼 수 있습니다.
+    </div>
+  </section>
+
+  <div class="heading" style="margin-top:24px">
+    <h2>등록 사고</h2>
+    <span class="count" id="approvedCount">–</span>
+  </div>
+
   <div class="heading">
-   <h2>업권별 사고 현황</h2>
-   <span class="muted">등록 사례 기준</span>
+    <h2 id="listTitle">최근 사고 및 전체 목록</h2>
+    <span class="count" id="showCount"></span>
   </div>
-  <div class="bars" id="bars"></div>
-  <div class="note">가로 막대와 건수는 등록된 금융권 사고만 집계합니다. 업권을 누르면 해당 목록으로 이동합니다.</div>
- </section>
 
- <div class="heading" style="margin-top:24px">
-  <h2>등록 사고</h2>
-  <span class="count" id="approvedCount">–</span>
- </div>
+  <div class="filters" id="filters"></div>
 
- <div class="heading">
-  <h2 id="listTitle">최근 사고 및 전체 목록</h2>
-  <span class="count" id="showCount"></span>
- </div>
+  <input
+    id="search"
+    class="search"
+    type="search"
+    placeholder="회사명·사고 유형·기사 제목 검색"
+    aria-label="사고 검색"
+  >
 
- <div class="filters" id="filters"></div>
- <input id="search" class="search" type="search" placeholder="회사명·사고 유형·기사 제목 검색" aria-label="사고 검색">
- <div class="note" id="explain">금융회사·금융 관련 업체·공공기관 사고를 표시합니다. 일반기업 및 해외 사고는 제외합니다.</div>
- <div class="grid" id="cards"></div>
+  <div class="note" id="explain">
+    금융회사·금융 관련 업체·공공기관 사고를 표시합니다.
+    일반기업 및 해외 사고는 제외합니다.
+    보험 관련 사고는 금색으로 강조합니다.
+  </div>
 
- <div class="pagination">
-  <button id="prev">이전</button>
-  <span class="muted" id="pageText"></span>
-  <button id="next">다음</button>
- </div>
- <div class="note" id="foot">정보 확인 중</div>
+  <div class="grid" id="cards"></div>
+
+  <div class="pagination">
+    <button id="prev">이전</button>
+    <span class="muted" id="pageText"></span>
+    <button id="next">다음</button>
+  </div>
+
+  <div class="note" id="foot">
+    정보 확인 중
+  </div>
+
 </main>
 
-<div class="shade" id="shade" role="dialog" aria-modal="true">
- <div class="modal">
-  <button class="close" id="close">닫기 ✕</button>
-  <div id="detail"></div>
- </div>
+<div
+  class="shade"
+  id="shade"
+  role="dialog"
+  aria-modal="true"
+>
+  <div class="modal" id="modal">
+    <button class="close" id="close">
+      닫기 ✕
+    </button>
+    <div id="detail"></div>
+  </div>
 </div>
 
 <script>
-const START='2026-10-01';
-const PAGE_SIZE=24;
-const SEVENTY_TWO_HOURS=72*60*60*1000;
+const START = '2026-10-01';
+const PAGE_SIZE = 24;
+const SEVENTY_TWO_HOURS = 72 * 60 * 60 * 1000;
 
-let approved=[];
-let industry='전체';
-let query='';
-let page=1;
+let approved = [];
+let industry = '전체';
+let query = '';
+let page = 1;
 
-const $=s=>document.getElementById(s);
-const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({
- '&':'&amp;','<':'&lt;','>':'&gt;',
- '"':'&quot;',"'":'&#39;'
-}[c]));
+const $ = s => document.getElementById(s);
 
-const date=v=>v
- ? String(v).slice(0,10).replaceAll('-','.')
- : '알 수 없음';
+const esc = v => String(v ?? '').replace(
+  /[&<>"']/g,
+  c => ({
+    '&':'&amp;',
+    '<':'&lt;',
+    '>':'&gt;',
+    '"':'&quot;',
+    "'":'&#39;'
+  }[c])
+);
 
-function recent72(value){
- if(!value)return false;
- const raw=String(value);
- const valueDate=/^\d{4}-\d{2}-\d{2}$/.test(raw)
-  ? new Date(raw+'T00:00:00+09:00')
-  : new Date(raw);
- const elapsed=Date.now()-valueDate.getTime();
- return Number.isFinite(elapsed)
-  && elapsed>=0
-  && elapsed<SEVENTY_TWO_HOURS;
+function date(v) {
+  return v
+    ? String(v).slice(0,10).replaceAll('-','.')
+    : '알 수 없음';
 }
 
-function marker(x){
- if(recent72(x.disclosed))return 'NEW';
- if(
-  x.change_at
-  && Array.isArray(x.change_fields)
-  && x.change_fields.length
-  && recent72(x.change_at)
- )return 'UPDATE';
- return '';
+function recent72(value) {
+  if (!value) return false;
+
+  const raw = String(value);
+
+  const valueDate = /^\d{4}-\d{2}-\d{2}$/.test(raw)
+    ? new Date(raw + 'T00:00:00+09:00')
+    : new Date(raw);
+
+  const elapsed = Date.now() - valueDate.getTime();
+
+  return Number.isFinite(elapsed)
+    && elapsed >= 0
+    && elapsed < SEVENTY_TWO_HOURS;
 }
 
-function markerHtml(x){
- const m=marker(x);
- return m
-  ? `<span class="pill ${m==='NEW'?'new':'updated'}">${m}</span>`
-  : '';
-}
+function marker(x) {
+  if (recent72(x.disclosed)) return 'NEW';
 
-function sector(x){
- const s=String(x.sector||'');
- if(x.group==='public')return '공공기관';
- if(x.group==='business'){
-  if(/가상자산|암호화폐/.test(s))return '기타금융';
-  if(/대학교|교육청|국립/.test(String(x.name||'')))return '공공기관';
-  return '일반기업';
- }
- if(/보험|손보|생보|보험중개|보험수탁|손해사정|GA/.test(s))return '보험';
- if(/증권|자산운용|투자자문|투자일임/.test(s))return '증권';
- if(/카드|캐피탈|할부금융|여신전문/.test(s))return '카드';
- if(/은행|저축은행|상호금융|신협|새마을금고/.test(s))return '은행';
- return '기타금융';
-}
-
-function eligible(x){
- if(x.group==='finance'||x.group==='public')return true;
- if(x.group==='business'){
-  return /가상자산|암호화폐|가상자산거래소/.test(String(x.sector||''))
-   || /대학교|교육청|국립/.test(String(x.name||''));
- }
- return false;
-}
-
-function rows(){
- let items=approved.filter(x=>
-  String(x.disclosed||x.occurred||'')>=START
- );
- if(industry!=='전체'){
-  items=items.filter(x=>sector(x)===industry);
- }
- if(query){
-  items=items.filter(x=>
-   [x.name,x.sector,x.summary,x.cause,x.size]
-    .some(v=>String(v||'').toLowerCase().includes(query))
-  );
- }
- return items.slice().sort((a,b)=>
-  String(b.disclosed||b.occurred||'').localeCompare(
-   String(a.disclosed||a.occurred||'')
-  ) || String(b.updated||'').localeCompare(String(a.updated||''))
- );
-}
-
-function drawBars(){
- const keys=['은행','증권','보험','카드','기타금융'];
- const counts=Object.fromEntries(
-  keys.map(k=>[k,approved.filter(x=>sector(x)===k).length])
- );
- const max=Math.max(1,...Object.values(counts));
- $('bars').innerHTML=keys.map(k=>
-  `<button class="bar" data-sector="${k}">
-   <span>${k}</span>
-   <div class="track">
-    <div class="fill" style="width:${counts[k]/max*100}%"></div>
-   </div>
-   <b>${counts[k]}</b>
-  </button>`
- ).join('');
-
- $('bars').querySelectorAll('button').forEach(b=>{
-  b.onclick=()=>{
-   industry=b.dataset.sector;
-   page=1;
-   render();
-   $('filters').scrollIntoView({behavior:'smooth'});
-  };
- });
-}
-
-function renderFilters(){
- const keys=[
-  '전체','은행','증권','보험','카드',
-  '기타금융','공공기관'
- ];
- $('filters').innerHTML=keys.map(k=>
-  `<button class="${industry===k?'active':''}" data-sector="${k}">${k}</button>`
- ).join('');
- $('filters').querySelectorAll('button').forEach(b=>{
-  b.onclick=()=>{
-   industry=b.dataset.sector;
-   page=1;
-   render();
-  };
- });
-}
-
-function render(){
- drawBars();
- renderFilters();
-
- const all=rows();
- const pages=Math.max(1,Math.ceil(all.length/PAGE_SIZE));
- page=Math.min(page,pages);
- const shown=all.slice((page-1)*PAGE_SIZE,page*PAGE_SIZE);
-
- $('approvedCount').textContent=approved.length+'건';
- $('showCount').textContent=all.length+'건';
- $('listTitle').textContent='최근 사고 및 전체 목록';
- $('explain').textContent=
-  'NEW: 최초 공개 후 72시간 · UPDATE: 유출 규모·피해 대상·원인 정보가 변경된 후 72시간. 금융·공공 사고만 표시합니다.';
-
- $('cards').innerHTML=shown.map((x,i)=>
-  `<button class="item" data-index="${i}">
-   <div class="top">
-    <span class="name">${esc(x.name)}</span>
-    ${markerHtml(x)}
-    <span class="pill">${esc(sector(x))}</span>
-   </div>
-   <div class="facts">
-    <div>
-     <small>최초 공개·확인일</small>
-     <b>${date(x.disclosed)}</b>
-    </div>
-    <div>
-     <small>유출규모</small>
-     <b>${esc(x.size||'알 수 없음')}</b>
-    </div>
-   </div>
-   <div class="cause">${esc(x.cause||'원인 알 수 없음')}</div>
-   <div class="link">상세 · 기사 보기 ↗</div>
-  </button>`
- ).join('') || '<div class="empty">조건에 맞는 자료가 없습니다.</div>';
-
- $('cards').querySelectorAll('button').forEach(b=>{
-  b.onclick=()=>openItem(shown[Number(b.dataset.index)]);
- });
-
- $('pageText').textContent=`${page} / ${pages}`;
- $('prev').disabled=page<=1;
- $('next').disabled=page>=pages;
-}
-
-function openItem(x){
- const sources=(x.articles||[])
-  .filter(a=>/^https?:\/\//.test(a.url||''))
-  .map(a=>
-   `<a class="source" target="_blank" rel="noopener noreferrer" href="${esc(a.url)}">
-    <span>${esc(a.publisher)} · ${date(a.date)}</span>
-    ${esc(a.title)} ↗
-   </a>`
-  ).join('');
-
- $('detail').innerHTML=
-  `<h2>${esc(x.name)}</h2>
-   <p>업권: ${esc(sector(x))} · ${esc(x.status||'보도 기반')} ${markerHtml(x)}</p>
-   <p>
-    발생·인지일: <b>${date(x.occurred)}</b>
-    <br>공개·확인일: <b>${date(x.disclosed)}</b>
-    <br>유출규모: <b>${esc(x.size||'알 수 없음')}</b>
-    <br>원인: <b>${esc(x.cause||'알 수 없음')}</b>
-    ${x.change_at?`<br>주요 정보 변경 확인: <b>${date(x.change_at)}</b>`:''}
-   </p>
-   <p>${esc(x.summary||'')}</p>
-   <h3>근거 기사</h3>
-   ${sources||'<p>연결 기사 없음</p>'}`;
-
- $('shade').classList.add('on');
- document.body.style.overflow='hidden';
-}
-
-function close(){
- $('shade').classList.remove('on');
- document.body.style.overflow='';
-}
-
-$('close').onclick=close;
-$('shade').onclick=e=>{
- if(e.target===$('shade'))close();
-};
-document.addEventListener('keydown',e=>{
- if(e.key==='Escape')close();
-});
-$('search').oninput=e=>{
- query=e.target.value.trim().toLowerCase();
- page=1;
- render();
-};
-$('prev').onclick=()=>{
- page--;
- render();
-};
-$('next').onclick=()=>{
- page++;
- render();
-};
-
-async function load(){
- try{
-  const response=await fetch(
-   'data/incidents.json?v='+Date.now(),
-   {cache:'no-store'}
-  );
-  if(!response.ok){
-   throw Error('incidents.json HTTP '+response.status);
+  if (
+    x.change_at
+    && Array.isArray(x.change_fields)
+    && x.change_fields.length
+    && recent72(x.change_at)
+  ) {
+    return 'UPDATE';
   }
-  const data=await response.json();
-  approved=(data.incidents||[]).filter(eligible);
-  $('stamp').textContent='사고 정보 자동 갱신';
-  $('foot').textContent=
-   `금융·공공 사고 ${approved.length}건 · 일반기업 및 해외 사고 제외 · 언론기사 기반 선별 정보로 공식 신고 통계가 아닙니다.`;
+
+  return '';
+}
+
+function markerHtml(x) {
+  const m = marker(x);
+
+  return m
+    ? `<span class="pill ${m === 'NEW' ? 'new' : 'updated'}">${m}</span>`
+    : '';
+}
+
+function sector(x) {
+  const s = String(x.sector || '');
+  const name = String(x.name || '');
+
+  if (x.group === 'public') {
+    return '공공기관';
+  }
+
+  if (x.group === 'business') {
+    if (/가상자산|암호화폐/.test(s)) {
+      return '기타금융';
+    }
+
+    if (/대학교|교육청|국립/.test(name)) {
+      return '공공기관';
+    }
+
+    return '일반기업';
+  }
+
+  if (
+    /보험|손보|생보|보험중개|보험수탁|손해사정|GA/.test(s)
+    || /보험|손보|생보|글로벌금융판매/.test(name)
+  ) {
+    return '보험';
+  }
+
+  if (/증권|자산운용|투자자문|투자일임/.test(s)) {
+    return '증권';
+  }
+
+  if (/카드|캐피탈|할부금융|여신전문/.test(s)) {
+    return '카드';
+  }
+
+  if (/은행|저축은행|상호금융|신협|새마을금고/.test(s)) {
+    return '은행';
+  }
+
+  return '기타금융';
+}
+
+function eligible(x) {
+  if (
+    x.group === 'finance'
+    || x.group === 'public'
+  ) {
+    return true;
+  }
+
+  if (x.group === 'business') {
+    return (
+      /가상자산|암호화폐|가상자산거래소/.test(
+        String(x.sector || '')
+      )
+      || /대학교|교육청|국립/.test(
+        String(x.name || '')
+      )
+    );
+  }
+
+  return false;
+}
+
+function rows() {
+  let items = approved.filter(
+    x => String(x.disclosed || x.occurred || '') >= START
+  );
+
+  if (industry !== '전체') {
+    items = items.filter(
+      x => sector(x) === industry
+    );
+  }
+
+  if (query) {
+    items = items.filter(x =>
+      [
+        x.name,
+        x.sector,
+        x.summary,
+        x.cause,
+        x.size,
+        ...(x.articles || []).map(a => a.title)
+      ].some(
+        v => String(v || '').toLowerCase().includes(query)
+      )
+    );
+  }
+
+  return items.slice().sort(
+    (a,b) =>
+      String(b.disclosed || b.occurred || '')
+        .localeCompare(
+          String(a.disclosed || a.occurred || '')
+        )
+      || String(b.updated || '')
+        .localeCompare(String(a.updated || ''))
+  );
+}
+
+function drawBars() {
+  const keys = [
+    '은행',
+    '증권',
+    '보험',
+    '카드',
+    '기타금융'
+  ];
+
+  const counts = Object.fromEntries(
+    keys.map(
+      k => [
+        k,
+        approved.filter(x => sector(x) === k).length
+      ]
+    )
+  );
+
+  const max = Math.max(
+    1,
+    ...Object.values(counts)
+  );
+
+  $('bars').innerHTML = keys.map(k => `
+    <button
+      class="bar ${k === '보험' ? 'insurance' : ''}"
+      data-sector="${k}"
+    >
+      <span>${k}</span>
+      <div class="track">
+        <div
+          class="fill"
+          style="width:${counts[k] / max * 100}%"
+        ></div>
+      </div>
+      <b>${counts[k]}</b>
+    </button>
+  `).join('');
+
+  $('bars').querySelectorAll('button').forEach(b => {
+    b.onclick = () => {
+      industry = b.dataset.sector;
+      page = 1;
+      render();
+
+      $('filters').scrollIntoView({
+        behavior:'smooth'
+      });
+    };
+  });
+}
+
+function renderFilters() {
+  const keys = [
+    '전체',
+    '은행',
+    '증권',
+    '보험',
+    '카드',
+    '기타금융',
+    '공공기관'
+  ];
+
+  $('filters').innerHTML = keys.map(k => `
+    <button
+      class="
+        ${industry === k ? 'active' : ''}
+        ${k === '보험' ? 'insurance-filter' : ''}
+      "
+      data-sector="${k}"
+    >${k}</button>
+  `).join('');
+
+  $('filters').querySelectorAll('button').forEach(b => {
+    b.onclick = () => {
+      industry = b.dataset.sector;
+      page = 1;
+      render();
+    };
+  });
+}
+
+function render() {
+  drawBars();
+  renderFilters();
+
+  const all = rows();
+  const pages = Math.max(
+    1,
+    Math.ceil(all.length / PAGE_SIZE)
+  );
+
+  page = Math.max(1, Math.min(page, pages));
+
+  const shown = all.slice(
+    (page - 1) * PAGE_SIZE,
+    page * PAGE_SIZE
+  );
+
+  $('approvedCount').textContent =
+    approved.length + '건';
+
+  $('showCount').textContent =
+    all.length + '건';
+
+  $('listTitle').textContent =
+    '최근 사고 및 전체 목록';
+
+  $('explain').textContent =
+    'NEW: 최초 공개 후 72시간 · '
+    + 'UPDATE: 주요 사고 정보 변경 후 72시간. '
+    + '금융·공공 사고만 표시하며 보험 사고는 금색으로 강조합니다.';
+
+  $('cards').innerHTML = shown.map((x,i) => {
+    const isInsurance = sector(x) === '보험';
+
+    return `
+      <button
+        class="item ${isInsurance ? 'insurance' : ''}"
+        data-index="${i}"
+      >
+        ${isInsurance
+          ? '<div class="insurance-tag">◆ 보험업권 사고</div>'
+          : ''
+        }
+
+        <div class="top">
+          <span class="name">${esc(x.name)}</span>
+          ${markerHtml(x)}
+          <span class="pill ${isInsurance ? 'insurance' : ''}">
+            ${esc(sector(x))}
+          </span>
+        </div>
+
+        <div class="facts">
+          <div>
+            <small>최초 공개·확인일</small>
+            <b>${date(x.disclosed)}</b>
+          </div>
+
+          <div>
+            <small>유출규모</small>
+            <b>${esc(x.size || '알 수 없음')}</b>
+          </div>
+        </div>
+
+        <div class="cause">
+          ${esc(x.cause || '원인 알 수 없음')}
+        </div>
+
+        <div class="link">
+          상세 · 기사 보기 ↗
+        </div>
+      </button>
+    `;
+  }).join('') || `
+    <div class="empty">
+      조건에 맞는 자료가 없습니다.
+    </div>
+  `;
+
+  $('cards').querySelectorAll('button').forEach(b => {
+    b.onclick = () => {
+      openItem(
+        shown[Number(b.dataset.index)]
+      );
+    };
+  });
+
+  $('pageText').textContent =
+    `${page} / ${pages}`;
+
+  $('prev').disabled = page <= 1;
+  $('next').disabled = page >= pages;
+}
+
+function openItem(x) {
+  const isInsurance = sector(x) === '보험';
+
+  const sources = (x.articles || [])
+    .filter(
+      a => /^https?:\/\//.test(a.url || '')
+    )
+    .map(a => `
+      <a
+        class="source"
+        target="_blank"
+        rel="noopener noreferrer"
+        href="${esc(a.url)}"
+      >
+        <span>
+          ${esc(a.publisher || '언론')}
+          ${a.date ? ' · ' + date(a.date) : ''}
+        </span>
+        ${esc(a.title || a.url)} ↗
+      </a>
+    `).join('');
+
+  $('modal').classList.toggle(
+    'modal-insurance',
+    isInsurance
+  );
+
+  $('detail').innerHTML = `
+    ${isInsurance
+      ? '<div class="insurance-tag">◆ 보험업권 사고</div>'
+      : ''
+    }
+
+    <h2>${esc(x.name)}</h2>
+
+    <p>
+      업권: ${esc(sector(x))}
+      · ${esc(x.status || '보도 기반')}
+      ${markerHtml(x)}
+    </p>
+
+    <p>
+      발생·인지일:
+      <b>${date(x.occurred)}</b>
+      <br>
+      공개·확인일:
+      <b>${date(x.disclosed)}</b>
+      <br>
+      유출규모:
+      <b>${esc(x.size || '알 수 없음')}</b>
+      <br>
+      원인:
+      <b>${esc(x.cause || '알 수 없음')}</b>
+
+      ${x.change_at
+        ? `<br>주요 정보 변경 확인:
+           <b>${date(x.change_at)}</b>`
+        : ''
+      }
+    </p>
+
+    <p>${esc(x.summary || '')}</p>
+
+    <h3>근거 기사</h3>
+
+    ${sources || '<p>연결 기사 없음</p>'}
+  `;
+
+  $('shade').classList.add('on');
+  document.body.style.overflow = 'hidden';
+}
+
+function close() {
+  $('shade').classList.remove('on');
+  document.body.style.overflow = '';
+}
+
+$('close').onclick = close;
+
+$('shade').onclick = e => {
+  if (e.target === $('shade')) {
+    close();
+  }
+};
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    close();
+  }
+});
+
+$('search').oninput = e => {
+  query = e.target.value.trim().toLowerCase();
+  page = 1;
   render();
- }catch(e){
-  $('stamp').textContent='데이터 오류';
-  $('foot').textContent=String(e);
-  console.error(e);
- }
+};
+
+$('prev').onclick = () => {
+  if (page > 1) {
+    page--;
+    render();
+  }
+};
+
+$('next').onclick = () => {
+  page++;
+  render();
+};
+
+async function load() {
+  try {
+    const response = await fetch(
+      'data/incidents.json?v=' + Date.now(),
+      {cache:'no-store'}
+    );
+
+    if (!response.ok) {
+      throw Error(
+        'incidents.json HTTP ' + response.status
+      );
+    }
+
+    const data = await response.json();
+
+    approved = (data.incidents || [])
+      .filter(eligible);
+
+    $('stamp').textContent =
+      '사고 정보 자동 갱신';
+
+    $('foot').textContent =
+      `금융·공공 사고 ${approved.length}건 · `
+      + '일반기업 제외 · '
+      + '보험업권 금색 강조 · '
+      + '언론기사 기반 선별 정보로 공식 신고 통계가 아닙니다.';
+
+    render();
+
+  } catch(e) {
+    $('stamp').textContent = '데이터 오류';
+    $('foot').textContent = String(e);
+    console.error(e);
+  }
 }
 
 load();
-setInterval(load,300000);
+
+/* 열린 화면에서도 5분마다 데이터 재조회 */
+setInterval(load, 300000);
 </script>
+
 </body>
 </html>
