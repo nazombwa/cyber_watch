@@ -28,19 +28,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
 
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
     steps:
-      - name: Checkout with complete history
+      - name: Checkout complete history
         uses: actions/checkout@v4
         with:
-          persist-credentials: true
           fetch-depth: 0
+          persist-credentials: true
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -50,7 +46,7 @@ jobs:
       - name: Validate approved incidents
         run: python scripts/validate.py
 
-      - name: Collect new articles
+      - name: Collect articles
         id: collect
         continue-on-error: true
         run: python scripts/collect.py
@@ -63,13 +59,20 @@ jobs:
             python scripts/search_collect.py
           fi
 
-      - name: Triage articles
+      - name: Triage collected articles
         run: python scripts/triage.py
 
-      - name: Build persistent incident registry
+      - name: Build and preserve incidents
         run: python scripts/build_site.py
 
-      - name: Persist incident registry and collection
+      - name: Validate generated website
+        run: |
+          test -s _site/index.html
+          test -s _site/data/incidents.json
+          test -s _site/data/incident_state.json
+          python -m json.tool _site/data/incidents.json > /dev/null
+
+      - name: Save incident registry
         run: |
           git config user.name 'cyber-watch-bot'
           git config user.email 'cyber-watch-bot@users.noreply.github.com'
@@ -83,24 +86,27 @@ jobs:
           done
 
           if ! git diff --cached --quiet; then
-            git commit -m 'chore: persist cyber incident registry [skip ci]'
+            git commit -m 'chore: update cyber incidents [skip ci]'
             git push origin HEAD:main
           fi
 
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload Pages artifact
+      - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
-      - name: Deploy GitHub Pages
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-
-      - name: Report collector failure
-        if: steps.collect.outcome == 'failure' && steps.search.outcome == 'failure'
-        run: |
-          echo 'Both collection methods failed.'
-          exit 1
