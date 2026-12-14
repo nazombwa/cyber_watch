@@ -1,3 +1,4 @@
+
 {
   "feeds": [
     {
@@ -18,6 +19,16 @@
     {
       "publisher": "데일리시큐",
       "url": "https://www.dailysecu.com/rss/S1N2.xml",
+      "enabled": true
+    },
+    {
+      "publisher": "구글뉴스 검색",
+      "url": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+      "enabled": true
+    },
+    {
+      "publisher": "구글뉴스 검색",
+      "url": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
       "enabled": true
     }
   ]
