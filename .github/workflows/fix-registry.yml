@@ -1,0 +1,305 @@
+
+name: Fix Registered Incidents
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix-registry:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Correct registered incidents
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json
+          import re
+          from collections import Counter
+          from pathlib import Path
+
+          path = Path("data/registered_incidents.json")
+
+          if not path.exists():
+              raise SystemExit(
+                  "registered_incidents.json not found. "
+                  "Run the normal build first."
+              )
+
+          data = json.loads(
+              path.read_text(encoding="utf-8-sig")
+          )
+
+          if not isinstance(data.get("incidents"), list):
+              raise SystemExit("Invalid incidents array")
+
+          original = data["incidents"]
+
+          def norm(s):
+              return re.sub(
+                  r"[^0-9a-z가-힣]",
+                  "",
+                  str(s or "").casefold()
+              )
+
+          excluded = {
+              "메타엠",
+              "metam",
+              "롯데온",
+              "lotteon",
+              "soop",
+              "숲",
+              "웅진프리드라이프",
+              "풀무원",
+              "기아샵",
+              "강남언니",
+          }
+
+          generic = {
+              "저축은행",
+              "은행",
+              "증권사",
+              "보험사",
+              "보험회사",
+              "카드사",
+              "금융회사",
+              "금융권",
+              "공공기관",
+              "정부기관",
+              "캐피탈사",
+              "가상자산거래소",
+          }
+
+          insurers = {
+              "삼성화재",
+              "현대해상",
+              "한화생명",
+              "교보생명",
+              "미래에셋생명",
+              "메트라이프",
+              "메트라이프생명",
+              "AIA생명",
+              "ABL생명",
+              "신한라이프",
+              "동양생명",
+              "라이나생명",
+              "흥국화재",
+              "흥국생명",
+              "푸본현대생명",
+              "NH농협생명",
+              "DB손해보험",
+              "KB손해보험",
+              "롯데손해보험",
+              "에이엠씨손해보험중개",
+          }
+
+          cards = {
+              "현대카드",
+              "신한카드",
+              "삼성카드",
+              "KB국민카드",
+              "국민카드",
+              "롯데카드",
+              "하나카드",
+              "우리카드",
+              "BC카드",
+              "비씨카드",
+              "NH농협카드",
+          }
+
+          insurer_ids = {norm(x) for x in insurers}
+          card_ids = {norm(x) for x in cards}
+          excluded_ids = {norm(x) for x in excluded}
+          generic_ids = {norm(x) for x in generic}
+
+          university = re.compile(
+              r"대학|대학교|대학병원|하버드|harvard",
+              re.I,
+          )
+
+          foreign = re.compile(
+              r"^(싱가포르|일본|미국|영국|중국|"
+              r"프랑스|독일|홍콩|대만|호주|"
+              r"베트남|태국|인도)",
+              re.I,
+          )
+
+          kept = []
+          removed = []
+          corrected = []
+
+          for item in original:
+              if not isinstance(item, dict):
+                  removed.append("(invalid record)")
+                  continue
+
+              name = str(item.get("name") or "").strip()
+              n = norm(name)
+
+              if (
+                  not n
+                  or n in excluded_ids
+                  or n in generic_ids
+                  or university.search(name)
+                  or foreign.search(name)
+              ):
+                  removed.append(name)
+                  continue
+
+              group = str(
+                  item.get("group") or ""
+              ).lower()
+
+              sector = str(
+                  item.get("sector") or ""
+              )
+
+              # Existing ordinary businesses are excluded.
+              if group == "business":
+                  crypto = {
+                      "빗썸", "업비트", "코인원",
+                      "코빗", "고팍스"
+                  }
+
+                  if n not in {norm(x) for x in crypto}:
+                      removed.append(name)
+                      continue
+
+                  item["group"] = "finance"
+                  item["sector"] = "기타금융"
+
+              # Existing public institutions are preserved.
+              elif group == "public":
+                  item["sector"] = "공공기관"
+
+              else:
+                  # Explicit card names take precedence.
+                  if (
+                      n in card_ids
+                      or re.search(r"카드|캐피탈", name)
+                      or re.search(r"카드|캐피탈", sector)
+                  ):
+                      new_sector = "카드"
+
+                  elif (
+                      n in insurer_ids
+                      or re.search(
+                          r"보험|손보|생보|금융판매|손해사정",
+                          name
+                      )
+                      or re.search(
+                          r"보험|손보|생보",
+                          sector
+                      )
+                  ):
+                      new_sector = "보험"
+
+                  elif (
+                      re.search(
+                          r"증권|자산운용|투자자문",
+                          name
+                      )
+                      or re.search(
+                          r"증권|운용",
+                          sector
+                      )
+                  ):
+                      new_sector = "증권"
+
+                  elif (
+                      "은행" in name
+                      or "은행" in sector
+                  ):
+                      new_sector = "은행"
+
+                  else:
+                      new_sector = "기타금융"
+
+                  if (
+                      group != "finance"
+                      or sector != new_sector
+                  ):
+                      corrected.append(
+                          f"{name}: {group}/{sector}"
+                          f" -> finance/{new_sector}"
+                      )
+
+                  item["group"] = "finance"
+                  item["sector"] = new_sector
+
+              kept.append(item)
+
+          # Ensure Hyundai Card remains categorized as Card.
+          hyundai = [
+              x for x in kept
+              if norm(x.get("name")) == "현대카드"
+          ]
+
+          if not hyundai:
+              print(
+                  "WARNING: 현대카드 record is absent. "
+                  "No incident was fabricated."
+              )
+
+          # Preserve all original records' remaining fields.
+          data["incidents"] = kept
+
+          path.write_text(
+              json.dumps(
+                  data,
+                  ensure_ascii=False,
+                  indent=2
+              ) + "\n",
+              encoding="utf-8"
+          )
+
+          print("Original:", len(original))
+          print("Saved:", len(kept))
+          print("Removed:", len(removed))
+          print("Corrected:", len(corrected))
+
+          print("By sector:")
+          for sector, count in sorted(
+              Counter(
+                  x.get("sector", "")
+                  for x in kept
+              ).items()
+          ):
+              print(f"  {sector}: {count}")
+
+          print("Removed names:")
+          for name in removed:
+              print("  -", name)
+
+          print("Changed categories:")
+          for line in corrected:
+              print("  -", line)
+          PY
+
+      - name: Commit corrected registry
+        shell: bash
+        run: |
+          git config user.name "cyber-watch-bot"
+          git config user.email \
+            "cyber-watch-bot@users.noreply.github.com"
+
+          git add data/registered_incidents.json
+
+          if ! git diff --cached --quiet; then
+            git commit -m \
+              "fix: correct incident classifications [skip ci]"
+            git push origin HEAD:main
+          fi
