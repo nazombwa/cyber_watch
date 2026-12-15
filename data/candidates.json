@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-15T10:32+09:00",
+    "last_attempt": "2026-12-15T11:36+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 14,
+    "new_candidates": 7,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -41,18 +41,18 @@
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 22
+        "matching_articles": 26
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 25
+        "matching_articles": 24
       }
     ],
-    "search_last_attempt": "2026-12-15T10:32+09:00",
+    "search_last_attempt": "2026-12-15T11:36+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 9,
+    "search_added": 4,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -168,15 +168,16 @@
       "discovery_method": "RSS"
     },
     {
-      "id": "9d76b3dd41128bb9",
-      "publisher": "구글뉴스 검색",
+      "id": "453d73234debcb91",
+      "publisher": "보안뉴스",
       "title": "법무부, 하위 홈페이지 노린 해킹 공격 당해... 외국인 1.2만명 유출 - 보안뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXY25tY2QzZ04xLTNzRHBBY1RpN2pwMkRqdF8ybFd6d3lTX3hTRWFselAta0g5OUFFSTdYdTVKNmFJR2t3T2s1WUFRei1sZklDNDVEUjdpUk5RaFRSWl9JNmdOTVNmOEFscnZz?oc=5",
       "published": "2026-12-15",
       "priority": "금융관련",
       "excerpt": "법무부, 하위 홈페이지 노린 해킹 공격 당해... 외국인 1.2만명 유출 보안뉴스",
       "review_status": "검토 대기",
-      "discovery_method": "RSS"
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
     },
     {
       "id": "8f8f52dc3f50eeb7",
@@ -186,18 +187,6 @@
       "published": "2026-12-15",
       "priority": "기타",
       "excerpt": "글로벌 AI 악용 해킹 공격에 사이버 위기경보 ‘관심’ → ‘주의’ 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "453d73234debcb91",
-      "publisher": "보안뉴스",
-      "title": "법무부, 하위 홈페이지 노린 해킹 공격 당해... 외국인 1.2만명 유출 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXY25tY2QzZ04xLTNzRHBBY1RpN2pwMkRqdF8ybFd6d3lTX3hTRWFselAta0g5OUFFSTdYdTVKNmFJR2t3T2s1WUFRei1sZklDNDVEUjdpUk5RaFRSWl9JNmdOTVNmOEFscnZz?oc=5",
-      "published": "2026-12-15",
-      "priority": "금융관련",
-      "excerpt": "법무부, 하위 홈페이지 노린 해킹 공격 당해... 외국인 1.2만명 유출 보안뉴스",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -282,6 +271,120 @@
       "published": "2026-12-15",
       "priority": "기타",
       "excerpt": "한미약품 해킹으로 개인정보 유출…주민등록번호·계좌번호·건강 및 의료정보 포함 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "f2b23f42f14b3f50",
+      "publisher": "보안뉴스",
+      "title": "한미약품그룹, 해킹으로 고객·주주 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148014",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "한미약품그룹에서 해킹으로 인한 고객 및 주주 개인정보 유출 사고가 발생했다.한미약품, 한미사이언스, 한미약품그룹 의약품 유통 계열사 온라인팜은 지난 11일 외부 비인가자의 사이버 공격으로 개인정보가 외부로 유출된 사실을 확인했다고 14일 각각 공지했다. 해킹은 지난 10일 오전 3시 외부 비인가자가 비정상적인 시스템 호출로 무단 접근해 개인정보가 담긴 문서를 외부로 유출하면서 발생했다. 유출 의심 항목은 한미약품의 경우 △이름 △휴대전화번호 △이메일주소 △생년월일 △성별 △주소 △계좌번호 △주민등록번호 △면허번호 △보유주식수 △건강",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "167db1dd26c782b0",
+      "publisher": "보안뉴스",
+      "title": "티오리, 네이버·네이버페이 ‘진트’ 공급하고 보안 MOU",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148013",
+      "published": "2026-12-15",
+      "priority": "금융관련",
+      "excerpt": "네이버와 네이버페이가 티오리의 ‘진트’(Xint)를 도입하고 정보보호 역량 강화 협력에 나선다.AI 기반 오펜시브 사이버 보안 기업 티오리(Theori, 대표 박세준)는 팀네이버(네이버·네이버페이)와 ‘정보보호 역량 강화를 위한 업무협약(MOU)’을 체결했다고 15일 밝혔다.이번 협약은 올해 네이버·네이버페이(Npay)가 자율형 AI 모의해킹 플랫폼 ‘진트(Xint)’를 도입하며 추진됐다. 티오리와 팀네이버는 제품 공급을 넘어 차세대 보안 기술 공동 연구와 인재 양성 등 전방위적 파트너십을 맺었다.진트는 AI가 실제 공격자 관점에서",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4c171e6b1436c63c",
+      "publisher": "보안뉴스",
+      "title": "금감원, 금융권 취약점 전문 분석 ‘디지털금융보안국’ 신설 추진",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148012",
+      "published": "2026-12-15",
+      "priority": "금융관련",
+      "excerpt": "금융당국이 AI로 인한 잇따른 금융권 해킹 사고에 대응하기 위해 금융권 보안 취약점을 전문적으로 분석하는 조직의 신설을 추진한다.15일 업계에 따르면 금융감독원은 기존 디지털IT 부문 아래 ‘디지털금융보안국’(가칭)을 만드는 방안을 협의 중인 것으로 파악됐다.이 조직은 AI 해킹 공격 확산에 대비해 금융권 보안 위험과 제도·감독 사각지대를 분석하고, 전자금융거래법 비적용 업체의 IT보안 지원과 예방 점검을 맡을 전망이다.이달 말까지 진행되는 금융권 미등재 시스템·내부통제 자체 점검의 후속 조치도 담당할 가능성이 거론되며, 당국은 내",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "da7497533f3a6370",
+      "publisher": "데일리시큐",
+      "title": "[긴급] 랜섬웨어 조직 메타인크립터, 보안기업 한싹·KCC정보통신 등 국내 기업 5곳 해킹 주장",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210247",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "랜섬웨어 공격 조직 메타인크립터(MetaEncryptor)가 국내 정보보호기업 한싹과 IT 서비스 기업 KCC정보통신 등 한국 기업 5곳을 해킹했다고 주장했다. 정보보호 솔루션과 IT 인프라, 철도신호시스템 등을 공급하는 기업들이 포함돼 실제 침해 여부와 고객사에 미치는 영향에 대한 확인이 필요하다.15일 데일리시큐가 해외 랜섬웨어 추적 플랫폼 여러곳의 공개 자료를 확인한 결과, 메타인크립터가 다음 5개 기업을 피해 주장 명단에 등재한 것으로 파악됐다.▲한싹(Hanssak Co., Ltd.) ▲아이커머(ICOMER Technolog",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d8686cdae23f4d64",
+      "publisher": "데일리시큐",
+      "title": "비트 개발 서버 해킹에 AI 코딩 도구도 표적…클로드 코드·코덱스 인증정보 노려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210246",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "웹 개발 도구 비트(Vite)의 취약점을 악용해 개발자가 사용하던 AI 코딩 도구의 로그인 정보를 노리는 공격이 포착됐다. 보안기업 루포비스(Lupovis)는 12월 12일 오후 3시 41분(UTC) 자사 관측용 개발 서버에서 새로운 백도어를 탐지했다.공격 코드가 우선적으로 찾은 정보는 앤트로픽 클로드 코드와 오픈AI 코덱스의 인증정보, 구글 안티그래비티와 제미나이 CLI의 로그인 토큰이었다. 공격에 쓰인 취약점은 CVE-2026-140097(CVSS 9.1)이다. 개발자가 작업 중인 웹 애플리케이션을 미리 확인하는 비트 개발 서버",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "dfcf57981fefee35",
+      "publisher": "데일리시큐",
+      "title": "딜로이트 미국 법인 침해사고 발생…직원 급여자료 무단 접근 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210245",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "딜로이트 미국 법인과 일부 계열사의 직원 급여자료에 외부인이 무단 접근했다. 딜로이트는 12월 11일자 직원 통지문에서 사고 대상 파일에 개인을 식별할 수 있는 정보와 금융정보가 담겨 있었다고 밝혔다.회사는 14일 미국 법인의 내부 급여 기록이 영향을 받았으며 고객과 고객 시스템에는 영향이 없었다고 설명했다.딜로이트가 침입을 발견한 것은 9월 21일이다. 회사는 당일 발생한 무단 접근을 탐지해 차단하고 수사기관에 신고했다. 이후 외부 보안 전문가와 함께 영향을 받은 파일을 분석했다. 11월 12일에는 직원 개인정보가 노출됐을 가능성",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7350378597637ee7",
+      "publisher": "보안뉴스",
+      "title": "한미약품그룹, 해킹으로 고객·주주 개인정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KazZJQUROSVBhdU9wUENmcW53RkFSbU9XX2N0ZGNaU2ZzRGR3X19ySEFJV3RGZHVoUDg1ZjFoV3BoUGx2b25TSUxQMFluVlZhOHZhY0J6S1dIa2djMzJTMTNveUdxVEVKZlhZ?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "한미약품그룹, 해킹으로 고객·주주 개인정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "403f59963dde49a1",
+      "publisher": "데일리시큐",
+      "title": "[긴급] 랜섬웨어 조직 메타인크립터, 보안기업 한싹·KCC정보통신 등 국내 기업 5곳 해킹 주장 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rOVF0dVdFSTZlSXRWTnQzS3Y0MkVXTWphcDFkUWFxemNwczE3ZWotMS1VckVuSVhxUjNudmJRNFJ2VUNHZUlybU8zcEdIcFNDWHhHbjh1MWtlTnBSZWdDWVBCdkhSREt0bDE0Tg?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "[긴급] 랜섬웨어 조직 메타인크립터, 보안기업 한싹·KCC정보통신 등 국내 기업 5곳 해킹 주장 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "eb9ffb42378954b9",
+      "publisher": "데일리시큐",
+      "title": "비트 개발 서버 해킹에 AI 코딩 도구도 표적…클로드 코드·코덱스 인증정보 노려 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rbDFISGUzWWtXOVBQSy1JRDc0NlhTQ3ZtdTRKRERSVzB1QWxLVVBhUFZJazZqUXFqVWlkYzk1OFFsVFBsN2RsWmNMYzEzZ2QyZFJWZk1RUHN2OXdWcml5cmpfOGE0aFdzTXN6Zw?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "비트 개발 서버 해킹에 AI 코딩 도구도 표적…클로드 코드·코덱스 인증정보 노려 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "ed2122091a54db4d",
+      "publisher": "데일리시큐",
+      "title": "딜로이트 미국 법인 침해사고 발생…직원 급여자료 무단 접근 확인 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WU2lHbW5WUUFUeGVSNS0tT21KNGFwY3A1VVliQkFKZWtsTnFqQkZVVjZnaWRCRlJjc3hqLWdPTlFwM3ZWVnA5TnZLdVdUbVR3WXZPTjhlel9fRU01cmFGSHowcWhIbjVhOWxIeA?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "딜로이트 미국 법인 침해사고 발생…직원 급여자료 무단 접근 확인 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -4754,6 +4857,17 @@
       "published": "2026-12-08",
       "priority": "금융관련",
       "excerpt": "현대카드, 해킹으로 가맹점주 개인정보 80여만건 유출 연합뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4868545fe366b6a7",
+      "publisher": "구글뉴스 검색",
+      "title": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출 - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZSW1fclVuZU9JV2NmQkdJaTdVT0hCVzJkQmY4MTFlTGJOQ0Q4aUkzbXQ2R2tXTllYZ2lLQ1B5aF9PNmwzVzR3Y2UtbnhqMmx3TFJlcHpJWERtd9IBX0FVX3lxTE80aVJiZFB6Vm1IdGZTREpuR3Y2RTFsLXEzUHVsV2wyRUR6MDJNZmJESE0tVGNzbERab1pIS292MHdmbnZWZzNJMnBXVTh1U09lMkdHaG9QWmgzSm5EdDNv?oc=5",
+      "published": "2026-12-08",
+      "priority": "금융관련",
+      "excerpt": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출 경향신문",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },

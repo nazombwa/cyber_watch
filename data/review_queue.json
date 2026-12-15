@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T10:32+09:00",
-    "candidate_count": 1227,
+    "generated_at": "2026-12-15T11:36+09:00",
+    "candidate_count": 1237,
     "counts": {
       "보험업권 검토": 17,
-      "금융권 검토": 155,
+      "금융권 검토": 157,
       "공공기관 검토": 57,
-      "기타 검토": 998
+      "기타 검토": 1006
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -488,6 +488,23 @@
       "keyword_evidence": [
         "해킹",
         "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "4c171e6b1436c63c",
+      "published": "2026-12-15",
+      "publisher": "보안뉴스",
+      "title": "금감원, 금융권 취약점 전문 분석 ‘디지털금융보안국’ 신설 추진",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148012",
+      "scope": "금융권 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
@@ -1750,6 +1767,33 @@
         "해킹",
         "유출",
         "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "4868545fe366b6a7",
+      "published": "2026-12-08",
+      "publisher": "구글뉴스 검색",
+      "title": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출 - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZSW1fclVuZU9JV2NmQkdJaTdVT0hCVzJkQmY4MTFlTGJOQ0Q4aUkzbXQ2R2tXTllYZ2lLQ1B5aF9PNmwzVzR3Y2UtbnhqMmx3TFJlcHpJWERtd9IBX0FVX3lxTE80aVJiZFB6Vm1IdGZTREpuR3Y2RTFsLXEzUHVsV2wyRUR6MDJNZmJESE0tVGNzbERab1pIS292MHdmbnZWZzNJMnBXVTh1U09lMkdHaG9QWmgzSm5EdDNv?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [
+        {
+          "name": "NHN페이코",
+          "category": "전자금융업 관련"
+        }
+      ],
+      "suggested_action": "기존 사고 후속 여부 검토",
+      "possible_existing_incidents": [
+        {
+          "incident_id": "payco-20261129",
+          "name": "NHN페이코"
+        }
+      ],
+      "keyword_evidence": [
+        "유출"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
@@ -4975,9 +5019,9 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
-      "candidate_id": "9d76b3dd41128bb9",
+      "candidate_id": "453d73234debcb91",
       "published": "2026-12-15",
-      "publisher": "구글뉴스 검색",
+      "publisher": "보안뉴스",
       "title": "법무부, 하위 홈페이지 노린 해킹 공격 당해... 외국인 1.2만명 유출 - 보안뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXY25tY2QzZ04xLTNzRHBBY1RpN2pwMkRqdF8ybFd6d3lTX3hTRWFselAta0g5OUFFSTdYdTVKNmFJR2t3T2s1WUFRei1sZklDNDVEUjdpUk5RaFRSWl9JNmdOTVNmOEFscnZz?oc=5",
       "scope": "기타 검토",
@@ -5005,24 +5049,6 @@
       "possible_existing_incidents": [],
       "keyword_evidence": [
         "해킹"
-      ],
-      "verification": "미검증",
-      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
-    },
-    {
-      "candidate_id": "453d73234debcb91",
-      "published": "2026-12-15",
-      "publisher": "보안뉴스",
-      "title": "법무부, 하위 홈페이지 노린 해킹 공격 당해... 외국인 1.2만명 유출 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXY25tY2QzZ04xLTNzRHBBY1RpN2pwMkRqdF8ybFd6d3lTX3hTRWFselAta0g5OUFFSTdYdTVKNmFJR2t3T2s1WUFRei1sZklDNDVEUjdpUk5RaFRSWl9JNmdOTVNmOEFscnZz?oc=5",
-      "scope": "기타 검토",
-      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
-      "mentioned_organizations": [],
-      "suggested_action": "신규 사고 여부 검토",
-      "possible_existing_incidents": [],
-      "keyword_evidence": [
-        "해킹",
-        "유출"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
@@ -5130,6 +5156,168 @@
         "해킹",
         "유출",
         "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "f2b23f42f14b3f50",
+      "published": "2026-12-15",
+      "publisher": "보안뉴스",
+      "title": "한미약품그룹, 해킹으로 고객·주주 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148014",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보",
+        "사이버 공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "167db1dd26c782b0",
+      "published": "2026-12-15",
+      "publisher": "보안뉴스",
+      "title": "티오리, 네이버·네이버페이 ‘진트’ 공급하고 보안 MOU",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148013",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "da7497533f3a6370",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "[긴급] 랜섬웨어 조직 메타인크립터, 보안기업 한싹·KCC정보통신 등 국내 기업 5곳 해킹 주장",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210247",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "침해",
+        "랜섬웨어"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "d8686cdae23f4d64",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "비트 개발 서버 해킹에 AI 코딩 도구도 표적…클로드 코드·코덱스 인증정보 노려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210246",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "dfcf57981fefee35",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "딜로이트 미국 법인 침해사고 발생…직원 급여자료 무단 접근 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210245",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "7350378597637ee7",
+      "published": "2026-12-15",
+      "publisher": "보안뉴스",
+      "title": "한미약품그룹, 해킹으로 고객·주주 개인정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KazZJQUROSVBhdU9wUENmcW53RkFSbU9XX2N0ZGNaU2ZzRGR3X19ySEFJV3RGZHVoUDg1ZjFoV3BoUGx2b25TSUxQMFluVlZhOHZhY0J6S1dIa2djMzJTMTNveUdxVEVKZlhZ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "403f59963dde49a1",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "[긴급] 랜섬웨어 조직 메타인크립터, 보안기업 한싹·KCC정보통신 등 국내 기업 5곳 해킹 주장 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rOVF0dVdFSTZlSXRWTnQzS3Y0MkVXTWphcDFkUWFxemNwczE3ZWotMS1VckVuSVhxUjNudmJRNFJ2VUNHZUlybU8zcEdIcFNDWHhHbjh1MWtlTnBSZWdDWVBCdkhSREt0bDE0Tg?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "랜섬웨어"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "eb9ffb42378954b9",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "비트 개발 서버 해킹에 AI 코딩 도구도 표적…클로드 코드·코덱스 인증정보 노려 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rbDFISGUzWWtXOVBQSy1JRDc0NlhTQ3ZtdTRKRERSVzB1QWxLVVBhUFZJazZqUXFqVWlkYzk1OFFsVFBsN2RsWmNMYzEzZ2QyZFJWZk1RUHN2OXdWcml5cmpfOGE0aFdzTXN6Zw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "ed2122091a54db4d",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "딜로이트 미국 법인 침해사고 발생…직원 급여자료 무단 접근 확인 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WU2lHbW5WUUFUeGVSNS0tT21KNGFwY3A1VVliQkFKZWtsTnFqQkZVVjZnaWRCRlJjc3hqLWdPTlFwM3ZWVnA5TnZLdVdUbVR3WXZPTjhlel9fRU01cmFGSHowcWhIbjVhOWxIeA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "침해"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
