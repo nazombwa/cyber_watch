@@ -1,6 +1,6 @@
 {
   "version": 6,
-  "built_at": "2026-12-15T07:44:11+09:00",
+  "built_at": "2026-12-15T10:32:55+09:00",
   "incidents": [
     {
       "id": "global-financial-sales-20261211",
@@ -202,6 +202,12 @@
           "title": "현대카드 80만명 정보 유출…'핵심 전산망' 밖 보안 사각지대 노출 - 뉴스핌",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LSWU3Q0FXUnNzUzlNOWg4WHdjOEFtcG5fTEM5dHZGaXFvQXVXeEozb2xuNGNFVlRqVzU0UE82WkpCWlM0aG45SlJKcnJDMUJkWHlWNURhems5dVBC?oc=5",
           "date": "2026-12-09"
+        },
+        {
+          "publisher": "구글뉴스 검색",
+          "title": "현대카드, 해킹으로 가맹점주 개인정보 80여만건 유출 - 연합뉴스",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fTG5ycDBHcXJMcG1YNHFXell3U29JMDBIdXUtcElSbDhuVHYzNEx5Qi1ZamVsMlJ5OThGX2VXY0JGYlI0YmpWV2FUNEtuQWJ6cHJYa19JaTc1QmvSAWBBVV95cUxQLV91TndOZTRrZWhaTzA2ZXk2MzVUS1dfQ3Qzb3pqRnpwVXR0Q0JzV1pwUUZ0cm9Zd2J2UnJxeURVUUIyY1FuYURJV3ZwcktYS2tDTFNVT3EwS2JvNG1OMnU?oc=5"
         }
       ],
       "updates": [

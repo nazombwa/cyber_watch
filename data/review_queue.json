@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T07:44+09:00",
-    "candidate_count": 1204,
+    "generated_at": "2026-12-15T10:32+09:00",
+    "candidate_count": 1227,
     "counts": {
       "보험업권 검토": 17,
-      "금융권 검토": 151,
-      "공공기관 검토": 54,
-      "기타 검토": 982
+      "금융권 검토": 155,
+      "공공기관 검토": 57,
+      "기타 검토": 998
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -444,6 +444,51 @@
         }
       ],
       "keyword_evidence": [],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "9dc2c9dd383f020d",
+      "published": "2026-12-15",
+      "publisher": "보안뉴스",
+      "title": "호주 에너지 분야 공과금 앱 공격받아...무단 접근 확인하고 시스템 닫아",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148006",
+      "scope": "금융권 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "사이버 공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "574a737effa76fd0",
+      "published": "2026-12-15",
+      "publisher": "구글뉴스 검색",
+      "title": "[금융권 해킹①] NHN페이코, 606만명 정보유출 \"국민 10명중 1명꼴\" - 데일리브리프",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QVWhaQWFRLWtnNkgxQ05Ba3Z2T0UtM0hKN1BjUDlhXzNCaHREYldvRjM3Q05DcjhSZ2RQa29laVY2UktUalhVa0VTQVlBVVRXem1Ed2pjc2JfMFNwVmJBLUlSdTVWeHRQcFcwdG5n?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [
+        {
+          "name": "NHN페이코",
+          "category": "전자금융업 관련"
+        }
+      ],
+      "suggested_action": "기존 사고 후속 여부 검토",
+      "possible_existing_incidents": [
+        {
+          "incident_id": "payco-20261129",
+          "name": "NHN페이코"
+        }
+      ],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
@@ -1648,6 +1693,57 @@
         {
           "incident_id": "payco-20261129",
           "name": "NHN페이코"
+        }
+      ],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "b897a00ddcb72d0d",
+      "published": "2026-12-08",
+      "publisher": "구글뉴스 검색",
+      "title": "페이코 해킹에 AI 도구 '아르텍스' 사용 정황…IP서 관측 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMd19GbG9CdTFRVzRrWG9kcUNjTllSWlRWb04zbDFIcHBPOTVsa1J5WnhrRmtNTVBhV0NYeHhnR2JZaGEtVmRSYlBCZTFBeTh1T0VRMFU1QmtYcWc?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [
+        {
+          "name": "NHN페이코",
+          "category": "전자금융업 관련"
+        }
+      ],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "06a96991c5431914",
+      "published": "2026-12-08",
+      "publisher": "구글뉴스 검색",
+      "title": "현대카드, 해킹으로 가맹점주 개인정보 80여만건 유출 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fTG5ycDBHcXJMcG1YNHFXell3U29JMDBIdXUtcElSbDhuVHYzNEx5Qi1ZamVsMlJ5OThGX2VXY0JGYlI0YmpWV2FUNEtuQWJ6cHJYa19JaTc1QmvSAWBBVV95cUxQLV91TndOZTRrZWhaTzA2ZXk2MzVUS1dfQ3Qzb3pqRnpwVXR0Q0JzV1pwUUZ0cm9Zd2J2UnJxeURVUUIyY1FuYURJV3ZwcktYS2tDTFNVT3EwS2JvNG1OMnU?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [
+        {
+          "name": "현대카드",
+          "category": "카드"
+        }
+      ],
+      "suggested_action": "기존 사고 후속 여부 검토",
+      "possible_existing_incidents": [
+        {
+          "incident_id": "hyundai-card-20261208",
+          "name": "현대카드"
         }
       ],
       "keyword_evidence": [
@@ -3738,6 +3834,59 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "7ff94bda086c75e5",
+      "published": "2026-12-15",
+      "publisher": "보안뉴스",
+      "title": "글로벌 AI 악용 해킹 공격에 사이버 위기경보 ‘관심’ → ‘주의’",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148000",
+      "scope": "공공기관 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보",
+        "사이버공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "e74eb82f7ca715d6",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "미 특허상표청, 서버 침입 확인…아르텍스 공격 기록엔 미 정부 서버 81대",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210243",
+      "scope": "공공기관 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "침해"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "98807674b1cd58aa",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "미 특허상표청, 서버 침입 확인…아르텍스 공격 기록엔 미 정부 서버 81대 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yQ0pfMExTdGdJdVFYcjRVcnhWdjNtRW5ZdEc3WThTVlhWaXpNdUFjaUhnUXdaU2djZFRBRnhTanBfdFgxcUNaZkJtVG1zU3dzX0kxejlNdlY3Q1NZX0FXNC1GdjJTOW9PS21ESg?oc=5",
+      "scope": "공공기관 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "dbeef1eacdbb7906",
       "published": "2026-12-14",
       "publisher": "보안뉴스",
@@ -4700,6 +4849,279 @@
       "title": "[단독 후속] 데일리시큐 19일 최초 보도한 한국전력 해킹, 152만 명 개인정보 유출로 확인…다크웹 게시물과 DB 유통 가능성 조사해야",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=209657",
       "scope": "공공기관 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "0636eadca62e61e8",
+      "published": "2026-12-15",
+      "publisher": "보안뉴스",
+      "title": "법무부, 하위 홈페이지 노린 해킹 공격 당해... 외국인 1.2만명 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147996",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "d314ea2a542a9da4",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "일본 JBCC 클라우드 침해…협력사 16곳·고객사 42곳 API 키 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210244",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "7b51209fe59e2ffc",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "12개국, 아키라 랜섬웨어 서버·도메인 300개 이상 압수·차단",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210242",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "랜섬웨어"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "3bce88fd4e2f0eb6",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "힐리언스 선마을 ERP 시스템 해킹…임직원·협력사 개인정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210240",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "36ffec1fcc587860",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "한미약품 해킹으로 개인정보 유출…주민등록번호·계좌번호·건강 및 의료정보 포함",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210239",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보",
+        "사이버 공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "919367eeca251eea",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "법무부 출입국 관련 홈페이지 3곳 해킹 공격…외국인 약 1만2천명 개인정보 유출 추정",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210238",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "9d76b3dd41128bb9",
+      "published": "2026-12-15",
+      "publisher": "구글뉴스 검색",
+      "title": "법무부, 하위 홈페이지 노린 해킹 공격 당해... 외국인 1.2만명 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXY25tY2QzZ04xLTNzRHBBY1RpN2pwMkRqdF8ybFd6d3lTX3hTRWFselAta0g5OUFFSTdYdTVKNmFJR2t3T2s1WUFRei1sZklDNDVEUjdpUk5RaFRSWl9JNmdOTVNmOEFscnZz?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "8f8f52dc3f50eeb7",
+      "published": "2026-12-15",
+      "publisher": "보안뉴스",
+      "title": "글로벌 AI 악용 해킹 공격에 사이버 위기경보 ‘관심’ → ‘주의’ - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PbGZ4a3ZiTFU5OU5nc0VNNGVPaUJ3YnBBNTgtQWlsT01zNkl3UnM4M1dFTDBjTmNGbDM0TjFJMlcwaXpsMkwydUFYR2x2TGJ4WFg4MWFmU1VLal8zUzlnemIzMHp0Q09FdWk4?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "453d73234debcb91",
+      "published": "2026-12-15",
+      "publisher": "보안뉴스",
+      "title": "법무부, 하위 홈페이지 노린 해킹 공격 당해... 외국인 1.2만명 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXY25tY2QzZ04xLTNzRHBBY1RpN2pwMkRqdF8ybFd6d3lTX3hTRWFselAta0g5OUFFSTdYdTVKNmFJR2t3T2s1WUFRei1sZklDNDVEUjdpUk5RaFRSWl9JNmdOTVNmOEFscnZz?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "4c9795f0fb6c686d",
+      "published": "2026-12-15",
+      "publisher": "보안뉴스",
+      "title": "호주 에너지 분야 공과금 앱 공격받아...무단 접근 확인하고 시스템 닫아 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90VF9TZ0d4NW5oS05ZYzdyU0tIRXJPbkYtNm95M0kzSUxBV1kweVhaSTdnOTh3SFV2TzNJZkJHeWQ0NEcwckc0ekM4WWxmY0ZIZTNaS2RMdWtsSFc4SzJVZl9wY044X0d2am9V?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "72094e55d101a2ae",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "힐리언스 선마을 ERP 시스템 해킹…임직원·협력사 개인정보 유출 가능성 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByX1Y0ZG9uRlJ0S01xV09oWWx1U2V5eDFRbDg0Mi1SNGNzMk5uVVVrSzNSUTlBQ0xfYS1pM2FxdjRWb2hNR0o3NWVzTXBZV1BucEU4Vm1tRFhEOEx3b1o4YW05c1hnaDAxb2xuaA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "e4f15e06e2caebb4",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "법무부 출입국 관련 홈페이지 3곳 해킹 공격…외국인 약 1만2천명 개인정보 유출 추정 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjd2R3OXNraGdDcWhBdnlCVnF5aTJDclJUUXBibjZmdDktajRwUTVaVHFEcEFGRnVGMkdmU0RfMkVnaDFHMnBIdi1VODFiR2dHZ3RjVW1vbzZSZEhVNURaUzlLcHkzdkh3NzJwbg?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "f7e47e26e7fbc66f",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "12개국, 아키라 랜섬웨어 서버·도메인 300개 이상 압수·차단 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2UHcyaWhaczdLRGVuYVd2SW5wdDQxU0NKWkJlbU4ydUJLZnM3NEt3eDFBeGZ3aHF2SUlxaWRoUTVvYmZQNzk1T29Tc3JINDRra1VidFl1bjQ0X1pBNFdNa3NfWGgwbnF0RnQwcA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "랜섬웨어"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "ae719d1a7fd6f169",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "일본 JBCC 클라우드 침해…협력사 16곳·고객사 42곳 API 키 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pU2lzX3lCeHdfbjFzenQxeXdTTFhaQnJrdGFadUJ1X0pxVjBkSlBzSWZOd0dlbnVqTnB4TUNwOHRNZUtKVTVSSzFrMTRGNk9GallCd3p2cFdWeE41ZzVvT240NFNZV2NLN0d2cw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "6765b629e027e7b2",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "한미약품 해킹으로 개인정보 유출…주민등록번호·계좌번호·건강 및 의료정보 포함 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44cEFUUTd1bkkyLUFRSVcxZWFkZFFJT1dSeGRyRnRMWWNrWC02ektPZzhIVFRRd0QtZXN5R0NuUWg3WEN0RnFPQVVPSm9JQW9XVTEtamlzSkhHRlZWb3ZFUWtoaV9IZ1RBRjlwRg?oc=5",
+      "scope": "기타 검토",
       "incident_language": "정보유출 언급 · 사실관계 확인 필요",
       "mentioned_organizations": [],
       "suggested_action": "신규 사고 여부 검토",
@@ -10374,6 +10796,24 @@
       "keyword_evidence": [
         "유출",
         "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "d405c96e0f51a8e2",
+      "published": "2026-12-09",
+      "publisher": "구글뉴스 검색",
+      "title": "호주 최대 유통업체 해킹…온라인쇼핑 마비·1400만명 유출 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJa2pmR1MxYS1QSnp4UzUxWlk0ZGZKbGpsYUZIYWZFRzVWT2RNeGRNeFZ6VWFTSF8tQjU4ZFJKYzhFRnc5eHhfaklUUGNWck9NbHZVamVzOHUtUG9yaHNRMTdaSDZTa1AwdlZYc08wbw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
