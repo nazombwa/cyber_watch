@@ -1,12 +1,17 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-15T11:36+09:00",
-    "successful_feeds": 6,
+    "last_attempt": "2026-12-15T16:01+09:00",
+    "successful_feeds": 5,
     "failed_feeds": [],
-    "new_candidates": 7,
+    "new_candidates": 17,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
-    "failed_sources": [],
+    "failed_sources": [
+      {
+        "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+        "error": "HTTP Error 429: Too Many Requests"
+      }
+    ],
     "source_stats": [
       {
         "source": "https://www.boannews.com/rss/S1N2.xml",
@@ -21,17 +26,12 @@
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 36
+        "matching_articles": 33
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 19
-      },
-      {
-        "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
-        "status": "ok",
-        "matching_articles": 100
+        "matching_articles": 20
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
@@ -41,18 +41,29 @@
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 26
+        "matching_articles": 22
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 24
+        "matching_articles": 17
       }
     ],
-    "search_last_attempt": "2026-12-15T11:36+09:00",
-    "search_requests_succeeded": 4,
-    "search_errors": [],
-    "search_added": 4,
+    "search_last_attempt": "2026-12-15T16:01+09:00",
+    "search_requests_succeeded": 2,
+    "search_errors": [
+      {
+        "publisher": "보안뉴스",
+        "period": "2026-12-13..2026-12-16",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "publisher": "데일리시큐",
+        "period": "2026-12-13..2026-12-16",
+        "error": "HTTP Error 429: Too Many Requests"
+      }
+    ],
+    "search_added": 8,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -385,6 +396,267 @@
       "published": "2026-12-15",
       "priority": "기타",
       "excerpt": "딜로이트 미국 법인 침해사고 발생…직원 급여자료 무단 접근 확인 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "9d164b9c396602f3",
+      "publisher": "보안뉴스",
+      "title": "‘스캠’ 추정 랜섬웨어, 국내 5곳 기업 공격 주장... 한싹·KCC 인포 등",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148018",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "‘메타인크립터’(Metaencryptor)로 식별된 랜섬웨어 조직이 국내 5곳 기업을 공격했다고 금전을 요구하며 협박하고 있다. 그러나 해당 기업들은 피해 사실이 없어 보안 대응팀의 혼선을 유도하기 위한 스캠성 공격으로 추정된다. 메타인크립터는 14일 자신들의 다크웹 유출 전용 사이트(DLS)에 △한싹 △KCC 인포메이션 △두원 △신우 ENG △아이커머(아이커머네트놀러지)의 내부 데이터를 탈취했으며, 6일간의 협상 기한을 걸어둔 것으로 나타났다. 하지만 한싹 등 일부 기업에서 침해 정황이 없는 것으로 확인돼 허위 공격일 가능성에 힘",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d03033ce3080f618",
+      "publisher": "보안뉴스",
+      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148011",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "인공지능(AI) 해킹 도구를 동원한 공격자가 마이크로소프트 웹서버 소프트웨어 IIS의 결함을 악용해 12월 9일부터 미국 정부 서버 수십 대를 뚫었다.미국 특허청은 이 공격에 뚫린 사실을 확인하며 피해는 “매우 제한적”이었다고 밝혔다. 공격 관련 자료를 보면 뚫린 정부 도메인 중엔 항공우주국(NASA)과 국립공원관리청, 에너지부도 있었다. 에너지부는 사실관계를 확인하고 있으며 시스템 보호 조치는 이미 마쳤다고 밝혔다. NASA는 개별 취약점 보고엔 통상 답하지 않는다며 침해 여부를 밝히지 않았다. 공격 기록엔 오크리지국립연구소와 네",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "02749be22c3f6458",
+      "publisher": "보안뉴스",
+      "title": "펜타시큐리티, ‘사이버 공격 식별 국제 기준’ 마련... 사이버위협얼라이언스·스팀슨센터 연구 참여",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148017",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "사이버보안 전문기업 펜타시큐리티가 ‘사이버 공격 식별 국제 기준’ 마련에 나선다.펜타시큐리티는 글로벌 사이버보안 협력 조직 사이버위협얼라이언스(CTA)와 미국의 국제 안보 정책 연구기관 스팀슨센터가 공동으로 추진한 사이버 공격 주체 식별 연구에 참여했다고 15일 밝혔다.이번 연구는 민간 보안 기업들이 사이버 공격의 배후를 추적할 때 활용하는 분석 절차와 방법론을 점검하고, 업계 전반에 통용될 모범 사례를 도출하기 위해 진행됐다. 사이버 위협 분석의 신뢰성과 일관성을 높이고, 국제 공통 기준 수립을 위한 토대를 마련하는 게 목적이다.",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3146d21a5187992d",
+      "publisher": "데일리시큐",
+      "title": "[이슈체크] 랜섬웨어 조직 메타인크립터가 지목한 국내 기업 3곳, 다우오피스 이용 정황…11월 해킹 사건과 연관성 조사 필요",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210263",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "랜섬웨어 공격 조직 메타인크립터(MetaEncryptor)가 최근 국내 기업들을 잇따라 해킹했다고 주장한 가운데, 피해 주장 명단에 오른 일부 기업에서 다우기술의 기업용 그룹웨어 다우오피스(DAOU Office) 이용 정황이 확인됐다. 지난 11월 다우오피스 PC메신저 업데이트 경로를 통해 악성코드가 유포된 사건과 관련해 고객사 대상 후속 침해가 발생했는지 면밀한 조사가 필요해 보인다.15일 데일리시큐는 메타인크립터가 공개한 국내 기업 중 KCC정보통신, 에스엠인포메이션, 지엔소프트가 다우오피스의 서비스형 소프트웨어(SaaS) 버전",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "85baec94c095b931",
+      "publisher": "데일리시큐",
+      "title": "아트박스 온라인몰 ‘품(POOM)’ 해킹…회원 약 4만6천명 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210262",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "아트박스가 운영하는 온라인 쇼핑몰 ‘품(POOM)’이 외부 해킹 공격을 받아 회원 약 4만6000명의 개인정보가 유출됐다.15일 공개된 사고 관련 내용에 따르면 지난 9일 오전 1시경 외부 공격자가 웹방화벽(WAF)의 보안 필터를 우회해 회원 개인정보에 접근한 것으로 확인됐다.유출된 개인정보는 ▲이름 ▲로그인 아이디 ▲휴대전화번호 ▲이메일 주소 ▲단방향 해시(Hash) 처리된 비밀번호 등 총 5개 항목이다.아트박스는 사고 인지 이후 침해 경로를 차단하고 접속 인증 절차를 강화하는 등 긴급 보안 조치를 실시했다. 개인정보보호위원회와",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e3abaa912e627396",
+      "publisher": "데일리시큐",
+      "title": "정부, 사이버위기 경보 ‘주의’로 상향…공공기관 비상대응태세 강화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210259",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "인공지능을 악용한 사이버공격이 세계적으로 확산하고 국내에서도 기업과 공공기관을 대상으로 한 해킹 및 개인정보 유출 사고가 잇따르면서 국가 사이버위기 경보가 상향됐다는 소식이 나왔다.국가사이버안보센터(NCSC)는 12월 15일부터 2027년 1월 14일까지 사이버위기 경보를 기존 ‘관심’에서 ‘주의’ 단계로 상향하고, 기간 종료 시점에 위협 수준을 재평가할 것으로 알려졌다.‘주의’는 침해사고가 여러 기관으로 확산될 가능성이 높아져 국가 정보시스템 전반의 보안태세 강화가 필요한 단계다.각급 공공기관에는 비상대응체계 가동, 보안 취약점",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "fb3debc3beae5912",
+      "publisher": "데일리시큐",
+      "title": "금감원, ‘디지털금융보안국’ 신설 추진…AI 해킹 대응·금융권 보안감독 강화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210257",
+      "published": "2026-12-15",
+      "priority": "금융관련",
+      "excerpt": "금융감독원이 금융권을 대상으로 한 연쇄 해킹 사고와 인공지능을 악용한 사이버공격에 대응하기 위해 보안 전담 조직 신설을 추진한다. 기존 침해사고 발생 이후 검사와 제재 중심의 대응에서 벗어나 금융회사의 보안 취약점을 사전에 파악하고 사고 예방을 위한 감독 기능을 강화하겠다는 취지다.15일 금융권에 따르면 금융위원회와 금융감독원은 연말 조직개편을 통해 금감원 디지털·IT 부문 산하에 ‘디지털금융보안국(가칭)’을 신설하는 방안을 협의 중이다. 기존 IT검사국과 전자금융검사국을 디지털금융검사 1·2국으로 재편하는 방안도 검토하고 있다.■",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "80c82172ceb65186",
+      "publisher": "데일리시큐",
+      "title": "NHN클라우드, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL VPN 장비 교체 예정",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210256",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "NHN클라우드(NHN Cloud)가 광주 리전에서 발생한 사이버 침해사고 이후 보안 강화 조치를 진행하고 있는 가운데 오는 22일 공공기관용 클라우드 서비스의 판교 리전을 대상으로 SSL VPN 장비 교체 및 업그레이드 작업을 실시한다.스마일서브는 14일 공식 공지를 통해 오는 22일 오전 0시부터 오전 2시까지 총 2시간 동안 NHN클라우드 공공기관용 SSL VPN 장비 교체 및 업그레이드 작업이 진행된다고 밝혔다.작업 시간 중 SSL VPN 연결이 2~3회 단절될 수 있으며 재접속을 통해 서비스를 이용할 수 있다. 사용자 SSL",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "546435dacb0b8321",
+      "publisher": "데일리시큐",
+      "title": "스노우피크 일본 본사 시스템 침해…한국 회원정보 유출 가능성 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210255",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "일본 아웃도어·캠핑용품 전문기업 스노우피크(Snow Peak)의 글로벌 멤버십 관리 시스템에서 외부 해킹 공격으로 일부 회원 관련 데이터가 전송된 정황이 확인됐다. 한국 회원정보도 접근 대상에 포함된 것으로 파악됐으나 실제 개인정보 반출 여부와 피해 회원 규모는 확인되지 않았다.스노우피크 일본 본사와 스노우피크코리아는 개인정보 유출 가능성 안내문을 통해 일본 본사가 운영·관리하는 글로벌 멤버십 등급 및 포인트 관리 시스템(GMP)에서 비정상적인 회원 검색 API 호출이 발생했다고 밝혔다.사고 발생 기간은 지난 10월 29일부터 11",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "006fef0114a05048",
+      "publisher": "데일리시큐",
+      "title": "레드햇, 미공개 자바 취약점 1,000건 이상 발견·수정…AI 시대 보안 대응 강화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210252",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "레드햇이 인공지능 기반 보안 분석 기술과 오픈소스 엔지니어링 역량을 결합해 기존에 알려지지 않았던 소프트웨어 취약점 1,000건 이상을 발견하고 수정했다. 자율형 AI 에이전트를 활용한 사이버공격 위협이 커지는 가운데 취약점 탐지를 넘어 기업의 실제 운영 환경에 적용할 수 있는 보안 패치 제공에 나선 것이다.레드햇은 15일 라이트웰(Lightwell)을 통해 신규 취약점 1,000건 이상을 발견·수정하고, 이를 기업의 자바(Java) 운영 환경에 적용할 수 있는 패키지 형태로 제공했다고 밝혔다.앞서 지난 10월 레드햇과 IBM은 라",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "050e4715f502bbf6",
+      "publisher": "데일리시큐",
+      "title": "제주도시가스 랜섬웨어 공격 피해…고객 개인정보·자동이체 계좌정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210250",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "제주도시가스가 랜섬웨어 공격을 받아 고객 개인정보가 유출됐을 가능성이 있는 것으로 확인됐다. 유출 가능 항목에는 고객의 이름과 연락처, 주소 등 기본 개인정보뿐 아니라 자동이체 신청 고객의 계좌번호와 예금주 정보, 가스 사용량 및 결제기록까지 포함됐다.제주지역 도시가스 공급업체인 제주도시가스는 11일 ‘개인정보 유출(가능성) 안내 및 사과말씀’을 통해 외부 비인가자가 회사 정보시스템에 불법적으로 접근해 고객 개인정보가 유출됐을 가능성을 확인했다고 밝혔다.회사 측에 따르면 지난 10일 오후 10시경 랜섬웨어 공격에 따른 개인정보 유출",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0243908c4270006b",
+      "publisher": "데일리시큐",
+      "title": "펜타시큐리티, CTA·스팀슨센터와 사이버 공격 주체 식별 국제 기준 연구 참여",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210249",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "사이버보안 전문기업 펜타시큐리티가 글로벌 사이버보안 협력 조직인 사이버위협얼라이언스(Cyber Threat Alliance, CTA)와 미국 국제 안보 정책 연구기관 스팀슨센터(Stimson Center)가 공동으로 추진한 사이버 공격 주체 식별 연구에 참여했다고 밝혔다.이번 연구는 민간 보안기업들이 사이버 공격의 배후를 추적하는 과정에서 활용하는 분석 절차와 방법론을 점검하고 업계 전반에 적용할 수 있는 모범 사례를 도출하기 위해 진행됐다. 사이버 위협 분석의 신뢰성과 일관성을 높이고 국제 공통 기준 수립을 위한 토대를 마련하는",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1476c4f52347af0c",
+      "publisher": "데일리시큐",
+      "title": "쿤텍, AI 사이버공방 핵심기술 개발…대규모 가상 사이버전장 구현",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210248",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "사이버보안 전문기업 쿤텍(대표 방혁준)이 인공지능 기반 사이버 공격과 방어 기술을 학습하고 검증할 수 있는 이기종 가상 사이버전장 생성 및 통합관리 기술을 고도화하고 있다고 15일 밝혔다.쿤텍은 한국전자통신연구원(ETRI)이 주관하는 정부 연구개발사업 ‘자가진화형 AI 기반 사이버 공방 핵심원천기술 개발’ 과제에 공동연구개발기관으로 참여하고 있다.이번 사업은 AI를 활용해 사이버 공격과 방어 과정을 자동화하고 다양한 사이버 위협 상황에 대응할 수 있는 자가진화형 사이버공방 기술을 확보하는 것이 목표다. 실제 정보통신기술(ICT) 인",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "19a65c71eba19edc",
+      "publisher": "구글뉴스 검색",
+      "title": "아트박스 온라인몰 '품' 해킹…회원 4.6만명 개인정보 유출 - www.ebn.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDaXZSOUpMUlkxX25ycXBXLUUxZWJoOFJYRjMwV3YySl9SMG1jQWFZRjh3Rkh1OHFCSzBNT3NiM056bVdqT0lkQll3eUp2bDZHTDNWY0JxMm9fOHNEdm95dHZQWHlveHlG?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "아트박스 온라인몰 '품' 해킹…회원 4.6만명 개인정보 유출 www.ebn.co.kr",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "294546992e35b5ba",
+      "publisher": "구글뉴스 검색",
+      "title": "트레저 협력사 해킹...고객 11만명 정보 유출 - 디지털애셋",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10YUYzN2xYU2JWbnlIV3hwd1VVay1uLWVCY29DRWpJSnJzMFdwU1F2bURlUFpkOHRiQklVekRvdXJtbjZKV3RQMjcxRTU2MVZySmctU21wWGdXcXRNYzFybVpKYVFaWTVfQTVONkRFTDA3QQ?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "트레저 협력사 해킹...고객 11만명 정보 유출 디지털애셋",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "fd1a0a32ec3ead42",
+      "publisher": "보안뉴스",
+      "title": "‘스캠’ 추정 랜섬웨어, 국내 5곳 기업 공격 주장... 한싹·KCC 인포 등 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vU0tka1kwM2psN05jTzlSOWtRU2p3MVJRV1ZpUzVPeFF5LXFFYmk1Y21HUmFyZEphTWp3SWZRRzRaMTVJdWZ3R0JUYi1Wck80ZVdfZ2RpRGJGVUh1WTJtbEdtcU1idk83aXVz?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "‘스캠’ 추정 랜섬웨어, 국내 5곳 기업 공격 주장... 한싹·KCC 인포 등 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "1d7d675019fb1df1",
+      "publisher": "보안뉴스",
+      "title": "펜타시큐리티, ‘사이버 공격 식별 국제 기준’ 마련... 사이버위협얼라이언스·스팀슨센터 연구 참여 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zMjlncEpUZDFjUGt1QU9JbWpLNmtvbXcwdzcwNTBNWER4djUzQ1FhQlgwT29qM3A3dThrbU40NDR1UWRfWnJDZ1haRGRRQTFkR0NWVWdmSjg0VzdrcUZRbTA4N3BJNVFzckw4?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "펜타시큐리티, ‘사이버 공격 식별 국제 기준’ 마련... 사이버위협얼라이언스·스팀슨센터 연구 참여 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "456311115ec42d50",
+      "publisher": "데일리시큐",
+      "title": "아트박스 온라인몰 ‘품(POOM)’ 해킹…회원 약 4만6천명 개인정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0enhKMHdaYmt3cTBVQ001R2l4cGtOa0dyYkI1ZHN2aXljaWt1UmQwVVAwM1dFTGoxT1h6RkRKUjh4SkYybUxVWnM0b3dQbHBNbTZPNkY2bHR4ZDV4aGJwUkdLdW9Wc2RmclJ5MA?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "아트박스 온라인몰 ‘품(POOM)’ 해킹…회원 약 4만6천명 개인정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "d0cde115be748efa",
+      "publisher": "데일리시큐",
+      "title": "스노우피크 일본 본사 시스템 침해…한국 회원정보 유출 가능성 확인 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05THh3V0ZxNmZKbVhwNTlXSWp4WGdnSXc0ZG5QU0xPQXJQc0t4bWVZUFJ1dURRLWlIWllDNHlpcTdBT2pGbE9EQWdaYjNwd2tUbU9HZHdZb1Q3RV82M09kSzZzNEthUFFwOF9nUw?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "스노우피크 일본 본사 시스템 침해…한국 회원정보 유출 가능성 확인 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "f5174901b7c4f31f",
+      "publisher": "데일리시큐",
+      "title": "[이슈체크] 랜섬웨어 조직 메타인크립터가 지목한 국내 기업 3곳, 다우오피스 이용 정황…11월 해킹 사건과 연관성 조사 필요 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtQkNPUVEzTzRYN21QeTFqWkdjZG9DLXBITUMzT2FMcC16dHhMaEwtanNtelRabHA4X2pLNHpuSkhfTUZ2VVh0ODFyV3ZQaTR4MXZiSlRadGUtUXdCUURCczdabm1aOFZrX2VsaA?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "[이슈체크] 랜섬웨어 조직 메타인크립터가 지목한 국내 기업 3곳, 다우오피스 이용 정황…11월 해킹 사건과 연관성 조사 필요 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "6e40b8cbc0eaac12",
+      "publisher": "데일리시큐",
+      "title": "펜타시큐리티, CTA·스팀슨센터와 사이버 공격 주체 식별 국제 기준 연구 참여 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40anBrMzRUWUNqVEprWGJNVGFXaVFBOFhEOEJGX3lOWTEwakNOb2diQ1BTR0JtM3NVMF80bUVrZzhiY3hVYy04SFdhcG51YTRxZzB4WVNDVjdpelFoczZqb01kVnFDQVJTejI4Xw?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "펜타시큐리티, CTA·스팀슨센터와 사이버 공격 주체 식별 국제 기준 연구 참여 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "ef7bc91ef6dd65bb",
+      "publisher": "데일리시큐",
+      "title": "금감원, ‘디지털금융보안국’ 신설 추진…AI 해킹 대응·금융권 보안감독 강화 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95Y1NjU0xjeFpDWEwyUmhLUjFLa29kMS1mbDBVeTVfRjhPVWxULWhYWkprczlmWUdOc3pTTDVxbWRLSHNmblVtYnJEamtMNXhkMURmbFFNU3VJcjVESmJFZTVZLXFwb1kyN0xoTQ?oc=5",
+      "published": "2026-12-15",
+      "priority": "금융관련",
+      "excerpt": "금감원, ‘디지털금융보안국’ 신설 추진…AI 해킹 대응·금융권 보안감독 강화 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "9c15f4c433a9829d",
+      "publisher": "데일리시큐",
+      "title": "NHN클라우드, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL VPN 장비 교체 예정 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yZDFDdE9ocXJsblRkWUtLWHFsaEp2ZDJ1MlZZNGJHMGdOVFF3VWgtTnB5Q3pLSGVKX2xtX2lrbXFIRmZxenZaV293QnBPaVh6aEotTVotajRpbWxFTTZ0dUR6V0pVU0doZGdYNQ?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "NHN클라우드, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL VPN 장비 교체 예정 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -3916,6 +4188,28 @@
       "published": "2026-12-10",
       "priority": "기타",
       "excerpt": "롯데온, 714만명 고객 개인정보 유출…주소ㆍ계좌 정보도 포함 MTN 머니투데이방송",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3c5b9f2a9061e1f7",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 고객 714만명 개인정보 유출 - 투데이신문",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zZWZ5RjJvRVBVZllEckt4N2V3Q3lCZmlpUUJ2a3ZOWHhYZzc0OTliUzBWWkk3dWpQWHVRUGJlc3p6bUN0RWNZUWp4c3VMY1VzclZMalFCbUVUWnZCdU9GNjRPSlpLa2hSMzZMMndoQdIBb0FVX3lxTE5zZWZ5RjJvRVBVZllEckt4N2V3Q3lCZmlpUUJ2a3ZOWHhYZzc0OTliUzBWWkk3dWpQWHVRUGJlc3p6bUN0RWNZUWp4c3VMY1VzclZMalFCbUVUWnZCdU9GNjRPSlpLa2hSMzZMMndoQQ?oc=5",
+      "published": "2026-12-10",
+      "priority": "기타",
+      "excerpt": "롯데온, 고객 714만명 개인정보 유출 투데이신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "8fcfa52da24a295b",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 고객 714만명 개인정보 유출… 배송지·공동현관 비밀번호 포함 - 천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50dmVLSmJQb3lOWGYtbUNudGVYV29EbGt6M3ZSbTF2bDh0cEVqZkZiNWFVWmVGSnAweWpxaXJpUXQ0dXZXV3lLRmcydnNDeHhtTEEyWXppLWVUQUVpSXllUUtzUVhFUmNiRXc?oc=5",
+      "published": "2026-12-10",
+      "priority": "기타",
+      "excerpt": "롯데온, 고객 714만명 개인정보 유출… 배송지·공동현관 비밀번호 포함 천지일보",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },

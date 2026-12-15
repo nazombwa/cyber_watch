@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T11:36+09:00",
-    "candidate_count": 1237,
+    "generated_at": "2026-12-15T16:01+09:00",
+    "candidate_count": 1262,
     "counts": {
       "보험업권 검토": 17,
-      "금융권 검토": 157,
-      "공공기관 검토": 57,
-      "기타 검토": 1006
+      "금융권 검토": 159,
+      "공공기관 검토": 61,
+      "기타 검토": 1025
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -498,6 +498,42 @@
       "publisher": "보안뉴스",
       "title": "금감원, 금융권 취약점 전문 분석 ‘디지털금융보안국’ 신설 추진",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148012",
+      "scope": "금융권 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "fb3debc3beae5912",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "금감원, ‘디지털금융보안국’ 신설 추진…AI 해킹 대응·금융권 보안감독 강화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210257",
+      "scope": "금융권 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "침해",
+        "사이버공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "ef7bc91ef6dd65bb",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "금감원, ‘디지털금융보안국’ 신설 추진…AI 해킹 대응·금융권 보안감독 강화 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95Y1NjU0xjeFpDWEwyUmhLUjFLa29kMS1mbDBVeTVfRjhPVWxULWhYWkprczlmWUdOc3pTTDVxbWRLSHNmblVtYnJEamtMNXhkMURmbFFNU3VJcjVESmJFZTVZLXFwb1kyN0xoTQ?oc=5",
       "scope": "금융권 검토",
       "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
       "mentioned_organizations": [],
@@ -3931,6 +3967,80 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "d03033ce3080f618",
+      "published": "2026-12-15",
+      "publisher": "보안뉴스",
+      "title": "패치 다음 날 13시간도 안 돼 정부 서버 81대 뚫려... 미국 특허청도 피해 확인",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148011",
+      "scope": "공공기관 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "침해"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "e3abaa912e627396",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "정부, 사이버위기 경보 ‘주의’로 상향…공공기관 비상대응태세 강화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210259",
+      "scope": "공공기관 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보",
+        "사이버공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "80c82172ceb65186",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "NHN클라우드, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL VPN 장비 교체 예정",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210256",
+      "scope": "공공기관 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "침해"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "1476c4f52347af0c",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "쿤텍, AI 사이버공방 핵심기술 개발…대규모 가상 사이버전장 구현",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210248",
+      "scope": "공공기관 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "사이버 공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "dbeef1eacdbb7906",
       "published": "2026-12-14",
       "publisher": "보안뉴스",
@@ -5318,6 +5428,314 @@
       "possible_existing_incidents": [],
       "keyword_evidence": [
         "침해"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "9d164b9c396602f3",
+      "published": "2026-12-15",
+      "publisher": "보안뉴스",
+      "title": "‘스캠’ 추정 랜섬웨어, 국내 5곳 기업 공격 주장... 한싹·KCC 인포 등",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148018",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해",
+        "랜섬웨어"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "02749be22c3f6458",
+      "published": "2026-12-15",
+      "publisher": "보안뉴스",
+      "title": "펜타시큐리티, ‘사이버 공격 식별 국제 기준’ 마련... 사이버위협얼라이언스·스팀슨센터 연구 참여",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148017",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "사이버 공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "3146d21a5187992d",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "[이슈체크] 랜섬웨어 조직 메타인크립터가 지목한 국내 기업 3곳, 다우오피스 이용 정황…11월 해킹 사건과 연관성 조사 필요",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210263",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "침해",
+        "랜섬웨어"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "85baec94c095b931",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "아트박스 온라인몰 ‘품(POOM)’ 해킹…회원 약 4만6천명 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210262",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "546435dacb0b8321",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "스노우피크 일본 본사 시스템 침해…한국 회원정보 유출 가능성 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210255",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "006fef0114a05048",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "레드햇, 미공개 자바 취약점 1,000건 이상 발견·수정…AI 시대 보안 대응 강화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210252",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "사이버공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "050e4715f502bbf6",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "제주도시가스 랜섬웨어 공격 피해…고객 개인정보·자동이체 계좌정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210250",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "랜섬웨어",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "0243908c4270006b",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "펜타시큐리티, CTA·스팀슨센터와 사이버 공격 주체 식별 국제 기준 연구 참여",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210249",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "사이버 공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "19a65c71eba19edc",
+      "published": "2026-12-15",
+      "publisher": "구글뉴스 검색",
+      "title": "아트박스 온라인몰 '품' 해킹…회원 4.6만명 개인정보 유출 - www.ebn.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDaXZSOUpMUlkxX25ycXBXLUUxZWJoOFJYRjMwV3YySl9SMG1jQWFZRjh3Rkh1OHFCSzBNT3NiM056bVdqT0lkQll3eUp2bDZHTDNWY0JxMm9fOHNEdm95dHZQWHlveHlG?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "294546992e35b5ba",
+      "published": "2026-12-15",
+      "publisher": "구글뉴스 검색",
+      "title": "트레저 협력사 해킹...고객 11만명 정보 유출 - 디지털애셋",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10YUYzN2xYU2JWbnlIV3hwd1VVay1uLWVCY29DRWpJSnJzMFdwU1F2bURlUFpkOHRiQklVekRvdXJtbjZKV3RQMjcxRTU2MVZySmctU21wWGdXcXRNYzFybVpKYVFaWTVfQTVONkRFTDA3QQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "fd1a0a32ec3ead42",
+      "published": "2026-12-15",
+      "publisher": "보안뉴스",
+      "title": "‘스캠’ 추정 랜섬웨어, 국내 5곳 기업 공격 주장... 한싹·KCC 인포 등 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vU0tka1kwM2psN05jTzlSOWtRU2p3MVJRV1ZpUzVPeFF5LXFFYmk1Y21HUmFyZEphTWp3SWZRRzRaMTVJdWZ3R0JUYi1Wck80ZVdfZ2RpRGJGVUh1WTJtbEdtcU1idk83aXVz?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "랜섬웨어"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "1d7d675019fb1df1",
+      "published": "2026-12-15",
+      "publisher": "보안뉴스",
+      "title": "펜타시큐리티, ‘사이버 공격 식별 국제 기준’ 마련... 사이버위협얼라이언스·스팀슨센터 연구 참여 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zMjlncEpUZDFjUGt1QU9JbWpLNmtvbXcwdzcwNTBNWER4djUzQ1FhQlgwT29qM3A3dThrbU40NDR1UWRfWnJDZ1haRGRRQTFkR0NWVWdmSjg0VzdrcUZRbTA4N3BJNVFzckw4?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "사이버 공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "456311115ec42d50",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "아트박스 온라인몰 ‘품(POOM)’ 해킹…회원 약 4만6천명 개인정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0enhKMHdaYmt3cTBVQ001R2l4cGtOa0dyYkI1ZHN2aXljaWt1UmQwVVAwM1dFTGoxT1h6RkRKUjh4SkYybUxVWnM0b3dQbHBNbTZPNkY2bHR4ZDV4aGJwUkdLdW9Wc2RmclJ5MA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "d0cde115be748efa",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "스노우피크 일본 본사 시스템 침해…한국 회원정보 유출 가능성 확인 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05THh3V0ZxNmZKbVhwNTlXSWp4WGdnSXc0ZG5QU0xPQXJQc0t4bWVZUFJ1dURRLWlIWllDNHlpcTdBT2pGbE9EQWdaYjNwd2tUbU9HZHdZb1Q3RV82M09kSzZzNEthUFFwOF9nUw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "f5174901b7c4f31f",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "[이슈체크] 랜섬웨어 조직 메타인크립터가 지목한 국내 기업 3곳, 다우오피스 이용 정황…11월 해킹 사건과 연관성 조사 필요 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtQkNPUVEzTzRYN21QeTFqWkdjZG9DLXBITUMzT2FMcC16dHhMaEwtanNtelRabHA4X2pLNHpuSkhfTUZ2VVh0ODFyV3ZQaTR4MXZiSlRadGUtUXdCUURCczdabm1aOFZrX2VsaA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "랜섬웨어"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "6e40b8cbc0eaac12",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "펜타시큐리티, CTA·스팀슨센터와 사이버 공격 주체 식별 국제 기준 연구 참여 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40anBrMzRUWUNqVEprWGJNVGFXaVFBOFhEOEJGX3lOWTEwakNOb2diQ1BTR0JtM3NVMF80bUVrZzhiY3hVYy04SFdhcG51YTRxZzB4WVNDVjdpelFoczZqb01kVnFDQVJTejI4Xw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "사이버 공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "9c15f4c433a9829d",
+      "published": "2026-12-15",
+      "publisher": "데일리시큐",
+      "title": "NHN클라우드, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL VPN 장비 교체 예정 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yZDFDdE9ocXJsblRkWUtLWHFsaEp2ZDJ1MlZZNGJHMGdOVFF3VWgtTnB5Q3pLSGVKX2xtX2lrbXFIRmZxenZaV293QnBPaVh6aEotTVotajRpbWxFTTZ0dUR6V0pVU0doZGdYNQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
@@ -10365,6 +10783,42 @@
       "publisher": "구글뉴스 검색",
       "title": "롯데온, 714만명 고객 개인정보 유출…주소ㆍ계좌 정보도 포함 - MTN 머니투데이방송",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wVDV1aWlYVHQwY25xTjhiX05HVHNVUnNiOHdzUWMxUmFKNkEySW93cWVlTTZzTU1rNFVibU42OVI5b0xGeWxlY1BNTzV1SDVLVW13bU1GQm9DZXBhZXpJ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "3c5b9f2a9061e1f7",
+      "published": "2026-12-10",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 고객 714만명 개인정보 유출 - 투데이신문",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zZWZ5RjJvRVBVZllEckt4N2V3Q3lCZmlpUUJ2a3ZOWHhYZzc0OTliUzBWWkk3dWpQWHVRUGJlc3p6bUN0RWNZUWp4c3VMY1VzclZMalFCbUVUWnZCdU9GNjRPSlpLa2hSMzZMMndoQdIBb0FVX3lxTE5zZWZ5RjJvRVBVZllEckt4N2V3Q3lCZmlpUUJ2a3ZOWHhYZzc0OTliUzBWWkk3dWpQWHVRUGJlc3p6bUN0RWNZUWp4c3VMY1VzclZMalFCbUVUWnZCdU9GNjRPSlpLa2hSMzZMMndoQQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "8fcfa52da24a295b",
+      "published": "2026-12-10",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 고객 714만명 개인정보 유출… 배송지·공동현관 비밀번호 포함 - 천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50dmVLSmJQb3lOWGYtbUNudGVYV29EbGt6M3ZSbTF2bDh0cEVqZkZiNWFVWmVGSnAweWpxaXJpUXQ0dXZXV3lLRmcydnNDeHhtTEEyWXppLWVUQUVpSXllUUtzUVhFUmNiRXc?oc=5",
       "scope": "기타 검토",
       "incident_language": "정보유출 언급 · 사실관계 확인 필요",
       "mentioned_organizations": [],
