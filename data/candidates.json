@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-16T10:24+09:00",
+    "last_attempt": "2026-12-16T21:50+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 1,
+    "new_candidates": 26,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -11,22 +11,22 @@
       {
         "source": "https://www.boannews.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 16
+        "matching_articles": 17
       },
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 27
+        "matching_articles": 28
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 34
+        "matching_articles": 35
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 20
+        "matching_articles": 19
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
@@ -41,18 +41,18 @@
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 21
+        "matching_articles": 15
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 25
+        "matching_articles": 20
       }
     ],
-    "search_last_attempt": "2026-12-16T10:24+09:00",
+    "search_last_attempt": "2026-12-16T21:50+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 0,
+    "search_added": 10,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -201,6 +201,312 @@
       "published": "2026-12-16",
       "priority": "기타",
       "excerpt": "CJ대한통운 오네 챗봇 개인정보 유출 확인…당초 제외했던 휴대전화번호도 유출 가능성 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "74dce28ca2ae46c5",
+      "publisher": "보안뉴스",
+      "title": "스마일게이트,이용자 개인정보 6935건 유출... 내부 시스템 비정상 접근",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148047",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "‘로스트아크’ 등 게임을 운영하는 게임사 스마일게이트에서 개인정보 유출 사고가 발생했다. 스마일게이트는 지난 13일 외부의 내부 시스템에 대한 비정상적인 접근으로 일부 이용자의 개인정보를 조회한 사실을 확인했다고 16일 밝혔다. 유출 항목은 이메일, 회원번호 등으로, 총 6935건이 유출된 것으로 파악됐다. 회사는 유출 사실 인지 직후 공격에 쓰인 IP를 차단하고 시스템에 대한 외부 접근을 차단했다. 피해 확산 방지를 위해 보안 강화 조치를 진행하고 있다는 설명이다. 스마일게이트는 “이번 개인정보 유출 사고의 조속한 해결과 재발방지",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "37c59e85f5a715be",
+      "publisher": "보안뉴스",
+      "title": "악질 랜섬웨어 ‘아키라’, 유로폴 국제 공조에도 ‘정보 협박’ 계속됐다",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148046",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "전 세계 주요 랜섬웨어 조직 중 공격 건수 기준 3위에 달하는 랜섬웨어 조직 ‘아키라’(Akira)가 13개 국가 수사기관의 국제 공조로 인프라가 무력화됐다. 하지만 아키라는 여전히 공격 활동을 이어가고 있는 것으로 나타나 위협은 계속되는 모양새다. 유럽 경찰기구 유로폴(Europol)은 13개국 수사기관이 참여한 ‘디스토피아 작전’을 통해 지난 9일(현지시간) 아키라 랜섬웨어 그룹에 대한 합동 작전이 진행됐다고 밝혔다. 아키라는 2023년 3월 등장해 자료를 훔치고 암호화까지 하는 이중 협박 수법으로 손꼽히는 대형 랜섬웨어 조직으",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "46ce7e8f3b5761b5",
+      "publisher": "보안뉴스",
+      "title": "스페인 결제업체 레드시스 해킹... 카드 약 50만 장 번호·보안 코드 유출 가능성",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148031",
+      "published": "2026-12-16",
+      "priority": "금융관련",
+      "excerpt": "스페인의 카드 결제를 처리하는 레드시스(Redsys)가 해킹을 당해, 약 50만 장의 카드 정보가 유출됐을 가능성이 제기됐다. 온라인 쇼핑몰에서 카드 번호를 직접 입력한 소비자가 피해를 봤을 수 있다.레드시스는 가맹점과 은행 사이에서 카드 결제를 중계하는 스페인의 대표 전자결제 업체다. 가맹점 160만 곳이 이용하고 한 해 약 215억 건의 거래를 처리한다. 레드시스는 11월 30일 온라인 결제 시스템 일부가 해킹당한 사실을 발견해 차단하고 모니터링과 탐지도 강화했다고 밝혔다.유출된 정보는 카드 번호와 유효기간, 보안 코드(CVV)",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "dcfe05d6baf89a2e",
+      "publisher": "보안뉴스",
+      "title": "[카드뉴스] \"등기우편 반송·주소지 불명 확인하세요\"… 이름·주소 털린 73만 명 노리는 스미싱 주의보",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148041",
+      "published": "2026-12-16",
+      "priority": "금융관련",
+      "excerpt": "우체국 개인정보 유출 집계 인원이 이틀 만에 11만 명대에서 73만 명대로 급증한 이유는 추가 해킹이 아닌 '조사 기간(1일 치→8일 치)'이 확대되었기 때문이다. 등기우편물 수취인의 이름, 주소, 전화번호가 유출됨에 따라 이를 악용해 \"등기우편 반송\", \"주소지 불명 확인\" 등을 사칭하는 스미싱 문자 발송 위험이 높아졌다. 2차 피해를 막기 위해 이용자는 우체국 사칭 안내 문자 속 출처 불명의 인터넷 링크(URL)를 절대 클릭하지 않도록 각별히 주의해야 한다.",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a5d55bbe12d6e8e0",
+      "publisher": "보안뉴스",
+      "title": "마이크로소프트 웹 서버 노린 네메시스 웜 ‘오토헌트’ 등장... 한국에서도 변종 발견",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148032",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "마이크로소프트 웹 서버의 결함을 노려 스스로 퍼지는 악성코드 ‘웜’(worm)이 등장했다. 한국에서도 변종이 발견됐다.보안 기업 이셋(ESET)은 이 악성코드 ‘네메시스 오토헌트(NemesIIS Autohunt)’를 분석해 공개했다. 오토헌트는 마이크로소프트의 웹 서버 프로그램 IIS 가운데 웹 개발 도구 ASP.NET을 쓰는 서버를 노린다. 이런 서버에 있는 ‘네메시스’ 결함을 이용하면 로그인하지 않고도 외부에서 명령을 내릴 수 있다.오토헌트는 나라별 인터넷 주소 목록을 가져와 한 대역을 무작위로 고른 뒤 그 안에서 취약한 서버를",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "cb5ca53bf45ba0e9",
+      "publisher": "보안뉴스",
+      "title": "반스앤노블 고객 이름·연락처·주문 내역 유출... 상품 후기 맡은 외부 업체 해킹",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148034",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "미국 서점 체인 반스앤노블(Barnes & Noble)의 고객 정보가 외부 업체를 통해 유출됐다. 홈페이지의 상품 후기와 별점 기능을 맡은 요트포(Yotpo)가 해킹당한 탓이다.반스앤노블은 14일(현지시각) 고객 안내문에서 요트포의 데이터 유출 사실을 통보받았다고 밝혔다. 이름과 연락처, 주문 내역이 유출됐지만 결제 정보는 유출되지 않았다고 설명했다. 평소 요트포엔 고객의 이름과 이메일 주소, 일부 고객의 전화번호만 제공한다고 했다.1886년 문을 연 반스앤노블은 미국에서 매장 730여 곳을 운영한다. 온라인으로 한 해 1억9000",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2f2e8ae00437964d",
+      "publisher": "보안뉴스",
+      "title": "인천국제공항보안, ERP 애플리케이션 서버 랜섬웨어에 개인정보 유출 의심",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148035",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "인천국제공항공사 자회사 인천국제공항보안이 위탁해 사용하고 있는 기업 자원 관리(ERP)의 애플리케이션(AP) 서버가 랜섬웨어 공격을 받아 개인정보가 유출됐을 가능성이 제기됐다. 인천국제공항보안은 16일 공지사항을 통해 “지난 10일 오후 10시경 더존비즈온 더존 D-Cloud 센터에서 위탁 운영되고 있는 당사 ERP AP서버가 랜섬웨어에 감염됐다”며 “개인정보가 저장된 ERP 데이터베이스 서버는 현재까지 감염되지 않았으나, ERP AP 서버와 논리적으로 연동돼 있어 개인정보 유출 가능성이 있다고 판단했다”고 밝혔다. 회사는 정확한",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d47aabf57be020b6",
+      "publisher": "보안뉴스",
+      "title": "악성코드 심어진 채 판매되는 안드로이드폰... “사전설치 악성코드 2배 증가”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148051",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "스마트폰 등 안드로이드 스마트 기기에 악성코드가 이미 심어져 판매되고 있다.16일 카스퍼스키(한국지사장 이효은)는 2025년 11월부터 2026년 10월까지 최근 1년간 사전 설치 악성코드에 감염된 안드로이드 기기의 월간 탐지 건수가 2배 이상 폭증했다고 밝혔다.카스퍼스키 조사에 따르면, 스마트폰과 TV 셋톱박스, 차량용 인포테인먼트 시스템, 어린이용 스마트워치까지 안드로이드 기기의 ‘사전 설치’ 악성코드’ 위협이 급증하고 있다. 기기 출고 단계에서 이미 펌웨어(Firmware)나 시스템 앱에 악성코드가 심어져 유통되는 공급망 침해",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "8b03e5fec8ed9fae",
+      "publisher": "보안뉴스",
+      "title": "“대학 개인정보보호는 ‘총장’ 책임”... 개인정보위, 간담회 개최",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148044",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "대학가에서 개인정보 유출 사고가 급증하는 가운데, 대학 내 총장 중심의 책임 있는 거버넌스를 구축하고, 개인정보 보호책임자(CPO)의 독립적인 업무 수행을 보장해 사고 예방 체계가 필요하다는 데 공감대가 형성됐다.개인정보위는 16일 서울 서강대학교 본관 4층 대회의실에서 대학(서강대·이화여대·순천향대·연세대 등)과 교육부, 한국교육학술정보원(KERIS), 한국대학교육협의회(대교협) 관계자들이 참석한 가운데 ‘대학 개인정보보호 강화 현장소통 간담회’를 개최했다.이날 대학 유출사고 예방 유의사항의 최우선 과제로 ‘관리체계(거버넌스) 확",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b5df29222b30fdf2",
+      "publisher": "보안뉴스",
+      "title": "[배종찬의 보안 빅데이터] 우리 아파트 공동현관 비밀번호는 안전한가",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148039",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "최근 식품기업 풀무원의 온라인 쇼핑몰 ‘샵풀무원’에서 해킹으로 인해 고객 약 57만 명의 개인정보가 대거 유출되는 초유의 사태가 발생했다. 전체 유출 대상 중 휴면회원이 약 39만3000명, 일반회원이 약 16만2000명, 선물하기 서비스 수령인이 약 1만4000명에 달하며, 유출 항목에는 이름과 전화번호, 주소는 물론 아파트 공동현관 비밀번호까지 포함된 것으로 드러났다.지난 11월 16일부터 12월 15일까지의 썸트렌드(SomeTrend) 빅데이터 연관어 분석에서도 이러한 사태의 파장이 고스란히 드러난다. ‘공동현관’과 ‘비밀번호",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "f08e57f7cb621d14",
+      "publisher": "보안뉴스",
+      "title": "[이슈칼럼] 2026년 사이버 위기의 ‘혹독한 청구서’",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148036",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "2026년은 전 세계가 그동안 미뤄왔던 '보안 부채'(Security Debt)에 대해 가장 비싸고 혹독한 청구서를 받아 든 해였다. 지구촌 곳곳에서 글로벌 웹 인프라와 클라우드 서비스가 연쇄적으로 멈춰 섰고, 국내 역시 예외가 아니었다. 수천만 국민의 일상을 지탱하는 대형 유통 플랫폼과 기간 통신망에서 역대급 개인정보 유출과 수천억 원대 과징금 파장이 이어졌다. 하반기에는 금융권과 에너지 공기업, 간편결제 서비스가 잇따라 외부 공격에 뚫렸고, 최근에는 대기업 그룹 계열사들이 함께 쓰는 클라우드PC(가상 데스크톱) 환경에서까지 침해",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5b25c79821d18dbc",
+      "publisher": "데일리시큐",
+      "title": "[단독] 다크웹에 '국내 대형 물류 운송 기업 배송정보 1천만건 판매’ 게시물 등장…진위 여부 파악 필요",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210287",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "국내 대형 종합물류기업의 택배 배송 관련 데이터 1,000만건을 확보했다는 주장이 해외 해킹 포럼에 올라왔다.게시자는 발송인과 수취인의 개인정보, 운송장번호, 물류 처리 내역 등이 담긴 샘플을 공개하고 판매에 나섰다. 다만 해당 데이터가 실제 해당 기업에서 유출된 자료인지는 확인되지 않아 신속한 사실관계 조사가 필요하다.16일 씨엔시큐리티 사이버 위협 인텔리전스 플랫폼 더스트아이(DustEYE)는 이날 오전 9시 50분(한국시간) 해외 해킹 포럼에 게시된 내용을 오전 11시 50분 탐지했다.‘모더(modder)’라는 닉네임을 사용하",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c3ca676de3c869d7",
+      "publisher": "데일리시큐",
+      "title": "효성에프엠에스 해킹 여파 확산…테이블오더 업체 메뉴잇 고객정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210284",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "자동이체 및 전자결제 서비스 기업 효성에프엠에스(효성FMS)의 해킹 사고가 고객사 개인정보 유출로 이어지고 있다. 테이블오더 서비스 기업 메뉴잇(MENUIT)은 결제 업무를 위탁한 효성에프엠에스의 침해사고로 고객 개인정보가 유출됐다고 지난 7일 공식 홈페이지를 통해 밝혔다.이번 사고는 지난 11월 28일 오전 11시 9분경 효성에프엠에스와 연동된 프로그램의 접근정보가 외부에 노출되고, 이를 이용한 비정상적인 시스템 접근이 발생하면서 비롯됐다.유출 대상은 메뉴잇 서비스 이용요금을 자동이체 또는 카드 정기결제로 납부하는 고객이다. 효성",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5f21ffe951d329a7",
+      "publisher": "데일리시큐",
+      "title": "스마일게이트 내부 시스템 해킹…이용자 이메일·회원번호 유출 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210283",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "국내 게임기업 스마일게이트가 외부 공격자의 내부 시스템 비인가 접근으로 일부 이용자의 개인정보가 유출된 사실을 16일 밝혔다.스마일게이트는 지난 13일 외부인이 내부 시스템에 접근해 일부 이용자의 개인정보를 조회한 사실을 확인했다. 현재까지 유출이 확인된 개인정보는 이용자 이메일 주소와 회원번호다.회사는 개인정보 유출 사실을 인지한 직후 공격에 사용된 IP를 차단하고 해당 시스템에 대한 외부 접근을 차단하는 등 긴급 보안조치를 실시했다.다만 전체 피해 이용자 수와 구체적인 침투 경로, 피해 서비스 범위, 관계기관 신고 여부 등은 공",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "803c2768d35cd1a2",
+      "publisher": "데일리시큐",
+      "title": "새 안드로이드 기기도 안심 못 한다…사전 설치 악성코드 감염 탐지 2배 이상 증가",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210279",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "제조 및 유통 과정에서 악성코드가 사전 설치된 안드로이드 기기가 빠르게 증가하고 있다. 이용자가 악성 애플리케이션을 설치하지 않아도 제품 구매 단계부터 개인정보 탈취와 원격제어 등 사이버 위협에 노출될 수 있어 하드웨어·소프트웨어 공급망 전반에 대한 보안 검증이 요구된다.카스퍼스키(한국지사장 이효은)는 16일 보고서를 통해 2025년 11월부터 2026년 10월까지 사전 설치 악성코드에 감염된 안드로이드 기기의 월간 탐지 수가 2배 이상 증가했다고 밝혔다.사전 설치 악성코드는 기기 펌웨어나 기본 시스템 애플리케이션에 내장되는 형태로",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "53b638e3b30ed5b4",
+      "publisher": "데일리시큐",
+      "title": "잉카인터넷 ‘타키온 CDR 2.0’, GS인증 1등급 획득…문서 기반 위협 차단",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210276",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "정보보안 전문기업 잉카인터넷(대표 주영흠)은 첨부파일 악성코드 대응 솔루션 ‘타키온 CDR 2.0(TACHYON CDR 2.0)’이 한국정보통신기술협회(TTA)로부터 소프트웨어 품질 인증인 GS(Good Software)인증 1등급을 획득했다고 16일 밝혔다.GS인증은 소프트웨어진흥법에 근거한 국가 인증제도로, 국제표준을 기반으로 소프트웨어의 기능 적합성, 성능 효율성, 신뢰성, 보안성, 유지보수성 등을 평가한다. 잉카인터넷은 이번 인증을 기반으로 공공·금융 시장 공급 확대에 나설 계획이다.타키온 CDR 2.0은 콘텐츠 무해화(CD",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e0146279600a0cde",
+      "publisher": "데일리시큐",
+      "title": "금융보안원, 중소금융사 380곳 보안 지원 본격화…이달부터 24시간 관제 착수",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210274",
+      "published": "2026-12-16",
+      "priority": "금융관련",
+      "excerpt": "AI 기반 해킹 공격이 고도화되면서 보안 인력과 예산이 부족한 중소금융사의 침해사고 위험이 커지고 있다. 금융보안원이 자체 보안 역량이 취약한 중소금융사 380곳을 대상으로 보안관제와 AI 기반 취약점 점검 등 종합적인 보안 지원에 나선다.금융보안원(원장 박상원)은 16일 서울 여의도 금융투자협회 불스홀에서 중소금융사 보안 담당 임직원을 대상으로 ‘중소금융사 보안지원 방안 설명회’를 개최하고 세부 지원 내용과 신청 절차를 공개했다. 수요조사를 거쳐 순차적으로 지원에 나서며, 침해사고 발생 시 파급력이 큰 전자금융업자에 대해서는 이달",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2d10a3303381953d",
+      "publisher": "데일리시큐",
+      "title": "나이스정보통신, 16일 지역화폐 카드정보 유출 의심 공지…7개 지자체 1만3516건 조사",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210272",
+      "published": "2026-12-16",
+      "priority": "금융관련",
+      "excerpt": "나이스정보통신이 운영하는 지역화폐 시스템에서 비정상적인 접근이 발생해 전국 7개 지방자치단체의 카드정보 1만3516건이 유출됐을 가능성이 제기됐다. 일부 카드정보에는 카드번호와 유효기간뿐 아니라 카드 보안코드(CVC)까지 포함된 것으로 확인됐다.나이스정보통신은 16일 공식 홈페이지에 ‘개인정보 유출 의심 정황 관련 안내’ 공지를 게시하고 지역사랑상품권 이용자들이 자신의 카드정보 유출 의심 여부를 확인할 수 있는 조회 서비스를 개시했다.대전시와 나이스정보통신, 하나은행, 하나카드 등이 이날 공개한 조사 결과에 따르면 지난 12일 오후",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "80849bc063eae53c",
+      "publisher": "보안뉴스",
+      "title": "인천국제공항보안, ERP 애플리케이션 서버 랜섬웨어에 개인정보 유출 의심 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QVVNIRURTYjVCYm00c3hhTWs0aTVVNGlWYUxEMGx4NHB6eFJPel9mQURzajdSd29uM2ZfV3B1Z1hKdFY4QzlUZm5vUzV6TEVPbllhdTVUUS1kXzVlZFJxWnpzLWlvZlpWcThZ?oc=5",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "인천국제공항보안, ERP 애플리케이션 서버 랜섬웨어에 개인정보 유출 의심 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "7e0fa5df00b6eaca",
+      "publisher": "보안뉴스",
+      "title": "악질 랜섬웨어 ‘아키라’, 유로폴 국제 공조에도 ‘정보 협박’ 계속됐다 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBka09xTUFGUkFBcEFIckI2UEl0bUxIUkFhUUVuLWtfMzc2c3JXLUJ3UEgwWUlPUjk3YlhUczhHby1INWdYazdZZWM3YmVTVEdNMHQ3RlM1MUV4VGtrZFl2czdneC1PMW5McFFR?oc=5",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "악질 랜섬웨어 ‘아키라’, 유로폴 국제 공조에도 ‘정보 협박’ 계속됐다 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "f2bbf91fbd65cb96",
+      "publisher": "보안뉴스",
+      "title": "스페인 결제업체 레드시스 해킹... 카드 약 50만 장 번호·보안 코드 유출 가능성 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uNzlNQnM2aGE5bEF6Y0lIMm5Ya2ZxOU1RZjROLTZCZk5FT0FhLUloejJyOWtPajdIUnNSQlVYdng2d2NyMEFFNEV0eUFDSmlERzRVRjlQT3lSdUpkSEdJbzVDeVphWFBhSms0?oc=5",
+      "published": "2026-12-16",
+      "priority": "금융관련",
+      "excerpt": "스페인 결제업체 레드시스 해킹... 카드 약 50만 장 번호·보안 코드 유출 가능성 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "9b98cef39debe993",
+      "publisher": "보안뉴스",
+      "title": "반스앤노블 고객 이름·연락처·주문 내역 유출... 상품 후기 맡은 외부 업체 해킹 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKbGNodEhRMWlNcmxuaGR1MXdFWHh1a3BFUGdFYkw2N3hmVVpoUGFwMEVUc0FPUWtIY2ZJa0J3aGIyM2hmZm5yMU1iLTBLOGhELWZJRHpJQXNkMFVnc2NXa1hFSlhoNVlySWhV?oc=5",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "반스앤노블 고객 이름·연락처·주문 내역 유출... 상품 후기 맡은 외부 업체 해킹 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "c42e6d1defcf6341",
+      "publisher": "보안뉴스",
+      "title": "스마일게이트,이용자 개인정보 6935건 유출... 내부 시스템 비정상 접근 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5TWJGXzFCWlN5bW9NdGNCWE4tM29YZ1BUQnRoSGRYczFBakNxYjBTdml4RHlfMUhxNWVhazhfekpFbEFTZGZFZ0JXQUljRGNhMUtiVXRXV2ljQl9CVGxVWFZfWUVhMEpVdGNv?oc=5",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "스마일게이트,이용자 개인정보 6935건 유출... 내부 시스템 비정상 접근 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "ab94eac13db4401e",
+      "publisher": "보안뉴스",
+      "title": "“대학 개인정보보호는 ‘총장’ 책임”... 개인정보위, 간담회 개최 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uUFhMTHlWaG95bVlZdXJpZkcybE93eG9HblBPQnQxNHNUWmtnamRQbEo3OVpOeTZWRUtxTGhQSlZJVk1GOVh5ZnBlbEg3UHVfVF9UbWNRU09fQmxMUmUxUTJPRXk0MFY4X2tj?oc=5",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "“대학 개인정보보호는 ‘총장’ 책임”... 개인정보위, 간담회 개최 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "f1b93d07cea20a5e",
+      "publisher": "데일리시큐",
+      "title": "나이스정보통신, 16일 지역화폐 카드정보 유출 의심 공지…7개 지자체 1만3516건 조사 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QVU5UVWVrVUQ2SHV5VE1aVDMzYTlveGFwUnNvdnE2OTdkRXhtN1dzU2hxQWJ6ZTFGOFdqSU5GZ2JtV3B1NnZZUDdEc3h5VFpqRWV6VXNfS3NncnZFNFY2X2dNR29QSlJTUGpLNA?oc=5",
+      "published": "2026-12-16",
+      "priority": "금융관련",
+      "excerpt": "나이스정보통신, 16일 지역화폐 카드정보 유출 의심 공지…7개 지자체 1만3516건 조사 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "a705cb5dcadea753",
+      "publisher": "데일리시큐",
+      "title": "스마일게이트 내부 시스템 해킹…이용자 이메일·회원번호 유출 확인 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4LTg1REs2RVVEWDR5dVdIVWY2ZTc2VjN1Z1RVQng0Zk1RT0NBQ0xqVkpUaXFNSFptN3hUdEN6czBNX2o4aFFmYk56TFFOQk9KYW1lWjVuZmhEWnlaN29Lb2dTSFhKMXJnZ2w2dA?oc=5",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "스마일게이트 내부 시스템 해킹…이용자 이메일·회원번호 유출 확인 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "b6d3748fb02e287a",
+      "publisher": "데일리시큐",
+      "title": "효성에프엠에스 해킹 여파 확산…테이블오더 업체 메뉴잇 고객정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mYlpPSEx5UVZ3RDJCdlVwMlFqYXE0SnZkbHJQcXpuRndld1FUdWUtWTZZcVZ4M1d6UmJWbGpXVVpMVmN2NTZvcmxLOXBNQTI2ZHpPYWFMSEJlQTZmX2JtZzU0bEYweDlYYUVnRg?oc=5",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "효성에프엠에스 해킹 여파 확산…테이블오더 업체 메뉴잇 고객정보 유출 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -936,6 +1242,29 @@
       "source_verified": true
     },
     {
+      "id": "5cfb10df584d5027",
+      "publisher": "구글뉴스 검색",
+      "title": "정태영의 현대카드, 80만명 정보 털렸다…대표 경질된 롯데카드 해킹 사태 1년 만 - 땅집고",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBobEhMRzRUWlpEajUxdWNKSm5NNkJjRDdPX2pUYzR6N3Jrb2J3ak11d3A1bnBiV2FxM0Fwajh5d3Z1NkM5U1IxN0E4R09HbWs4T3N1YlpXUDgyeFEzRjMtZ2dKb2Q5RXhmcjZESWNlYzRmUGvSAXNBVV95cUxQaGxITEc0VFpaRGo1MXVjSkpuTTZCY0Q3T19qVGM0ejdya29id2pNdXdwNW5wYldhcTNBcGo4eXd2dTZDOVNSMTdBOEdPR21rOE9zdWJaV1A4MnhRM0YzLWdnSm9kOUV4ZnI2REljZWM0ZlBr?oc=5",
+      "published": "2026-12-15",
+      "priority": "금융관련",
+      "excerpt": "정태영의 현대카드, 80만명 정보 털렸다…대표 경질된 롯데카드 해킹 사태 1년 만 땅집고",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0f4847550c8e9c37",
+      "publisher": "보안뉴스",
+      "title": "개인정보위, 중소기업에 유출 예방 기술 지원 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SNFV4Mkd5ejFMV3FWcWRaSVZpR1ZjZWcxY0xSbUd1SVRDRGxtb1Y5eVFHOTJ0QXk5UVpZTXJPeExZV2JncWp2dVFIMlI1NnVKQlIydlJVZDJjYm5xbjJTajA0WEFIZE9VQjZN?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "개인정보위, 중소기업에 유출 예방 기술 지원 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
       "id": "09a6728008a4dbf4",
       "publisher": "보안뉴스",
       "title": "[NHN클라우드 해킹] 기아샵·티딜·NHN페이코 ‘해킹 도미노’... 12월14일 현황",
@@ -1647,6 +1976,17 @@
       "published": "2026-12-14",
       "priority": "기타",
       "excerpt": "국가기관도 해킹에 속수무책…외국인 1.2만명 정보 유출 법치뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3dcd824e4a40f82f",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원, 공식 온라인몰 외부 불법 접근 확인...고객 57만명 개인정보 유출 - 뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80YzNRZXFUT3pDOTVSQVZXUzNJLWFuNjFMcVp0MF81dFJkNnB4WUpuaHVKT2NvVkExYUt2UGZVM0txdWNBWGZRdk45SkNENlhhUVRGV3RhdEFLZmlOVlE?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "풀무원, 공식 온라인몰 외부 불법 접근 확인...고객 57만명 개인정보 유출 뉴스투데이",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -3020,6 +3360,39 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "960a18074f188a32",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호 5800여건 포함 - 뉴스로드",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41MUhIWkJIejBXYjFPcXlnUzNoWDZZaDFMUlF5M1otOGVZQ1JZWlpRaHdKcXJtR3hrT01ONGxWQktnUnR5X0ZvRGYyUHB1NElGaU1CV29PMXBSakFBNXdFZ3FROFRreEhQY0I00gFvQVVfeXFMTTlzYWpoeF93dE41cVJGak80YU5ybTQxWFJNeE80a1BLM2Zxd0JxVFllRzVsdWZsVWdBM0NxdVBlVVJLdDYzQUdSQ1JiZE1FMXlhbnlZeGxrQTB5eEt2dG9KdlhoWXNnd092Y3hSa2xr?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호 5800여건 포함 뉴스로드",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3bc0195a5078b9ae",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호도 포함 - 디지틀조선일보",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU0toX09pdEZUeWwzZ3Fyb3lCdG9CQkx6Wk92TV8xUF8waGs3d2pOVTQ3U1B3Vk5UTm11ODhXSlVjeVhYT3VkendYNFBOX25zeGhqQ3FZUHFxeFFJZExKUXpQZjdJWHFSRmhSR2ZYQmQwczdYSkt6WkxYN1RybGNLbXh5NWdaeUnSAXtBVV95cUxNdHRCZjV2T01QM0s5ZjFDNVhyVmdNVE4zMXNQZU5kR2tLMXl0ZS0td2h1YkdHeWJFWG5udVBlRHhxY0syOGRBZ1VzNVZMMm1FeExudzJzamxOSDRSZjNTeUt3TGR5bmx2cDBhSGUyMHFjaUlzZ1IwY2pjQlE?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호도 포함 디지틀조선일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b5f8e129577e0426",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 고객 약 57만명 개인정보 유출…공동현관 비밀번호도 유출 가능성 - 쿠키뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YZVRyUDFuRmpobmtBSExySkxKMUoyVUJPS3BVRGVtU1Vvb1c4Y2M0NFpVbHJIVDF4djN4NURUTm1pQnBtQ2xfRmNtblFaNU1WTllvRjZmRXJMMlk2NjZPdURQSQ?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "풀무원 고객 약 57만명 개인정보 유출…공동현관 비밀번호도 유출 가능성 쿠키뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "b1610d7c9548b142",
       "publisher": "보안뉴스",
       "title": "파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행",
@@ -3741,6 +4114,28 @@
       "published": "2026-12-11",
       "priority": "기타",
       "excerpt": "롯데온 714만명 정보 유출…공동현관 비번까지 털렸다 프라임경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d7ac792ec16bfbd7",
+      "publisher": "구글뉴스 검색",
+      "title": "싱가포르 창이공항 170만명 여권 정보 등 개인정보 유출 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yMmNaRzRKRlBRZWJZN0liZkFQTDk4UzFtRHFCNlJxU3ZCYU00ZUxyVDJraHByUGlwUHljamYtQWE0Zi1yWDJhWkFodGVGVkJZaHVxeXczLW94M0pYVXc?oc=5",
+      "published": "2026-12-11",
+      "priority": "기타",
+      "excerpt": "싱가포르 창이공항 170만명 여권 정보 등 개인정보 유출 뉴스1",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "343bd937cbd0ec04",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 714만명 개인 정보 유출…늑장 대응에 보안 투자 2년 새 34% 줄었다 - 메가경제",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IZ3BYQWtOaUQwaDdIR1kwM1ZPejdnbDM0UUNuc0dBR29HdkJGZGdTLTFha3Z0aTNjSUtkLWpDRXFQUUwzczBidWNqQTNyTXV3dnRtMVhUNEEzMTBZdDFRT3MtS3ZtNm03R2dzRFVOdE1udEJk0gFyQVVfeXFMTTFNNDZvd0ljM2NaWEc5c2lTNUZfZmdwTGhSanhtYzFkWWRvay1BemtOWlJpWWY4NjB2SEpmYlBMX2NGcHFRTkpEa3EtRlJKbDJNZ1p4aUZOOEloSTNITXVveGdZdW5id1pVdnNtUC1scEVn?oc=5",
+      "published": "2026-12-11",
+      "priority": "기타",
+      "excerpt": "롯데온, 714만명 개인 정보 유출…늑장 대응에 보안 투자 2년 새 34% 줄었다 메가경제",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -4605,6 +5000,17 @@
       "published": "2026-12-10",
       "priority": "기타",
       "excerpt": "개인정보위, '45만건 유출' 아이스크림미디어에 과징금 17억원 전자신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0c9cf0b1e1f012e0",
+      "publisher": "구글뉴스 검색",
+      "title": "'714만명' 현관 비번·환불계좌 털렸다…롯데온, 개인정보 유출 '발칵' - 이코노미스트",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZZ2x1dEs5QjljS0ZScTZwRHB3YkJVNW4wamxBQXJqdGlPM211Z1JqU3Y3NmQtZG01eUpBb2dWT3ZKcVlEemZtcUVkV014eDlqYlhwNUZZcVFpcjI1REFETDln?oc=5",
+      "published": "2026-12-10",
+      "priority": "기타",
+      "excerpt": "'714만명' 현관 비번·환불계좌 털렸다…롯데온, 개인정보 유출 '발칵' 이코노미스트",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
