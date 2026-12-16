@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-16T10:22+09:00",
+    "last_attempt": "2026-12-16T10:24+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 32,
+    "new_candidates": 1,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -49,10 +49,10 @@
         "matching_articles": 25
       }
     ],
-    "search_last_attempt": "2026-12-16T10:22+09:00",
+    "search_last_attempt": "2026-12-16T10:24+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 10,
+    "search_added": 0,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -4594,6 +4594,17 @@
       "published": "2026-12-10",
       "priority": "기타",
       "excerpt": "NHN클라우드 해킹 여파에 인크로스 위탁운영 ‘티딜’ 고객 정보 유출 Chosunbiz",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "19e42d1f73222a59",
+      "publisher": "구글뉴스 검색",
+      "title": "개인정보위, '45만건 유출' 아이스크림미디어에 과징금 17억원 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJRnhUaTREZ0hyUTdKMFhWRFVxV1BKQjVFYVVBejFhNkYyWERPbFlWRGJDbFo1TUM2blQ4MnlOU0N1ZzNUdDhYSXRaTlpWUQ?oc=5",
+      "published": "2026-12-10",
+      "priority": "기타",
+      "excerpt": "개인정보위, '45만건 유출' 아이스크림미디어에 과징금 17억원 전자신문",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },

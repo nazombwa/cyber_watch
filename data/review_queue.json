@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T10:22+09:00",
-    "candidate_count": 1304,
+    "generated_at": "2026-12-16T10:24+09:00",
+    "candidate_count": 1305,
     "counts": {
       "보험업권 검토": 17,
       "금융권 검토": 166,
       "공공기관 검토": 64,
-      "기타 검토": 1057
+      "기타 검토": 1058
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -11608,6 +11608,24 @@
       "keyword_evidence": [
         "해킹",
         "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "19e42d1f73222a59",
+      "published": "2026-12-10",
+      "publisher": "구글뉴스 검색",
+      "title": "개인정보위, '45만건 유출' 아이스크림미디어에 과징금 17억원 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJRnhUaTREZ0hyUTdKMFhWRFVxV1BKQjVFYVVBejFhNkYyWERPbFlWRGJDbFo1TUM2blQ4MnlOU0N1ZzNUdDhYSXRaTlpWUQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
