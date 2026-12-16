@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-16T21:50+09:00",
+    "last_attempt": "2026-12-17T06:28+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 26,
+    "new_candidates": 2,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -49,10 +49,10 @@
         "matching_articles": 20
       }
     ],
-    "search_last_attempt": "2026-12-16T21:50+09:00",
+    "search_last_attempt": "2026-12-17T06:28+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 10,
+    "search_added": 0,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -1991,6 +1991,17 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "e15dfe8ed3a8151c",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원, 57만명 개인정보 유출 - 일요주간",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1POVhtQmNnRHB4WHgzMjQ5dWpwVXRTdV9OMlVadVQ4TUhwTnlJMFJPTXJtSE53dTRyYzRaNlFsQXdzMS1IeWswM3NrakItbWpIbmVCNk9yWmtzN2ZwRzZlcm9fOUQydl9xM1ZsWURJLXNIY2_SAXJBVV95cUxNMmR6dXZSeWdGMk5pSEs2c3VpeHFFM3p3Z2xWWmRpTU16em0zTmJYSUtLMUJvTllVS2IwcGNBaDZpUVZHQktvN01taG50OEo5T1k1MmZyYU53bEpBbjE5bTA5MXZUTWVWRFRub0d3ejVUTXc?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "풀무원, 57만명 개인정보 유출 일요주간",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "7045aa455f660ff3",
       "publisher": "보안뉴스",
       "title": "클라우드플레어, 저작권 차단 명령에 벨기에에서 1.1.1.1 철수",
@@ -3389,6 +3400,17 @@
       "published": "2026-12-12",
       "priority": "기타",
       "excerpt": "풀무원 고객 약 57만명 개인정보 유출…공동현관 비밀번호도 유출 가능성 쿠키뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2aa069a5e6088312",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원도 뚫렸다... 고객 57만명 개인정보 유출 - 민중의소리",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEOUlnZ2JSWGZZUUF3MzN5N1BSbTM2NUZPazdyMEhfYUQxd2JTZnJYc1VCQ2xEaUd1UlBHTzRXVVF5dGZaWkVqZFRWYw?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "풀무원도 뚫렸다... 고객 57만명 개인정보 유출 민중의소리",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },

@@ -1,13 +1,13 @@
 {
-  "last_attempt": "2026-12-16T21:50+09:00",
-  "last_success": "2026-12-16T21:50+09:00",
+  "last_attempt": "2026-12-17T06:28+09:00",
+  "last_success": "2026-12-17T06:28+09:00",
   "successes": 6,
   "failures": [],
-  "candidates_added": 26,
-  "news_search_last_attempt": "2026-12-16T21:50+09:00",
+  "candidates_added": 2,
+  "news_search_last_attempt": "2026-12-17T06:28+09:00",
   "news_search_succeeded": 4,
   "news_search_failed": 0,
-  "news_search_added": 10,
+  "news_search_added": 0,
   "index_successes": 2,
   "source_stats": [
     {
