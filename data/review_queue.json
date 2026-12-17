@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T14:29+09:00",
-    "candidate_count": 1471,
+    "generated_at": "2026-12-17T14:30+09:00",
+    "candidate_count": 1472,
     "counts": {
       "보험업권 검토": 19,
-      "금융권 검토": 186,
+      "금융권 검토": 187,
       "공공기관 검토": 74,
       "기타 검토": 1192
     },
@@ -704,6 +704,29 @@
       "keyword_evidence": [
         "해킹",
         "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "c80a13cd702b432d",
+      "published": "2026-12-17",
+      "publisher": "구글뉴스 검색",
+      "title": "우리은행도 뚫렸다…행원 개인정보 1.4만건 유출 - 딜사이트",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OSzVHalpTeUdtRi1OaEJhczR3YkYyclJ0NTRMNDM3a0MzT24wRzVTRE9fTm5NVmdoQWlyelo4MXlMeFRqVWcxVHNOZXJCeXM?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [
+        {
+          "name": "우리은행",
+          "category": "은행"
+        }
+      ],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."

@@ -1,6 +1,6 @@
 {
   "version": 9,
-  "built_at": "2026-12-17T14:29:28+09:00",
+  "built_at": "2026-12-17T14:30:24+09:00",
   "incidents": [
     {
       "id": "manual-wooribank-20261217",
@@ -46,6 +46,12 @@
           "title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹 - 보안뉴스",
           "date": "2026-12-17",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vU1RKUFBNeGltc1g0SnpCRU1ZbHBXeG5OeXRyWkhZTDFoS3htMl9XQ1R0cGtrYnFIMHp4V0RZSEhoeHI4Vk1QcWZaWUNnMFlvVW9oejBKRFVRSjRZRWNxWlhzYVVGSzd0czhN"
+        },
+        {
+          "publisher": "구글뉴스 검색",
+          "title": "우리은행도 뚫렸다…행원 개인정보 1.4만건 유출 - 딜사이트",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OSzVHalpTeUdtRi1OaEJhczR3YkYyclJ0NTRMNDM3a0MzT24wRzVTRE9fTm5NVmdoQWlyelo4MXlMeFRqVWcxVHNOZXJCeXM"
         }
       ],
       "change_at": null,
