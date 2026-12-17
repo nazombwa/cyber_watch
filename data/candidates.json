@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-17T16:35+09:00",
+    "last_attempt": "2026-12-17T17:17+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
     "new_candidates": 3,
@@ -16,7 +16,7 @@
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 30
+        "matching_articles": 27
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
@@ -31,7 +31,7 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 98
+        "matching_articles": 99
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
@@ -46,13 +46,13 @@
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 13
+        "matching_articles": 15
       }
     ],
-    "search_last_attempt": "2026-12-17T16:35+09:00",
+    "search_last_attempt": "2026-12-17T17:17+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 0,
+    "search_added": 1,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -589,6 +589,40 @@
       "excerpt": "풀무원서 고객 57만여명 개인정보 유출…공동현관 비밀번호도 뉴스락",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
+    },
+    {
+      "id": "bb90aa884915d86f",
+      "publisher": "보안뉴스",
+      "title": "해킹 포럼도 털렸다?... 경쟁 포럼서 데이터 유출 주장",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148073",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "국내외 침해사고가 잇따라 발생하는 가운데 탈취한 데이터를 불법적으로 거래하는 해킹 포럼에서도 회원들의 데이터가 유출되는 역설적인 상황이 빚어졌다.17일 외신, 보안업계 등에 따르면 이달 초순께 인기 해킹 포럼 ‘브리치포럼스’(Breachforums) 파생 포럼과 ‘다크포럼스’(Darkforums) 등에서 회원 개인정보를 유출했다는 주장이 제기됐다. 9일 pwn포럼스에서 활동하는 AIduin이라는 닉네임의 유저는 ‘브리치포럼스 V10’으로 불리는 해킹 포럼의 회원 33만5000건을 탈취했다는 주장을 업로드했다. 이 사용자가 공유한 데",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b4fbcacfa0032b34",
+      "publisher": "데일리시큐",
+      "title": "AI 학습 플랫폼 콴다 해킹…9,490명 개인정보 유출, AI 튜터 대화 내용까지 노출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210314",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "AI 학습 플랫폼 콴다(QANDA)를 운영하는 매스프레소(대표 이종흔)가 해킹 공격을 받아 회원 9490명의 개인정보가 유출됐다. 학생과 보호자의 연락처뿐 아니라 학교·학년, 시험지 이미지, AI 튜터 대화 내용, 과외 수업 기록, 로그인 토큰 등 광범위한 정보가 공격자에게 노출된 것으로 확인됐다.매스프레소는 17일 ‘콴다 회원 개인정보 유출 안내’를 통해 외부 공격자가 지난 5일부터 14일까지 콴다 시스템의 여러 보안 취약점을 악용해 회원 개인정보를 조회했다고 밝혔다.회사는 현재까지 확인된 피해 회원 외에도 개인정보 유출 정황이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "f4b1d11fb5ee1d45",
+      "publisher": "보안뉴스",
+      "title": "해킹 포럼도 털렸다?... 경쟁 포럼서 데이터 유출 주장 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IRThwdWRTb0FZSlVtT0EtM2puVER5M3UtemVNQWFvLWVHQjVYSjBIc0owUFhnNkc5T0pyM1RSaEIxbFNOY2dMcGJrWkY4MW56RW1TVWV6MVVLdVFseW9zc295cTFlN3JSMEtR?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "해킹 포럼도 털렸다?... 경쟁 포럼서 데이터 유출 주장 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
     },
     {
       "id": "1bb1c43832e3b169",
@@ -5138,6 +5172,17 @@
       "published": "2026-12-11",
       "priority": "기타",
       "excerpt": "롯데온, 개인정보 유출에 신속 대응…고객 피해 최소화 총력 위키리크스한국",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "97b620e1635a9d0e",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온 회원 714만명 공동현관 비번-계좌 등 유출 - 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3Q2M0U1g4NkVTWjVTVHZhcXJMTGtLck9PajhINTJlVGRBejlwOHpiSHQxVlBHT2FpYUNWSW1iazdwZ1RkSFpSVF92UXdET1BqME5UeGVZYnZ1aGpmXzZpMDRNRC05Sk9UZ3lvejFBbDVJT0JLNlHSAWZBVV95cUxPaVl5ZEhWb29NWDY0WEl6SUt3UDVSeFZSNFdoVGlDcVdwYUdzQUVGUmlLeWdqbm8ySG9zTjhrYU5BeXlnQS1NQ2F5R3N5SzJSQWZZVTlNc2lILWZfTE41TGNkSk1BYlE?oc=5",
+      "published": "2026-12-11",
+      "priority": "기타",
+      "excerpt": "롯데온 회원 714만명 공동현관 비번-계좌 등 유출 동아일보",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },

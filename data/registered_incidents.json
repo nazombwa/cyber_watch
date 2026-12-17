@@ -1,6 +1,6 @@
 {
-  "version": 12,
-  "built_at": "2026-12-17T16:35:21+09:00",
+  "version": 13,
+  "built_at": "2026-12-17T17:17:40+09:00",
   "incidents": [
     {
       "id": "manual-wooribank-20261217",
@@ -58,6 +58,12 @@
           "title": "우리은행마저…4대은행, 단 3개월만에 AI 해킹에 뚫렸다 - 매일경제 마켓",
           "date": "2026-12-17",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kalNzWVpjZThXRkVzSFNpTnY5MTQ3RVpPRERFYUgzaG84WlR1MEFfZzRIN2VObXA2NUZLdmpVc2Q4LUFPZkZkdlJtS3lIaWxnY0E"
+        },
+        {
+          "publisher": "구글뉴스 검색",
+          "title": "우리은행도 뚫렸다…개인정보 1.4만건 유출 - DFT 대한금융신문",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzN3c5UTJrdS1fWDlmUUV4czdGc19uTjU4WWJMbU41STJMVExGa2c3LWhramU4Z19oUDVIcGh2TGVhaGNNeXRib29RbkdVeVI2dGxNZ0t2bGp1NmRvZjN4d0xFci1Jb0NzX3VIWNIBcEFVX3lxTFA3SEd5Z18xbU5mcG9xLVRQbjYybzVaX3pWUWh2MGJNNXU4bUZzM3VYb0EzWU95MFhqbm50eXprd1piQ1luOG5CSVBrWGtqVV9GR3ZyR3dNcFhYRjNnWlMya18zZ01xQlo1MFdCRTc0N2Q"
         }
       ],
       "change_at": null,
@@ -725,9 +731,9 @@
     },
     {
       "id": "news-auto-dd2b1ee1d308d9",
-      "name": "국민건강보험",
-      "group": "finance",
-      "sector": "보험",
+      "name": "국민건강보험공단",
+      "group": "public",
+      "sector": "공공기관",
       "disclosed": "2026-11-25",
       "updated": "2026-11-25",
       "size": "알 수 없음",
@@ -1457,68 +1463,6 @@
       "change_fields": []
     },
     {
-      "id": "bithumb-20261027",
-      "name": "빗썸",
-      "sector": "기타금융",
-      "group": "finance",
-      "occurred": null,
-      "date_type": "인지일 알 수 없음",
-      "disclosed": "2026-10-28",
-      "updated": "2026-10-29",
-      "size": "보도 기준 6,444건",
-      "numeric_count": 6444,
-      "cause": "사내 모바일 그룹웨어 다우오피스 비인가 접근",
-      "summary": "그룹웨어 개인정보 유출 정황을 공개, 거래시스템과 분리 운영이라고 설명.",
-      "impact": "자세한 내용은 원문 기사 참조",
-      "status": "언론 보도 내용 확인 / 최종 조사 결과 미확인",
-      "importance": 0,
-      "tags": [
-        "언론보도"
-      ],
-      "articles": [
-        {
-          "publisher": "보안뉴스",
-          "title": "대신증권 이어 미래에셋자산운용·빗썸서도 침해사고",
-          "date": "2026-10-28",
-          "url": "https://boannews.com/news/articleView.html"
-        },
-        {
-          "publisher": "데일리시큐",
-          "title": "빗썸 사내 그룹웨어 해킹…임직원 개인정보 유출, 회원정보도 조사 - 데일리시큐",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5renZtZzhLaUVaZjVfUnN3cHNsNnBqVVpNY29URlpReWpsOGpXVWdTeTZyd2luTFQ4c0xNT2xmZG42QmJodHlRTmxnYUM3ZHFrb2h1RndPYTNoQ0JJRlU3dTVzYmJKbUtWN3ltUQ",
-          "date": "2026-10-28"
-        },
-        {
-          "publisher": "데일리시큐",
-          "title": "빗썸 해킹, 고객 6,444명·임직원 715명 개인정보 유출…주민번호·신분증 사본 포함 - 데일리시큐",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SeGU5WEgzNkJRZU5LTmZSWVV4Qk9rbUtTTjJ2eS1JeEtyYU5rdEpmdENqekdVcVNQYm5yS0tmN3gxbEs3YXJqel80dTN5bDQwMno4Uk5WOFJoWWJ1Y004ZXdqeXY5YllQWTJJOQ",
-          "date": "2026-10-29"
-        },
-        {
-          "publisher": "보안뉴스",
-          "title": "대신증권 이어 미래에셋자산운용·빗썸서도 침해사고 - 보안뉴스",
-          "date": "2026-10-28",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03ZUVjbXhubUNDTVEza2xkOEVzbTdWdHltRlNFY2tnMUl6TUlZOU4wZXR4c1hSb1Rydm5KZEswOUR1cjVjZjBvQjU1aVk0QmpVaHZxRkwxNVIyYjFoV3JNbzB1a0J5eENVT3Bz"
-        }
-      ],
-      "updates": [
-        {
-          "date": "2026-10-28",
-          "type": "NEW",
-          "label": "최신 관련 보도",
-          "text": "그룹웨어 개인정보 유출 정황을 공개, 거래시스템과 분리 운영이라고 설명."
-        }
-      ],
-      "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-10-29T00:00:00+09:00",
-      "change_fields": [
-        "size"
-      ],
-      "size_confirmed_at": "2026-10-29",
-      "size_source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SeGU5WEgzNkJRZU5LTmZSWVV4Qk9rbUtTTjJ2eS1JeEtyYU5rdEpmdENqekdVcVNQYm5yS0tmN3gxbEs3YXJqel80dTN5bDQwMno4Uk5WOFJoWWJ1Y004ZXdqeXY5YllQWTJJOQ"
-    },
-    {
       "id": "mirae-asset-mgmt-20261028",
       "name": "미래에셋자산운용",
       "sector": "증권",
@@ -1586,29 +1530,6 @@
         }
       ],
       "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
-      "change_at": null,
-      "change_fields": []
-    },
-    {
-      "id": "news-c21110086850d91b",
-      "name": "은행·증권",
-      "group": "finance",
-      "sector": "증권",
-      "disclosed": "2026-10-28",
-      "updated": "2026-10-28",
-      "size": "알 수 없음",
-      "cause": "알 수 없음",
-      "summary": "기사 제목 기반 자동 등록. 세부 사실 검증 전.",
-      "status": "자동 등록 · 상세 미검증",
-      "auto_registered": true,
-      "articles": [
-        {
-          "publisher": "데일리시큐",
-          "title": "[금융사 해킹 분석] 은행·증권·보험·가상자산까지, 사고 원인 살펴보니 - 데일리시큐",
-          "date": "2026-10-28",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WNGd5MkdVOFMtaUNZRmdsc1NyWmU2ZWZkMFBEbmNYRW1LYUtpbko3Wl8zRzEwaFVJNGx3U2ZKMUptNnkxYUlhZVhXTFFtQkN2elRMbURSbUEyWmZYZVBXTnZ0R3VyX01OSnI5RA"
-        }
-      ],
       "change_at": null,
       "change_fields": []
     },
@@ -1703,18 +1624,49 @@
       "change_fields": []
     },
     {
-      "id": "news-46b9ce4766d5ccc5",
+      "id": "bithumb-20261027",
       "name": "빗썸",
-      "group": "finance",
       "sector": "기타금융",
+      "group": "finance",
+      "occurred": null,
+      "date_type": "인지일 알 수 없음",
       "disclosed": "2026-10-16",
-      "updated": "2026-10-16",
-      "size": "알 수 없음",
-      "cause": "알 수 없음",
-      "summary": "기사 제목 기반 자동 등록. 세부 사실 검증 전.",
-      "status": "자동 등록 · 상세 미검증",
-      "auto_registered": true,
+      "updated": "2026-10-29",
+      "size": "보도 기준 6,444건",
+      "numeric_count": 6444,
+      "cause": "사내 모바일 그룹웨어 다우오피스 비인가 접근",
+      "summary": "그룹웨어 개인정보 유출 정황을 공개, 거래시스템과 분리 운영이라고 설명.",
+      "impact": "자세한 내용은 원문 기사 참조",
+      "status": "언론 보도 내용 확인 / 최종 조사 결과 미확인",
+      "importance": 0,
+      "tags": [
+        "언론보도"
+      ],
       "articles": [
+        {
+          "publisher": "보안뉴스",
+          "title": "대신증권 이어 미래에셋자산운용·빗썸서도 침해사고",
+          "date": "2026-10-28",
+          "url": "https://boannews.com/news/articleView.html"
+        },
+        {
+          "publisher": "데일리시큐",
+          "title": "빗썸 사내 그룹웨어 해킹…임직원 개인정보 유출, 회원정보도 조사 - 데일리시큐",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5renZtZzhLaUVaZjVfUnN3cHNsNnBqVVpNY29URlpReWpsOGpXVWdTeTZyd2luTFQ4c0xNT2xmZG42QmJodHlRTmxnYUM3ZHFrb2h1RndPYTNoQ0JJRlU3dTVzYmJKbUtWN3ltUQ",
+          "date": "2026-10-28"
+        },
+        {
+          "publisher": "데일리시큐",
+          "title": "빗썸 해킹, 고객 6,444명·임직원 715명 개인정보 유출…주민번호·신분증 사본 포함 - 데일리시큐",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SeGU5WEgzNkJRZU5LTmZSWVV4Qk9rbUtTTjJ2eS1JeEtyYU5rdEpmdENqekdVcVNQYm5yS0tmN3gxbEs3YXJqel80dTN5bDQwMno4Uk5WOFJoWWJ1Y004ZXdqeXY5YllQWTJJOQ",
+          "date": "2026-10-29"
+        },
+        {
+          "publisher": "보안뉴스",
+          "title": "대신증권 이어 미래에셋자산운용·빗썸서도 침해사고 - 보안뉴스",
+          "date": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03ZUVjbXhubUNDTVEza2xkOEVzbTdWdHltRlNFY2tnMUl6TUlZOU4wZXR4c1hSb1Rydm5KZEswOUR1cjVjZjBvQjU1aVk0QmpVaHZxRkwxNVIyYjFoV3JNbzB1a0J5eENVT3Bz"
+        },
         {
           "publisher": "데일리시큐",
           "title": "“유출 피해 보상해준다”는 연락 주의…빗썸, 2차 금융사기 예방 캠페인 - 데일리시큐",
@@ -1722,8 +1674,22 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53cjVEQzJXd2dLRUttLXJFVEp5WFUwZDNGU1h2ekgtMEdzVk9EN09EaEptaS0tQ3ZHanpEWkNJVncyX3Q4dTFTS3Q4dmt4djZVa3dHenhVZDJ1UDFQRk4zNEFkOElEdFJqTFpsQw"
         }
       ],
-      "change_at": null,
-      "change_fields": []
+      "updates": [
+        {
+          "date": "2026-10-28",
+          "type": "NEW",
+          "label": "최신 관련 보도",
+          "text": "그룹웨어 개인정보 유출 정황을 공개, 거래시스템과 분리 운영이라고 설명."
+        }
+      ],
+      "insurance_note": "",
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-10-29T00:00:00+09:00",
+      "change_fields": [
+        "size"
+      ],
+      "size_confirmed_at": "2026-10-29",
+      "size_source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SeGU5WEgzNkJRZU5LTmZSWVV4Qk9rbUtTTjJ2eS1JeEtyYU5rdEpmdENqekdVcVNQYm5yS0tmN3gxbEs3YXJqel80dTN5bDQwMno4Uk5WOFJoWWJ1Y004ZXdqeXY5YllQWTJJOQ"
     },
     {
       "id": "ok-savings-deposit-20261015",

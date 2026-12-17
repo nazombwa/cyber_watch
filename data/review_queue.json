@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T16:35+09:00",
-    "candidate_count": 1499,
+    "generated_at": "2026-12-17T17:17+09:00",
+    "candidate_count": 1503,
     "counts": {
       "보험업권 검토": 19,
       "금융권 검토": 190,
       "공공기관 검토": 75,
-      "기타 검토": 1215
+      "기타 검토": 1219
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -6563,6 +6563,63 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "bb90aa884915d86f",
+      "published": "2026-12-17",
+      "publisher": "보안뉴스",
+      "title": "해킹 포럼도 털렸다?... 경쟁 포럼서 데이터 유출 주장",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148073",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "b4fbcacfa0032b34",
+      "published": "2026-12-17",
+      "publisher": "데일리시큐",
+      "title": "AI 학습 플랫폼 콴다 해킹…9,490명 개인정보 유출, AI 튜터 대화 내용까지 노출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210314",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "f4b1d11fb5ee1d45",
+      "published": "2026-12-17",
+      "publisher": "보안뉴스",
+      "title": "해킹 포럼도 털렸다?... 경쟁 포럼서 데이터 유출 주장 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IRThwdWRTb0FZSlVtT0EtM2puVER5M3UtemVNQWFvLWVHQjVYSjBIc0owUFhnNkc5T0pyM1RSaEIxbFNOY2dMcGJrWkY4MW56RW1TVWV6MVVLdVFseW9zc295cTFlN3JSMEtR?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "1bb1c43832e3b169",
       "published": "2026-12-16",
       "publisher": "보안뉴스",
@@ -12901,6 +12958,23 @@
       "keyword_evidence": [
         "유출",
         "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "97b620e1635a9d0e",
+      "published": "2026-12-11",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온 회원 714만명 공동현관 비번-계좌 등 유출 - 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3Q2M0U1g4NkVTWjVTVHZhcXJMTGtLck9PajhINTJlVGRBejlwOHpiSHQxVlBHT2FpYUNWSW1iazdwZ1RkSFpSVF92UXdET1BqME5UeGVZYnZ1aGpmXzZpMDRNRC05Sk9UZ3lvejFBbDVJT0JLNlHSAWZBVV95cUxPaVl5ZEhWb29NWDY0WEl6SUt3UDVSeFZSNFdoVGlDcVdwYUdzQUVGUmlLeWdqbm8ySG9zTjhrYU5BeXlnQS1NQ2F5R3N5SzJSQWZZVTlNc2lILWZfTE41TGNkSk1BYlE?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
