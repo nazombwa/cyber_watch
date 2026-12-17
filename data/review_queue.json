@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T15:05+09:00",
-    "candidate_count": 1475,
+    "generated_at": "2026-12-17T15:26+09:00",
+    "candidate_count": 1486,
     "counts": {
       "보험업권 검토": 19,
-      "금융권 검토": 188,
-      "공공기관 검토": 74,
-      "기타 검토": 1194
+      "금융권 검토": 189,
+      "공공기관 검토": 75,
+      "기타 검토": 1203
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -858,6 +858,34 @@
       "keyword_evidence": [
         "유출",
         "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "ed1a270b2517ad59",
+      "published": "2026-12-16",
+      "publisher": "구글뉴스 검색",
+      "title": "[금융권 해킹②] 현대카드 업계 2번째 정보유출...롯데카드 이어 제재받나? - 데일리브리프",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zdkFtTlZGUnpqT0psS1JrRzdLeUtndUhzMTU5QkZPNS1BM1RhVk5IRU1SeHd6R3FVbkprUEZRSW1NUHFreHBSeUtQaHNpOTRxX3BUUTdicFJsemV0RGF6Y2xzdGZUWDcxLXJsWmVR?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [
+        {
+          "name": "현대카드",
+          "category": "카드"
+        }
+      ],
+      "suggested_action": "기존 사고 후속 여부 검토",
+      "possible_existing_incidents": [
+        {
+          "incident_id": "hyundai-card-20261208",
+          "name": "현대카드"
+        }
+      ],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
@@ -4691,6 +4719,21 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "a555d6c17d8da18d",
+      "published": "2026-12-17",
+      "publisher": "보안뉴스",
+      "title": "태블릿에 갑자기 뜬 정부의 경고창... 독일, 악성코드 감염 직접 알린다",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148059",
+      "scope": "공공기관 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "2f2e8ae00437964d",
       "published": "2026-12-16",
       "publisher": "보안뉴스",
@@ -6419,6 +6462,24 @@
       "possible_existing_incidents": [],
       "keyword_evidence": [
         "해킹"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "c9a08ae4fd874df6",
+      "published": "2026-12-17",
+      "publisher": "구글뉴스 검색",
+      "title": "호주 덮친 AI 사이버 공격…일주일 만에 1400만명 정보 유출, 울워스 시총 5조원 증발 - 디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPTDFIOEdTbFVsMHI4UkNlR3ZzU3Ffc1pPWmZPRkRUazNQWk9CdkpSYl9zWnRzOTZJeEZoTWNEX0lwUmVhZ0dTemxnR3dqSTY4V1RDeWgzV29FNWd5Q0d5ajY1ME8?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "사이버 공격"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
@@ -9041,6 +9102,59 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "1dee34eb5d27663e",
+      "published": "2026-12-14",
+      "publisher": "구글뉴스 검색",
+      "title": "법무부 '전자여행허가' 신청 외국인 1만2천명 개인정보 유출 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ody1kT3hjLWJyVTF5bE1CbnlJRlliWTZKQ2w3UGJkZVNKb1hYZGczZmNxMmJVa2pKZU04MkJ3OW1tcW5PYjloOEd5T0psRWVwemdyeldtdkltZ2PSAWBBVV95cUxOdW5jUWdKR0NER29fTlFtUGFPMXBDMVpUSm41dVNEWW83Sk5YSjFBR0ROeUM0VUo5WnRRanE4R1FVZFNaa29QYW1haThUaVIxOHl1dHRHYmJWT3pSWjQtdE8?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "c31b73e7cbbb3e78",
+      "published": "2026-12-14",
+      "publisher": "구글뉴스 검색",
+      "title": "[ET특징주] AI발 보안 위협에 개인정보 유출까지… 엔키화이트햇 상한가, 보안주 '들썩' - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vM1M1dzloU0duXzRhRHo1Q0hmc3JRelpva0xVYXk3aFIwYld2azVZSHd2TnlkRjA1Qi1MODc2eGxIOTJBektmRzhndnBDUQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "c17bae70c8f50174",
+      "published": "2026-12-14",
+      "publisher": "구글뉴스 검색",
+      "title": "‘714만명 정보 유출’ 롯데온…공동소송 참여자 모집 - 메디컬투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0SGNBWm9DVGVteGZOT3BtZHB5X3VtZkliamJWRkJhdkVUN0hVZjJ2R3ZRY25neU9pNHJlTjdGa1ZmdTU0S05waHgySzJ3RS1ranI1ckQwckFDblZ6WGphVHFSWGdNZHN1alNIZA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "7045aa455f660ff3",
       "published": "2026-12-13",
       "publisher": "보안뉴스",
@@ -9820,6 +9934,24 @@
       "publisher": "구글뉴스 검색",
       "title": "잇따르는 개인정보 유출 사고…개인정보위 조사 인력 43% 증원 - 뉴스투데이",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pNHlfclAtVWZNQVpkdm9fbUVqeFAxWmp0UlpPOFhnbXRCNzJ0UHZUcURPN1NjMnc1bnVWZm51OEl3TTNIcmtnRHFDNWYyUHZJLVZ2SWVHOTRuTDVSUWc?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "85ab4574d86833b4",
+      "published": "2026-12-13",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 고객 57만명 개인정보 유출…주소·공동현관 비밀번호도 포함 - thepowernews.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EaDZGNU9SWklmZlJaTVFjXy1WbFI5dlZiSWlSZmh4azN4bGR3QWFMWDcxYWQ4SFF2TEUwSWNxV09QWGZyQ1RzT3ljS2lJSFBHMm11TXZ5V0RxdkU1VzI5V0ktbW9mUmplc0xtWThHTkZYeFJxcG8xaEgzdEhiQQ?oc=5",
       "scope": "기타 검토",
       "incident_language": "정보유출 언급 · 사실관계 확인 필요",
       "mentioned_organizations": [],
@@ -11264,6 +11396,42 @@
       "publisher": "구글뉴스 검색",
       "title": "풀무원, 57만명 고객 개인정보 유출 - SR타임스",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1cENqY1JheFNWSDRyWEg4VnMxRU93ZUE0bWVBOUZZd0JsMzVhM2czRV84QjlLVVgtLVlkSm5wR3ZRSTFMTDh0NEd1NWdidE9QdXVFVVVKWW4yZE5yZm9KeFNRYm9ZN0nSAWtBVV95cUxOMHRRUkpsQjMtcnJwRlc4Z0gyYUE1b3J5dWpENlZuUERfM1NZXzA4ZzU1LWhYR2NfYmtNa1FKb1hGNmJ4ejV5Tmk3VXRhcm1DbDNDaXNQTU5lM2xZaV9sQW5iLVc5RVJNNnZpaw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "8298008d16b4582e",
+      "published": "2026-12-12",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 고객 57만명 개인정보 유출… 공동현관 비밀번호까지 털려 - 부산일보",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaeXJ4UkpMMmZGLTlxTmZNTzh0M1VESUZwaGpHRU1xQURZWm9oMEROME5FVks3ZjZubEVyQ1VQMnFLZ1ZSdXUyMlpsWmYzTzk3dmxra1V0amhCaTJEQkJXVmZZTHFPaFJKc3piempLdE5GSlEyQ2s3VmVIV20?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "13a0fa6c2e3f9b1e",
+      "published": "2026-12-12",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원도 고객 개인정보 유출…공동현관 비밀번호까지 - 경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRa0d1QU9WZ3FGS2VtajJrZzBZb2t0ZnlBdHp2UHk3eWRCTzFTY0tTb3pKVGxfWDhFV2EwQVExX3lkaktaanZRV2RWblpxb2stMFRDXzdET1FiWUk?oc=5",
       "scope": "기타 검토",
       "incident_language": "정보유출 언급 · 사실관계 확인 필요",
       "mentioned_organizations": [],
@@ -13807,6 +13975,41 @@
         "유출",
         "랜섬웨어",
         "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "0802779195c6b41a",
+      "published": "2026-12-10",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 회원 714만명 개인정보 유출…환불계좌·공동현관 비밀번호까지 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nMzNYRWFFS0N2cHRISGRDeUJvVGVNYmJZYmZISXdUc005cEw5elJKMGVkTGowVmNKcHd3S0NHUks1MjM5TWFxYTdIOFRGSVRGRjNGZEstVDU5ZTQ5Skt3NXZ6b0dGMnc?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "b217c67ebb7539e1",
+      "published": "2026-12-10",
+      "publisher": "구글뉴스 검색",
+      "title": "714만명 ‘공동비번·통관부호’ 유출…롯데온도 뚫렸다 - JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40REpvbEtDSnpvQV9kWjZHdUpKT1otN2hZRVFpRTZ6SEVXX2tiSFZMWVFreDBXTWEzdDJkSTNzbjlXWVFoTHY0ci0ycEpkd3JpUmc?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."

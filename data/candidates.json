@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-17T15:05+09:00",
+    "last_attempt": "2026-12-17T15:26+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 3,
+    "new_candidates": 11,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -49,7 +49,7 @@
         "matching_articles": 13
       }
     ],
-    "search_last_attempt": "2026-12-17T15:05+09:00",
+    "search_last_attempt": "2026-12-17T15:26+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
     "search_added": 0,
@@ -524,6 +524,28 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "a555d6c17d8da18d",
+      "publisher": "보안뉴스",
+      "title": "태블릿에 갑자기 뜬 정부의 경고창... 독일, 악성코드 감염 직접 알린다",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148059",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "독일 연방정보보안청(BSI)이 16일(현지시각)부터 악성코드에 감염된 안드로이드 기기에 직접 경고창을 띄우고 있다. BSI가 피해자의 기기 화면으로 감염 사실을 알리는 것은 처음이다.대상은 ‘키나두’에 감염된 기기다. 키나두는 안드로이드용 악성코드로, 주로 잘 알려지지 않은 제조사의 저가 태블릿에 판매 전부터 깔려 있다. 새로 산 제품이 이미 감염돼 있을 수 있다는 뜻이다.키나두가 위험한 것은 다른 악성코드를 불러들이는 통로가 되기 때문이다. 이렇게 들어온 악성코드는 이용자 몰래 온라인 광고 사기를 벌이거나 검색어를 빼낸다. 공격자",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c9a08ae4fd874df6",
+      "publisher": "구글뉴스 검색",
+      "title": "호주 덮친 AI 사이버 공격…일주일 만에 1400만명 정보 유출, 울워스 시총 5조원 증발 - 디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPTDFIOEdTbFVsMHI4UkNlR3ZzU3Ffc1pPWmZPRkRUazNQWk9CdkpSYl9zWnRzOTZJeEZoTWNEX0lwUmVhZ0dTemxnR3dqSTY4V1RDeWgzV29FNWd5Q0d5ajY1ME8?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "호주 덮친 AI 사이버 공격…일주일 만에 1400만명 정보 유출, 울워스 시총 5조원 증발 디지털데일리",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "1bb1c43832e3b169",
       "publisher": "보안뉴스",
       "title": "보안 기업 트렌드마이크로 해킹 피해... 日 협력사 포털 이름·이메일·비밀번호 유출",
@@ -976,6 +998,17 @@
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
+    },
+    {
+      "id": "ed1a270b2517ad59",
+      "publisher": "구글뉴스 검색",
+      "title": "[금융권 해킹②] 현대카드 업계 2번째 정보유출...롯데카드 이어 제재받나? - 데일리브리프",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zdkFtTlZGUnpqT0psS1JrRzdLeUtndUhzMTU5QkZPNS1BM1RhVk5IRU1SeHd6R3FVbkprUEZRSW1NUHFreHBSeUtQaHNpOTRxX3BUUTdicFJsemV0RGF6Y2xzdGZUWDcxLXJsWmVR?oc=5",
+      "published": "2026-12-16",
+      "priority": "금융관련",
+      "excerpt": "[금융권 해킹②] 현대카드 업계 2번째 정보유출...롯데카드 이어 제재받나? 데일리브리프",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
     },
     {
       "id": "9dc2c9dd383f020d",
@@ -2545,6 +2578,39 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "1dee34eb5d27663e",
+      "publisher": "구글뉴스 검색",
+      "title": "법무부 '전자여행허가' 신청 외국인 1만2천명 개인정보 유출 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ody1kT3hjLWJyVTF5bE1CbnlJRlliWTZKQ2w3UGJkZVNKb1hYZGczZmNxMmJVa2pKZU04MkJ3OW1tcW5PYjloOEd5T0psRWVwemdyeldtdkltZ2PSAWBBVV95cUxOdW5jUWdKR0NER29fTlFtUGFPMXBDMVpUSm41dVNEWW83Sk5YSjFBR0ROeUM0VUo5WnRRanE4R1FVZFNaa29QYW1haThUaVIxOHl1dHRHYmJWT3pSWjQtdE8?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "법무부 '전자여행허가' 신청 외국인 1만2천명 개인정보 유출 연합뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c31b73e7cbbb3e78",
+      "publisher": "구글뉴스 검색",
+      "title": "[ET특징주] AI발 보안 위협에 개인정보 유출까지… 엔키화이트햇 상한가, 보안주 '들썩' - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vM1M1dzloU0duXzRhRHo1Q0hmc3JRelpva0xVYXk3aFIwYld2azVZSHd2TnlkRjA1Qi1MODc2eGxIOTJBektmRzhndnBDUQ?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "[ET특징주] AI발 보안 위협에 개인정보 유출까지… 엔키화이트햇 상한가, 보안주 '들썩' 전자신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c17bae70c8f50174",
+      "publisher": "구글뉴스 검색",
+      "title": "‘714만명 정보 유출’ 롯데온…공동소송 참여자 모집 - 메디컬투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0SGNBWm9DVGVteGZOT3BtZHB5X3VtZkliamJWRkJhdkVUN0hVZjJ2R3ZRY25neU9pNHJlTjdGa1ZmdTU0S05waHgySzJ3RS1ranI1ckQwckFDblZ6WGphVHFSWGdNZHN1alNIZA?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "‘714만명 정보 유출’ 롯데온…공동소송 참여자 모집 메디컬투데이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "7045aa455f660ff3",
       "publisher": "보안뉴스",
       "title": "클라우드플레어, 저작권 차단 명령에 벨기에에서 1.1.1.1 철수",
@@ -3082,6 +3148,17 @@
       "published": "2026-12-13",
       "priority": "기타",
       "excerpt": "잇따르는 개인정보 유출 사고…개인정보위 조사 인력 43% 증원 뉴스투데이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "85ab4574d86833b4",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 고객 57만명 개인정보 유출…주소·공동현관 비밀번호도 포함 - thepowernews.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EaDZGNU9SWklmZlJaTVFjXy1WbFI5dlZiSWlSZmh4azN4bGR3QWFMWDcxYWQ4SFF2TEUwSWNxV09QWGZyQ1RzT3ljS2lJSFBHMm11TXZ5V0RxdkU1VzI5V0ktbW9mUmplc0xtWThHTkZYeFJxcG8xaEgzdEhiQQ?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "풀무원 고객 57만명 개인정보 유출…주소·공동현관 비밀번호도 포함 thepowernews.co.kr",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -4053,6 +4130,28 @@
       "published": "2026-12-12",
       "priority": "기타",
       "excerpt": "풀무원, 57만명 고객 개인정보 유출 SR타임스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "8298008d16b4582e",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 고객 57만명 개인정보 유출… 공동현관 비밀번호까지 털려 - 부산일보",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaeXJ4UkpMMmZGLTlxTmZNTzh0M1VESUZwaGpHRU1xQURZWm9oMEROME5FVks3ZjZubEVyQ1VQMnFLZ1ZSdXUyMlpsWmYzTzk3dmxra1V0amhCaTJEQkJXVmZZTHFPaFJKc3piempLdE5GSlEyQ2s3VmVIV20?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "풀무원 고객 57만명 개인정보 유출… 공동현관 비밀번호까지 털려 부산일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "13a0fa6c2e3f9b1e",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원도 고객 개인정보 유출…공동현관 비밀번호까지 - 경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRa0d1QU9WZ3FGS2VtajJrZzBZb2t0ZnlBdHp2UHk3eWRCTzFTY0tTb3pKVGxfWDhFV2EwQVExX3lkaktaanZRV2RWblpxb2stMFRDXzdET1FiWUk?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "풀무원도 고객 개인정보 유출…공동현관 비밀번호까지 경기일보",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -5806,6 +5905,28 @@
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
+    },
+    {
+      "id": "0802779195c6b41a",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 회원 714만명 개인정보 유출…환불계좌·공동현관 비밀번호까지 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nMzNYRWFFS0N2cHRISGRDeUJvVGVNYmJZYmZISXdUc005cEw5elJKMGVkTGowVmNKcHd3S0NHUks1MjM5TWFxYTdIOFRGSVRGRjNGZEstVDU5ZTQ5Skt3NXZ6b0dGMnc?oc=5",
+      "published": "2026-12-10",
+      "priority": "기타",
+      "excerpt": "롯데온, 회원 714만명 개인정보 유출…환불계좌·공동현관 비밀번호까지 연합뉴스TV",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b217c67ebb7539e1",
+      "publisher": "구글뉴스 검색",
+      "title": "714만명 ‘공동비번·통관부호’ 유출…롯데온도 뚫렸다 - JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40REpvbEtDSnpvQV9kWjZHdUpKT1otN2hZRVFpRTZ6SEVXX2tiSFZMWVFreDBXTWEzdDJkSTNzbjlXWVFoTHY0ci0ycEpkd3JpUmc?oc=5",
+      "published": "2026-12-10",
+      "priority": "기타",
+      "excerpt": "714만명 ‘공동비번·통관부호’ 유출…롯데온도 뚫렸다 JTBC",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
     },
     {
       "id": "b303c0e53693dac3",

@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "built_at": "2026-12-17T15:05:46+09:00",
+  "version": 10,
+  "built_at": "2026-12-17T15:26:35+09:00",
   "incidents": [
     {
       "id": "manual-wooribank-20261217",
@@ -103,6 +103,29 @@
       "change_fields": []
     },
     {
+      "id": "news-358224c9258cc047",
+      "name": "한투·예가람저축은행",
+      "group": "finance",
+      "sector": "은행",
+      "disclosed": "2026-12-17",
+      "updated": "2026-12-17",
+      "size": "알 수 없음",
+      "cause": "알 수 없음",
+      "summary": "기사 제목 기반 자동 등록. 세부 사실 검증 전.",
+      "status": "자동 등록 · 상세 미검증",
+      "auto_registered": true,
+      "articles": [
+        {
+          "publisher": "구글뉴스 검색",
+          "title": "[금융권 해킹③] 한투·예가람저축은행서 13만명 유출...\"대응도 부실\" - 데일리브리프",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoOGhqNlJwaEk2SDJDSk9wSmo1SXhDZWl5ZDFzZ01nc3lkQ3AyZmlXUVJCTDJyaDFqOTUwSFVXbjNqbmZYdTdxcHZTUTNyeTRaZTJWQWJfRlRKYTN5NC0yYmQ5TlVUVEk4alFNZURR"
+        }
+      ],
+      "change_at": null,
+      "change_fields": []
+    },
+    {
       "id": "global-financial-sales-20261211",
       "name": "글로벌금융판매",
       "sector": "보험",
@@ -122,6 +145,52 @@
         }
       ],
       "reviewed_on": "2026-12-12",
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "news-ac412b826d6421ea",
+      "name": "글로벌금융판매",
+      "group": "finance",
+      "sector": "보험",
+      "disclosed": "2026-12-11",
+      "updated": "2026-12-11",
+      "size": "알 수 없음",
+      "cause": "알 수 없음",
+      "summary": "기사 제목 기반 자동 등록. 세부 사실 검증 전.",
+      "status": "자동 등록 · 상세 미검증",
+      "auto_registered": true,
+      "articles": [
+        {
+          "publisher": "데일리시큐",
+          "title": "[단독] 글로벌금융판매 해킹…고객 보험계약 정보·설계사 주민번호·계좌정보 유출 정황",
+          "date": "2026-12-11",
+          "url": "https://dailysecu.com/news/articleView.html"
+        }
+      ],
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "news-0ff39d1b42db3d78",
+      "name": "글로벌금융판매",
+      "group": "finance",
+      "sector": "보험",
+      "disclosed": "2026-12-11",
+      "updated": "2026-12-11",
+      "size": "알 수 없음",
+      "cause": "알 수 없음",
+      "summary": "기사 제목 기반 자동 등록. 세부 사실 검증 전.",
+      "status": "자동 등록 · 상세 미검증",
+      "auto_registered": true,
+      "articles": [
+        {
+          "publisher": "데일리시큐",
+          "title": "[단독] 글로벌금융판매 해킹…고객 보험계약 정보·설계사 주민번호·계좌정보 유출 정황 - 데일리시큐",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXcFZiTmpNTmRNSzR6RkVpSks0WjZNS1lVaGNLWnRsSUdxNzZtYzdGOHJCMlUxTFhydkNDVzdybVNTMjNGVlFtTGtiLTV4TGRFeXFzMVlqNWQyOEpDa0RYYkdZaXMwSDFlbWNFSg"
+        }
+      ],
       "change_at": null,
       "change_fields": []
     },
@@ -326,6 +395,12 @@
           "title": "[속보] 현대카드 해킹으로 가맹점주 80만명 정보 유출 - 매일경제",
           "date": "2026-12-08",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jdnlzOWtRaW5sTDJOeWprZGZzN3p4M3dpQ3NmMjQwb3RTaW5JMnBKT1ZtMkNsUlU5ZElDbE5CTTVkMVNwUGlVUXg5aEp3U0FHRVFDWHZn"
+        },
+        {
+          "publisher": "구글뉴스 검색",
+          "title": "[금융권 해킹②] 현대카드 업계 2번째 정보유출...롯데카드 이어 제재받나? - 데일리브리프",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zdkFtTlZGUnpqT0psS1JrRzdLeUtndUhzMTU5QkZPNS1BM1RhVk5IRU1SeHd6R3FVbkprUEZRSW1NUHFreHBSeUtQaHNpOTRxX3BUUTdicFJsemV0RGF6Y2xzdGZUWDcxLXJsWmVR"
         }
       ],
       "change_at": null,
@@ -675,10 +750,18 @@
           "title": "Sh수협은행 고객 개인정보 54건 유출... 등록급 수납 관리시스템 해킹 원인 - 보안뉴스",
           "date": "2026-11-27",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JYy1jOWdrLUlVU0E5ZnVGd0JIdC1xSXByV1o5RzVnQ2JOd0RJNE5sZlpHb1M3QjVjaW1iLVlpTzRJWFRZa2M4UjVINWtNZ25yMG1xWG4xSkFzaTJPQzI1YVhDZ1ZfTHdOWkxF"
+        },
+        {
+          "publisher": "데일리시큐",
+          "title": "수협은행도 고객 54명 개인정보 유출, 금융권 침해사고 잇따라 - 데일리시큐",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5dEYtUVdvbEVBUHViaDgzYmdnVmJxNVVWazBLUDYzODRtcmhTU3hBZmEzNUpkU3BkN0ZnejZsZHdSVUN4RE1uVkYyMzd0TklWMnYxV0hWR2JCUkxCX1o1ajlNamtLbHZ5bDhQbw",
+          "date": "2026-11-27"
         }
       ],
-      "change_at": null,
-      "change_fields": []
+      "change_at": "2026-11-27T00:00:00+09:00",
+      "change_fields": [
+        "size"
+      ]
     },
     {
       "id": "eninepay-20261127",
@@ -701,34 +784,6 @@
       ],
       "change_at": null,
       "change_fields": []
-    },
-    {
-      "id": "news-auto-4a0fe6f3c67e72",
-      "name": "수협은행",
-      "group": "finance",
-      "sector": "은행",
-      "disclosed": "2026-11-27",
-      "updated": "2026-11-27",
-      "size": "보도 기준 54건",
-      "cause": "알 수 없음",
-      "summary": "언론기사 제목 기반 자동 등록. 세부 사실 확인 전.",
-      "status": "자동 등록 · 상세 미검증",
-      "auto_registered": true,
-      "articles": [
-        {
-          "publisher": "데일리시큐",
-          "title": "수협은행도 고객 54명 개인정보 유출, 금융권 침해사고 잇따라 - 데일리시큐",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5dEYtUVdvbEVBUHViaDgzYmdnVmJxNVVWazBLUDYzODRtcmhTU3hBZmEzNUpkU3BkN0ZnejZsZHdSVUN4RE1uVkYyMzd0TklWMnYxV0hWR2JCUkxCX1o1ajlNamtLbHZ5bDhQbw",
-          "date": "2026-11-27"
-        }
-      ],
-      "numeric_count": 54,
-      "size_confirmed_at": "2026-11-27",
-      "size_source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5dEYtUVdvbEVBUHViaDgzYmdnVmJxNVVWazBLUDYzODRtcmhTU3hBZmEzNUpkU3BkN0ZnejZsZHdSVUN4RE1uVkYyMzd0TklWMnYxV0hWR2JCUkxCX1o1ajlNamtLbHZ5bDhQbw",
-      "change_at": "2026-11-27T00:00:00+09:00",
-      "change_fields": [
-        "size"
-      ]
     },
     {
       "id": "news-auto-dd2b1ee1d308d9",
@@ -1354,7 +1409,7 @@
       "sector": "증권",
       "group": "finance",
       "occurred": "2026-11-04",
-      "disclosed": "2026-11-07",
+      "disclosed": "2026-11-05",
       "updated": "2026-11-07",
       "size": "고객 약 3,800명·임직원 35,255명",
       "cause": "모바일웹 로그인·그룹웨어에 외부 공격",
@@ -1591,6 +1646,52 @@
       "change_fields": []
     },
     {
+      "id": "news-c51910dd1f1421c5",
+      "name": "빗썸",
+      "group": "finance",
+      "sector": "기타금융",
+      "disclosed": "2026-10-28",
+      "updated": "2026-10-28",
+      "size": "알 수 없음",
+      "cause": "알 수 없음",
+      "summary": "기사 제목 기반 자동 등록. 세부 사실 검증 전.",
+      "status": "자동 등록 · 상세 미검증",
+      "auto_registered": true,
+      "articles": [
+        {
+          "publisher": "보안뉴스",
+          "title": "대신증권 이어 미래에셋자산운용·빗썸서도 침해사고 - 보안뉴스",
+          "date": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03ZUVjbXhubUNDTVEza2xkOEVzbTdWdHltRlNFY2tnMUl6TUlZOU4wZXR4c1hSb1Rydm5KZEswOUR1cjVjZjBvQjU1aVk0QmpVaHZxRkwxNVIyYjFoV3JNbzB1a0J5eENVT3Bz"
+        }
+      ],
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "news-c21110086850d91b",
+      "name": "은행·증권",
+      "group": "finance",
+      "sector": "증권",
+      "disclosed": "2026-10-28",
+      "updated": "2026-10-28",
+      "size": "알 수 없음",
+      "cause": "알 수 없음",
+      "summary": "기사 제목 기반 자동 등록. 세부 사실 검증 전.",
+      "status": "자동 등록 · 상세 미검증",
+      "auto_registered": true,
+      "articles": [
+        {
+          "publisher": "데일리시큐",
+          "title": "[금융사 해킹 분석] 은행·증권·보험·가상자산까지, 사고 원인 살펴보니 - 데일리시큐",
+          "date": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WNGd5MkdVOFMtaUNZRmdsc1NyWmU2ZWZkMFBEbmNYRW1LYUtpbko3Wl8zRzEwaFVJNGx3U2ZKMUptNnkxYUlhZVhXTFFtQkN2elRMbURSbUEyWmZYZVBXTnZ0R3VyX01OSnI5RA"
+        }
+      ],
+      "change_at": null,
+      "change_fields": []
+    },
+    {
       "id": "mirae-life-20261024",
       "name": "미래에셋생명",
       "sector": "보험",
@@ -1698,6 +1799,29 @@
           "publisher": "연합뉴스",
           "title": "OK저축은행서 또 해킹, 고객 268명 정보 추가 유출",
           "url": "https://yna.co.kr/view/AKR20261016153800002"
+        }
+      ],
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "news-46b9ce4766d5ccc5",
+      "name": "빗썸",
+      "group": "finance",
+      "sector": "기타금융",
+      "disclosed": "2026-10-16",
+      "updated": "2026-10-16",
+      "size": "알 수 없음",
+      "cause": "알 수 없음",
+      "summary": "기사 제목 기반 자동 등록. 세부 사실 검증 전.",
+      "status": "자동 등록 · 상세 미검증",
+      "auto_registered": true,
+      "articles": [
+        {
+          "publisher": "데일리시큐",
+          "title": "“유출 피해 보상해준다”는 연락 주의…빗썸, 2차 금융사기 예방 캠페인 - 데일리시큐",
+          "date": "2026-10-16",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53cjVEQzJXd2dLRUttLXJFVEp5WFUwZDNGU1h2ekgtMEdzVk9EN09EaEptaS0tQ3ZHanpEWkNJVncyX3Q4dTFTS3Q4dmt4djZVa3dHenhVZDJ1UDFQRk4zNEFkOElEdFJqTFpsQw"
         }
       ],
       "change_at": null,
@@ -1952,58 +2076,27 @@
       "change_fields": []
     },
     {
-      "id": "yegaram-20260930",
-      "name": "예가람저축은행",
-      "sector": "은행",
+      "id": "news-9fbaee8b94d7c282",
+      "name": "한국은행",
       "group": "finance",
-      "occurred": "2026-09-30",
-      "date_type": "인지일",
-      "disclosed": "2026-10-03",
-      "updated": "2026-10-03",
-      "size": "약 4만 명 추정",
-      "numeric_count": null,
-      "cause": "개인정보 서버 비인가 접근",
-      "summary": "9월 30일 인지, 10월 공개. 규모는 추정치.",
-      "impact": "자세한 내용은 원문 기사 참조",
-      "status": "언론 보도 내용 확인 / 최종 조사 결과 미확인",
-      "importance": 0,
-      "tags": [
-        "언론보도"
-      ],
+      "sector": "은행",
+      "disclosed": "2026-10-11",
+      "updated": "2026-10-11",
+      "size": "알 수 없음",
+      "cause": "알 수 없음",
+      "summary": "기사 제목 기반 자동 등록. 세부 사실 검증 전.",
+      "status": "자동 등록 · 상세 미검증",
+      "auto_registered": true,
       "articles": [
         {
-          "publisher": "보안뉴스",
-          "title": "예가람저축은행 해킹으로 고객 4만명 정보 유출",
-          "date": "2026-10-03",
-          "url": "https://boannews.com/news/articleView.html"
-        },
-        {
-          "publisher": "보안뉴스",
-          "title": "[은행이 뚫린다] 예가람저축은행, 고객 주민등록번호·계좌번호 유출됐는데 고지 안했다 슬그머니 수정",
-          "date": "2026-10-02",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEbU1Ya2wtejVlTm9jbUN6WHl2c0sxZFZqbWxBX0c4UFZMdkVtRFoyQnh4LU5SY2JKaWRLVk5PVExYd2E3Nnh4ajBBVV96THBjeFdab3NENGZQVHBrMmJheVpubVRHSFVJYV9B"
-        },
-        {
-          "publisher": "보안뉴스",
-          "title": "[은행이 뚫린다] 예가람저축은행, 해킹으로 고객 4만명 정보 유출",
-          "date": "2026-10-03",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xejZRWlQwNkNLX3RjX2VQemZlc2VoZmJWVnBHaVpFZmZBX0lMNlVKTVlkaFdsa2xEdUZpRDB6UENJbVZHT1pHdVZ6ci1fMFhYbmM1amp2TEgxU2NkWG0zZVF3Wlg4Y21hR3Vz"
+          "publisher": "데일리시큐",
+          "title": "한국은행·국책은행 해킹 시도 올해 102만건 돌파…지난해 연간 건수 넘어 - 데일리시큐",
+          "date": "2026-10-11",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKeF9xdnhYZDhONC1tNXM0S0pPbWNRMG12cDJ2Y1dWdlFjMGN1QXNLQlFKeEZmRGo2NDFkaHhVMUMyTlBCQnNXUHpEYkVEM2VVMGZSZnpJNmFFRzZaX0s3MUNSOHllM1Y2NHllYw"
         }
       ],
-      "updates": [
-        {
-          "date": "2026-10-03",
-          "type": "NEW",
-          "label": "최신 관련 보도",
-          "text": "9월 30일 인지, 10월 공개. 규모는 추정치."
-        }
-      ],
-      "insurance_note": "",
-      "editorial_relevance": "관련 업권 참고",
-      "change_at": "2026-10-03T00:00:00+09:00",
-      "change_fields": [
-        "impact"
-      ]
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "hyundai-capital-202610",
@@ -2091,6 +2184,60 @@
       "insurance_note": "",
       "editorial_relevance": "관련 업권 참고",
       "change_at": "2026-10-27T00:00:00+09:00",
+      "change_fields": [
+        "impact"
+      ]
+    },
+    {
+      "id": "yegaram-20260930",
+      "name": "예가람저축은행",
+      "sector": "은행",
+      "group": "finance",
+      "occurred": "2026-09-30",
+      "date_type": "인지일",
+      "disclosed": "2026-10-02",
+      "updated": "2026-10-03",
+      "size": "약 4만 명 추정",
+      "numeric_count": null,
+      "cause": "개인정보 서버 비인가 접근",
+      "summary": "9월 30일 인지, 10월 공개. 규모는 추정치.",
+      "impact": "자세한 내용은 원문 기사 참조",
+      "status": "언론 보도 내용 확인 / 최종 조사 결과 미확인",
+      "importance": 0,
+      "tags": [
+        "언론보도"
+      ],
+      "articles": [
+        {
+          "publisher": "보안뉴스",
+          "title": "예가람저축은행 해킹으로 고객 4만명 정보 유출",
+          "date": "2026-10-03",
+          "url": "https://boannews.com/news/articleView.html"
+        },
+        {
+          "publisher": "보안뉴스",
+          "title": "[은행이 뚫린다] 예가람저축은행, 고객 주민등록번호·계좌번호 유출됐는데 고지 안했다 슬그머니 수정",
+          "date": "2026-10-02",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEbU1Ya2wtejVlTm9jbUN6WHl2c0sxZFZqbWxBX0c4UFZMdkVtRFoyQnh4LU5SY2JKaWRLVk5PVExYd2E3Nnh4ajBBVV96THBjeFdab3NENGZQVHBrMmJheVpubVRHSFVJYV9B"
+        },
+        {
+          "publisher": "보안뉴스",
+          "title": "[은행이 뚫린다] 예가람저축은행, 해킹으로 고객 4만명 정보 유출",
+          "date": "2026-10-03",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xejZRWlQwNkNLX3RjX2VQemZlc2VoZmJWVnBHaVpFZmZBX0lMNlVKTVlkaFdsa2xEdUZpRDB6UENJbVZHT1pHdVZ6ci1fMFhYbmM1amp2TEgxU2NkWG0zZVF3Wlg4Y21hR3Vz"
+        }
+      ],
+      "updates": [
+        {
+          "date": "2026-10-03",
+          "type": "NEW",
+          "label": "최신 관련 보도",
+          "text": "9월 30일 인지, 10월 공개. 규모는 추정치."
+        }
+      ],
+      "insurance_note": "",
+      "editorial_relevance": "관련 업권 참고",
+      "change_at": "2026-10-03T00:00:00+09:00",
       "change_fields": [
         "impact"
       ]
@@ -2195,7 +2342,7 @@
     },
     {
       "id": "news-auto-e9ae9c02166bbe",
-      "name": "국민은행",
+      "name": "KB국민은행",
       "group": "finance",
       "sector": "은행",
       "occurred": null,
