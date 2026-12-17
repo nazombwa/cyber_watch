@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-17T15:26+09:00",
+    "last_attempt": "2026-12-17T16:10+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 11,
+    "new_candidates": 9,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -31,7 +31,7 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 100
+        "matching_articles": 99
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
@@ -49,10 +49,10 @@
         "matching_articles": 13
       }
     ],
-    "search_last_attempt": "2026-12-17T15:26+09:00",
+    "search_last_attempt": "2026-12-17T16:10+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 0,
+    "search_added": 1,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -546,6 +546,29 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "e287ea0d6092779f",
+      "publisher": "보안뉴스",
+      "title": "또 발생한 공급망 사고... 기업교육 플랫폼 ‘겟스마트’ 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148072",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "기업용 학습관리시스템(LMS) 및 HRD 플랫폼을 운영하는 겟스마트가 개인정보 유출 사실을 공지했다. 겟스마트의 교육 서비스를 도입한 고객사 임직원 정보는 물론 제휴·위탁 연계 서비스로의 파급 여부가 주목된다.겟스마트가 12월 16일 게시한 개인정보 유출 안내 및 사과문에 따르면, 외부 공격자는 12월 13일 오후 11시 17분부터 14일 오전 10시 11분까지 약 11시간 동안 교육 플랫폼 관리자 영역 등에 비정상 접근을 시도·수행한 것으로 파악됐다. 겟스마트는 이후 개인정보보호위원회와 한국인터넷진흥원(KISA)에 사고를 신고하고",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "8e0643219b5190af",
+      "publisher": "보안뉴스",
+      "title": "또 발생한 공급망 사고... 기업교육 플랫폼 ‘겟스마트’ 개인정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVb2Fvd0NndG51OHhzUUgyX3pnUEEwMGE3cnVzYkpBY21nbmVCaU1TRzg3eG1ULVZweklEOGQ4OVlxNTA5SUsyNjh4bXpKV29POWZlRktLLWF0SjYtVWR3WHVuQy1jX0JsMm5J?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "또 발생한 공급망 사고... 기업교육 플랫폼 ‘겟스마트’ 개인정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
       "id": "1bb1c43832e3b169",
       "publisher": "보안뉴스",
       "title": "보안 기업 트렌드마이크로 해킹 피해... 日 협력사 포털 이름·이메일·비밀번호 유출",
@@ -1007,6 +1030,17 @@
       "published": "2026-12-16",
       "priority": "금융관련",
       "excerpt": "[금융권 해킹②] 현대카드 업계 2번째 정보유출...롯데카드 이어 제재받나? 데일리브리프",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "6c440466122a14ac",
+      "publisher": "구글뉴스 검색",
+      "title": "서강대 찾은 송경희 위원장…\"개인정보 유출, 대학 선제 대응 중요\" - m.edaily.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM2c5T3kwNk44cGR0SFA3SnJCdkJ0d3UxbFgtaDNYWm83U1ZSUGNpRHlLbWllVXk0ZDNmMFNRbnNjczZzYWFYcEZtYTVjd1g5alg3T2FlWFp3c3kyTlpEN0JTLWJNZnhJM0lydnZXOEtacXhCMmh1VDlNaW8xT05jVg?oc=5",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "서강대 찾은 송경희 위원장…\"개인정보 유출, 대학 선제 대응 중요\" m.edaily.co.kr",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -1771,6 +1805,17 @@
       "published": "2026-12-15",
       "priority": "기타",
       "excerpt": "정보보호 예산·인력 줄이더니…이달에만 유통기업 6곳 개인정보 유출 CEO스코어데일리",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e89dac853cb3379f",
+      "publisher": "구글뉴스 검색",
+      "title": "잇따른 대규모 개인정보 유출…유통업계 보안 '비상' - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SeWYzYUpmdEhGVmoxZjdGejB2aVo1WUxtNkVMS09aT2VSQVVVV2R2dFBiaEgtMnJISUI2X3g0RHAyQ2tGM0VKWnU4SW9fUWdwWFoxRTRmWHdrdw?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "잇따른 대규모 개인정보 유출…유통업계 보안 '비상' 파이낸셜뉴스",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -2611,6 +2656,28 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "f21e4737b0972999",
+      "publisher": "구글뉴스 검색",
+      "title": "법무부도 해킹에 털렸다…\"외국인 1.2만명 정보 유출 추정\" - 노컷뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jdWJvUnNjenRrTUVNRzFQUWpmdW90T3B2S1FVTWNGakJGRDVicmJUeGpjY0Y4cWZ3azlSOVk2SlZEYjRZcHhEaHh2T3RGck5Db2c?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "법무부도 해킹에 털렸다…\"외국인 1.2만명 정보 유출 추정\" 노컷뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "952f6765c9e7ccf4",
+      "publisher": "구글뉴스 검색",
+      "title": "법무부 홈피서 외국인 1.2만명 정보 유출 - 세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yQ2laT1BHaW5hbklLajdLVVhrNlpEYzF1RmhfNXpPV1VWdUxubXpWQUdGQ1JJemNVNWdBZWNiU29VTUlvOWVZZkVkMUVyY2JGTHJKag?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "법무부 홈피서 외국인 1.2만명 정보 유출 세계일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "7045aa455f660ff3",
       "publisher": "보안뉴스",
       "title": "클라우드플레어, 저작권 차단 명령에 벨기에에서 1.1.1.1 철수",
@@ -3159,6 +3226,17 @@
       "published": "2026-12-13",
       "priority": "기타",
       "excerpt": "풀무원 고객 57만명 개인정보 유출…주소·공동현관 비밀번호도 포함 thepowernews.co.kr",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "f9ce6d85387b748c",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원, 고객 57만명 개인정보 유출 확인…긴급 보안조치 - 한국면세뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlWnd2M0QxZ2lnVFJaOVZjdkJzQmZUR2h5YnRiNHpVMGJCRHV6RE12UE1RSHdLRFVGOE9Hc25paHRrd25HTVRGbU5lSmRFUUJ0czVwempWVHNsbVVEdWRCWjFFVk4xbFQt?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "풀무원, 고객 57만명 개인정보 유출 확인…긴급 보안조치 한국면세뉴스",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -4156,6 +4234,17 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "f5ee0fa96f38c09b",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려 - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90OGg0UWJxV2lyWWFxMEd1dmJXb1VweklMS2RfbjRmTDRDVnVxQU1zTVFyaGdobklNR29URE5CWFJ4eEt5bjhMeUc4bW1scXdoc2FJemZ3?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "[속보] 풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려 매일경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "b1610d7c9548b142",
       "publisher": "보안뉴스",
       "title": "파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행",
@@ -5005,6 +5094,17 @@
       "published": "2026-12-11",
       "priority": "기타",
       "excerpt": "롯데온서 회원 714만명 개인정보 유출…민감정보 유출 우려 확산 더퍼블릭",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7b5a145590067969",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 개인정보 유출에 신속 대응…고객 피해 최소화 총력 - 위키리크스한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1RnJaTW9VVlhTN0Z1NmN5QzlJdnBtZU04RkF3bDdiTXBaanlDUzU3NHJkWXdTdlBRY2hwMVdwMkFweUZMOGtFcE5seWlYbGxOdGJuNmJaZ1BQUlN3Qmh0ZkxaTi1yV18tYXZOLUpxNlA?oc=5",
+      "published": "2026-12-11",
+      "priority": "기타",
+      "excerpt": "롯데온, 개인정보 유출에 신속 대응…고객 피해 최소화 총력 위키리크스한국",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -5925,6 +6025,17 @@
       "published": "2026-12-10",
       "priority": "기타",
       "excerpt": "714만명 ‘공동비번·통관부호’ 유출…롯데온도 뚫렸다 JTBC",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "25467720c0463c13",
+      "publisher": "구글뉴스 검색",
+      "title": "이름부터 환불계좌까지…롯데온 고객 714만명 정보 유출 - 쿠키뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02S29vYWlNT3NiZnhPMWZOTGZScG9kbGZ2bHR3WDhDSzV5d2l0QWNkSlRHdGI4TW9aYi1TdVhEOWlRQnRDd2dlTVNkWC1Oazdka3hpVExNTUNlTk9HRFljRW9MUQ?oc=5",
+      "published": "2026-12-10",
+      "priority": "기타",
+      "excerpt": "이름부터 환불계좌까지…롯데온 고객 714만명 정보 유출 쿠키뉴스",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
