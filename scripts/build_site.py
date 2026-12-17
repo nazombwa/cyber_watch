@@ -135,19 +135,24 @@ MANUAL_KEYS = {
 
 def norm(value):
     x = re.sub(
-        r"[^0-9a-z가-힣]", "",
+        r"[^0-9a-z가-힣]",
+        "",
         str(value or "").casefold()
     )
+
     aliases = {
-        "에이엠씨손해보험":
-            "에이엠씨손해보험중개",
+        "국민은행": "kb국민은행",
+        "kb국민은행": "kb국민은행",
+        "수협은행": "sh수협은행",
+        "sh수협은행": "sh수협은행",
+        "에이엠씨손해보험": "에이엠씨손해보험중개",
         "sc은행": "sc제일은행",
         "스탠다드차타드은행": "sc제일은행",
         "lotteon": "롯데온",
         "metam": "메타엠"
     }
-    return aliases.get(x, x)
 
+    return aliases.get(x, x)
 
 def valid_date(value):
     x = str(value or "")[:10]
