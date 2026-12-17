@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-17T16:10+09:00",
+    "last_attempt": "2026-12-17T16:35+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 9,
+    "new_candidates": 3,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -31,7 +31,7 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 99
+        "matching_articles": 98
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
@@ -49,10 +49,10 @@
         "matching_articles": 13
       }
     ],
-    "search_last_attempt": "2026-12-17T16:10+09:00",
+    "search_last_attempt": "2026-12-17T16:35+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 1,
+    "search_added": 0,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -567,6 +567,28 @@
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
+    },
+    {
+      "id": "24a9a696101df727",
+      "publisher": "구글뉴스 검색",
+      "title": "우리은행도 뚫렸다…개인정보 1.4만건 유출 - DFT 대한금융신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzN3c5UTJrdS1fWDlmUUV4czdGc19uTjU4WWJMbU41STJMVExGa2c3LWhramU4Z19oUDVIcGh2TGVhaGNNeXRib29RbkdVeVI2dGxNZ0t2bGp1NmRvZjN4d0xFci1Jb0NzX3VIWNIBcEFVX3lxTFA3SEd5Z18xbU5mcG9xLVRQbjYybzVaX3pWUWh2MGJNNXU4bUZzM3VYb0EzWU95MFhqbm50eXprd1piQ1luOG5CSVBrWGtqVV9GR3ZyR3dNcFhYRjNnWlMya18zZ01xQlo1MFdCRTc0N2Q?oc=5",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "우리은행도 뚫렸다…개인정보 1.4만건 유출 DFT 대한금융신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "17b9eb03c5dee4e5",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원서 고객 57만여명 개인정보 유출…공동현관 비밀번호도 - 뉴스락",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1STkVZaW9rWEJscVJNa3hLMmJrN1g3ZlRMel9JNHRDOHpWMUpLWVQzT2pRd05pWmRaMl9jMUNKbU0tUTZfdTQwRWN3UTlkOVpJTl94SDA1NVVxVGcxT0lpZC1tYndObUlRRUpVMA?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "풀무원서 고객 57만여명 개인정보 유출…공동현관 비밀번호도 뉴스락",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
     },
     {
       "id": "1bb1c43832e3b169",
@@ -3237,6 +3259,17 @@
       "published": "2026-12-13",
       "priority": "기타",
       "excerpt": "풀무원, 고객 57만명 개인정보 유출 확인…긴급 보안조치 한국면세뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "58d640d904a1fc7e",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 고객 57만명 개인정보 유출 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ibXNLNmZoZE9KaG5QekZUVk1Fb2JjTldaVjk4WlFrRWxJakVCQWc0S1NJMGR0b0gxQzRMd0tzLXVsazhqSnkyRGJHNA?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "풀무원 고객 57만명 개인정보 유출 뉴스1",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },

@@ -1,6 +1,6 @@
 {
-  "version": 11,
-  "built_at": "2026-12-17T16:10:37+09:00",
+  "version": 12,
+  "built_at": "2026-12-17T16:35:21+09:00",
   "incidents": [
     {
       "id": "manual-wooribank-20261217",
@@ -97,75 +97,6 @@
           "title": "SC제일은행 고객 정보 236명 유출... 인터넷뱅킹 부가서비스 노린 해킹 - 보안뉴스",
           "date": "2026-12-17",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2WDFkTzVCaU8ya1p3Sk84RzRiQ3pJRkZwdHRwMmh6QXhBTzNTcW1fWGpZbkRTSlB2ZnNScUpXSlhFNktfYTdqLVBUejVnczVwVnA1OWlybGFlTnlZaEo1enpXUDFYOEQ3WFJn"
-        }
-      ],
-      "change_at": null,
-      "change_fields": []
-    },
-    {
-      "id": "news-358224c9258cc047",
-      "name": "한투·예가람저축은행",
-      "group": "finance",
-      "sector": "은행",
-      "disclosed": "2026-12-17",
-      "updated": "2026-12-17",
-      "size": "알 수 없음",
-      "cause": "알 수 없음",
-      "summary": "기사 제목 기반 자동 등록. 세부 사실 검증 전.",
-      "status": "자동 등록 · 상세 미검증",
-      "auto_registered": true,
-      "articles": [
-        {
-          "publisher": "구글뉴스 검색",
-          "title": "[금융권 해킹③] 한투·예가람저축은행서 13만명 유출...\"대응도 부실\" - 데일리브리프",
-          "date": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoOGhqNlJwaEk2SDJDSk9wSmo1SXhDZWl5ZDFzZ01nc3lkQ3AyZmlXUVJCTDJyaDFqOTUwSFVXbjNqbmZYdTdxcHZTUTNyeTRaZTJWQWJfRlRKYTN5NC0yYmQ5TlVUVEk4alFNZURR"
-        }
-      ],
-      "change_at": null,
-      "change_fields": []
-    },
-    {
-      "id": "news-9d0dc4359e3e5a8c",
-      "name": "롯데카드",
-      "group": "finance",
-      "sector": "카드",
-      "disclosed": "2026-12-16",
-      "updated": "2026-12-16",
-      "size": "알 수 없음",
-      "cause": "알 수 없음",
-      "summary": "기사 제목 기반 자동 등록. 세부 사실 확인 전.",
-      "status": "자동 등록 · 상세 미검증",
-      "auto_registered": true,
-      "articles": [
-        {
-          "publisher": "구글뉴스 검색",
-          "title": "[금융권 해킹②] 현대카드 업계 2번째 정보유출...롯데카드 이어 제재받나? - 데일리브리프",
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zdkFtTlZGUnpqT0psS1JrRzdLeUtndUhzMTU5QkZPNS1BM1RhVk5IRU1SeHd6R3FVbkprUEZRSW1NUHFreHBSeUtQaHNpOTRxX3BUUTdicFJsemV0RGF6Y2xzdGZUWDcxLXJsWmVR"
-        }
-      ],
-      "change_at": null,
-      "change_fields": []
-    },
-    {
-      "id": "news-6bdd61fd118a6fe7",
-      "name": "롯데카드",
-      "group": "finance",
-      "sector": "카드",
-      "disclosed": "2026-12-15",
-      "updated": "2026-12-15",
-      "size": "알 수 없음",
-      "cause": "알 수 없음",
-      "summary": "기사 제목 기반 자동 등록. 세부 사실 확인 전.",
-      "status": "자동 등록 · 상세 미검증",
-      "auto_registered": true,
-      "articles": [
-        {
-          "publisher": "구글뉴스 검색",
-          "title": "정태영의 현대카드, 80만명 정보 털렸다…대표 경질된 롯데카드 해킹 사태 1년 만 - 땅집고",
-          "date": "2026-12-15",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBobEhMRzRUWlpEajUxdWNKSm5NNkJjRDdPX2pUYzR6N3Jrb2J3ak11d3A1bnBiV2FxM0Fwajh5d3Z1NkM5U1IxN0E4R09HbWs4T3N1YlpXUDgyeFEzRjMtZ2dKb2Q5RXhmcjZESWNlYzRmUGvSAXNBVV95cUxQaGxITEc0VFpaRGo1MXVjSkpuTTZCY0Q3T19qVGM0ejdya29id2pNdXdwNW5wYldhcTNBcGo4eXd2dTZDOVNSMTdBOEdPR21rOE9zdWJaV1A4MnhRM0YzLWdnSm9kOUV4ZnI2REljZWM0ZlBr"
         }
       ],
       "change_at": null,
@@ -1772,29 +1703,6 @@
       "change_fields": []
     },
     {
-      "id": "ok-savings-deposit-20261015",
-      "name": "OK저축은행",
-      "sector": "은행",
-      "group": "finance",
-      "status": "회사 발표 인용 언론 보도 확인",
-      "occurred": "2026-10-15",
-      "disclosed": "2026-10-16",
-      "updated": "2026-10-16",
-      "size": "모바일 수신서비스 고객 268명 추가 유출",
-      "numeric_count": 268,
-      "cause": "모바일 수신서비스 홈페이지 비정상 접속 및 개인정보 유출",
-      "summary": "10월 15일 별도 모바일 수신서비스 페이지에 대한 공격으로 고객 268명의 정보가 추가 유출됐다. 앞서 대출신청 웹페이지 공격의 고객 250명과 별개 공격으로 보도됐다. 양 사건 합계 518명.",
-      "articles": [
-        {
-          "publisher": "연합뉴스",
-          "title": "OK저축은행서 또 해킹, 고객 268명 정보 추가 유출",
-          "url": "https://yna.co.kr/view/AKR20261016153800002"
-        }
-      ],
-      "change_at": null,
-      "change_fields": []
-    },
-    {
       "id": "news-46b9ce4766d5ccc5",
       "name": "빗썸",
       "group": "finance",
@@ -1818,17 +1726,30 @@
       "change_fields": []
     },
     {
-      "id": "ok-savings-202610",
+      "id": "ok-savings-deposit-20261015",
       "name": "OK저축은행",
       "sector": "은행",
       "group": "finance",
-      "occurred": "2026-10-11",
+      "status": "회사 발표 인용 언론 보도 확인",
+      "occurred": "2026-10-15",
       "disclosed": "2026-10-15",
-      "updated": "2026-10-15",
-      "size": "대출신청 고객 250명 개인정보 유출 (1차 공격)",
-      "cause": "홈페이지 대출신청 웹페이지 비인가 접근 및 개인정보 조회",
-      "summary": "10월 11일부터 공격 시도, 12일 회사 인지, 15일 고객 250명 개인정보 유출 확인 발표. 15일 다른 시스템에 대한 별도 공격은 별도 사건으로 관리.",
+      "updated": "2026-10-16",
+      "size": "모바일 수신서비스 고객 268명 추가 유출",
+      "numeric_count": 268,
+      "cause": "모바일 수신서비스 홈페이지 비정상 접속 및 개인정보 유출",
+      "summary": "10월 15일 별도 모바일 수신서비스 페이지에 대한 공격으로 고객 268명의 정보가 추가 유출됐다. 앞서 대출신청 웹페이지 공격의 고객 250명과 별개 공격으로 보도됐다. 양 사건 합계 518명.",
       "articles": [
+        {
+          "publisher": "연합뉴스",
+          "title": "OK저축은행서 또 해킹, 고객 268명 정보 추가 유출",
+          "url": "https://yna.co.kr/view/AKR20261016153800002"
+        },
+        {
+          "publisher": "데일리시큐",
+          "title": "OK저축은행 고객 250명 정보유출…현재 은행·저축은행·캐피탈 등 총 16개사 침해사고 - 데일리시큐",
+          "date": "2026-10-16",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2Q29XU1RxbDFYNEJmdEplZkNPTVNTVjdEaUVJdndLT0FrWWhIQmsyLW84LXNYTU5JS1JjOTZueFpLVzdLNzh2Ujl1bmF5X3pwNzdtUmpSc0ZYM1BuSldvV1dSUnhod3FMWUI1eA"
+        },
         {
           "publisher": "금융위원회",
           "title": "침해사고 관련 보도·공식 발표",
@@ -1840,19 +1761,12 @@
           "url": "https://newsis.com/view/NISX20261015_0003826875"
         },
         {
-          "publisher": "데일리시큐",
-          "title": "OK저축은행 고객 250명 정보유출…현재 은행·저축은행·캐피탈 등 총 16개사 침해사고 - 데일리시큐",
-          "date": "2026-10-16",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2Q29XU1RxbDFYNEJmdEplZkNPTVNTVjdEaUVJdndLT0FrWWhIQmsyLW84LXNYTU5JS1JjOTZueFpLVzdLNzh2Ujl1bmF5X3pwNzdtUmpSc0ZYM1BuSldvV1dSUnhod3FMWUI1eA"
-        },
-        {
           "publisher": "보안뉴스",
           "title": "OK저축은행, 계좌번호 등 고객 268명 정보 추가 유출 - 보안뉴스",
           "date": "2026-10-17",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JQTNRaERreXVJOG1RM1dITUlQV0hTa05fckE1d3dIQk5lSTFmUThvMl9Sa09qbTVQTFczNmpNYjhJSEtpM1ZFaTFEWnk1alRJN0ZxOEhCcXNnQmpwcVpINU82QXNfRnN0NmRN"
         }
       ],
-      "status": "공식 발표·언론 보도 확인 / 세부사항 조사 중",
       "change_at": "2026-10-15T00:00:00+09:00",
       "change_fields": [
         "size",
