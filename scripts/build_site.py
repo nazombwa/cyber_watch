@@ -551,7 +551,7 @@ def same_incident(first, second):
     # Do not merge independent reviewed incidents
     # simply because the company is identical.
     return bool(
-        gap <= 7
+        gap <= 30
         and (
             first.get("auto_registered")
             or second.get("auto_registered")
