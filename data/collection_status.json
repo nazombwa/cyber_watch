@@ -4,10 +4,10 @@
   "successes": 6,
   "failures": [],
   "candidates_added": 4,
-  "news_search_last_attempt": "2026-12-17T13:40+09:00",
-  "news_search_succeeded": 4,
+  "news_search_last_attempt": "2026-12-17T13:45+09:00",
+  "news_search_succeeded": 48,
   "news_search_failed": 0,
-  "news_search_added": 1,
+  "news_search_added": 73,
   "index_successes": 2,
   "source_stats": [
     {
