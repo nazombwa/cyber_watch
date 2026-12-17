@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T13:45+09:00",
-    "candidate_count": 1459,
+    "generated_at": "2026-12-17T13:47+09:00",
+    "candidate_count": 1458,
     "counts": {
       "보험업권 검토": 19,
       "금융권 검토": 180,
       "공공기관 검토": 74,
-      "기타 검토": 1186
+      "기타 검토": 1185
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -11224,10 +11224,10 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
-      "candidate_id": "c955e19b733f7c22",
+      "candidate_id": "7bbffc191c32672b",
       "published": "2026-12-11",
       "publisher": "데일리시큐",
-      "title": "숭실대, 클라우드 사업자 해킹으로 31,718명 개인정보 유출…추가 피해 조사 중 - 데일리시큐",
+      "title": "숭실대, NHN클라우드 해킹 여파로 31,718명 개인정보 유출…추가 피해 조사 중 - 데일리시큐",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmRFc5RjZBTmx0RjFZRFRkOU5xblpJME5zNm5vc090NTNxakpWQkZHMVBwNS1wSmVJbkYwTWpIVUprbGpaclU2eVJQNGswR2hUNlhIdzA3bmVyWXJsckJ4WFB3ajR5X3Z0RGJzaQ?oc=5",
       "scope": "기타 검토",
       "incident_language": "정보유출 언급 · 사실관계 확인 필요",
@@ -12116,25 +12116,6 @@
       "possible_existing_incidents": [],
       "keyword_evidence": [
         "침해"
-      ],
-      "verification": "미검증",
-      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
-    },
-    {
-      "candidate_id": "7bbffc191c32672b",
-      "published": "2026-12-11",
-      "publisher": "데일리시큐",
-      "title": "숭실대, NHN클라우드 해킹 여파로 31,718명 개인정보 유출…추가 피해 조사 중 - 데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmRFc5RjZBTmx0RjFZRFRkOU5xblpJME5zNm5vc090NTNxakpWQkZHMVBwNS1wSmVJbkYwTWpIVUprbGpaclU2eVJQNGswR2hUNlhIdzA3bmVyWXJsckJ4WFB3ajR5X3Z0RGJzaQ?oc=5",
-      "scope": "기타 검토",
-      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
-      "mentioned_organizations": [],
-      "suggested_action": "신규 사고 여부 검토",
-      "possible_existing_incidents": [],
-      "keyword_evidence": [
-        "해킹",
-        "유출",
-        "개인정보"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."

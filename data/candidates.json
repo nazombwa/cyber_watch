@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-17T13:40+09:00",
+    "last_attempt": "2026-12-17T13:47+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 4,
+    "new_candidates": 0,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -21,12 +21,12 @@
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 32
+        "matching_articles": 31
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 18
+        "matching_articles": 17
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
@@ -36,24 +36,24 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 98
+        "matching_articles": 99
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 23
+        "matching_articles": 21
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 22
+        "matching_articles": 19
       }
     ],
-    "search_last_attempt": "2026-12-17T13:45+09:00",
-    "search_requests_succeeded": 48,
+    "search_last_attempt": "2026-12-17T13:47+09:00",
+    "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 73,
-    "historical_search_attempted": true,
+    "search_added": 0,
+    "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
   "candidates": [
@@ -4048,13 +4048,13 @@
       "source_verified": true
     },
     {
-      "id": "c955e19b733f7c22",
+      "id": "7bbffc191c32672b",
       "publisher": "데일리시큐",
-      "title": "숭실대, 클라우드 사업자 해킹으로 31,718명 개인정보 유출…추가 피해 조사 중 - 데일리시큐",
+      "title": "숭실대, NHN클라우드 해킹 여파로 31,718명 개인정보 유출…추가 피해 조사 중 - 데일리시큐",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmRFc5RjZBTmx0RjFZRFRkOU5xblpJME5zNm5vc090NTNxakpWQkZHMVBwNS1wSmVJbkYwTWpIVUprbGpaclU2eVJQNGswR2hUNlhIdzA3bmVyWXJsckJ4WFB3ajR5X3Z0RGJzaQ?oc=5",
       "published": "2026-12-11",
       "priority": "기타",
-      "excerpt": "숭실대, 클라우드 사업자 해킹으로 31,718명 개인정보 유출…추가 피해 조사 중 데일리시큐",
+      "excerpt": "숭실대, NHN클라우드 해킹 여파로 31,718명 개인정보 유출…추가 피해 조사 중 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -4655,18 +4655,6 @@
       "published": "2026-12-11",
       "priority": "기타",
       "excerpt": "대사관 주거비·급여 보내던 시스템 멈춰... 미국 국무부, 사이버 침해 인정 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "7bbffc191c32672b",
-      "publisher": "데일리시큐",
-      "title": "숭실대, NHN클라우드 해킹 여파로 31,718명 개인정보 유출…추가 피해 조사 중 - 데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmRFc5RjZBTmx0RjFZRFRkOU5xblpJME5zNm5vc090NTNxakpWQkZHMVBwNS1wSmVJbkYwTWpIVUprbGpaclU2eVJQNGswR2hUNlhIdzA3bmVyWXJsckJ4WFB3ajR5X3Z0RGJzaQ?oc=5",
-      "published": "2026-12-11",
-      "priority": "기타",
-      "excerpt": "숭실대, NHN클라우드 해킹 여파로 31,718명 개인정보 유출…추가 피해 조사 중 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
