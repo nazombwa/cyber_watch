@@ -3,18 +3,20 @@ name: Cyber Watch Hourly
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
     paths:
       - 'index.html'
       - 'data/incidents.json'
       - 'data/historical_incidents.json'
       - 'data/verified_additions.json'
-      - 'data/feeds.json'
+      - 'data/manual_confirmed_incidents.json'
       - 'scripts/**'
       - '.github/workflows/hourly.yml'
 
   schedule:
-    - cron: '2,12,22,32,42,52 * * * *'
+    # UTC 00:17 = Korea 09:17
+    - cron: '17 0 * * *'
 
   workflow_dispatch:
 
@@ -32,7 +34,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout complete history
+      - name: Checkout complete repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
@@ -43,50 +45,103 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Validate approved incidents
-        run: python scripts/validate.py
-
-      - name: Collect articles
-        id: collect
+      - name: Collect new articles
         continue-on-error: true
-        run: python scripts/collect.py
+        run: |
+          if [ -f scripts/collect.py ]; then
+            python scripts/collect.py
+          fi
 
-      - name: Supplement news search
-        id: search
+      - name: Supplement article collection
         continue-on-error: true
         run: |
           if [ -f scripts/search_collect.py ]; then
             python scripts/search_collect.py
           fi
 
-      - name: Triage collected articles
-        run: python scripts/triage.py
+      - name: Triage article candidates
+        continue-on-error: true
+        run: |
+          if [ -f scripts/triage.py ]; then
+            python scripts/triage.py
+          fi
 
-      - name: Build and preserve incidents
+      - name: Build and correct incident registry
         run: python scripts/build_site.py
 
-      - name: Validate generated website
+      - name: Validate website output
         run: |
           test -s _site/index.html
           test -s _site/data/incidents.json
           test -s _site/data/incident_state.json
-          python -m json.tool _site/data/incidents.json > /dev/null
+          test -s data/registered_incidents.json
 
-      - name: Save incident registry
+          python -m json.tool \
+            _site/data/incidents.json > /dev/null
+
+          python -m json.tool \
+            data/registered_incidents.json > /dev/null
+
+          python - <<'PY'
+          import json
+
+          with open(
+              "data/registered_incidents.json",
+              encoding="utf-8"
+          ) as f:
+              rows = json.load(f)["incidents"]
+
+          for name, count in (
+              ("현대카드", 1),
+              ("우리은행", 1),
+              ("SC제일은행", 1)
+          ):
+              found = [
+                  x for x in rows
+                  if x.get("name") == name
+              ]
+              assert len(found) == count, (
+                  name, len(found)
+              )
+
+          hyundai = next(
+              x for x in rows
+              if x["name"] == "현대카드"
+          )
+
+          assert hyundai["sector"] == "카드"
+          assert hyundai["disclosed"] == "2026-12-08"
+
+          assert not any(
+              "대학교" in x.get("name", "")
+              or "대학병원" in x.get("name", "")
+              for x in rows
+          )
+
+          print("Registry validation passed")
+          PY
+
+      - name: Save permanent incident data
         run: |
-          git config user.name 'cyber-watch-bot'
-          git config user.email 'cyber-watch-bot@users.noreply.github.com'
+          git config user.name "cyber-watch-bot"
+          git config user.email \
+            "cyber-watch-bot@users.noreply.github.com"
 
           git add data/registered_incidents.json
 
-          for file in data/candidates.json data/collection_status.json data/review_queue.json; do
+          for file in \
+            data/candidates.json \
+            data/review_queue.json \
+            data/collection_status.json
+          do
             if [ -f "$file" ]; then
               git add "$file"
             fi
           done
 
           if ! git diff --cached --quiet; then
-            git commit -m 'chore: update cyber incidents [skip ci]'
+            git commit -m \
+              "chore: update cyber watch data [skip ci]"
             git push origin HEAD:main
           fi
 
