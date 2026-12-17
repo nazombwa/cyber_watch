@@ -1,13 +1,13 @@
 {
-  "last_attempt": "2026-12-17T10:54+09:00",
-  "last_success": "2026-12-17T10:54+09:00",
+  "last_attempt": "2026-12-17T13:35+09:00",
+  "last_success": "2026-12-17T13:35+09:00",
   "successes": 6,
   "failures": [],
-  "candidates_added": 12,
-  "news_search_last_attempt": "2026-12-17T10:54+09:00",
+  "candidates_added": 15,
+  "news_search_last_attempt": "2026-12-17T13:35+09:00",
   "news_search_succeeded": 4,
   "news_search_failed": 0,
-  "news_search_added": 4,
+  "news_search_added": 7,
   "index_successes": 2,
   "source_stats": [
     {
@@ -18,7 +18,7 @@
     {
       "source": "https://www.boannews.com/rss/allArticle.xml",
       "status": "ok",
-      "matching_articles": 28
+      "matching_articles": 29
     },
     {
       "source": "https://www.dailysecu.com/rss/allArticle.xml",
@@ -43,12 +43,12 @@
     {
       "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
       "status": "ok",
-      "matching_articles": 15
+      "matching_articles": 23
     },
     {
       "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
       "status": "ok",
-      "matching_articles": 20
+      "matching_articles": 22
     }
   ]
 }

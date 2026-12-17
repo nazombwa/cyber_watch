@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-17T10:54+09:00",
+    "last_attempt": "2026-12-17T13:35+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 12,
+    "new_candidates": 15,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -16,7 +16,7 @@
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 28
+        "matching_articles": 29
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
@@ -41,18 +41,18 @@
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 15
+        "matching_articles": 23
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 20
+        "matching_articles": 22
       }
     ],
-    "search_last_attempt": "2026-12-17T10:54+09:00",
+    "search_last_attempt": "2026-12-17T13:35+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 4,
+    "search_added": 7,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -178,6 +178,211 @@
       "published": "2026-12-17",
       "priority": "기타",
       "excerpt": "VMware v센터 인증 우회 취약점 실제 악용…공격자, 관리자 계정 만들고 서명키 탈취 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "4ed7bc76443915f7",
+      "publisher": "보안뉴스",
+      "title": "성탄절 장보기 덮친 사이버 공격... 호주 울워스 온라인 쇼핑, 새해 전엔 못 연다",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148060",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "호주 대형 슈퍼마켓 울워스가 사이버 공격 여파로 온라인 쇼핑을 새해 전에 재개하지 못한다. 어맨다 바드웰(Amanda Bardwell) 울워스그룹 최고경영자는 16일(현지시각) 고객 안내문에서 이같이 밝히고 안전을 확인한 서비스부터 차례로 다시 열겠다고 했다.울워스는 12월 초 공격을 받았다. 4일 멤버십 앱 ‘에브리데이 리워즈’가 멈췄고 8일부터는 온라인 주문을 배송하지 못했다. 바드웰은 “고객의 개인정보를 보호하고 네트워크를 안전하게 지키려고 시스템을 껐다”고 설명했다. 이 여파로 웹사이트와 앱이 멈췄을 뿐 아니라 상품을 고르고",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7c5f705cb34e7155",
+      "publisher": "보안뉴스",
+      "title": "로그인 없이 방화벽 최고 권한 내준다... 시스코 VPN 결함, 이미 공격에 악용",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148054",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "시스코 방화벽의 가상사설망(VPN) 기능에서 위험도가 가장 높은 등급의 결함이 나왔다. 공격자가 로그인하지 않고도 장비를 통째로 장악할 수 있는 결함이다. 시스코는 16일(현지시각) 보안 권고를 내고 이 결함이 실제 공격에 악용된 사실을 11월에 알게 됐다고 밝혔다.결함이 발견된 제품은 ‘시큐어 파이어월’ ASA와 FTD 소프트웨어다. 기업이 내부망 입구에 두고 외부 침입을 막는 방화벽에 들어간다. 결함 번호는 CVE-2026-131524이고 위험도는 10점 만점에 10점이다.문제는 직원이 회사 밖에서 접속할 때 쓰는 VPN 웹 서",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3ad94d46829e9ef6",
+      "publisher": "보안뉴스",
+      "title": "KISA·현대해상, 부산 지역 중소기업 보안 역량 강화 지원",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148055",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "한국인터넷진흥원(KISA)과 현대해상화재보험(현대해상)이 부산 지역 중소기업 보안 역량 강화를 위해 힘을 모은다.KISA와 현대해상은 17일 부산권 중소기업의 사이버보안 역량 강화와 사이버보안 보험 가입 지원을 위한 업무협약을 체결했다고 밝혔다. 최근 인공지능(AI)을 악용한 해킹 공격 위협이 커진 데 따른 것이다. 중소기업은 정보보호 전문 인력과 예산 부족으로 침해사고 예방과 피해 복구에 어려움이 있다고 양 기관은 판단했다. 이에 중소기업의 침해사고 발생 위험을 낮추고, 사고 발생에 따른 경제적 부담을 줄이고자 이번 협약을 추진했",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "88ae3397879406f2",
+      "publisher": "데일리시큐",
+      "title": "그룹아이비, 13개국 아키라 랜섬웨어 합동 수사 지원...서버 300개 차단",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210301",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "그룹아이비가 13개국이 참여한 아키라(Akira) 랜섬웨어 대응 국제 공조 작전 '오퍼레이션 디스토피아'를 지원했다고 17일 밝혔다.유럽형사경찰기구(유로폴)와 유럽사법협력기구(유로저스트) 조율로 지난 9일 진행된 이번 작전에는 핀란드, 프랑스, 독일, 이탈리아, 일본, 네덜란드, 폴란드, 루마니아, 싱가포르, 스웨덴, 스위스, 영국, 미국 등 13개국 수사기관과 사법 당국이 참여했다. 작전 결과 루마니아에서 아키라 등 사이버 범죄 조직에 불법 호스팅 서비스를 제공한 혐의를 받는 인물이 체포됐다. 범죄에 쓰인 서버와 도메인 300개",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1c38cb8cfd6150c9",
+      "publisher": "데일리시큐",
+      "title": "쿤텍, 가상화 기반 서비스 로봇 보안 검증 시스템 시제품 개발",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210300",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "쿤텍이 실물 로봇 없이도 사이버 위협과 대응 기술을 시험할 수 있는 가상화 기반 서비스 로봇 보안 검증 시스템 시제품을 제작했다고 17일 밝혔다.이번 개발은 과학기술정보통신부와 정보통신기획평가원이 지원하는 국책 연구과제인 지능형 서비스 로봇의 사이버 회복력 확보를 위한 보안기술 개발 사업의 일환이다. 공공 안전 분야에서 사람이 맡기 어려운 고난도 임무를 수행하는 지능형 서비스 로봇이 사이버 공격 속에서도 임무를 지속하도록 보안기술을 확보하는 것이 목표다. 쿤텍은 센서, 로봇 소프트웨어, 통신, 로봇 AI, 개인정보 보호 등 각 분야",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d30f72d8233348e5",
+      "publisher": "데일리시큐",
+      "title": "SK쉴더스, \"올해 국내 침해사고 190건 분석...공급망·웹취약점 등 보안 기본기 흔들\"",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210299",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "SK쉴더스가 올해 국내에서 공개된 주요 침해사고와 개인정보 유출 사례를 분석해 기업이 우선 점검해야 할 5대 보안 과제를 내놓았다.SK쉴더스의 침해사고 대응 전문팀 탑서트는 2026년 1월부터 12월 9일까지 국내에 공개된 침해사고 및 개인정보 유출 사례 중 주요 190건을 선별해 사고 유형과 산업별 분포, 피해 확산 양상을 살폈다.조사 대상 190건 중 상당수는 10월에서 12월 사이에 공개됐다. 외부 서비스 제공업체가 뚫리면서 연쇄 피해가 발생했고, 실제 사고 시점과 외부 공개 시점 사이에 시차가 존재했기 때문이다. 앞서 10월",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b4de91a177b0b959",
+      "publisher": "데일리시큐",
+      "title": "나이스정보통신 해킹 여파로 공주페이 이용자 622명 카드정보 유출 의심",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210298",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "나이스정보통신의 지역사랑상품권 운영 시스템 침해사고로 충남 공주시의 지역화폐 ‘공주페이’ 이용자 약 622명의 카드정보가 유출됐을 가능성이 제기됐다. 공주시는 카드 재발급 안내와 금융사기 보상보험 가입 지원 등 이용자 보호 조치에 나섰다.공주시는 17일 공주페이 운영대행사인 나이스정보통신의 시스템에서 비정상적인 접근이 탐지됨에 따라 긴급 대응체계를 운영하고 있다고 밝혔다.나이스정보통신은 지난 12일 인공지능(AI)을 활용한 공격으로 추정되는 비정상 접근을 확인하고 해당 계정과 접근 경로를 차단했다. 13일에는 일부 서비스를 긴급 중",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "dd720061cca97524",
+      "publisher": "데일리시큐",
+      "title": "나이스정보통신 해킹 여파…온통대전 카드정보 1만2259건 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210297",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "나이스정보통신의 지역사랑상품권 시스템 침해사고로 대전 지역화폐 ‘온통대전’의 카드정보 1만2259건이 유출됐을 가능성이 확인됐다. 일부 카드정보에는 카드번호와 유효기간뿐 아니라 카드 보안코드(CVC)까지 포함된 것으로 파악됐다.대전시가 17일 공개한 공식 발표자료에 따르면 대전시와 나이스정보통신, 하나은행, 하나카드는 지난 16일 대전시청에서 합동 브리핑을 열고 침해사고 조사 경과와 이용자 보호 대책을 발표했다.◇AI 활용 공격 추정…카드정보 담긴 압축파일 내부 서버서 발견나이스정보통신은 지난 12일 오후 10시경 자사가 운영하는",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "6d53df7a7d1e602d",
+      "publisher": "데일리시큐",
+      "title": "광안이앤씨 해킹 사고 발생…주민등록번호·계좌번호 등 개인정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210296",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "전기·정보통신 공사업체 광안이앤씨가 외부 해킹 공격을 받아 주민등록번호와 계좌번호 등 개인정보가 유출됐을 가능성이 있는 것으로 확인됐다. 회사는 침입 경로를 차단하고 관계기관 신고와 함께 구체적인 피해 범위를 조사하고 있다.광안이앤씨의 ‘외부 침해 사고 안내’ 공지에 따르면 회사는 지난 8일 홈페이지와 업무 시스템에 대한 외부 불법 접근 등 침해사고 정황을 확인했다.현재까지 파악된 유출 가능 개인정보 항목은 ▲성명 ▲주민등록번호 ▲계좌번호 ▲연락처 ▲이메일 등이다. 실제 개인정보 유출 여부와 피해 인원, 구체적인 침해 경로는 아직",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e195e91921edbc63",
+      "publisher": "구글뉴스 검색",
+      "title": "[데이터 사건파일] 현대카드 가맹점주 80만명 정보 유출, 비로그인 조회창이 통로 - 한국데이터경제신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PODk0ejl4OWRFdnlGZlB5OE1IYkxZd29JSTlhZUVRNDkzaW5NeTNpT1pGMHg2TExQbW1NM19STWFaV1c0U1NHcVotQ1JMVEhjTEU1dzZCaWVTTE5hQUo1Tmhua1QtdHpyNFVlc0tTZHPSAXRBVV95cUxPVUczLUk5RU1Qclo0ZmlGOHFRUENoeG5rSkVHY0NSaUhFVGpxZnRWZ1ZrWXJuMkk2SFFHUGhJTEpSeFFtczhaM2d5elpKLXdMVmdvUDgzQjJpZE1DYWwtb1RwODUzTDh3NmF2UG5PRWprcm9LTQ?oc=5",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "[데이터 사건파일] 현대카드 가맹점주 80만명 정보 유출, 비로그인 조회창이 통로 한국데이터경제신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "bede5d2e4ec31f61",
+      "publisher": "구글뉴스 검색",
+      "title": "[금융권 해킹③] 한투·예가람저축은행서 13만명 유출...\"대응도 부실\" - 데일리브리프",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoOGhqNlJwaEk2SDJDSk9wSmo1SXhDZWl5ZDFzZ01nc3lkQ3AyZmlXUVJCTDJyaDFqOTUwSFVXbjNqbmZYdTdxcHZTUTNyeTRaZTJWQWJfRlRKYTN5NC0yYmQ5TlVUVEk4alFNZURR?oc=5",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "[금융권 해킹③] 한투·예가람저축은행서 13만명 유출...\"대응도 부실\" 데일리브리프",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "9b332d897bb4660f",
+      "publisher": "보안뉴스",
+      "title": "“외부 솔루션 하나로 수십 기업 해킹 도미노”... 2026년 사고 1위 ‘공급망 침해’ - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41SnJQZFBTX3ZyV2prQkQwZnRTSmlMR1FyZlNZcEI1M09LRzZyQm9neFJnc2NaS3ZFWjBfckhFb2ZYMWdPcWZ1aFgwQ0F2ZEl5QldKRWVPc1BYVHFRODloWFpnWjhueExZUFRB?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "“외부 솔루션 하나로 수십 기업 해킹 도미노”... 2026년 사고 1위 ‘공급망 침해’ 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "4412f256a310dabd",
+      "publisher": "보안뉴스",
+      "title": "성탄절 장보기 덮친 사이버 공격... 호주 울워스 온라인 쇼핑, 새해 전엔 못 연다 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94YXl4YUNXWFhFaW9CQnBseGZjSHlPNkU5QVQtZHZwQzVPdi1vZUN5a3Z3cGtrMDFNUGJ2T3RoX0k1eW5WVjNxUkZSM2tPTlVnQ3VJSU1tazg3aWhJejlocVJ3bkVqckpqZEE0?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "성탄절 장보기 덮친 사이버 공격... 호주 울워스 온라인 쇼핑, 새해 전엔 못 연다 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "a7b837d870fd4991",
+      "publisher": "보안뉴스",
+      "title": "로그인 없이 방화벽 최고 권한 내준다... 시스코 VPN 결함, 이미 공격에 악용 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyRm1rNmdXMHZFb0hjOHVIZTlKa21jOVI0ZlowRktmb1MwTE03Y0RLVEV5Qk1ZZkNremE0N0hDWTU1dEJlem80QlpwZU51SE5BQnJ4Z1BycG5BMnVmelVNT2NGOGpId1ROWTRZ?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "로그인 없이 방화벽 최고 권한 내준다... 시스코 VPN 결함, 이미 공격에 악용 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "7a6e72a26a8a988b",
+      "publisher": "데일리시큐",
+      "title": "SK쉴더스, \"올해 국내 침해사고 190건 분석...공급망·웹취약점 등 보안 기본기 흔들\" - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14OWJraEcyNnRyY25LaUY4eFpacFFhb0lNN2RpbDRNTWdhQXRtNWtPcWw2LVk3TnBobjcxZzNTSWpJYW9fTFA0eDc3TXFVdnNDbkhPYVF1SjhKbWRldFFQei12TlY5YllUT1hpRA?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "SK쉴더스, \"올해 국내 침해사고 190건 분석...공급망·웹취약점 등 보안 기본기 흔들\" 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "08e23887c86eea96",
+      "publisher": "데일리시큐",
+      "title": "나이스정보통신 해킹 여파…온통대전 카드정보 1만2259건 유출 가능성 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iZnMwWVhET1FvUWFKM1ZUeE5KUFNWNG9lVWFXU0JoSUtCeF9zOHh1Y1l1eTZIbHQzYU9CdWdadDJQS1JQTWlycXB3TV9mQ1MyN2IxTHpndVIzTUlnMnJSaThEVHhIenBnMjFYXw?oc=5",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "나이스정보통신 해킹 여파…온통대전 카드정보 1만2259건 유출 가능성 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "0dd484af39ccff0b",
+      "publisher": "데일리시큐",
+      "title": "나이스정보통신 해킹 여파로 공주페이 이용자 622명 카드정보 유출 의심 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Xd2ZTQm5LaGRJM2dtaVJEYzdsNzlTNUM5VkpRUHptNnFJakg1R0lhTzQ5d2RyUWdzWUdma1JqdG9VQUdyU0x2aU9ZeHVPT3VwRTdlRXJseTNaTjkycHJGLUthSzI3dGNpTEI1Vw?oc=5",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "나이스정보통신 해킹 여파로 공주페이 이용자 622명 카드정보 유출 의심 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "ab99de55250e0408",
+      "publisher": "데일리시큐",
+      "title": "광안이앤씨 해킹 사고 발생…주민등록번호·계좌번호 등 개인정보 유출 가능성 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41Szd1cTQ2Rk1tUmw5bl9QaUUzTmU0eng1aGh0SVRZVnFfVWNnZ1YwU1hXaXVwT3cyWDZSR202TDU1cjlkR2xUbzRjU2hpRDAwVS00Q19TU2dTaWV2a1pZV01hMXZpSjBkZ3FZRA?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "광안이앤씨 해킹 사고 발생…주민등록번호·계좌번호 등 개인정보 유출 가능성 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -2657,6 +2862,17 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "a35006debf33e499",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 고객 57만명 개인정보 유출 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PdE9rQm5hWFo5SkNCbWxKQzc3aEhuUHNLUTJXSjRxZHVfS1NDWlVUd3pJUUVnaTVIQW5icDVSZlhRNTB5eENoQ0NDbGdmb29nREdQckxTQWcwQzRQbTZuMdIBYEFVX3lxTE9PdE9rQm5hWFo5SkNCbWxKQzc3aEhuUHNLUTJXSjRxZHVfS1NDWlVUd3pJUUVnaTVIQW5icDVSZlhRNTB5eENoQ0NDbGdmb29nREdQckxTQWcwQzRQbTZuMQ?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "풀무원 고객 57만명 개인정보 유출 연합뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "7326d2fd39013bab",
       "publisher": "보안뉴스",
       "title": "풀무원, 고객 개인정보 유출... ‘공동현관 비밀번호’도",
@@ -3595,6 +3811,17 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "a4707a0aed92d6dc",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원, 57만명 개인정보 유출…공동현관 비밀번호까지 털렸다 - 아시아투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YR0pGZVdhMmxhX0lRM3FBRktUeEhFTnJnZkhxckpVVGdjOWltMjJxVG84ZmZZTHZVakxRV0U4Z0psR0s1QlVQRDJUUmFRaWhZLWd4c1daUHV6aEdjRGdOb29qWHo2Z2hyZm1Meg?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "풀무원, 57만명 개인정보 유출…공동현관 비밀번호까지 털렸다 아시아투데이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "b1610d7c9548b142",
       "publisher": "보안뉴스",
       "title": "파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행",
@@ -4338,6 +4565,17 @@
       "published": "2026-12-11",
       "priority": "기타",
       "excerpt": "롯데온, 714만명 개인 정보 유출…늑장 대응에 보안 투자 2년 새 34% 줄었다 메가경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "18dd50234ea8ce7d",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온 고객 714만명 개인정보 유출 - 세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZTDltUkM4OVdudy1ramhnQTk3OE9rYTUxTGNXRzh6eTFJR0YyZXBBNlhueTVRemtubHBMdU0yMXc0cDZrLS1UV2VLSFkxeFVPMUx4RFdTZkXSAVRBVV95cUxPNjk5YUQxM1kyZkhMMWRlaG9qaEQ3VHFUR19fTjlTOS1rV05VaVV1RkdiME8xQnIzM2wyQ3YyVEVSR20wM283RGJ3X3ZDeW9DWkFfaDQ?oc=5",
+      "published": "2026-12-11",
+      "priority": "기타",
+      "excerpt": "롯데온 고객 714만명 개인정보 유출 세계일보",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -5213,6 +5451,17 @@
       "published": "2026-12-10",
       "priority": "기타",
       "excerpt": "'714만명' 현관 비번·환불계좌 털렸다…롯데온, 개인정보 유출 '발칵' 이코노미스트",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "f5d15767c489a466",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 고객 714만명 개인정보 유출…대표 공식 사과 - 핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54QWVjaURGY1o1NGFEWk5BRjZBWWRqaUhubEZDOU5maENNRERMN241alRJcGI0OHpZY0VtdUEza2JldUhSMk4yUTR3MzJXZ2xJeFpRRUYwX053Xy1kOFlWSG5fN1BQMnFrVVZXdW5uUFB6eVXSAXdBVV95cUxQeGFuZXBhRTRBMS0yTEg0WjV4SWNPS2ZKQ25lNmdQMDA1Vy1lN1kycC1iYVk0MkFVMlFoWkpUYXRvWFFLMzB6cDYwRXhOd0EzdDVyZ0FCaFVwSHpIM09jVnM4SGRfakwzNWx4UHhFY0hwOW45bE9EVQ?oc=5",
+      "published": "2026-12-10",
+      "priority": "기타",
+      "excerpt": "롯데온, 고객 714만명 개인정보 유출…대표 공식 사과 핀포인트뉴스",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
