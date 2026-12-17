@@ -1,10 +1,10 @@
 {
-  "last_attempt": "2026-12-17T14:30+09:00",
-  "last_success": "2026-12-17T14:30+09:00",
+  "last_attempt": "2026-12-17T15:05+09:00",
+  "last_success": "2026-12-17T15:05+09:00",
   "successes": 6,
   "failures": [],
-  "candidates_added": 1,
-  "news_search_last_attempt": "2026-12-17T14:30+09:00",
+  "candidates_added": 3,
+  "news_search_last_attempt": "2026-12-17T15:05+09:00",
   "news_search_succeeded": 4,
   "news_search_failed": 0,
   "news_search_added": 0,
@@ -23,7 +23,7 @@
     {
       "source": "https://www.dailysecu.com/rss/allArticle.xml",
       "status": "ok",
-      "matching_articles": 28
+      "matching_articles": 27
     },
     {
       "source": "https://www.dailysecu.com/rss/S1N2.xml",
@@ -43,7 +43,7 @@
     {
       "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
       "status": "ok",
-      "matching_articles": 16
+      "matching_articles": 15
     },
     {
       "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",

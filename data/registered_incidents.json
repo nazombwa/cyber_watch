@@ -1,6 +1,6 @@
 {
   "version": 9,
-  "built_at": "2026-12-17T14:30:24+09:00",
+  "built_at": "2026-12-17T15:05:46+09:00",
   "incidents": [
     {
       "id": "manual-wooribank-20261217",
@@ -52,6 +52,12 @@
           "title": "우리은행도 뚫렸다…행원 개인정보 1.4만건 유출 - 딜사이트",
           "date": "2026-12-17",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OSzVHalpTeUdtRi1OaEJhczR3YkYyclJ0NTRMNDM3a0MzT24wRzVTRE9fTm5NVmdoQWlyelo4MXlMeFRqVWcxVHNOZXJCeXM"
+        },
+        {
+          "publisher": "구글뉴스 검색",
+          "title": "우리은행마저…4대은행, 단 3개월만에 AI 해킹에 뚫렸다 - 매일경제 마켓",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kalNzWVpjZThXRkVzSFNpTnY5MTQ3RVpPRERFYUgzaG84WlR1MEFfZzRIN2VObXA2NUZLdmpVc2Q4LUFPZkZkdlJtS3lIaWxnY0E"
         }
       ],
       "change_at": null,
