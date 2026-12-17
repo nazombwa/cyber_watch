@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-17T13:35+09:00",
+    "last_attempt": "2026-12-17T13:40+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 15,
+    "new_candidates": 4,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -21,7 +21,7 @@
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 33
+        "matching_articles": 32
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
@@ -36,7 +36,7 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 99
+        "matching_articles": 98
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
@@ -49,10 +49,10 @@
         "matching_articles": 22
       }
     ],
-    "search_last_attempt": "2026-12-17T13:35+09:00",
+    "search_last_attempt": "2026-12-17T13:40+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 7,
+    "search_added": 1,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -383,6 +383,29 @@
       "published": "2026-12-17",
       "priority": "기타",
       "excerpt": "광안이앤씨 해킹 사고 발생…주민등록번호·계좌번호 등 개인정보 유출 가능성 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "cdb438e9c56a24fc",
+      "publisher": "데일리시큐",
+      "title": "[현장] 제이슨 권 오픈AI CSO “방어자의 시간 빠르게 줄어들고 있다…AI 사이버 방어 실전 도입 서둘러야”",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210302",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "“방어자의 시간은 아직 열려 있습니다. 그러나 그 시간은 빠르게 줄어들고 있습니다.”제이슨 권(Jason Kwon) 오픈AI(OpenAI) 최고전략책임자(CSO)는 17일 서울 강남구 그랜드 인터컨티넨탈 서울 파르나스에서 열린 사이버보안 기자간담회에서 AI 기술 발전으로 사이버 공격과 방어의 속도가 동시에 빨라지고 있다며 국내 기업과 기관이 첨단 AI를 실제 보안 업무에 도입하는 데 속도를 내야 한다고 강조했다.지난 5월 한국을 방문해 정부 관계자와 사이버보안 전문가들을 만났던 권 CSO는 7개월 만에 다시 한국을 찾아 AI 기반",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c08afdf19e6cb905",
+      "publisher": "데일리시큐",
+      "title": "그룹아이비, 13개국 아키라 랜섬웨어 합동 수사 지원...서버 300개 차단 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40LXM5aXRhY0NidG9Zb3A4eE0yWGhaQkVYSzYtX3dnZ0pyRnR4VWswOTQxZFdmWnNVVVhxclNJNGcxSFN5REZNdU5jVjdyTWw0QlJuNUJqSHUtd1hCb0ZMQVc3YnBBUWtWVkhVNQ?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "그룹아이비, 13개국 아키라 랜섬웨어 합동 수사 지원...서버 300개 차단 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -1595,6 +1618,17 @@
       "source_verified": true
     },
     {
+      "id": "59d7b81cda539686",
+      "publisher": "구글뉴스 검색",
+      "title": "정보보호 예산·인력 줄이더니…이달에만 유통기업 6곳 개인정보 유출 - CEO스코어데일리",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpWDlBM3JoZkFxQnYtVzZsYVpfSEpETlVvX2FfWWxiWFVlSVZLOFZXZjh0bkx6bUhkendtWmh0SkRmNTUtZlZVLVktd2RMQk9GS3VRWDV2bDNVamtsc0N0SGU1dDU1R0dh?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "정보보호 예산·인력 줄이더니…이달에만 유통기업 6곳 개인정보 유출 CEO스코어데일리",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "09a6728008a4dbf4",
       "publisher": "보안뉴스",
       "title": "[NHN클라우드 해킹] 기아샵·티딜·NHN페이코 ‘해킹 도미노’... 12월14일 현황",
@@ -2354,6 +2388,17 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "461f682876db8561",
+      "publisher": "구글뉴스 검색",
+      "title": "법무부 '전자여행허가' 홈페이지도 털려…외국인 1.2만명 정보 유출 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JLWViY2V0UnlONU9YSVBnQXlPZlNoT0p5ZkZXQXVjVDdzaFZEQXp5U0pSWUphMDNwc05mLU52UE5NRXhlMHJTei14WlFYYXcxUmhNT0ZWcGx6V0VSbElWYU1lVkJYVWNfR0pV0gFwQVVfeXFMTmE0Nm1kNHc0eXF5bXREZGJFdDhUTVBDbEE0ajJ5bW15MkJlSEVsUFUwbjZjYmEtbHRZMjN2RFVCUnJWTlVMdjNYdEdZdlc4TlVBdjRieGhISDlQeV9ucnRXT3dhQS1UaS00TDJwQTYxeA?oc=5",
+      "published": "2026-12-14",
+      "priority": "금융관련",
+      "excerpt": "법무부 '전자여행허가' 홈페이지도 털려…외국인 1.2만명 정보 유출 머니투데이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "7045aa455f660ff3",
       "publisher": "보안뉴스",
       "title": "클라우드플레어, 저작권 차단 명령에 벨기에에서 1.1.1.1 철수",
@@ -2869,6 +2914,17 @@
       "published": "2026-12-13",
       "priority": "기타",
       "excerpt": "풀무원 고객 57만명 개인정보 유출 연합뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b75cb06b1ab7b407",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원도 뚫려…고객 57만명 개인정보 유출 - 하이테크정보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5maEx3NWdJdHRCc18yMDVMOVNReFJLNXJXTHgzSFZLTjZVT3NENVMwR0stVVEwcEtJUmZhVzJHeXNFaE84QlJjQ2Nlc1JhNF9hM3NHbnhHcDBpN3ZXXzRlZ21kd25KZThRV3fSAWxBVV95cUxQZUl2R0dBMGlhcnU4WHpMdnZNdElNaHVZU1Q3bUhrYjNpcUpiX05IdXA3ZVVMSE9lbXBwU3U5OGRkMjBQX1dvclNpOFNMU3VrTGZuTWFXd2RYYWpvcTBUSHR3NzhwS2I4dmNXT1E?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "풀무원도 뚫려…고객 57만명 개인정보 유출 하이테크정보",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
