@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T13:47+09:00",
-    "candidate_count": 1458,
+    "generated_at": "2026-12-17T14:29+09:00",
+    "candidate_count": 1471,
     "counts": {
       "보험업권 검토": 19,
-      "금융권 검토": 180,
+      "금융권 검토": 186,
       "공공기관 검토": 74,
-      "기타 검토": 1185
+      "기타 검토": 1192
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -564,6 +564,143 @@
           "name": "예가람저축은행"
         }
       ],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "9a46175d60ffb59d",
+      "published": "2026-12-17",
+      "publisher": "보안뉴스",
+      "title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148067",
+      "scope": "금융권 검토",
+      "incident_language": "유출 없음 표현 포함 · 원문 확인 필요",
+      "mentioned_organizations": [
+        {
+          "name": "우리은행",
+          "category": "은행"
+        }
+      ],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "3aa5e69bbedbaf83",
+      "published": "2026-12-17",
+      "publisher": "보안뉴스",
+      "title": "SC제일은행 고객 정보 236명 유출... 인터넷뱅킹 부가서비스 노린 해킹",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148068",
+      "scope": "금융권 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [
+        {
+          "name": "우리은행",
+          "category": "은행"
+        }
+      ],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "f3db8ae9cb6df45c",
+      "published": "2026-12-17",
+      "publisher": "구글뉴스 검색",
+      "title": "우리은행도 AI해킹 피해...개인정보 1.4만건 유출(종합) - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9weVVta3E5N1lHb1lfMllIS3VZZEtCNDVXS0I0a3MzOUJubVFMT1JLUnZkRU9NLTZ0UGFwb2lab1FmMlcwYkRMV2toeXlrVHRQVDAzNHZmTEZhdw?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [
+        {
+          "name": "우리은행",
+          "category": "은행"
+        }
+      ],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "f60d5792bd02a23c",
+      "published": "2026-12-17",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보]우리은행, 제휴서비스 시스템 해킹…개인정보 1.4만건 유출 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13c0VwMkdUVXZFWkc5U0tyRXViM1FQMS1NNE15eG5QejkxamN2azVRQmNCMjRUWGVGYkVqWWYxemdOLWFLWUYwV3FVNUk2NzFyUUFnenZSSURicDFVQnAtTFBrWU5UcjlKQ1JB0gFwQVVfeXFMTlJoRUJyVllKS0YxeVM1QmhuelZYbWJaTDFZdFpkdG0tdnlVM1hKOFVhR0h5T0NKWkJXUkpBSDlqcWdsVWlEc0dIYkR3elM4ZTN5czNGYlVfSWloZTUyU2U0T09jYUg3VjhuZEpNV2NlTw?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [
+        {
+          "name": "우리은행",
+          "category": "은행"
+        }
+      ],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "a61eb1cde432a5e4",
+      "published": "2026-12-17",
+      "publisher": "보안뉴스",
+      "title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vU1RKUFBNeGltc1g0SnpCRU1ZbHBXeG5OeXRyWkhZTDFoS3htMl9XQ1R0cGtrYnFIMHp4V0RZSEhoeHI4Vk1QcWZaWUNnMFlvVW9oejBKRFVRSjRZRWNxWlhzYVVGSzd0czhN?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [
+        {
+          "name": "우리은행",
+          "category": "은행"
+        }
+      ],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "da27e66734c8ccfe",
+      "published": "2026-12-17",
+      "publisher": "보안뉴스",
+      "title": "SC제일은행 고객 정보 236명 유출... 인터넷뱅킹 부가서비스 노린 해킹 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2WDFkTzVCaU8ya1p3Sk84RzRiQ3pJRkZwdHRwMmh6QXhBTzNTcW1fWGpZbkRTSlB2ZnNScUpXSlhFNktfYTdqLVBUejVnczVwVnA1OWlybGFlTnlZaEo1enpXUDFYOEQ3WFJn?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
       "keyword_evidence": [
         "해킹",
         "유출"
@@ -6207,6 +6344,41 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "026d0aced595a43b",
+      "published": "2026-12-17",
+      "publisher": "데일리시큐",
+      "title": "[오픈AI 패널토론] AI 해킹 시대 생존 전략…선제적 취약점 점검부터 사이버 회복탄력성까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210305",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "사이버 공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "f2d88dccde78a45a",
+      "published": "2026-12-17",
+      "publisher": "데일리시큐",
+      "title": "[오픈AI 패널토론] AI 해킹 시대 생존 전략…선제적 취약점 점검부터 사이버 회복탄력성까지 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NMDZBV2FHeDI2Yk9lZmF1U0Q1Q2dhNU1jUGZya0NmdWY4OTJtWjJSR2Jvck0yTXpkTG1YSmo1SFo4VldKak1kOUkyOFEtM29jOVIyX0ZjY2gwM1pNd0pMWFhQUWNVNnk1NXJxRg?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "1bb1c43832e3b169",
       "published": "2026-12-16",
       "publisher": "보안뉴스",
@@ -8770,6 +8942,42 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "c6b226ec195d9a0a",
+      "published": "2026-12-14",
+      "publisher": "구글뉴스 검색",
+      "title": "샵풀무원 고객 약 57만명 개인정보 유출…공동현관 비밀번호도 포함 - 청년일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpNW9MbG9NUkJuQTBCTDRST29TRnQzRUw3V0tRWVNINDRHbjVGSE1DQ05qU1Zabk1tb2NSSkVIbWZBZks4X3JYUVU3RllJTVMtTWdBZXJvcC1xcW5Jb3V4T0tFM3hsUFE?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "75f614c78e7be211",
+      "published": "2026-12-14",
+      "publisher": "구글뉴스 검색",
+      "title": "법무부 홈페이지서 개인정보 유출…외국인 1만2000명 피해 추정 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TY0FYVE40SWpVZVVzOEN6aDNWbE5IZUY1TkR5dXJsX1NpWWN2NndfamIzYm93WUFLMDYwcW5CVEozMzhyN2toekFzWG00SFBKQzBwc0FiZE5UOHdCWTNiddIBeEFVX3lxTE9ER1NmcDdDek5mYTBFZUFiQWxLUXpMWGduZGVEUEQ2UjZzRVZZdDFDMXhRcW95Y3llRGlING1DNjJub0NVaWtjUFFDRl9SQkNXM0tzd2diLVhmQ3A2c0dnbkFuQVRZSmZZazVjdmdkcXROY2ZnZFVaNg?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "7045aa455f660ff3",
       "published": "2026-12-13",
       "publisher": "보안뉴스",
@@ -9531,6 +9739,24 @@
       "publisher": "구글뉴스 검색",
       "title": "풀무원도 뚫려…고객 57만명 개인정보 유출 - 하이테크정보",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5maEx3NWdJdHRCc18yMDVMOVNReFJLNXJXTHgzSFZLTjZVT3NENVMwR0stVVEwcEtJUmZhVzJHeXNFaE84QlJjQ2Nlc1JhNF9hM3NHbnhHcDBpN3ZXXzRlZ21kd25KZThRV3fSAWxBVV95cUxQZUl2R0dBMGlhcnU4WHpMdnZNdElNaHVZU1Q3bUhrYjNpcUpiX05IdXA3ZVVMSE9lbXBwU3U5OGRkMjBQX1dvclNpOFNMU3VrTGZuTWFXd2RYYWpvcTBUSHR3NzhwS2I4dmNXT1E?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "55c1ac705ed786f3",
+      "published": "2026-12-13",
+      "publisher": "구글뉴스 검색",
+      "title": "잇따르는 개인정보 유출 사고…개인정보위 조사 인력 43% 증원 - 뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pNHlfclAtVWZNQVpkdm9fbUVqeFAxWmp0UlpPOFhnbXRCNzJ0UHZUcURPN1NjMnc1bnVWZm51OEl3TTNIcmtnRHFDNWYyUHZJLVZ2SWVHOTRuTDVSUWc?oc=5",
       "scope": "기타 검토",
       "incident_language": "정보유출 언급 · 사실관계 확인 필요",
       "mentioned_organizations": [],
@@ -10952,6 +11178,24 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "efe305be4931fe91",
+      "published": "2026-12-12",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 개인정보 유출 57만명…공동현관 비밀번호 5800명, 주민들도 비상 - 톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XTDBGOTUzVWs4bDF1eE9LcnFHU0ZBYW1BRjBZV3hBZ3N2NDRVTzFWZFpXc3BBUlBVRmNPWmdLVG1aWmJxZ2VGbXM3QXdHTDQ2aHFPRGU3VjgydVRUTGpJeTFOZjg0X2ctNXlYM3FwYms3dw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "b1610d7c9548b142",
       "published": "2026-12-11",
       "publisher": "보안뉴스",
@@ -12169,6 +12413,24 @@
       "possible_existing_incidents": [],
       "keyword_evidence": [
         "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "e037d8824a760f4b",
+      "published": "2026-12-11",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온서 회원 714만명 개인정보 유출…민감정보 유출 우려 확산 - 더퍼블릭",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vbkdRem5jX1U0RlJkcFlhc2RTZGNzUnpIUnEyVG4tX0xQanFjeURuZzNIdklnWDlLQzB1ZFNqYy1wNDBiTEFMNEdtSU1sb1lvUURqNXd3SVBoYlMxYklFWmVuYzRrQnVJU2RV0gFvQVVfeXFMUGZoWTdsT0x0MFdIZFNkdzJMVy0yOXZ4emtNT3BVa3kzbGFHTF9rX0d0OXVKOVR6TVd3a3pIOTAxZkJjc3hSRjM1NENHZ1FKM0dBVWdVc1VpcDgyMVlWSDhDbVI4SnpTTzBxbUltZVQ4?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."

@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-17T13:47+09:00",
+    "last_attempt": "2026-12-17T14:29+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 0,
+    "new_candidates": 10,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -11,17 +11,17 @@
       {
         "source": "https://www.boannews.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 17
+        "matching_articles": 18
       },
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 29
+        "matching_articles": 30
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 31
+        "matching_articles": 28
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
@@ -36,23 +36,23 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 99
+        "matching_articles": 98
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 21
+        "matching_articles": 16
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 19
+        "matching_articles": 13
       }
     ],
-    "search_last_attempt": "2026-12-17T13:47+09:00",
+    "search_last_attempt": "2026-12-17T14:29+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 0,
+    "search_added": 3,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -406,6 +406,97 @@
       "published": "2026-12-17",
       "priority": "기타",
       "excerpt": "그룹아이비, 13개국 아키라 랜섬웨어 합동 수사 지원...서버 300개 차단 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "9a46175d60ffb59d",
+      "publisher": "보안뉴스",
+      "title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148067",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "우리은행도 해킹으로 개인정보 1만4000건이 유출된 것으로 파악됐다.17일 우리은행은 사내 제휴서비스 신청 시스템이 해킹돼 신청인 738건, 은행 직원 1만3437건 등 총 1만4 175건의 개인정보가 유출됐다고 밝혔다.유출된 정보는 △이름 △사용자 ID △전화번호 △이메일 주소 등이다. 주민등록번호나 금융정보는 유출되지 않았다는 게 은행 측 설명이다.이번 공격은 앞선 금융권 해킹 사례와 마찬가지로 AI 기술이 활용된 것으로 확인됐다. 공격에 사용된 IP 주소는 남미와 유럽 소재로 알려졌다.우리은행은 유출 피해 당사자에게 안내메일을",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3aa5e69bbedbaf83",
+      "publisher": "보안뉴스",
+      "title": "SC제일은행 고객 정보 236명 유출... 인터넷뱅킹 부가서비스 노린 해킹",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148068",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "금융권에서 해킹 사고가 계속되고 있다. 우리은행에 이어 SC제일은행에도 인터넷뱅킹 부가서비스에서 고객 236명의 정보가 유출되는 사고가 발생했다.SC제일은행은 17일 공지사항을 통해 “13일 저녁 SC제일은행 인터넷뱅킹 부가서비스에 비정상적인 조회 시도가 있었다”며 “당행은 14일 사고를 인지했으며, 일부 고객 인터넷뱅킹 이용자 번호, 입출금 계좌번호가 유출된 사실을 확인했다”고 밝혔다.현재까지 파악된 유출 규모는 236명이며, SC제일은행은 유출이 확인된 고객을 대상으로 개별 안내를 마쳤다. 또 관련 서비스 중단, 의심 IP 차단",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "026d0aced595a43b",
+      "publisher": "데일리시큐",
+      "title": "[오픈AI 패널토론] AI 해킹 시대 생존 전략…선제적 취약점 점검부터 사이버 회복탄력성까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210305",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "AI가 사이버 공격의 속도와 규모를 근본적으로 바꾸고 있는 가운데 국내 기업들도 AI 기반 방어 체계 구축을 서둘러야 한다는 목소리가 높아지고 있다. 기술 도입에 그치지 않고 취약점 발견부터 검증, 패치 적용, 재점검까지 업무 전반을 개선하는 한편 경영진의 적극적인 의사결정과 전문 인력 확보가 병행돼야 한다는 것이다.17일 오픈AI(OpenAI) 기자간담회에서 진행된 패널토론에는 박용규 한국인터넷진흥원(KISA) 디지털위협대응본부장, 노광빈 삼성SDS 상무, 권헌영 고려대학교 정보보호대학원 교수가 참석해 올해 사이버 위협 환경의 변",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "f3db8ae9cb6df45c",
+      "publisher": "구글뉴스 검색",
+      "title": "우리은행도 AI해킹 피해...개인정보 1.4만건 유출(종합) - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9weVVta3E5N1lHb1lfMllIS3VZZEtCNDVXS0I0a3MzOUJubVFMT1JLUnZkRU9NLTZ0UGFwb2lab1FmMlcwYkRMV2toeXlrVHRQVDAzNHZmTEZhdw?oc=5",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "우리은행도 AI해킹 피해...개인정보 1.4만건 유출(종합) 파이낸셜뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "f60d5792bd02a23c",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보]우리은행, 제휴서비스 시스템 해킹…개인정보 1.4만건 유출 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13c0VwMkdUVXZFWkc5U0tyRXViM1FQMS1NNE15eG5QejkxamN2azVRQmNCMjRUWGVGYkVqWWYxemdOLWFLWUYwV3FVNUk2NzFyUUFnenZSSURicDFVQnAtTFBrWU5UcjlKQ1JB0gFwQVVfeXFMTlJoRUJyVllKS0YxeVM1QmhuelZYbWJaTDFZdFpkdG0tdnlVM1hKOFVhR0h5T0NKWkJXUkpBSDlqcWdsVWlEc0dIYkR3elM4ZTN5czNGYlVfSWloZTUyU2U0T09jYUg3VjhuZEpNV2NlTw?oc=5",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "[속보]우리은행, 제휴서비스 시스템 해킹…개인정보 1.4만건 유출 머니투데이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a61eb1cde432a5e4",
+      "publisher": "보안뉴스",
+      "title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vU1RKUFBNeGltc1g0SnpCRU1ZbHBXeG5OeXRyWkhZTDFoS3htMl9XQ1R0cGtrYnFIMHp4V0RZSEhoeHI4Vk1QcWZaWUNnMFlvVW9oejBKRFVRSjRZRWNxWlhzYVVGSzd0czhN?oc=5",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "da27e66734c8ccfe",
+      "publisher": "보안뉴스",
+      "title": "SC제일은행 고객 정보 236명 유출... 인터넷뱅킹 부가서비스 노린 해킹 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2WDFkTzVCaU8ya1p3Sk84RzRiQ3pJRkZwdHRwMmh6QXhBTzNTcW1fWGpZbkRTSlB2ZnNScUpXSlhFNktfYTdqLVBUejVnczVwVnA1OWlybGFlTnlZaEo1enpXUDFYOEQ3WFJn?oc=5",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "SC제일은행 고객 정보 236명 유출... 인터넷뱅킹 부가서비스 노린 해킹 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "f2d88dccde78a45a",
+      "publisher": "데일리시큐",
+      "title": "[오픈AI 패널토론] AI 해킹 시대 생존 전략…선제적 취약점 점검부터 사이버 회복탄력성까지 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NMDZBV2FHeDI2Yk9lZmF1U0Q1Q2dhNU1jUGZya0NmdWY4OTJtWjJSR2Jvck0yTXpkTG1YSmo1SFo4VldKak1kOUkyOFEtM29jOVIyX0ZjY2gwM1pNd0pMWFhQUWNVNnk1NXJxRg?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "[오픈AI 패널토론] AI 해킹 시대 생존 전략…선제적 취약점 점검부터 사이버 회복탄력성까지 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -2399,6 +2490,28 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "c6b226ec195d9a0a",
+      "publisher": "구글뉴스 검색",
+      "title": "샵풀무원 고객 약 57만명 개인정보 유출…공동현관 비밀번호도 포함 - 청년일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpNW9MbG9NUkJuQTBCTDRST29TRnQzRUw3V0tRWVNINDRHbjVGSE1DQ05qU1Zabk1tb2NSSkVIbWZBZks4X3JYUVU3RllJTVMtTWdBZXJvcC1xcW5Jb3V4T0tFM3hsUFE?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "샵풀무원 고객 약 57만명 개인정보 유출…공동현관 비밀번호도 포함 청년일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "75f614c78e7be211",
+      "publisher": "구글뉴스 검색",
+      "title": "법무부 홈페이지서 개인정보 유출…외국인 1만2000명 피해 추정 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TY0FYVE40SWpVZVVzOEN6aDNWbE5IZUY1TkR5dXJsX1NpWWN2NndfamIzYm93WUFLMDYwcW5CVEozMzhyN2toekFzWG00SFBKQzBwc0FiZE5UOHdCWTNiddIBeEFVX3lxTE9ER1NmcDdDek5mYTBFZUFiQWxLUXpMWGduZGVEUEQ2UjZzRVZZdDFDMXhRcW95Y3llRGlING1DNjJub0NVaWtjUFFDRl9SQkNXM0tzd2diLVhmQ3A2c0dnbkFuQVRZSmZZazVjdmdkcXROY2ZnZFVaNg?oc=5",
+      "published": "2026-12-14",
+      "priority": "금융관련",
+      "excerpt": "법무부 홈페이지서 개인정보 유출…외국인 1만2000명 피해 추정 뉴시스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "7045aa455f660ff3",
       "publisher": "보안뉴스",
       "title": "클라우드플레어, 저작권 차단 명령에 벨기에에서 1.1.1.1 철수",
@@ -2925,6 +3038,17 @@
       "published": "2026-12-13",
       "priority": "기타",
       "excerpt": "풀무원도 뚫려…고객 57만명 개인정보 유출 하이테크정보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "55c1ac705ed786f3",
+      "publisher": "구글뉴스 검색",
+      "title": "잇따르는 개인정보 유출 사고…개인정보위 조사 인력 43% 증원 - 뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pNHlfclAtVWZNQVpkdm9fbUVqeFAxWmp0UlpPOFhnbXRCNzJ0UHZUcURPN1NjMnc1bnVWZm51OEl3TTNIcmtnRHFDNWYyUHZJLVZ2SWVHOTRuTDVSUWc?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "잇따르는 개인정보 유출 사고…개인정보위 조사 인력 43% 증원 뉴스투데이",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -3878,6 +4002,17 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "efe305be4931fe91",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 개인정보 유출 57만명…공동현관 비밀번호 5800명, 주민들도 비상 - 톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XTDBGOTUzVWs4bDF1eE9LcnFHU0ZBYW1BRjBZV3hBZ3N2NDRVTzFWZFpXc3BBUlBVRmNPWmdLVG1aWmJxZ2VGbXM3QXdHTDQ2aHFPRGU3VjgydVRUTGpJeTFOZjg0X2ctNXlYM3FwYms3dw?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "풀무원 개인정보 유출 57만명…공동현관 비밀번호 5800명, 주민들도 비상 톱스타뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "b1610d7c9548b142",
       "publisher": "보안뉴스",
       "title": "파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행",
@@ -4718,6 +4853,17 @@
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
+    },
+    {
+      "id": "e037d8824a760f4b",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온서 회원 714만명 개인정보 유출…민감정보 유출 우려 확산 - 더퍼블릭",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vbkdRem5jX1U0RlJkcFlhc2RTZGNzUnpIUnEyVG4tX0xQanFjeURuZzNIdklnWDlLQzB1ZFNqYy1wNDBiTEFMNEdtSU1sb1lvUURqNXd3SVBoYlMxYklFWmVuYzRrQnVJU2RV0gFvQVVfeXFMUGZoWTdsT0x0MFdIZFNkdzJMVy0yOXZ4emtNT3BVa3kzbGFHTF9rX0d0OXVKOVR6TVd3a3pIOTAxZkJjc3hSRjM1NENHZ1FKM0dBVWdVc1VpcDgyMVlWSDhDbVI4SnpTTzBxbUltZVQ4?oc=5",
+      "published": "2026-12-11",
+      "priority": "기타",
+      "excerpt": "롯데온서 회원 714만명 개인정보 유출…민감정보 유출 우려 확산 더퍼블릭",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
     },
     {
       "id": "0abbfeae4680c3e7",

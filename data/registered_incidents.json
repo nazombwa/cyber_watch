@@ -1,71 +1,94 @@
 {
-  "version": 7,
-  "built_at": "2026-12-17T13:47:07+09:00",
+  "version": 9,
+  "built_at": "2026-12-17T14:29:28+09:00",
   "incidents": [
     {
-      "id": "news-auto-e1276d532c4230",
-      "name": "현대카드",
+      "id": "manual-wooribank-20261217",
+      "incident_key": "wooribank-20261217",
+      "name": "우리은행",
       "group": "finance",
-      "sector": "카드",
-      "disclosed": "2026-12-08",
-      "updated": "2026-12-08",
-      "size": "보도 기준 800,000건",
-      "cause": "로그인 없는 가맹점 적립률 조회 페이지 대상 비정상 조회 (AI 사용 여부 미확인)",
-      "summary": "언론기사 제목 기반 자동 등록. 세부 사실 확인 전.",
-      "status": "자동 등록 · 상세 미검증",
-      "auto_registered": true,
+      "sector": "은행",
+      "disclosed": "2026-12-17",
+      "updated": "2026-12-17",
+      "size": "개인정보 14,175건(보도 수치, 재확인 필요)",
+      "numeric_count": 14175,
+      "cause": "외부 제휴서비스 신청 시스템 관련 침해 보도",
+      "summary": "2026년 12월 17일 제휴서비스 관련 개인정보 유출 보도. 앞서 보도된 7월 외주업체 사고와는 별도로 관리하며, 사고 세부사항과 피해 규모는 원문 추가 확인이 필요합니다.",
+      "status": "기사 기반 등록 · 원문 재확인 필요",
+      "verified_seed": true,
       "articles": [
         {
-          "publisher": "구글뉴스 검색",
-          "title": "[데이터 사건파일] 현대카드 가맹점주 80만명 정보 유출, 비로그인 조회창이 통로 - 한국데이터경제신문",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PODk0ejl4OWRFdnlGZlB5OE1IYkxZd29JSTlhZUVRNDkzaW5NeTNpT1pGMHg2TExQbW1NM19STWFaV1c0U1NHcVotQ1JMVEhjTEU1dzZCaWVTTE5hQUo1Tmhua1QtdHpyNFVlc0tTZHPSAXRBVV95cUxPVUczLUk5RU1Qclo0ZmlGOHFRUENoeG5rSkVHY0NSaUhFVGpxZnRWZ1ZrWXJuMkk2SFFHUGhJTEpSeFFtczhaM2d5elpKLXdMVmdvUDgzQjJpZE1DYWwtb1RwODUzTDh3NmF2UG5PRWprcm9LTQ",
-          "date": "2026-12-17"
+          "publisher": "뉴스핌",
+          "date": "2026-12-17",
+          "title": "우리은행 개인정보 유출 관련 12월 17일 보도",
+          "url": "https://newspim.com/news/view/20261217000836"
         },
         {
           "publisher": "보안뉴스",
-          "title": "현대카드, 가맹점주 80만명 개인정보 유출... AI 악용 가능성",
-          "date": "2026-12-08",
+          "title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
+          "date": "2026-12-17",
           "url": "https://boannews.com/news/articleView.html"
         },
         {
           "publisher": "구글뉴스 검색",
-          "title": "[단독] 현대카드, 해킹으로 가맹점주 80만명 정보 유출 - 전자신문",
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1raVZFSnFrWFJubXhPeE05OGlYNmV1Zi1vcEswTXJLTVJzZm93SHlKUE03QS03UFI5cjVrT0NmRE5GRE04eDRYZE92NTAyUQ"
+          "title": "우리은행도 AI해킹 피해...개인정보 1.4만건 유출(종합) - 파이낸셜뉴스",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9weVVta3E5N1lHb1lfMllIS3VZZEtCNDVXS0I0a3MzOUJubVFMT1JLUnZkRU9NLTZ0UGFwb2lab1FmMlcwYkRMV2toeXlrVHRQVDAzNHZmTEZhdw"
         },
         {
           "publisher": "구글뉴스 검색",
-          "title": "현대카드, 해킹으로 가맹점주 80만명 개인정보 유출 - 조선일보",
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdVYzdkUwMFFiaURJOXh6TTc1Zy1yd3BhSWU1MlhidmF0eG53SHFELVQ3SlVXZlNLQzA4U21ta0tMcmZlOE42ZW1kdDlWRGkxUkdyZzd1cVNQM0pMOXp0NnZBZk5nWEp4a2hnaDBFSzZwaFd2OFduTTd0alRfWlpSTFQ5bS1RZ1NhZmhZ"
+          "title": "[속보]우리은행, 제휴서비스 시스템 해킹…개인정보 1.4만건 유출 - 머니투데이",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13c0VwMkdUVXZFWkc5U0tyRXViM1FQMS1NNE15eG5QejkxamN2azVRQmNCMjRUWGVGYkVqWWYxemdOLWFLWUYwV3FVNUk2NzFyUUFnenZSSURicDFVQnAtTFBrWU5UcjlKQ1JB0gFwQVVfeXFMTlJoRUJyVllKS0YxeVM1QmhuelZYbWJaTDFZdFpkdG0tdnlVM1hKOFVhR0h5T0NKWkJXUkpBSDlqcWdsVWlEc0dIYkR3elM4ZTN5czNGYlVfSWloZTUyU2U0T09jYUg3VjhuZEpNV2NlTw"
         },
         {
-          "publisher": "구글뉴스 검색",
-          "title": "현대카드 80만명 정보 유출…'핵심 전산망' 밖 보안 사각지대 노출 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LSWU3Q0FXUnNzUzlNOWg4WHdjOEFtcG5fTEM5dHZGaXFvQXVXeEozb2xuNGNFVlRqVzU0UE82WkpCWlM0aG45SlJKcnJDMUJkWHlWNURhems5dVBC",
-          "date": "2026-12-09"
-        },
-        {
-          "publisher": "구글뉴스 검색",
-          "title": "현대카드, 해킹으로 가맹점주 개인정보 80여만건 유출 - 연합뉴스",
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fTG5ycDBHcXJMcG1YNHFXell3U29JMDBIdXUtcElSbDhuVHYzNEx5Qi1ZamVsMlJ5OThGX2VXY0JGYlI0YmpWV2FUNEtuQWJ6cHJYa19JaTc1QmvSAWBBVV95cUxQLV91TndOZTRrZWhaTzA2ZXk2MzVUS1dfQ3Qzb3pqRnpwVXR0Q0JzV1pwUUZ0cm9Zd2J2UnJxeURVUUIyY1FuYURJV3ZwcktYS2tDTFNVT3EwS2JvNG1OMnU"
-        },
-        {
-          "publisher": "구글뉴스 검색",
-          "title": "현대카드, 가맹점주 80만명 개인정보 유출 정황…성명·주소·계좌번호 등 - 지디넷코리아",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xZnR5VHl3TE9ZeC1iWHFqUncwYXE3czZPTHp5R0lhaUdKUFZydktpdkprc2djWkZmbkpRZEVROFJ6NUVIN0w1Tl80OElSZFlpLWtoQVdn",
-          "date": "2026-12-09"
+          "publisher": "보안뉴스",
+          "title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹 - 보안뉴스",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vU1RKUFBNeGltc1g0SnpCRU1ZbHBXeG5OeXRyWkhZTDFoS3htMl9XQ1R0cGtrYnFIMHp4V0RZSEhoeHI4Vk1QcWZaWUNnMFlvVW9oejBKRFVRSjRZRWNxWlhzYVVGSzd0czhN"
         }
       ],
-      "numeric_count": 800000,
-      "size_confirmed_at": "2026-12-17",
-      "size_source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PODk0ejl4OWRFdnlGZlB5OE1IYkxZd29JSTlhZUVRNDkzaW5NeTNpT1pGMHg2TExQbW1NM19STWFaV1c0U1NHcVotQ1JMVEhjTEU1dzZCaWVTTE5hQUo1Tmhua1QtdHpyNFVlc0tTZHPSAXRBVV95cUxPVUczLUk5RU1Qclo0ZmlGOHFRUENoeG5rSkVHY0NSaUhFVGpxZnRWZ1ZrWXJuMkk2SFFHUGhJTEpSeFFtczhaM2d5elpKLXdMVmdvUDgzQjJpZE1DYWwtb1RwODUzTDh3NmF2UG5PRWprcm9LTQ",
-      "change_at": "2026-12-17T00:00:00+09:00",
-      "change_fields": [
-        "size"
+      "change_at": null,
+      "change_fields": []
+    },
+    {
+      "id": "manual-scbank-20261217",
+      "incident_key": "scbank-20261217",
+      "name": "SC제일은행",
+      "group": "finance",
+      "sector": "은행",
+      "occurred": "2026-12-13",
+      "disclosed": "2026-12-17",
+      "updated": "2026-12-17",
+      "size": "고객 236명",
+      "numeric_count": 236,
+      "affected": "인터넷뱅킹 이용 고객 236명",
+      "cause": "인터넷뱅킹 부가서비스에서 비정상적 정보 조회",
+      "summary": "12월 13일 비정상적 조회 시도, 14일 사고 인지. 인터넷뱅킹 이용자번호와 입출금 계좌번호가 유출된 것으로 확인됐으며 관련 서비스 중단과 의심 IP 차단 조치를 시행했습니다.",
+      "status": "언론 보도 확인",
+      "verified_seed": true,
+      "articles": [
+        {
+          "publisher": "파이낸셜뉴스",
+          "date": "2026-12-17",
+          "title": "SC제일은행, 인터넷뱅킹 부가서비스 해킹으로 고객 236명 정보유출",
+          "url": "https://fnnews.com/news/202612171313337653"
+        },
+        {
+          "publisher": "보안뉴스",
+          "title": "SC제일은행 고객 정보 236명 유출... 인터넷뱅킹 부가서비스 노린 해킹",
+          "date": "2026-12-17",
+          "url": "https://boannews.com/news/articleView.html"
+        },
+        {
+          "publisher": "보안뉴스",
+          "title": "SC제일은행 고객 정보 236명 유출... 인터넷뱅킹 부가서비스 노린 해킹 - 보안뉴스",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2WDFkTzVCaU8ya1p3Sk84RzRiQ3pJRkZwdHRwMmh6QXhBTzNTcW1fWGpZbkRTSlB2ZnNScUpXSlhFNktfYTdqLVBUejVnczVwVnA1OWlybGFlTnlZaEo1enpXUDFYOEQ3WFJn"
+        }
       ],
-      "impact": "가맹점주 성명·연락처·주소·이메일 등"
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "global-financial-sales-20261211",
@@ -197,6 +220,104 @@
         "cause",
         "impact"
       ]
+    },
+    {
+      "id": "manual-hyundaicard-20261208",
+      "incident_key": "hyundaicard-20261208",
+      "name": "현대카드",
+      "group": "finance",
+      "sector": "카드",
+      "occurred": "2026-12-06",
+      "disclosed": "2026-12-08",
+      "updated": "2026-12-08",
+      "size": "가맹점주 개인정보 약 80만 건 유출 정황",
+      "numeric_count": 800000,
+      "cause": "가맹점별 적립률 조회 페이지의 비정상적 대량 조회",
+      "summary": "2026년 12월 6일 비정상적 접근을 인지하고 12월 8일 개인정보 유출 정황을 공개한 사고. 12월 17일 관련 보도는 동일 사고의 후속 기사로 관리합니다.",
+      "status": "언론 보도 확인",
+      "verified_seed": true,
+      "articles": [
+        {
+          "publisher": "연합뉴스",
+          "date": "2026-12-08",
+          "title": "현대카드, 해킹으로 가맹점주 개인정보 80여만건 유출",
+          "url": "https://yna.co.kr/view/AKR20261208178900002"
+        },
+        {
+          "publisher": "구글뉴스 검색",
+          "title": "[데이터 사건파일] 현대카드 가맹점주 80만명 정보 유출, 비로그인 조회창이 통로 - 한국데이터경제신문",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PODk0ejl4OWRFdnlGZlB5OE1IYkxZd29JSTlhZUVRNDkzaW5NeTNpT1pGMHg2TExQbW1NM19STWFaV1c0U1NHcVotQ1JMVEhjTEU1dzZCaWVTTE5hQUo1Tmhua1QtdHpyNFVlc0tTZHPSAXRBVV95cUxPVUczLUk5RU1Qclo0ZmlGOHFRUENoeG5rSkVHY0NSaUhFVGpxZnRWZ1ZrWXJuMkk2SFFHUGhJTEpSeFFtczhaM2d5elpKLXdMVmdvUDgzQjJpZE1DYWwtb1RwODUzTDh3NmF2UG5PRWprcm9LTQ",
+          "date": "2026-12-17"
+        },
+        {
+          "publisher": "보안뉴스",
+          "title": "현대카드, 가맹점주 80만명 개인정보 유출... AI 악용 가능성",
+          "date": "2026-12-08",
+          "url": "https://boannews.com/news/articleView.html"
+        },
+        {
+          "publisher": "구글뉴스 검색",
+          "title": "[단독] 현대카드, 해킹으로 가맹점주 80만명 정보 유출 - 전자신문",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1raVZFSnFrWFJubXhPeE05OGlYNmV1Zi1vcEswTXJLTVJzZm93SHlKUE03QS03UFI5cjVrT0NmRE5GRE04eDRYZE92NTAyUQ"
+        },
+        {
+          "publisher": "구글뉴스 검색",
+          "title": "현대카드, 해킹으로 가맹점주 80만명 개인정보 유출 - 조선일보",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdVYzdkUwMFFiaURJOXh6TTc1Zy1yd3BhSWU1MlhidmF0eG53SHFELVQ3SlVXZlNLQzA4U21ta0tMcmZlOE42ZW1kdDlWRGkxUkdyZzd1cVNQM0pMOXp0NnZBZk5nWEp4a2hnaDBFSzZwaFd2OFduTTd0alRfWlpSTFQ5bS1RZ1NhZmhZ"
+        },
+        {
+          "publisher": "구글뉴스 검색",
+          "title": "현대카드 80만명 정보 유출…'핵심 전산망' 밖 보안 사각지대 노출 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LSWU3Q0FXUnNzUzlNOWg4WHdjOEFtcG5fTEM5dHZGaXFvQXVXeEozb2xuNGNFVlRqVzU0UE82WkpCWlM0aG45SlJKcnJDMUJkWHlWNURhems5dVBC",
+          "date": "2026-12-09"
+        },
+        {
+          "publisher": "구글뉴스 검색",
+          "title": "현대카드, 해킹으로 가맹점주 개인정보 80여만건 유출 - 연합뉴스",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fTG5ycDBHcXJMcG1YNHFXell3U29JMDBIdXUtcElSbDhuVHYzNEx5Qi1ZamVsMlJ5OThGX2VXY0JGYlI0YmpWV2FUNEtuQWJ6cHJYa19JaTc1QmvSAWBBVV95cUxQLV91TndOZTRrZWhaTzA2ZXk2MzVUS1dfQ3Qzb3pqRnpwVXR0Q0JzV1pwUUZ0cm9Zd2J2UnJxeURVUUIyY1FuYURJV3ZwcktYS2tDTFNVT3EwS2JvNG1OMnU"
+        },
+        {
+          "publisher": "구글뉴스 검색",
+          "title": "현대카드, 가맹점주 80만명 개인정보 유출 정황…성명·주소·계좌번호 등 - 지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xZnR5VHl3TE9ZeC1iWHFqUncwYXE3czZPTHp5R0lhaUdKUFZydktpdkprc2djWkZmbkpRZEVROFJ6NUVIN0w1Tl80OElSZFlpLWtoQVdn",
+          "date": "2026-12-09"
+        },
+        {
+          "publisher": "구글뉴스 검색",
+          "title": "정태영의 현대카드, 80만명 정보 털렸다…대표 경질된 롯데카드 해킹 사태 1년 만 - 땅집고",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBobEhMRzRUWlpEajUxdWNKSm5NNkJjRDdPX2pUYzR6N3Jrb2J3ak11d3A1bnBiV2FxM0Fwajh5d3Z1NkM5U1IxN0E4R09HbWs4T3N1YlpXUDgyeFEzRjMtZ2dKb2Q5RXhmcjZESWNlYzRmUGvSAXNBVV95cUxQaGxITEc0VFpaRGo1MXVjSkpuTTZCY0Q3T19qVGM0ejdya29id2pNdXdwNW5wYldhcTNBcGo4eXd2dTZDOVNSMTdBOEdPR21rOE9zdWJaV1A4MnhRM0YzLWdnSm9kOUV4ZnI2REljZWM0ZlBr"
+        },
+        {
+          "publisher": "구글뉴스 검색",
+          "title": "현대카드 가맹점주 80만명 정보 뚫렸다…이름·계좌번호·자택주소 유출 - 한겨레",
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sVnk4RWxhUG90VGtOcENEaTRVQ01pNG45cFF1dVhvWFUxZjF0RXlkS2JlMHd3SVB6OEY3OTBiQjdyRVBrVS0tWHJOY3ZWUXIyemU0VTlVbGlJWXMyMl80ME9tWW8ybU0"
+        },
+        {
+          "publisher": "보안뉴스",
+          "title": "현대카드, 가맹점주 80만명 개인정보 유출... AI 악용 가능성 - 보안뉴스",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zbzhVcFJqMUVuZ05vSUlGU2pnckdwQ2I0VTZjSEtFNDJsTWphN21ocC1oR3E2dzI0RXp2WGtUclAzZF9aR19XLWFPVmgzTkJRckFYZWoxdW0zanJLaGxnV1lvdXV5UXVvOUZj"
+        },
+        {
+          "publisher": "구글뉴스 검색",
+          "title": "[속보] 현대카드 해킹으로 가맹점주 80만명 정보 유출 - 한국경제",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NOTl2aDBoVlVyWjhIMkszUGl5RV9ENFRkTnc3Q3RyS2RDV3lNWi1zVS1wU3dEeURPQ3hYWEl6RWE1bEFxUWxoX2JyQW83dlp6eXQwNlN2WEhHUQ"
+        },
+        {
+          "publisher": "구글뉴스 검색",
+          "title": "[속보] 현대카드 해킹으로 가맹점주 80만명 정보 유출 - 매일경제",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jdnlzOWtRaW5sTDJOeWprZGZzN3p4M3dpQ3NmMjQwb3RTaW5JMnBKT1ZtMkNsUlU5ZElDbE5CTTVkMVNwUGlVUXg5aEp3U0FHRVFDWHZn"
+        }
+      ],
+      "change_at": null,
+      "change_fields": []
     },
     {
       "id": "payco-20261129",
@@ -1849,6 +1970,12 @@
           "title": "[은행이 뚫린다] 예가람저축은행, 고객 주민등록번호·계좌번호 유출됐는데 고지 안했다 슬그머니 수정",
           "date": "2026-10-02",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEbU1Ya2wtejVlTm9jbUN6WHl2c0sxZFZqbWxBX0c4UFZMdkVtRFoyQnh4LU5SY2JKaWRLVk5PVExYd2E3Nnh4ajBBVV96THBjeFdab3NENGZQVHBrMmJheVpubVRHSFVJYV9B"
+        },
+        {
+          "publisher": "보안뉴스",
+          "title": "[은행이 뚫린다] 예가람저축은행, 해킹으로 고객 4만명 정보 유출",
+          "date": "2026-10-03",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xejZRWlQwNkNLX3RjX2VQemZlc2VoZmJWVnBHaVpFZmZBX0lMNlVKTVlkaFdsa2xEdUZpRDB6UENJbVZHT1pHdVZ6ci1fMFhYbmM1amp2TEgxU2NkWG0zZVF3Wlg4Y21hR3Vz"
         }
       ],
       "updates": [
