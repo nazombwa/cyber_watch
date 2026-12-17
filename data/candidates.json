@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-17T06:28+09:00",
+    "last_attempt": "2026-12-17T10:54+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 2,
+    "new_candidates": 12,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -21,12 +21,12 @@
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 35
+        "matching_articles": 33
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 19
+        "matching_articles": 18
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
@@ -49,14 +49,139 @@
         "matching_articles": 20
       }
     ],
-    "search_last_attempt": "2026-12-17T06:28+09:00",
+    "search_last_attempt": "2026-12-17T10:54+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 0,
+    "search_added": 4,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
   "candidates": [
+    {
+      "id": "d750561206764ba0",
+      "publisher": "보안뉴스",
+      "title": "미국 법무부, 사이버 공격에 운영 중단하고 조사",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148053",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "미국 법무부가 사이버 공격을 받아 구형 시스템 운영을 중단하고 조사에 들어갔다. 법무부는 16일(현지시각) 성명에서 폐기 절차를 밟던 구형 시스템이 사고의 영향을 받았다고 밝혔다. 시스템 운영은 중단했으며 지금까지 큰 서비스 차질은 없다는 설명이다.공격 정황은 이스라엘 보안 기업 갬빗시큐리티가 찾아냈다. 갬빗은 해커들이 마이크로소프트 플랫폼의 취약점을 파고들어 법무부 시스템에 침입했다고 분석했다. 침입당한 곳으로 지목된 시스템은 비상 상황 때 연방 직원에게 긴급 알림을 보내는 데 쓰인다.갬빗은 해커들이 인공지능(AI)도 동원했다고",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ed963d2c2338bd60",
+      "publisher": "보안뉴스",
+      "title": "15분 만에 허점 뚫고 클라우드 접근... 구글, 방어용 AI ‘티타늄’ 제한적 공개",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148052",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "구글이 사이버 방어에 특화한 인공지능(AI) 모델 ‘제미나이 티타늄’을 16일(현지시각) 공개했다. 취약점을 찾아 고치는 일에서 모의 해킹, 악성코드 분석, 보안 관제 지원까지 맡는 모델이다. 다만 누구나 쓸 수 있는 것은 아니다. 구글은 심사를 통과한 일부 협력사와 기관에만 먼저 문을 열었다.구글이 이용 대상을 좁힌 것은 모델의 능력이 방어와 공격에 모두 쓰일 수 있어서다. 구글은 보안 AI 제공 프로그램 ‘페어윈드’에 ‘비컨’이라는 새 등급을 만들었다. 승인받은 주요 기반시설 운영사와 동맹국 정부, 허가받은 모의 해킹·보안 연구",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c3969d5a3754143e",
+      "publisher": "보안뉴스",
+      "title": "“외부 솔루션 하나로 수십 기업 해킹 도미노”... 2026년 사고 1위 ‘공급망 침해’",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148062",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "올해 국내 침해사고에서는 외부 위탁업체 서비스나 솔루션을 통한 공급망 연쇄 피해 유형이 가장 두드러진 것으로 나타났다. API를 악용한 비정상 접근 공격도 기승을 부렸다.SK쉴더스(대표 민기식)는 17일 침해사고 대응 전문팀 ‘탑서트’(Top-CERT)가 올해 1월부터 12월 9일까지 국내에서 공개된 주요 침해사고 및 개인정보 유출 사례 190건을 분석한 결과를 발표했다.SK쉴더스는 이번 분석을 통해 도출한 5대 인사이트로 △공급망 침해에 따른 연쇄 피해 △API 접근 통제의 중요성 △개발환경 인증정보 관리 △백업·미사용 데이터 관",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "073db7c23927fb64",
+      "publisher": "데일리시큐",
+      "title": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210294",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "기존 사이버 첩보 활동에 악용됐던 VMware Tools의 인증 우회 취약점이 랜섬웨어 공격에도 사용된 것으로 확인됐다. 가상화 인프라를 운영하는 기업과 기관의 각별한 주의가 요구된다.미국 사이버보안·인프라보안국(CISA)은 12월 15일(현지시간) 실제 악용 취약점 목록(KEV)에 등재된 VMware Tools의 인증 우회 취약점 CVE-2023-20867(CVSS 3.9)을 랜섬웨어 캠페인에 악용된 취약점으로 분류했다.해당 취약점은 2023년 6월 13일 제조사의 보안 권고를 통해 처음 공개됐다. 공개된 지 3년 이상 지난 취약",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5bb0da914cef2315",
+      "publisher": "데일리시큐",
+      "title": "VMware v센터 인증 우회 취약점 실제 악용…공격자, 관리자 계정 만들고 서명키 탈취",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210292",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "미국 사이버보안·인프라보안국(CISA)이 12월 15일 브로드컴(Broadcom)의 VMware vCenter 서버에서 발견된 인증 우회 취약점(CVE-2026-123903)을 실제 악용 취약점 목록(KEV)에 올렸다. 브로드컴이 11월 24일 보안 권고와 수정판을 공개한 지 닷새 만인 11월 29일, 인터넷에 노출된 미패치 장비에서 공격이 관측됐다.취약점은 vCenter의 통합인증(SSO)에 쓰이는 사용자 계정과 권한 정보를 관리하는 VMware 디렉터리 서비스에서 발견됐다. 이 서비스에 네트워크로 접근할 수 있는 공격자는 계정이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7446f1f9dc4b75d9",
+      "publisher": "데일리시큐",
+      "title": "기업 교육 플랫폼 겟스마트 해킹…외부 클라우드 접근 키 유출로 회원정보 탈취",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210290",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "기업 교육 플랫폼 겟스마트(GetSmart)가 해킹 공격을 받아 회원들의 개인정보와 기업 내부 인사정보, 교육 이력 등이 유출된 사실이 확인됐다. 특히 외부 클라우드 관리 서비스의 보안사고로 유출된 클라우드 접근 키가 실제 공격에 이용된 것으로 드러나 공급망 침해에 따른 추가 피해 여부에도 관심이 쏠린다.겟스마트의 16일자 개인정보 유출 안내 및 사과문에 따르면, 외부 공격자는 지난 13일 오후 11시 17분부터 14일 오전 10시 11분까지 약 11시간에 걸쳐 교육 플랫폼 관리자 사이트의 보안 취약점을 이용해 무단으로 접근하고 회",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d77d4d59d67d080a",
+      "publisher": "데일리시큐",
+      "title": "[긴급] 시스코 VPN 최고 위험도 취약점 CVSS 10.0…국내 기업·기관 긴급 패치 및 조사 필요",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210289",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "시스코의 기업용 방화벽 제품에서 공격자가 별도의 인증 절차 없이 시스템 최고 관리자 권한으로 악성코드를 실행할 수 있는 치명적인 보안 취약점이 발견됐다. 이미 실제 공격에 악용된 사실까지 확인되면서 해당 제품을 사용하는 기업과 기관의 신속한 보안 업데이트 및 침해 여부 점검이 요구된다.시스코는 16일 시큐어 방화벽 ASA(Secure Firewall ASA)와 FTD(Firepower Threat Defense) 소프트웨어에 영향을 미치는 원격 코드 실행 취약점(CVE-2026-131524)을 공개했다. 취약점 위험도 평가 점수(C",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1d69917e0c52439e",
+      "publisher": "보안뉴스",
+      "title": "미국 법무부, 사이버 공격에 운영 중단하고 조사 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1icDdoMHZDeVA2NHA0OURodFNhLTU4X0JBUUg2S1YyeXB2N1pPZDB2SnpJc0lPRXJRN2czTkdqdDFrQlVhQ1BRRXBfMEpvT0RsbXlva3RZemN0VENkSVI4c005emZ1cnZDNE1Z?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "미국 법무부, 사이버 공격에 운영 중단하고 조사 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "1b76e2d826bdf26d",
+      "publisher": "데일리시큐",
+      "title": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LYUExY0ZFZUF0ZXhwMzBoNnBsMWJ5WnVvOUtpRE9sUFUzVzJTU2JDLUJFV3R3bUVyRUxkT1ZfMmN4R3oweUw0T3BEY1JLd2I2NnFzY21wUXE2WlY5TGJ2UzV0RXMwZEtPUjhnWg?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "4f87eee30c17176a",
+      "publisher": "데일리시큐",
+      "title": "기업 교육 플랫폼 겟스마트 해킹…외부 클라우드 접근 키 유출로 회원정보 탈취 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tRjlmaXdQNHk4SDNLSEtlMDRnRFhBcHZDM3JPYURmdVpNMjEyeElyOENEV1dPaERYVVF2dzU2cmRYRXBZNzd2VmdhYUlDNzZZNmxzbHJvVlBqXzJBSlZCbmVLcWNWZmtpT1UyWQ?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "기업 교육 플랫폼 겟스마트 해킹…외부 클라우드 접근 키 유출로 회원정보 탈취 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "c66a5a27edd8d133",
+      "publisher": "데일리시큐",
+      "title": "VMware v센터 인증 우회 취약점 실제 악용…공격자, 관리자 계정 만들고 서명키 탈취 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wU1pPUHQ5c2pTUnJ5WUo3TGVCQTdnZnhORVFaV240WDY0QXliZFpvY3Y3blo1OThRclJhblh3cTdNdktDZ21NWVZxOTlzNUdfZl9GZVBSZW9qTzRCLWZLSVRfT1oyUlFnbTdjRQ?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "VMware v센터 인증 우회 취약점 실제 악용…공격자, 관리자 계정 만들고 서명키 탈취 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
     {
       "id": "1bb1c43832e3b169",
       "publisher": "보안뉴스",
@@ -2002,6 +2127,28 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "31f129a4db2b7b09",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 57만명 고객 개인정보 유출…공동 현관 비밀번호까지 털렸다 - 이슈밸리",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SQnA2WEtpTjZ1QlRQSXRoYUZIYWFVajZVamFkeHc4YnlDTTF1MW5SQlV0RFc5RjczMU5TMkZ2MnpQTE9kanNRX0lNeGM0bUVTQU9NdzJ6QV9oRXNyeHVLNERjLUh1aE84RHctNnpB?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "풀무원 57만명 고객 개인정보 유출…공동 현관 비밀번호까지 털렸다 이슈밸리",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a3128793391c8913",
+      "publisher": "구글뉴스 검색",
+      "title": "이우봉 풀무원 대표, 샵풀무원 57만명 정보 유출 사과 - CEO저널",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZMG5KYXg4UkpDZmt4NHVRQTJ3WG82VkJZOUdHWU1JOVE2eWwzaHNzUGxxSlZjMFI2SFota0NGRlgwdTJuQzJLSWhWQ1hQRy1wS2VZNU1iaGFjZE01cHdWdXRUWWp6SVhBQ1N30gFrQVVfeXFMTVkwbkpheDhSSkNma3g0dVFBMndYbzZWQlk5R0dZTUk5UTZ5bDNoc3NQbHFKVmMwUjZIWi1rQ0ZGWDB1Mm5DMktJaFZDWFBHLXBLZVk1TWJoYWNkTTVwd1Z1dFRZanpJWEFDU3c?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "이우봉 풀무원 대표, 샵풀무원 57만명 정보 유출 사과 CEO저널",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "7045aa455f660ff3",
       "publisher": "보안뉴스",
       "title": "클라우드플레어, 저작권 차단 명령에 벨기에에서 1.1.1.1 철수",
@@ -2495,6 +2642,17 @@
       "published": "2026-12-13",
       "priority": "기타",
       "excerpt": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 톱뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b74042039b40a4c6",
+      "publisher": "구글뉴스 검색",
+      "title": "꼬리 무는 개인정보 유출…업종 불문 뚫린 유통가 - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUHRyNWktYnFvbnlzR0JvVW9HdmFRQ1NNS2lod0IwVUxDeW55U1U4TFpMQkJhSXZTb2paRVg1Yk1Fa2RsTG5NSk9PTjE0bmp5eHhGT3dCWGV2V0lJb001Y19yc2hDVmlXM3g5Wm1tbWs2Y0syS3otd3VkNk5jcDIxOFZfcw?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "꼬리 무는 개인정보 유출…업종 불문 뚫린 유통가 글로벌이코노믹",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -3411,6 +3569,28 @@
       "published": "2026-12-12",
       "priority": "기타",
       "excerpt": "풀무원도 뚫렸다... 고객 57만명 개인정보 유출 민중의소리",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "9494bf38d8f62e27",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보]풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려 - 이코노미스트",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50NS1PZ3JIb25YRnZ1enhjd1VwSGExTGxfcEUxYXZpbVYzNzE3TGJPeVRzLUsxVm91eDFxdDBVQnBBVFZENUJUbk5nd3B6c3o4ZWJZWE9jNUJpWERJR3NoSzdB?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "[속보]풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려 이코노미스트",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "fc4761ddee03f4b9",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원, 57만명 개인정보 유출 - 아시아에이",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LeThlT24wSjRCdEhIT3BaVFM0UVgxSy0ydzBnb0gtai1NbDZpUWFiaDVnUnl0LU50NmtFa1lOZjQ2bVB3QmRMZllydkZvbnE2R3J6QXNvajlQdmdDclFQNEdtWlpwemJlYUZpZmRB0gFuQVVfeXFMTUt5OGVPbjBKNEJ0SEhPcFpUUzRRWDFLLTJ3MGdvSC1qLU1sNmlRYWJoNWdSeXQtTnQ2a0VrWU5mNDZtUHdCZExmWXJ2Rm9ucTZHcnpBc29qOVB2Z0NyUVA0R21aWnB6YmVhRmlmZEE?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "풀무원, 57만명 개인정보 유출 아시아에이",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
