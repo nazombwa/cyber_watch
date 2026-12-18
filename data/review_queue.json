@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T21:01+09:00",
-    "candidate_count": 1633,
+    "generated_at": "2026-12-18T22:43+09:00",
+    "candidate_count": 1640,
     "counts": {
       "보험업권 검토": 24,
       "금융권 검토": 207,
       "공공기관 검토": 87,
-      "기타 검토": 1315
+      "기타 검토": 1322
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -7462,6 +7462,59 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "3b13a5c626e49110",
+      "published": "2026-12-18",
+      "publisher": "데일리시큐",
+      "title": "경희대 포털·인포21 개인정보 유출…주민등록번호·외국인등록번호도 유출 항목에",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210355",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "75b78f1d748654f8",
+      "published": "2026-12-18",
+      "publisher": "구글뉴스 검색",
+      "title": "22만명 정보유출 '강남언니'…국내 피해자에 5만원 상당 포인트 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pb3RfUWFKZW10UWNvcXhkSkJ6em9YVzhlT21fbHQtNllDX01LMVVrdW5kTlROZGVOSXZ2V0J3S2ZXalUxX2sxLWFPVmR0ZWQ2M2c?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "736c350695fcedb8",
+      "published": "2026-12-18",
+      "publisher": "데일리시큐",
+      "title": "경희대 포털·인포21 개인정보 유출…주민등록번호·외국인등록번호도 유출 항목에 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0Uy13T3liTUNCZ0ozeXliNm5uUDdZN2ZDcEowLTMyNElUV1g2YWs2M2gwanhldllNRlQ2UU1nUjduaXAtNVFrSGh2UWh5WGZYeEppdkJKMnJtTERiLVhmSWUyWlhzcy13NG1XVA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "d750561206764ba0",
       "published": "2026-12-17",
       "publisher": "보안뉴스",
@@ -8491,6 +8544,24 @@
       "publisher": "구글뉴스 검색",
       "title": "적자 장기화 롯데온, 개인정보 유출·손배소까지…추대식號 시험대 - CEO스코어데일리",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GWlpqVkRET0hfLUJpOEE2RDMzUm8yLW5SYUZIcFhHSEt4cWJNbXNpaDg1ZVBrYnRVRGJkTG9zNnowSXZnWGh2WnJkYzFNOHdLQnNBWGZ5QVdPd2FxVmlxc3BLNzhqSGVSRVlF?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "06a77a47b6afb2ee",
+      "published": "2026-12-17",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 개인정보 유출 책임론 확산…집단소송 움직임, 고객 신뢰 회복 과제 - 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nSWo1aHZ2R1M2UFdnRk9qS05sbVpzaG1ZMGU2QUxVTmp2LXc5NmpWQmZQamdBN1c4MDhDNVNFQ0dxNEZPMjM5Vm9rTWNiWVkyU1Vnd0YzM1c2Z2t4VkwwSExnc3NxejBkR2M2VC1ObVgteE1uR0NsNQ?oc=5",
       "scope": "기타 검토",
       "incident_language": "정보유출 언급 · 사실관계 확인 필요",
       "mentioned_organizations": [],
@@ -12391,6 +12462,24 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "3447d72241abcc69",
+      "published": "2026-12-13",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 쇼핑몰 해킹 피해… 고객 57만명 정보 유출 - 트루스데일리",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Cc0FwM0dQSk9zbmVDUW9FQ2I1dllWOTVhVFFxMW9NSTc4Q19nckRXUEpGc09MS0lxYTRCdDdNTnlNUDBlWEFvSjdaNGx2ZDR4VTJxakt6Q2Y5VjRYQzlMOExaNjFnMVlhZ3RteV93?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "7326d2fd39013bab",
       "published": "2026-12-12",
       "publisher": "보안뉴스",
@@ -13966,6 +14055,42 @@
       "publisher": "구글뉴스 검색",
       "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려 - 스페셜타임스",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHRWJuQ2NxT25FM1NHT1drVHpMRng3NFRFX0duUzBOU3dLNVFWV19hb3cxdERwcW0zZDhfYXY0YWZ4Vm54ZzlseS1CR0VmUS1sZlRVVHk3TTVhdE9PRGFsdEdlYUcwVDI4ZmxUQnRCZno3UQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "6c2b7674a39db989",
+      "published": "2026-12-12",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 57만명 개인정보 유출…공동현관 비밀번호까지 털렸다 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pdDJYUThDcDd5djNHLVJ6Znpkb3ZVV3QtdS1IQTVSaDk5Sk41akk0NEl6emxYeVMzby13M1lGUHpwTXo5c3BIY3F5SGVhcTRwTWdzMmp6d3Q1bEtacGphR0ZOM1R1MU10c3RRMWt3N1N4RTFf?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "7e83839bd08986cd",
+      "published": "2026-12-12",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 뚫리자 “집 현관문도 불안”…57만명 개인정보 유출 - 마이데일리",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oc0tCaTNPUm9qaFlFZEotc3Z1Z2FiX0NZTmVEa19XVnhHNTliVG1heGZDVkY2WlVIb08xR21PcDVkbDFSQko1NkFGdjY0VDdRWXhfOWZlRU9SZEltbUNKZQ?oc=5",
       "scope": "기타 검토",
       "incident_language": "정보유출 언급 · 사실관계 확인 필요",
       "mentioned_organizations": [],
