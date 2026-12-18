@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "built_at": "2026-12-17T17:17:40+09:00",
+  "version": 14,
+  "built_at": "2026-12-18T09:36:17+09:00",
   "incidents": [
     {
       "id": "manual-wooribank-20261217",
@@ -1228,6 +1228,12 @@
           "title": "코인원 고객센터 수탁사 해킹으로 개인정보 유출…주민번호·계좌번호 등 11개 항목 가능성 - 데일리시큐",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QVDZlcXlQelJDMGR5LXRyWi1VTnRKcjNMU2JlaHR1YTNYWTBfLU1HdV9OaDV5U1lIYWhtaUFjZzVQLWc3ajlwSEZFanJsVG5MeERZRGFSX2pDQjBUaDlUUXU4RGdLRDIwLURiTg",
           "date": "2026-11-15"
+        },
+        {
+          "publisher": "보안뉴스",
+          "title": "코인원, 고객 상담 수탁사 ‘메타엠’ 해킹으로 개인정보 유출 - 보안뉴스",
+          "date": "2026-11-15",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xck96LUc0SGpfSHRxTE1VR0NQMkEwbjk3RVkwRDkxbjlDejJXN0V6Tk01ZmczSXN3NG8xMmdJWU5SMkRzMGRkSTQ3S0NhMWxqTWRCcHl3V3FiRHZxSnBRYVE1dnBJbTVYeFpZ"
         }
       ],
       "reviewed_on": "2026-12-11",
@@ -1401,30 +1407,6 @@
         }
       ],
       "reviewed_on": "2026-12-11",
-      "change_at": null,
-      "change_fields": []
-    },
-    {
-      "id": "news-auto-711bb37f30e32f",
-      "name": "빗썸·한양증권",
-      "group": "finance",
-      "sector": "증권",
-      "occurred": null,
-      "disclosed": "2026-11-04",
-      "updated": "2026-11-04",
-      "size": "알 수 없음",
-      "cause": "알 수 없음",
-      "summary": "기사 제목에서 침해사고 사실을 탐지해 자동 등록했습니다. 상세 경위와 피해 규모는 원문 대조 전입니다.",
-      "status": "기사 제목 기반 자동 등록 · 상세 미검증",
-      "articles": [
-        {
-          "publisher": "보안뉴스",
-          "title": "빗썸·한양증권 해킹, ‘다우오피스’ 제로데이 공격에 당했다... 접근통제 미흡 취약점이 화근 - 보안뉴스",
-          "date": "2026-11-04",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTX0RIWlpuN2o2RFBWWkRfSWpuUy0yN3pGYlg0SF9sT3JKME52c3FqWWQwejRzTlJNSDlPWGttV3FmUWRiS0VXVmJUVU5memhJeEVhQkYyNV9hRGFlTmZkZ042eUc2M3FqbjFn"
-        }
-      ],
-      "auto_registered": true,
       "change_at": null,
       "change_fields": []
     },

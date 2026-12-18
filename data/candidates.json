@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-17T17:17+09:00",
+    "last_attempt": "2026-12-18T09:36+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 3,
+    "new_candidates": 32,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -21,12 +21,12 @@
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 27
+        "matching_articles": 33
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 17
+        "matching_articles": 19
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
@@ -36,27 +36,125 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 98
+        "matching_articles": 95
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 15
+        "matching_articles": 31
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 15
+        "matching_articles": 22
       }
     ],
-    "search_last_attempt": "2026-12-17T17:17+09:00",
-    "search_requests_succeeded": 4,
-    "search_errors": [],
-    "search_added": 1,
+    "search_last_attempt": "2026-12-18T09:36+09:00",
+    "search_requests_succeeded": 3,
+    "search_errors": [
+      {
+        "publisher": "보안뉴스",
+        "period": "2026-12-16..2026-12-19",
+        "error": "HTTP Error 429: Too Many Requests"
+      }
+    ],
+    "search_added": 22,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
   "candidates": [
+    {
+      "id": "f5a99444b9ed64e3",
+      "publisher": "데일리시큐",
+      "title": "외교부, 해외안전여행 앱 여권번호 수집 중단…개인정보 보관기간 2년서 72시간으로 단축",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210336",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "외교부가 해외안전여행 애플리케이션 이용자의 개인정보 유출 위험을 줄이기 위해 개인정보 수집 항목을 축소하고 보관기간을 대폭 단축한다.외교부는 17일 공식 홈페이지를 통해 여행일정 등록 서비스인 ‘동행’의 이용약관을 개정하고 18일부터 적용한다고 밝혔다.이번 약관 개정에 따라 개인정보 수집 항목에서 여권번호가 제외되며, 개인정보 보유 및 이용기간도 기존 2년에서 여행일정 종료 후 72시간 이내로 단축된다.기존에 수집한 개인정보에 대한 삭제 조치도 시행한다. 여행일정이 종료돼 개인정보 수집·이용 목적이 달성된 이용자의 정보는 여권번호",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2d6cfa2a9197c1a1",
+      "publisher": "데일리시큐",
+      "title": "콘텐츠 플랫폼 라이키, 믹스패널 해킹 여파로 이용자 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210335",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "크리에이터와 팬을 연결하는 콘텐츠 플랫폼 라이키(LIKEY)에서 외부 데이터 분석 서비스의 해킹 사고로 이용자 60명의 개인정보가 유출됐다.라이키의 공식 공지에 따르면, 운영사인 티피씨(TPC)는 서비스 이용 분석 업무를 위탁한 믹스패널(Mixpanel)에서 보안 침해사고가 발생해 이용자 개인정보가 외부로 반출된 사실을 확인했다.외부 공격자는 지난 11월 26일부터 믹스패널이 사용하는 소프트웨어의 보안 취약점을 악용해 시스템에 무단으로 접근했으며, 12월 1일 오전 2시 12분경 라이키 이용자 60명의 프로필 정보를 반출한 것으로",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "fb142d404be37a9e",
+      "publisher": "데일리시큐",
+      "title": "게임사 모비릭스 해킹…임직원·게임 이용자 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210334",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "코스닥 상장 모바일 게임 개발·퍼블리싱 기업 모비릭스(MOBIRIX)가 외부 해킹 공격을 받아 임직원과 게임 이용자의 개인정보가 유출된 사실을 공개했다.모비릭스 공식 홈페이지의 개인정보 유출 안내문을 확인한 결과, 지난 8일경 외부인이 회사 시스템에 무단으로 접근했으며 이 과정에서 개인정보 유출 및 추가 유출 가능성이 확인됐다.회사가 공개한 피해 항목은 ▲임직원 이름 ▲회사 이메일 주소 ▲게임 이용자 식별값 등이다. 다만 전체 피해 인원과 영향을 받은 게임 서비스, 항목별 유출 확정 범위는 공개하지 않았다.모비릭스는 사고가 발생한",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c0802c7f00589242",
+      "publisher": "데일리시큐",
+      "title": "다크웹에 국내 대형 이커머스 S사 관련 대량 개인정보 판매 게시물 올라와...진위 확인 필요",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210333",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "S 그룹에서 운영하는 국내 대형 이커머스 S사의 고객정보와 주문·결제 내역 등 대량의 데이터를 확보했다는 주장이 다크웹 해킹 포럼에 등장했다. 씨엔시큐리티 다크웹 위협정보 모니터링 서비스 더스트아이(DustEye) 탐지 자료에 따르면, 지난 16일 다크웹 해킹 포럼에서 ‘no0days’라는 계정을 사용하는 게시자가 S사 관련 데이터베이스를 확보했다고 주장한 게시물이 포착됐다.게시자는 대량의 데이터를 CSV 파일 형태로 확보했다는 설명과 함께 일부 데이터 샘플을 공개했다.게시자가 확보했다고 주장한 정보는 고객 이름, 이메일 주소, 휴",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "eb272299ae0348a5",
+      "publisher": "데일리시큐",
+      "title": "콘텐츠 플랫폼 라이키, 믹스패널 해킹 여파로 이용자 개인정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwbXNYcF9TSHA0Uk1fWmwxb1RjVF9PcFlIS3A1MUdBQjJQVUdVdXJVQl8xYzg4emJsODYxLWc3M0NLanVLTkN2UWxDZHI0M0hrYUxCcmNwSG94YWVFeE1LU05sY1VwRTR6ckx0Sw?oc=5",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "콘텐츠 플랫폼 라이키, 믹스패널 해킹 여파로 이용자 개인정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "d3dcec98a98d74a7",
+      "publisher": "데일리시큐",
+      "title": "다크웹에 국내 대형 이커머스 S사 관련 대량 개인정보 판매 게시물 올라와...진위 확인 필요 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XV2t0YU16MXF3b1dRNFlmVE1lbjZDLS1kR25IbFI5dWZwX2VTQWVVUHBEdTI5RDRsWGdJSUZGdGJsaUgwQnpiNFpYaFNoTGg3bk1OZHFIcm5KZ3ZLX1dDZk9jbUhucS1FVEFPaQ?oc=5",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "다크웹에 국내 대형 이커머스 S사 관련 대량 개인정보 판매 게시물 올라와...진위 확인 필요 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "90d1583b67cc8e01",
+      "publisher": "데일리시큐",
+      "title": "게임사 모비릭스 해킹…임직원·게임 이용자 개인정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qNWNPa2RZUzNvd2c3eVhncGZBWjNhQ2pkZV82RzlIQzlOYmF5UkUteHFkdGl5NWZwdXV2X0J1Zk5kaEIxZ0NjRWQwWmtfUkRYN053ZWlSZUgyQ0tWUXJOMDlTQ0p6S1ZzcFB4Yw?oc=5",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "게임사 모비릭스 해킹…임직원·게임 이용자 개인정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "8827a9a331e49634",
+      "publisher": "데일리시큐",
+      "title": "외교부, 해외안전여행 앱 여권번호 수집 중단…개인정보 보관기간 2년서 72시간으로 단축 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DZVBSYVdkaXMzQ1pqR0Jnb1lxU1JUWGZaYTAwMFRhak1IUVJJNTNNN1ZLWVpueXBTbkNvNm11alJiSVRXbFJYS0xUVzFxSkJUc2xJNURPTkdESWNicDYxSlFJRHlCR2NfWHoyTQ?oc=5",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "외교부, 해외안전여행 앱 여권번호 수집 중단…개인정보 보관기간 2년서 72시간으로 단축 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
     {
       "id": "d750561206764ba0",
       "publisher": "보안뉴스",
@@ -620,6 +718,442 @@
       "published": "2026-12-17",
       "priority": "기타",
       "excerpt": "해킹 포럼도 털렸다?... 경쟁 포럼서 데이터 유출 주장 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "928a076726e87c03",
+      "publisher": "보안뉴스",
+      "title": "보험 상담도 신규 가입도 차질 빚은 올스테이트... 원인으로 AI 사이버 공격 지목",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148056",
+      "published": "2026-12-17",
+      "priority": "보험관련",
+      "excerpt": "미국 보험사 올스테이트가 11월에 시작된 전산 장애의 원인으로 인공지능(AI)을 이용한 사이버 공격을 지목했다. 회사는 15일(현지시각) 미국 증권거래위원회(SEC)에 낸 공시에서 11월 18일 이후 자사 전산망에서 수상한 활동을 발견했고 현재 이를 AI 기반 사이버 공격으로 보고 있다고 밝혔다.업무 차질은 공격에 대응하는 과정에서 생겼다. 올스테이트는 사고 대응 절차를 가동하면서 애플리케이션을 중단하고 일부 시스템의 접속을 막았다. 이 조치로 고객 상담과 보험 설계사 지원, 신규 보험 판매가 한동안 차질을 빚었다. 회사는 외부 포",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4505e04132b1a77e",
+      "publisher": "데일리시큐",
+      "title": "랜섬웨어보다 무서운 데이터 파괴 공격…이스라엘 기업 노린 ‘랜드리퍼’",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210332",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "이스라엘 방위산업과 연관된 기업을 대상으로 컴퓨터의 데이터를 파괴하고 시스템을 작동 불능 상태로 만드는 새로운 악성코드가 발견됐다. 정상적인 윈도우 디스크 검사 화면으로 위장해 사용자가 데이터 파괴 사실을 알아차리기 어렵게 설계된 것이 특징이다.글로벌 보안기업 이셋은 16일 러스트 언어로 개발된 UEFI 기반 파괴형 악성코드 ‘랜드리퍼(RandReaper)’에 대한 기술 분석보고서를 공개했다.랜드리퍼는 지난 3월 말 이스라엘의 한 건설 및 장비 제조기업 내부 네트워크에 있는 여러 컴퓨터에 배포됐다. 해당 기업은 주요 방산업체는 아니",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "75e17c12e1efca31",
+      "publisher": "데일리시큐",
+      "title": "미국 대형 보험사 잇따라 해킹…메트라이프·애신·올스테이트 침해사고 공개",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210331",
+      "published": "2026-12-17",
+      "priority": "보험관련",
+      "excerpt": "미국 대형 보험회사 메트라이프, 애신, 올스테이트가 잇따라 사이버 침해사고를 공개했다. 고객 개인정보가 노출되고 보험 서비스가 중단되는 등 피해가 발생한 가운데 올스테이트는 인공지능 기반 사이버 공격을 사고 원인으로 지목했다.세 회사는 현지시간 14~15일 미국 증권거래위원회 공시를 통해 침해사고 발생 사실과 대응 상황을 공개했다.메트라이프는 지난 11월 18일 사이버 침해사고를 인지했다. 미국 내 단체보험 및 임직원 복리후생 서비스 포털에 저장된 일부 정보가 노출된 것으로 확인됐다.회사 측은 일부 시스템을 하루 미만 중단하고 긴급",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "f6c32643bbf17755",
+      "publisher": "데일리시큐",
+      "title": "스위스 명품 시계 브랜드 오메가 미국 법인 해킹…고객 이름·전화번호·구매금액 유출 정황",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210330",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "스위스 명품 시계 브랜드 오메가가 사이버 공격을 받아 온라인 쇼핑몰 고객들의 개인정보가 노출되는 사고가 발생했다. 외부 소프트웨어의 보안 취약점이 공격에 악용됐으며 국내 고객의 피해 여부는 아직 확인되지 않았다.오메가의 모회사인 스와치그룹 미국 법인이 고객들에게 발송한 개인정보 침해 통지에 따르면 공격은 지난 11월 27일부터 29일 사이 발생했다.공격자는 오메가 온라인 쇼핑몰과 외부 결제 서비스 제공업체를 연결하는 소프트웨어 모듈의 취약점을 악용해 고객정보에 접근했다.유출 가능성이 있는 개인정보는 2017년부터 2021년까지 온라",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4adb875ca6d3e483",
+      "publisher": "데일리시큐",
+      "title": "SAP 넷위버 최고 위험도 취약점 실제 악용…기업 ERP 관리자 계정 탈취 위협",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210329",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "글로벌 기업용 소프트웨어 기업 SAP의 넷위버(NetWeaver)에서 발견된 치명적인 인증 우회 취약점을 악용한 공격이 관측됐다.공격자가 정상 사용자로 위장해 기업의 핵심 업무시스템에 접근할 수 있는 결함으로, SAP 기반 전사적자원관리(ERP) 시스템을 운영하는 기업들의 각별한 주의가 요구된다.보안기업 오나프시스는 12월 둘째 주부터 해당 취약점을 악용하는 자동화된 공격 활동을 관측했다. 높은 접근 권한을 가진 SAP 사용자 계정을 노린 공격도 확인됐다.해당 취약점은 CVE-2026-120017로 등록됐으며 취약점 위험도 평가체계",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "58fa48f566910e60",
+      "publisher": "데일리시큐",
+      "title": "포티넷 포티웹 인증 우회 취약점 실제 악용…관리자 계정 생성·인증정보 탈취",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210328",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "글로벌 보안기업 포티넷의 웹 애플리케이션 방화벽인 포티웹(FortiWeb)의 치명적인 인증 우회 취약점을 악용한 공격이 관측됐다. 공격자가 비인가 관리자 계정을 생성하고 장비 설정 정보와 인증서 개인키 등을 탈취하는 방식으로, 해당 제품을 운영하는 기업과 기관의 신속한 대응이 요구된다.포티넷은 지난 9일 해당 취약점을 CVE-2026-142383(CVSS 9.8)으로 공개하고 보안 패치를 배포했다. 그러나 패치 공개 불과 6일 만에 실제 공격이 관측됐다.이 취약점은 포티웹의 웹 기반 관리 인터페이스에서 발생하는 경로 탐색 오류다.",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "59a8edcdea847090",
+      "publisher": "데일리시큐",
+      "title": "MS 윈도우 서버 ‘IIS2Bleed’ 취약점 실제 공격에 악용…보안 패치 서둘러야",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210327",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "마이크로소프트 윈도우 서버에서 발견된 정보 노출 취약점이 실제 해킹 공격에 악용되고 있다는 경고가 나왔다. 최근 대규모 서버 해킹을 일으킨 네메시스(NemesIIS)와는 별개의 취약점으로, 국내 기업과 공공기관의 IIS 웹서버 운영 담당자들은 추가 보안 점검에 나서야 한다.미국 사이버보안·인프라보안국(CISA)은 현지시간 16일 해당 취약점을 실제 악용 취약점 목록(KEV)에 등재하고 연방정부 기관에 오는 19일까지 보안 조치를 완료하도록 요구했다.‘IIS2Bleed’로 명명된 이 취약점은 CVE-2026-145705(CVSS 7.",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "fd0e6678f8d1ea08",
+      "publisher": "데일리시큐",
+      "title": "미국 법무부도 뚫렸다…AI 해킹 도구 ‘아르텍스’에 긴급통신 시스템 침해",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210326",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "미국 법무부(DOJ)가 인공지능(AI) 기반 해킹 도구 아르텍스(ARTEX)를 이용한 공격에 뚫렸다. 연방정부 직원들을 대상으로 비상 상황을 전달하는 긴급통신 시스템이 침해됐으며 직원들의 전화번호와 문자 통신 내용이 유출된 정황이 발견됐다.미국 법무부는 현지시간 16일 침해사고 발생 사실을 인정하고 해당 시스템을 오프라인 상태로 전환했으며 사고 경위와 피해 범위를 조사하고 있다고 밝혔다.이번 사고는 이스라엘 보안기업 갬빗 시큐리티가 아르텍스 운영 서버에 노출된 공격자들의 활동 기록을 분석하는 과정에서 발견됐다.연구진은 공격자들이 지",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3463f70c51420982",
+      "publisher": "데일리시큐",
+      "title": "KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210325",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "한국인터넷진흥원(KISA)이 시스코 방화벽 제품에서 발견된 보안 취약점 2종에 대해 보안 업데이트를 권고했다. 이 중 하나는 인증 없이 원격 코드 실행이 가능한 치명적인 취약점으로 실제 사이버 공격에도 악용된 것으로 확인됐다.KISA는 17일 보호나라 보안공지를 통해 시스코 시큐어 방화벽 ASA(Adaptive Security Appliance) 및 FTD(Firepower Threat Defense) 소프트웨어에서 발생하는 보안 취약점을 공개하고 해당 제품 이용자들에게 보안 패치를 적용하도록 권고했다.이번 보안공지에 포함된 취약점",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5d9ba3be9b77ec06",
+      "publisher": "데일리시큐",
+      "title": "KISA, 아파치 톰캣 보안 취약점 17개 패치 권고…인증 우회·민감정보 노출 위험",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210324",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "한국인터넷진흥원(KISA)이 아파치 톰캣(Apache Tomcat)에서 발견된 17개 보안 취약점에 대해 보안 업데이트를 권고했다. 인증 우회와 민감정보 노출, HTTP 요청 처리 오류 등 다양한 취약점이 포함돼 있어 해당 제품을 사용하는 기업과 기관의 신속한 대응이 요구된다.KISA는 17일 보호나라 보안공지를 통해 아파치 소프트웨어 재단이 발표한 톰캣 보안 업데이트 내용을 안내하고 취약한 버전을 사용하는 이용자에게 최신 보안 패치를 적용하도록 권고했다.아파치 톰캣은 자바 기반 웹 애플리케이션을 실행하는 오픈소스 서버 소프트웨어로",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "75c8dc997574e6d6",
+      "publisher": "데일리시큐",
+      "title": "개인정보위, 정부혁신 TF 출범…국민 의견 수렴해 불합리한 제도·관행 개선",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210323",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "개인정보보호위원회가 국민과 산업 현장의 의견을 반영해 개인정보 분야의 불합리한 제도와 행정절차를 개선하고 인공지능(AI)·디지털 기술을 활용한 업무 혁신에 나선다.개인정보보호위원회(위원장 송경희, 이하 개인정보위)는 국민이 체감할 수 있는 정부혁신을 추진하기 위해 실무자 중심의 정부혁신 전담팀(TF)을 구성하고 국민 의견 수렴 창구를 운영한다고 17일 밝혔다.정부혁신 전담팀은 국민의 시각에서 개인정보 관련 공공서비스 이용 과정에 불합리한 제도와 기준이 있는지 살펴보고 개선 과제를 발굴한다. AI·디지털 기술을 활용한 업무 효율화와",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2df860429785c362",
+      "publisher": "데일리시큐",
+      "title": "금융위, 잇따른 은행권 해킹에 5대 금융지주·은행 소집…보안 대책 재점검",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210322",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "은행권에서 개인정보 유출 사고가 잇따라 발생하면서 금융당국이 주요 금융지주와 은행 관계자들을 소집해 사이버 침해사고 대응 현황과 기존 보안 대책의 보완 방안을 논의할 예정이다.17일 금융당국과 금융권에 따르면 금융위원회는 오는 22일 정부서울청사에서 KB·신한·하나·우리·NH농협 등 5대 금융지주와 은행 관계자들이 참석하는 비공개 회의를 개최할 예정이다.이번 회의에서는 최근 금융권에서 발생한 해킹 사고의 특이사항과 금융회사들의 대응 현황, 보안 업무 수행 과정에서 겪는 어려움 등을 파악하고 이를 기존 금융보안 대책에 반영하는 방안이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "836d118c07520271",
+      "publisher": "데일리시큐",
+      "title": "KISA·현대해상, 중소기업 해킹 예방부터 피해 보상까지 지원…사이버보험 연계",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210320",
+      "published": "2026-12-17",
+      "priority": "보험관련",
+      "excerpt": "한국인터넷진흥원(KISA)이 현대해상화재보험과 손잡고 중소기업의 사이버 침해사고 예방부터 피해 보상까지 지원하는 사업을 추진한다. 정보보호 기술 지원과 사이버보안 보험을 연계해 중소기업의 보안 역량을 높이고 해킹 사고에 따른 경제적 부담을 줄이겠다는 취지다.KISA(원장 이상중)는 17일 동남정보보호클러스터에서 현대해상과 중소기업 보안 역량 강화 및 사이버보안 보험 가입 지원을 위한 업무협약을 체결했다고 밝혔다.최근 인공지능(AI)과 디지털 전환이 가속화되면서 기업을 대상으로 한 사이버 공격이 증가하고 있지만, 상대적으로 정보보호",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5191776d0df82e31",
+      "publisher": "데일리시큐",
+      "title": "개인정보위, AI 해킹·양자컴퓨팅 위협 대응 강화…내년 기술개발 예산 182억원",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210319",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "인공지능(AI)을 활용한 해킹 공격이 고도화되고 양자컴퓨팅 기술 발전으로 기존 암호체계의 안전성에 대한 우려가 커지면서 개인정보보호위원회가 개인정보 유출을 사전에 차단하기 위한 기술 개발과 연구 투자를 확대한다.개인정보보호위원회(위원장 송경희, 이하 개인정보위)는 2027년 개인정보 보호·활용 기술 연구개발(R&D) 예산을 올해 133억원에서 182억원으로 36.7% 증액하고, 개인정보 처리 전 과정에서 발생할 수 있는 위험을 사전에 예방하기 위한 신규사업을 추진할 계획이라고 밝혔다.개인정보위는 17일 서울 서초구 엘타워에서 제4기",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1327dd86cbc021ef",
+      "publisher": "데일리시큐",
+      "title": "패스트뷰 콘텐츠 유통 플랫폼 ‘뷰어스’ 해킹…파트너사 관리자 계정정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210318",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "콘텐츠 유통 플랫폼 뷰어스(ViewUs)를 운영하는 패스트뷰가 해킹 공격을 받아 콘텐츠 제공사(CP) 관리자 시스템의 회원 개인정보가 유출됐다. 이메일 주소뿐 아니라 계정별 접근권한과 소속 파트너사, 운영 채널 정보까지 공격자에게 노출됐다.데일리시큐가 확인한 뷰어스의 ‘CP 어드민 개인정보 유출 안내 및 사과문’에 따르면 지난 12월 8일 오후 2시 45분부터 3시 21분까지 36분간 외부의 불법적인 접근으로 CP 관리자 시스템(cp-admin.viewus.co.kr)에 등록된 회원정보가 조회됐다.뷰어스는 언론사와 콘텐츠 제작사 등",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5d623e4c216c1d4b",
+      "publisher": "데일리시큐",
+      "title": "스마트 사료관리 플랫폼 마이피드 해킹…회원·사전등록자 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210317",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "축산 분야 스마트 사료관리 플랫폼 마이피드(MyFeed)를 운영하는 에임비랩이 해킹 공격을 받아 일부 이용자의 개인정보가 유출됐다. 정식 회원뿐 아니라 서비스를 이용하기 위해 사전등록한 이용자의 정보도 공격자에게 노출됐다.에임비랩은 지난 13일 공식 홈페이지에 개인정보 유출 사실 안내문을 게시하고 외부의 비정상적인 접근으로 일부 이용자의 개인정보가 유출된 사실을 확인했다고 밝혔다.회사에 따르면 이번 공격은 지난 10일 오전 11시 49분부터 오후 2시 34분까지 약 2시간 45분에 걸쳐 발생했다. 해외에서 자동화된 공격 도구를 이용",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1770fd7c3580af00",
+      "publisher": "데일리시큐",
+      "title": "티머니모빌리티도 해킹…결제내역 8만6,734건·가맹점·임직원 정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210315",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "티머니모빌리티가 해킹 공격을 받아 고객 결제내역과 가맹점 및 내부 임직원 정보가 유출되는 사고가 발생했다. 침해 대상은 가맹점 결제내역 조회와 정산 업무에 사용되는 전자지급결제대행(PG) 관리자웹으로 확인됐다.티머니모빌리티는 17일 공식 입장을 통해 지난 14일 내부 업무용 시스템인 PG 관리자웹에 대한 외부 침해사고를 인지하고 공격 접근 경로 차단과 해당 시스템 운영 중지 등 긴급 보안 조치를 실시했다고 밝혔다.◇결제내역 8만6734건 유출…실제 개인정보 유출 인원은 조사 필요티머니모빌리티가 현재까지 확인한 유출 정보는 ▲고객 결",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5455005a8a3aa42f",
+      "publisher": "구글뉴스 검색",
+      "title": "우리은행도 뚫렸다…행원 개인정보 1.4만건 유출 : 네이버 블로그 - Naver Blog",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRHgwMlV1bVIyTFN4MXQtYk81eUliclVWOG01eDBHNHhCMG5STlBmVTY2VTlleVBvY0Y2ZVdEbk5oNk45MDg3cmtHMjZRQnVRNWF3Z1pxVjgycUl1WjFDY19BSGhhWkxldElDYU1VRlRKNWNhWUI1WS1FMmVESnN1VmRva19rTnU4WHhfRk83WQ?oc=5",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "우리은행도 뚫렸다…행원 개인정보 1.4만건 유출 : 네이버 블로그 Naver Blog",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "6f488228a04d0bd3",
+      "publisher": "구글뉴스 검색",
+      "title": "티머니모빌리티 결제·가맹점 정보 8.7만건 유출…카드번호 포함 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeEpkbUxIVzd2bE1rWHp1UHJZdENJRUxyWFd3Uno2VFQ0dE5vMVVUcTBvMHpZSi1mMFgyemVyWHlVUnJoNW5YVzk1RU94dkRhckVUQkNiV0hDVUVCU0diR19Yd1NqVVZJVUM1NGs5QkFhWVV5UVA5UlVZek1uNm1kbg?oc=5",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "티머니모빌리티 결제·가맹점 정보 8.7만건 유출…카드번호 포함 이데일리",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "17d61fc7756ad715",
+      "publisher": "구글뉴스 검색",
+      "title": "우리은행·SC제일은행도 뚫렸다…개인정보 1.4만건 유출 - 한국경제TV",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RYnFiNnJwc1F6NHpiN01FaGo0Rk9PdlVrVXhVUXhaV2lBSjYtSXBNMF9lVTJtM2hiM1pETVdTWnlaaTNTSXVlU2FwVGRoY1hFaV9GN1NDRTZkWVhnMW9uWGRLY0czMmxENlFBOWctVlM2NWpoT3Jv?oc=5",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "우리은행·SC제일은행도 뚫렸다…개인정보 1.4만건 유출 한국경제TV",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b920778de6c2da77",
+      "publisher": "보안뉴스",
+      "title": "보험 상담도 신규 가입도 차질 빚은 올스테이트... 원인으로 AI 사이버 공격 지목 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Hb0JsMmhSNVpobVJpbTBxSTdzbkJFcXlhOGtDZ21peTd2b0QxZFhIMXk4Z1hGdjRFWlk3dk5HMDRyUWdUUXE5UEd6WVlhQnNXWmZjS3g4Zmp6M21HcGhkUlpWTS1aOGJESjFn?oc=5",
+      "published": "2026-12-17",
+      "priority": "보험관련",
+      "excerpt": "보험 상담도 신규 가입도 차질 빚은 올스테이트... 원인으로 AI 사이버 공격 지목 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "ecc3002de30bcb4d",
+      "publisher": "데일리시큐",
+      "title": "AI 학습 플랫폼 콴다 해킹…9,490명 개인정보 유출, AI 튜터 대화 내용까지 노출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HblhQeHI4Z3BKVjJncHQ1a2QtM2w1R2ZQZGNWeWVGaG5BTDA3RTg2cFZGREtOVmduUUFIOHlXOUxXamZtaURhXzExWTNvdjZZQWlCcGVWM2cxZG9RYUU1T2IyZGNYVnZ5dzZZVg?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "AI 학습 플랫폼 콴다 해킹…9,490명 개인정보 유출, AI 튜터 대화 내용까지 노출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "c4ffad2a1fb457fc",
+      "publisher": "데일리시큐",
+      "title": "KISA·현대해상, 중소기업 해킹 예방부터 피해 보상까지 지원…사이버보험 연계 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhM2tiRTVuQnc2YTRsMFk5bUpkMnBtRHZfUVc5bV95cWdkSHRaaDllT1BndlZnRkdsRHUwZ2NzcjYtNFNzeElrRG5teXhnNTBzZ2l1aEc1TzhyYkVaenBFdkhJcDV0Um1xenIxMA?oc=5",
+      "published": "2026-12-17",
+      "priority": "보험관련",
+      "excerpt": "KISA·현대해상, 중소기업 해킹 예방부터 피해 보상까지 지원…사이버보험 연계 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "5a59ae530349c615",
+      "publisher": "데일리시큐",
+      "title": "패스트뷰 콘텐츠 유통 플랫폼 ‘뷰어스’ 해킹…파트너사 관리자 계정정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtQmYxalN4YnN1NFRXbG85X244cmpQRzBzckJkMmhUaUpDVE02eXdaZE9sbGNtcFVhSzBjTzZIazZ5V181Ti1SUkQ2b0pTRTdxY1haSVVVd3pxQ2tpLVNYMWVYYmhmUDdnME5TbA?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "패스트뷰 콘텐츠 유통 플랫폼 ‘뷰어스’ 해킹…파트너사 관리자 계정정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "dd54b3469dab6d41",
+      "publisher": "데일리시큐",
+      "title": "개인정보위, AI 해킹·양자컴퓨팅 위협 대응 강화…내년 기술개발 예산 182억원 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIaUswd25KTGVHRVVjTUl0WVZLQVlvZ2dodDdidXdkMTE5MW9WbVlZNFZZLS1OOEk3TW5HLXJFZTJkVFBydW9xanJZaE80UVMwSnJlelVwUUJLOThCZjJiRTU5SVhRajBwTE9ZSA?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "개인정보위, AI 해킹·양자컴퓨팅 위협 대응 강화…내년 기술개발 예산 182억원 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "0a063c5e090c9b0d",
+      "publisher": "데일리시큐",
+      "title": "금융위, 잇따른 은행권 해킹에 5대 금융지주·은행 소집…보안 대책 재점검 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBndVk0eWdhakNhY29mM3IyMlY5dXVIU3ZNVGM4NE1jTEFtdHdJV2RKN0N4VXU0SXpQNm1rb2xJRHNrUkw5SUkxYklReUtUUm1QR2NHdXNTQV9faTQ0b0laZUtIRmFQU1pnUlB4bA?oc=5",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "금융위, 잇따른 은행권 해킹에 5대 금융지주·은행 소집…보안 대책 재점검 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "9fa5be719066d4c4",
+      "publisher": "데일리시큐",
+      "title": "스마트 사료관리 플랫폼 마이피드 해킹…회원·사전등록자 개인정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KZmJyN0NhdGM1NU52VUY0RDZBZUhWZGl1dEVmQ25pZXBaWUNsQ0pzMm42WVVlclJxRXFNSW8yQjhfeVpKdldIdzBvSXhYWEpQUUdKZDlUY3dBOFZXdXVKTm1pNWhHZnJNR25uUw?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "스마트 사료관리 플랫폼 마이피드 해킹…회원·사전등록자 개인정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "18f10fddfef28af4",
+      "publisher": "데일리시큐",
+      "title": "티머니모빌리티도 해킹…결제내역 8만6,734건·가맹점·임직원 정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHWlEwdGZEVjFGTlp3U2dRMVYyTTlIeHZoc2tvNE5sZmw2OVFJT2J1V21SMEtyRVkwQUlWaTBwejFIS0luS3NKNzFUVkVlOXJjZklfMnA4R2lXeXdKeFV6UE9OSUZpN1RGS0Mtdg?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "티머니모빌리티도 해킹…결제내역 8만6,734건·가맹점·임직원 정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "e0cfc25b433edff3",
+      "publisher": "데일리시큐",
+      "title": "랜섬웨어보다 무서운 데이터 파괴 공격…이스라엘 기업 노린 ‘랜드리퍼’ - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YanN4UENCeW9wY1RMeHRLc055NjhadllfXzk4UGxsTzRKaUcyaVhwb1ZYMFBoUkdNblV5SVF6ZHF2YXpicEh2R0dPMXlVNjZNV2VUa2pYQmo4WU1mNlkzMHpKV1JQdGF1TjlCZA?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "랜섬웨어보다 무서운 데이터 파괴 공격…이스라엘 기업 노린 ‘랜드리퍼’ 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "af0ef215dd5d69e7",
+      "publisher": "데일리시큐",
+      "title": "미국 법무부도 뚫렸다…AI 해킹 도구 ‘아르텍스’에 긴급통신 시스템 침해 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RSm5xTVBjSTZ6TDRmd0QxdV9aYjVSMTA0V0ZoY09KQmxYTmlKTWhURTF6ZmVGQ2VHYmwyZlFNTW83VWUzMF9lU2U3NzNuN2lJOS1JNU0zTEFjRTZkWXo5emlMRDRhbE15VjJUVA?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "미국 법무부도 뚫렸다…AI 해킹 도구 ‘아르텍스’에 긴급통신 시스템 침해 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "e8d77f568100f87b",
+      "publisher": "데일리시큐",
+      "title": "MS 윈도우 서버 ‘IIS2Bleed’ 취약점 실제 공격에 악용…보안 패치 서둘러야 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sdk5WZjlsYkFrRUJsUWdSR1piSHUwM3o3LUJhQWM4aUtCVEhaQTZ5ZUdRVlZZUTFiZlVuY25iS1gtdWpnYkFVZUpiQUtxYWVFcGtPMnYwZV8zeHBlRWJBUE5sV25aLWhpVEVVNA?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "MS 윈도우 서버 ‘IIS2Bleed’ 취약점 실제 공격에 악용…보안 패치 서둘러야 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "4c654032a960756f",
+      "publisher": "데일리시큐",
+      "title": "미국 대형 보험사 잇따라 해킹…메트라이프·애신·올스테이트 침해사고 공개 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42eVllaW5Qa2FBYmdSaGNsMFdYWnBqdl9Eem5YbjFDQnJMUHRBNWpfU2N2UXBXOW9PbE45Q2pQRnpfdWVLdmZuSmx1X3ljZ1BuNS02ZjRRWTIwQTNMUnFZZFZJVE90VGttVnBrdA?oc=5",
+      "published": "2026-12-17",
+      "priority": "보험관련",
+      "excerpt": "미국 대형 보험사 잇따라 해킹…메트라이프·애신·올스테이트 침해사고 공개 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "717f150a76efa20c",
+      "publisher": "데일리시큐",
+      "title": "포티넷 포티웹 인증 우회 취약점 실제 악용…관리자 계정 생성·인증정보 탈취 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKMENMNFVsM3dVSFY2OWxmWk5HcWhtc3JuLVVGNTRpVEh0RTBDeEY0emt6eE84eUZlVXJobFVwMGtDT0o3WS1sX0NlYUdYZy15NklqNFE0LWZjYkdlc3NONW1HbmZZLVRBTVloeQ?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "포티넷 포티웹 인증 우회 취약점 실제 악용…관리자 계정 생성·인증정보 탈취 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "3f0bfadf83a80261",
+      "publisher": "데일리시큐",
+      "title": "스위스 명품 시계 브랜드 오메가 미국 법인 해킹…고객 이름·전화번호·구매금액 유출 정황 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ed1BkR1luTEZzcUZFZEtma3BLc3dtY25zeHB3X3p2SzlqSzE1SG1UaUFSUURxYnpsbnBNUGxfVGlJVS11R2VfcS05RkpidEdJd1Z6anc4aHlhenVFQnJPWXBBX3JuMkZWbG9SeQ?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "스위스 명품 시계 브랜드 오메가 미국 법인 해킹…고객 이름·전화번호·구매금액 유출 정황 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "46e76f74e0091dd5",
+      "publisher": "데일리시큐",
+      "title": "KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확인 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92bmpIcjFuMkdyU291MHY0a3hSQjhCWEdxS3l4MzB2SW9EbXlPNGdSOFVfUEM1ZkJLRFZzQzBHNm5YeERYQnBvT28yUG1JTmttOTVJWGV4TE51R2Z4d1FOYmNKXzZFY19WWHZyOQ?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확인 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "9f0b22f3d0187853",
+      "publisher": "데일리시큐",
+      "title": "SAP 넷위버 최고 위험도 취약점 실제 악용…기업 ERP 관리자 계정 탈취 위협 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15ODMtcGdJVFF2S3Y4S0p4NUpiSHlhZ09fdm9PY0NEdi01UnJ6VjcyaWVRS09oVUdDWGg5QTlaWWlkX0FLNkRXczRNbGt4c2V0LWJFd2dxTE9yVnZtQllNTmxIUG16aG5KWTZpbQ?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "SAP 넷위버 최고 위험도 취약점 실제 악용…기업 ERP 관리자 계정 탈취 위협 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "59b75cfca18abba7",
+      "publisher": "데일리시큐",
+      "title": "개인정보위, 정부혁신 TF 출범…국민 의견 수렴해 불합리한 제도·관행 개선 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KR0FGMHBkSXEwZ0hlazI3dTV4aVBmcTFuS0FpYTRZYVd6U0Z0dS1mNmVJMVlmcGVrdjI0cGJNdW1BZ0ZYYzh0bTNFMG1kR2dmOEh0dk93LTVuM2Rna0JEaWtsa3RUYXJhcWlqRg?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "개인정보위, 정부혁신 TF 출범…국민 의견 수렴해 불합리한 제도·관행 개선 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "8f5d69875230b0bf",
+      "publisher": "데일리시큐",
+      "title": "개인정보위, AI 해킹·양자컴퓨팅 위협 대응 강화…2027년 기술개발 예산 182억원 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lM3NhMnJkRmE5UUoyYlE5R0JzTHAydFF3eW5IclBaR0szbHRENHNKYUdzanV3QU9vcGlnTzFTa2x2ZEk2Z1ZSMXhvaUtoNFBMTDVlRFIzU2d0c2xEZzFfbmNpMktLUWtGT3NoMg?oc=5",
+      "published": "2026-12-17",
+      "priority": "기타",
+      "excerpt": "개인정보위, AI 해킹·양자컴퓨팅 위협 대응 강화…2027년 기술개발 예산 182억원 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -2734,6 +3268,17 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "827162994e997a32",
+      "publisher": "구글뉴스 검색",
+      "title": "외국인 1.2만명 전자여행허가 신청정보 털렸다…유출 경위 조사(종합) - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wUUVocEhHUlJuUkU3U1lQTkRGZ3RzVWxHZ3Y5bThDWlZKYnVEQnI5MzZaaWROVGY5MTdrUkg2d1p4Q19QWG5oVUp5YVg1azdhM2RTMHRlbXpCbUhTS09Dd1R6UVU?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "외국인 1.2만명 전자여행허가 신청정보 털렸다…유출 경위 조사(종합) 뉴스1",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "7045aa455f660ff3",
       "publisher": "보안뉴스",
       "title": "클라우드플레어, 저작권 차단 명령에 벨기에에서 1.1.1.1 철수",
@@ -3304,6 +3849,39 @@
       "published": "2026-12-13",
       "priority": "기타",
       "excerpt": "풀무원 고객 57만명 개인정보 유출 뉴스1",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "aeb088aa12dcbcc0",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 고객 57만명 개인정보 유출 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Mdml0U0ZPRmJCTHY0QXFyOTBuMS1YMVRxRDFaSE5laWZZQmxRZVJJamFoWWNJcEdxbXhjTGFBR2p6d2d4S3NQX2lSdUtycU1uVERyVVNnVTlTVTlfbG5SZNIBYEFVX3lxTE5Mdml0U0ZPRmJCTHY0QXFyOTBuMS1YMVRxRDFaSE5laWZZQmxRZVJJamFoWWNJcEdxbXhjTGFBR2p6d2d4S3NQX2lSdUtycU1uVERyVVNnVTlTVTlfbG5SZA?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "풀무원 고객 57만명 개인정보 유출 연합뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "73e638158e30ea26",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 57만명 개인정보 유출 파장…휴면 계정·공동현관 비번 관리 '도마' - 파이낸셜포스트",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YRHlPWVc5OExjb3hzeDhGa055b29wZl9NWERpOTV1U1k2TjRqTFBnX3cyN1JwM19FZEVadUJaeHA1RllOTDFDMTlRVVFXY0xoV2Z1U29TMXJuWGxKWVRxSnl3ZFlKcEdRWFJDblJldVluUXJy?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "풀무원 57만명 개인정보 유출 파장…휴면 계정·공동현관 비번 관리 '도마' 파이낸셜포스트",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "8cec4f89502a7e50",
+      "publisher": "구글뉴스 검색",
+      "title": "클라우드 뚫리자 페이코 정보 유출…사업 다각화에 보안 리스크 부각 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NQkJwZmUzNnhUdklmTGdmbTRxZTVyNGhaQzUwS0VWRVNwQ0llZ0hzc0tqTnM5VjZUU0JzUUhKYVgzVU8zcGk2dlI3ckhYa1h4bVoxM1NoaGxvY3Zj?oc=5",
+      "published": "2026-12-13",
+      "priority": "금융관련",
+      "excerpt": "클라우드 뚫리자 페이코 정보 유출…사업 다각화에 보안 리스크 부각 뉴스핌",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -4312,6 +4890,17 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "5bd3c46c05bef694",
+      "publisher": "구글뉴스 검색",
+      "title": "주간 해킹·개인정보 유출 일지 [12월 5일~11일] - 콕스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RWU5mWnBGWVQwenZfQzV6ckhEQ0tRVDZ3bGJ3Rl9idy1iM3NBb0N6OXRVeUhxZXhHQ0pHU29XVFBGX1NSV1ZSYzRNUTJ6YXY5NHpwQ2g5OG9kWkRxd1lOZTRqMEJ1M0s3QXc?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "주간 해킹·개인정보 유출 일지 [12월 5일~11일] 콕스뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "b1610d7c9548b142",
       "publisher": "보안뉴스",
       "title": "파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행",
@@ -5183,6 +5772,39 @@
       "published": "2026-12-11",
       "priority": "기타",
       "excerpt": "롯데온 회원 714만명 공동현관 비번-계좌 등 유출 동아일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d2c8e085162f07a7",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지 - 경북신문",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBISlIzVEUxWldXNV9PZF9kS25PellkR3FFMzhzMlpCWUpiLTk2R3lJQVNvZ05UQ3lRbXdMQjBkZFR6LUVwVmJLSERxaUoyRGlTaXBLeGF1cDQ?oc=5",
+      "published": "2026-12-11",
+      "priority": "금융관련",
+      "excerpt": "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지 경북신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2f10e37ac1c756f8",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온 714만명 개인정보 유출…공동현관 비밀번호·환불계좌까지 털렸다 - 콕스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iVmVNOHEtbnhVWXhnV21ETGtieVdYMmNKMWxrc0J4cXY1SGdUcGRhZ001MzA1QndRUTBFNXdLUWZwWXFDd284cWl1S1VNQ293WVJaYXJIMUlINC1pWGdETHJMWkNuUkpMWlE?oc=5",
+      "published": "2026-12-11",
+      "priority": "기타",
+      "excerpt": "롯데온 714만명 개인정보 유출…공동현관 비밀번호·환불계좌까지 털렸다 콕스뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d11ea806be8a3d21",
+      "publisher": "구글뉴스 검색",
+      "title": "NHN클라우드 해킹 불똥 ‘기아샵’으로…고객 90만명 회원 정보 털려 - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWpBazJMYloycUVMT01IZE1XX3o0VmxEVERjaDNfZ3BvclNxUDQwVmh5TzZOc1ZlUTJuZnE4ZWZlUmRtRmUyajBaUUhPcHNWbUNlcGM0OXZBUmh3UU1Kcmc4VGFhUlBkWlI3TTJ1blBGYWVlWmt1Q3pONjgxcHo3Zl8telc?oc=5",
+      "published": "2026-12-11",
+      "priority": "기타",
+      "excerpt": "NHN클라우드 해킹 불똥 ‘기아샵’으로…고객 90만명 회원 정보 털려 글로벌이코노믹",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
