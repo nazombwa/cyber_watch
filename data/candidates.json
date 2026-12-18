@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-18T14:18+09:00",
+    "last_attempt": "2026-12-18T21:01+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 32,
+    "new_candidates": 25,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -16,12 +16,12 @@
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 26
+        "matching_articles": 28
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 31
+        "matching_articles": 33
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
@@ -31,28 +31,28 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 95
+        "matching_articles": 92
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 94
+        "matching_articles": 91
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 18
+        "matching_articles": 25
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 21
+        "matching_articles": 31
       }
     ],
-    "search_last_attempt": "2026-12-18T14:18+09:00",
+    "search_last_attempt": "2026-12-18T21:01+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 8,
+    "search_added": 11,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -406,6 +406,292 @@
       "published": "2026-12-18",
       "priority": "기타",
       "excerpt": "바라쿠다 이메일 보안 장비 취약점 실제 악용…공격자가 관리자 권한 얻고 로그 삭제 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "6df542635c609703",
+      "publisher": "보안뉴스",
+      "title": "부킹닷컴, 이용자 신분증 정보 노출 가능성 통지",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148083",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "숙박 예약 서비스 부킹닷컴이 신원 확인을 맡긴 외부 업체에서 보안 침해가 일어나 이용자의 신분증 정보가 노출됐을 수 있다고 알렸다. 부킹닷컴이 최근 이용자들에게 보낸 통지에 따르면 권한 없는 제3자가 이용자가 신원 확인 과정에서 제출한 개인정보에 접근했을 수 있다.노출됐을 수 있는 정보는 신분증에 담긴 개인정보와 신원 확인 과정에서 올린 이미지, 확인 결과다. 신원 확인은 이용자가 신분증 사진 등을 제출해 본인임을 증명하는 절차다. 부킹닷컴은 업체 이름도, 노출된 신분증 종류나 개인정보 항목도 밝히지 않았다. 대신 “부킹닷컴 자체",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "f22648a83dc36c88",
+      "publisher": "보안뉴스",
+      "title": "[단독] 포스코이앤씨 개인정보 유출... ‘더샵’ 홈페이지 접속 불가",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148090",
+      "published": "2026-12-18",
+      "priority": "금융관련",
+      "excerpt": "포스코이앤씨의 대표 아파트 브랜드 ‘더샵’(THE SHARP)에서 개인정보 유출 사고가 발생했다. 18일 보안업계에 따르면 포스코이앤씨는 더샵 홈페이지 개인정보 유출로 개인정보보호위원회(개인정보위), 한국인터넷진흥원에 신고했다.실제 더샵 홈페이지는 시스템 점검으로 인해 접속이 불가능한 상태로, 이날 오전 본지 취재가 시작되자 오후 개인정보 유출 사고 안내를 홈페이지에 업로드했다. 유출이 확인된 개인정보 항목은 ID, 이름, 생년월일, 휴대전화번호, 암호화된 비밀번호 등이다.포스코 내부 사정에 밝은 한 관계자는 “포스코이앤씨 서비스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "211fdb361b16e24a",
+      "publisher": "보안뉴스",
+      "title": "골프존클라우드 개인정보 유출 의심... 서버 노린 해킹 공격",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148102",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "골프존클라우드 서버를 겨냥한 해킹 공격으로 개인정보가 유출됐을 가능성이 제기됐다.골프존클라우드는 15일 공지사항을 통해 “지난 3일 당사 서버에 외부로부터 비정상적인 접근이 있었고, 일부 고객 개인정보가 유출됐을 가능성이 확인됐다”고 밝혔다.유출 가능성이 있는 항목은 이름, 휴대전화번호, 골프장 이용 정보 등이다.회사는 침해사고 직후 접근 IP, 공격 경로 등을 차단하고 취약점을 긴급 초지했다. 이후 개인정보보호위원회, 한국인터넷진흥원 등 관계기관 신고를 마쳤다.정확한 유출 여부와 관련해서는 정밀 조사를 진행하고 있으며, 확인되는",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "51e0b56d897f05a6",
+      "publisher": "보안뉴스",
+      "title": "티머니모빌리티 PG 서비스 개인정보 유출... 암호화된 데이터",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148101",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "티머니모빌리티의 전자지급결제대행(PG) 결제서비스에서 해킹으로 인한 고객 결제내역 등 개인정보가 유출됐다.티머니모빌리티는 17일 공지사항을 통해 “PG결제서비스를 이용하는 일부 고객의 개인정보가 유출됐다”고 밝혔다.유출 규모는 중복되는 항목을 제거한 기준 결제내역 6만2659개, 가맹점 정보 141건 등이다. 유출된 데이터는 모두 암호화 혹은 비식별화된 정보다. 티머니모빌리티는 암호화 키는 유출되지 않았다고 설명했다.회사는 사고 인지 즉시 공격 IP를 차단하고, 관계기관에 신고했다. 향후 사고 원인 규명 및 재발 방지를 위한 후속",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "9ca97697780a6a12",
+      "publisher": "보안뉴스",
+      "title": "[카드뉴스] \"콘서트장 위 낯선 드론, 경찰이 잡는다\"… 영국 35억 투입한 '드론 번호판'의 정체",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148105",
+      "published": "2026-12-18",
+      "priority": "금융관련",
+      "excerpt": "영국 정부가 콘서트·축구 경기 등 대형 행사 보안 강화와 불법 비행 단속을 위해 약 200만 파운드(한화 약 35억 원대)를 투입하여 드론 '원격 식별' 시범 도입을 공식 발표했다. 원격 식별 기술은 대형 행사장 테러 및 불법 촬영 드론을 즉시 찾아내 시민 안전을 지키는 핵심 기술이지만, 드론의 실시간 위치와 조종자 이동 경로가 브로드캐스팅되는 특성을 지닌다. 비인가자의 무단 수집과 스토킹 악용을 막기 위한 데이터 암호화 도입과 함께, 위치 정보 및 디지털 발자국을 지키려는 보안 의식이 필수적이다.",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "37e2f338f80492a3",
+      "publisher": "보안뉴스",
+      "title": "[배종찬의 보안 빅데이터] 협력사 해킹되면 줄줄이 무너지는 ‘연결 함정’",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148106",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "산업계가 전례 없는 사이버 공격의 소용돌이에 휘말렸다. 12월 초부터 단 8일 사이에 국내 주요 기업 8곳이 클라우드 경로와 외주 협력사를 통해 연쇄적인 해킹 피해를 입은 것이다. 썸트렌드(SomeTrend)가 지난 11월 17일부터 12월 13일까지 ‘협력사해킹’을 중심으로 수행한 빅데이터 연관어 분석 결과를 보면, 현재의 위기가 어디로 향하고 있는지 명확히 드러난다. 분석 결과 핵심 키워드인 ‘협력사해킹’ 주변에는 ‘삼성전자’, ‘삼성’, ‘lg’, ‘도요타’, ‘재규어랜드로버’, ‘우버’ 같은 글로벌 대기업과 함께 ‘공장’,",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4a3999a910e68877",
+      "publisher": "보안뉴스",
+      "title": "이지서티-고려대, 개인정보 보호·활용 석·박사 양성 MOU",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148103",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "개인정보보호 전문기업 이지서티(대표 김동례)와 고려대학교가 AI 시대 개인정보 보호와 활용 전문 인력 양성에 협력한다.이지서티는 고려대 정보보호대학원(원장 정익래)과 ‘개인정보 보호·활용 석·박사 전문인력 양성’을 위한 업무협약(MOU)을 체결했다고 18일 밝혔다.이번 협약은 개인정보보호위원회와 한국인터넷진흥원(KISA)이 추진하는 ‘개인정보 보호·활용 석·박사 전문인력 양성 사업’과 연계된다. AI·데이터 경제 시대에 개인정보의 안전한 활용을 기술·법·경영 등 다양한 관점에서 다룰 수 있는 석·박사급 고급 인력을 길러 산업 현장에",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2ca02992cf79b40b",
+      "publisher": "보안뉴스",
+      "title": "이글루코퍼레이션, KISA 과제 ‘자율형 SOC’ 에이전틱 AI 시제품 개발… 1분기 출시",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148104",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "이글루코퍼레이션이 한국인터넷진흥원(KISA)의 ‘자율형 SOC’ 과제를 마치고 사업화에 나선다.AI 기반 보안 운영·분석 플랫폼 기업 이글루코퍼레이션(대표 이득춘)은 KISA ‘2026년 AI 보안 유망기업 육성 지원사업’ 과제를 통해 ‘자율형 보안운영센터’(자율형 SOC) 구현을 위한 에이전틱 AI 플랫폼’ 시제품 개발을 마쳤다고 18일 밝혔다.최근 AI를 악용한 사이버 공격이 고도화되고 보안 이벤트가 급증하고 있다. 수동·규칙 중심의 기존 보안 체계로는 늘어나는 경보와 반복 분석 업무를 감당하기 어려워졌다. 여기에 보안 인력 부",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "07eda19e339acd54",
+      "publisher": "데일리시큐",
+      "title": "자이닉스 콘텐츠관리시스템 해킹…장로회신학대학교 개인정보 유출 피해",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210354",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "교육 솔루션 공급업체 자이닉스(Xinics)의 콘텐츠관리시스템(CMS)이 해킹 공격을 받아 장로회신학대학교 이용자들의 개인정보가 유출됐다.장로회신학대학교는 지난 16일 e강의실 콘텐츠관리시스템 개인정보 유출 관련 공지를 통해 사고 사실을 공개했다.외부 공격자는 지난 11월 16일부터 12월 2일까지 콘텐츠관리시스템의 소프트웨어 취약점을 악용해 비인가 접근했으며 데이터베이스 사본을 외부로 반출한 것으로 파악됐다. 침해 사실은 지난 11일 확인됐다.유출된 개인정보는 성명, 아이디(ID), 이메일 주소 등 3개 항목이다. 대학 측은 해당",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "729e33815698bf79",
+      "publisher": "데일리시큐",
+      "title": "[단독] 랜섬웨어 조직 킬린, 국내 코스닥 상장사 반도체 장비기업 해킹 주장…진위 파악 필요",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210353",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "랜섬웨어 공격 조직 킬린(Qilin)이 국내 반도체 장비 전문기업을 해킹했다고 주장하며 다크웹 피해 기업 명단에 올린 것으로 파악됐다. 공격 조직은 오는 20일 데이터 공개를 예고한 상태로, 실제 침해 및 정보유출 여부에 대한 신속한 조사가 요구된다.18일 데일리시큐가 글로벌 위협 인텔리전스 플랫폼에 수집된 자료를 확인한 결과, 킬린 조직은 지난 15일 ‘PSK Holding Group Co., Ltd’라는 기업명과 함께 ‘pskholding.com’ 도메인을 공개했다.해당 도메인은 국내 코스닥 상장사인 피에스케이홀딩스(PSK HO",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "36691bbf6ac193a6",
+      "publisher": "데일리시큐",
+      "title": "학원 관리 플랫폼 ‘에듀클릭’, 개인정보 유출 사고 여파로 홈페이지 축소 운영",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210352",
+      "published": "2026-12-18",
+      "priority": "금융관련",
+      "excerpt": "학원 학생관리 및 운영관리 솔루션 ‘에듀클릭(EduClick)’이 개인정보 유출 사고에 따른 전체 시스템 점검을 위해 공식 홈페이지를 축소 운영하고 있다.데일리시큐가 18일 에듀클릭 공식 홈페이지를 확인한 결과, 회사는 개인정보 유출 사고에 따른 전체 시스템 점검으로 홈페이지를 축소 운영하고 있다고 안내했다. 기존 이용자는 별도의 로그인 페이지를 통해 서비스를 이용할 수 있도록 했으며, 사고 관련 내용은 운영사인 페이소프트 홈페이지에서 확인하도록 했다.앞서 페이소프트는 지난 11월 28~29일 발생한 침해사고로 6,694명의 정기결",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1b5890eefab299ce",
+      "publisher": "데일리시큐",
+      "title": "행사장비 렌탈 플랫폼 ‘한칸’ 해킹…고객정보·입점업체 정산계좌까지 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210351",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "행사·전시 장비 렌탈 플랫폼 ‘한칸’이 외부 해킹 공격을 받아 회원과 주문 고객, 입점업체의 개인정보 및 금융정보가 유출된 것으로 확인됐다. 데이터베이스뿐 아니라 암호화된 정보를 복호화하는 데 사용되는 보안 설정 파일까지 유출됐다.데일리시큐가 한칸의 고객용 홈페이지와 입점업체 전용 홈페이지에 게시된 개인정보 유출 공지문을 확인한 결과, 지난 11월 20일 외부 공격자가 서버 설정 오류를 악용해 데이터베이스를 외부로 반출한 것으로 파악됐다.최초 유출 시점은 입점업체 서비스가 지난 11월 20일 오후 1시 20분경, 쇼핑몰은 같은 날",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "6cbbe6217bd191f1",
+      "publisher": "데일리시큐",
+      "title": "골프존카운티·골프존클라우드 잇따라 해킹…고객 연락처·라운드 일정·동반자 정보 유출 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210350",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "골프존그룹 계열사인 골프존카운티와 골프존클라우드에서 잇따라 해킹 사고가 발생해 고객 개인정보가 유출됐을 가능성이 확인됐다. 이름과 휴대전화번호뿐 아니라 골프장 이용 일정, 동반자, 경기 스코어 등 개인의 활동 내역까지 노출됐을 가능성이 제기됐다.특히 골프존카운티는 지난 1일 자체 서버 침해사고를 겪은 데 이어 외부 서비스 제공사인 골프존클라우드의 서버 침해로 추가 개인정보 유출 가능성을 확인했다.◇골프존카운티, 자체 서버 침해 이어 외부 서비스 통한 2차 피해 우려앞서 데일리시큐가 지난 4일 단독 보도한 골프존카운티 해킹 사고와 관",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "147bb41a981e2d81",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데카드 개인정보 유출 손배소…정신적 손해 인정 여부 쟁점 - 뉴스임팩트",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QNmtkd2d3M0p2bVlQdWNGck1qcllrOEc1THhBUjlqN0JlUEdkTTM1TlB2VURvQzdfbWIyNzM5RUNWRlRSbnkxNmppWjR5eG9RaTN5SU9PQzdNa3drSWRJcXdjczVUaEZJdkZuT3h4WWlZdw?oc=5",
+      "published": "2026-12-18",
+      "priority": "금융관련",
+      "excerpt": "롯데카드 개인정보 유출 손배소…정신적 손해 인정 여부 쟁점 뉴스임팩트",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2c9341e6b2c0cfd5",
+      "publisher": "보안뉴스",
+      "title": "골프존클라우드 개인정보 유출 의심... 서버 노린 해킹 공격 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43bkVaTXNEcXRBWWQ5Y3pRVnNVRmluM2IxYTZCTzNrODRqc3c1dkxtRUVDcXZ6SmMxMlFUUlB6VlA3RnJUU0tlMzFaelBqcDFQTk16ZVlIbkRzM0pWWFRjRkRacUFKYV9CNUJr?oc=5",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "골프존클라우드 개인정보 유출 의심... 서버 노린 해킹 공격 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "2074a0d17c948987",
+      "publisher": "보안뉴스",
+      "title": "[배종찬의 보안 빅데이터] 협력사 해킹되면 줄줄이 무너지는 ‘연결 함정’ - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ibDduTGdwcFFqM2tFNU5pdlMxU1hIZndqYzRhbUMxMlV0d2o1R2RsZlo5SzBXNXFQSjRJa0JjNEloOW12SHJhbFY2bEItVnVuamNiTE02OGdENlpwRi10ZWFLVl9Fa1BZYnlr?oc=5",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "[배종찬의 보안 빅데이터] 협력사 해킹되면 줄줄이 무너지는 ‘연결 함정’ 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "a5c34abfc74f90f1",
+      "publisher": "보안뉴스",
+      "title": "[단독] 포스코이앤씨 개인정보 유출... ‘더샵’ 홈페이지 접속 불가 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84VWdpUUxBTlBNalV5dkdmYzdBM1dKM3hnV2lkM1dvSXlTQWNaUVF3SW95LVEyQUxBWWhzYUV3UjBZTVVlY3dvTW5yN3RuTktnYTI2RTc3TG4wWl9hU1lrUWNFeG9lNnlORGJJ?oc=5",
+      "published": "2026-12-18",
+      "priority": "금융관련",
+      "excerpt": "[단독] 포스코이앤씨 개인정보 유출... ‘더샵’ 홈페이지 접속 불가 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "0fc3fd7b439fc479",
+      "publisher": "보안뉴스",
+      "title": "티머니모빌리티 PG 서비스 개인정보 유출... 암호화된 데이터 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZS3ltellPVjl3WHlHSEotdXg4bzlLWEtBTER6dF96YUxwa1BqMkVHOFNQSHd5WWM0djNtamMxaktBM0hSVTdtZXVRSkxwMnBWa0pzcGQwdlVEdE95RjNLTVBRUVlGMWlfMy1V?oc=5",
+      "published": "2026-12-18",
+      "priority": "금융관련",
+      "excerpt": "티머니모빌리티 PG 서비스 개인정보 유출... 암호화된 데이터 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "5a2e3bebdce8fc86",
+      "publisher": "보안뉴스",
+      "title": "이지서티-고려대, 개인정보 보호·활용 석·박사 양성 MOU - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40dHdDTkItTDROWmNqam1DejRBUUhlWnJqZkNDVk1hdXdGdUVkNGRXVE1zSTREdVduNjU4cU1oSDlkU0Y2OHJfYXNHYWVCVjRlekZzUHEyTzJxcWpVZ3ZQX3BQbHEwNENLWFJn?oc=5",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "이지서티-고려대, 개인정보 보호·활용 석·박사 양성 MOU 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "d60ed61365c5df2c",
+      "publisher": "데일리시큐",
+      "title": "상상인플러스저축은행 해킹 피해 확대…고객 통장 비밀번호까지 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHRy1uSS1May1GQVpGMFMtYzVqelhPX2xGa2VEQXJDWG9Kak1FTU9uWDFqbjBBbjBoV2FGSzRUbThaT3VDbldKVXQzVVhnbmJKcEMxbkViMnNOeTdsNk55bkJJTTR3UklsY0NLQw?oc=5",
+      "published": "2026-12-18",
+      "priority": "금융관련",
+      "excerpt": "상상인플러스저축은행 해킹 피해 확대…고객 통장 비밀번호까지 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "94726af5fdf529b2",
+      "publisher": "데일리시큐",
+      "title": "골프존카운티·골프존클라우드 잇따라 해킹…고객 연락처·라운드 일정·동반자 정보 유출 우려 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4VlJWYU1QODhjQm9oYV83WGI1eTBnWGdXWnBLby15M0FxVmw5RmE5dEF0RzJSNVpNMzlPN0pmUzUtbU8yMU81bmJ0TEoyXzlRZUs5WTQya0tQOVBvaEpOU1RRRDE0RzVZcU5uaA?oc=5",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "골프존카운티·골프존클라우드 잇따라 해킹…고객 연락처·라운드 일정·동반자 정보 유출 우려 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "4c26fe2c97ff0bc1",
+      "publisher": "데일리시큐",
+      "title": "[단독] 랜섬웨어 조직 킬린, 국내 코스닥 상장사 반도체 장비기업 해킹 주장…진위 파악 필요 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PSkg2UUVlV1RQX1BET19QeWVsd3kzRHcxUEo4ZWdUMnRpbDczTmlIMW5WdlFpMFRiUzY4OG9aMjk5ZmhURHV3UVJON0N4VFE2ZWhjWkZVUmtkZEpPNFktdFVRclZKY1dUVm96eQ?oc=5",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "[단독] 랜섬웨어 조직 킬린, 국내 코스닥 상장사 반도체 장비기업 해킹 주장…진위 파악 필요 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "c93ec86c5b60eadb",
+      "publisher": "데일리시큐",
+      "title": "행사장비 렌탈 플랫폼 ‘한칸’ 해킹…고객정보·입점업체 정산계좌까지 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nQVFDUFppVjZzRHdZSF85UWpHQ2dKYTNBN3JucVh5WFRNbVI5RVNZTTdKU3RDLWEtYjdVWWxNamUyOHBYc0g5ZlBEWkRSb1JRRWl0bmkzSWFHTk9BMHlpdlJXYlE2V3p3MWYyZg?oc=5",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "행사장비 렌탈 플랫폼 ‘한칸’ 해킹…고객정보·입점업체 정산계좌까지 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "239f5bcb43028635",
+      "publisher": "데일리시큐",
+      "title": "학원 관리 플랫폼 ‘에듀클릭’, 개인정보 유출 사고 여파로 홈페이지 축소 운영 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZXlpN29oRW9JYzdKcURMeDFwQ2JYc3Fkb1RVZzdxVE9xMDFScjVwaXZHTkd2NkQ4MjhsTVliWDF2TjhUbkZ1YjlhcG4xaHJHaHROZmNwYVhqcjF5Y210WF95TzFxbWE3eHBZcA?oc=5",
+      "published": "2026-12-18",
+      "priority": "금융관련",
+      "excerpt": "학원 관리 플랫폼 ‘에듀클릭’, 개인정보 유출 사고 여파로 홈페이지 축소 운영 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "772e956130b1c8a0",
+      "publisher": "데일리시큐",
+      "title": "자이닉스 콘텐츠관리시스템 해킹…장로회신학대학교 개인정보 유출 피해 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0ZHhTd19HN1VLMDFDWHZiYjdsaU5aQUtJdDBua1M2Zkh4WjNFNll0OHpfQUxCRkV2ejhkSmRvS3NLczM0ZzBJQTBVd095YXR0TFVzNFZyZkNlWVBwaXJicExyQTBGUTlOUDRiaA?oc=5",
+      "published": "2026-12-18",
+      "priority": "기타",
+      "excerpt": "자이닉스 콘텐츠관리시스템 해킹…장로회신학대학교 개인정보 유출 피해 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -1447,6 +1733,17 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "bd0f7b568ec6b32d",
+      "publisher": "구글뉴스 검색",
+      "title": "우리도 1.4만건 유출… 4대 은행 결국 다 해킹 피해 - www.dt.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fRWpJM3lGcWlEcVc4M2pSNXpGOUlPcGhWTTNqQVEybDRmWkY0YzQtQ2dYdzVOYWdXRWNwR21RV0pObC1acktFZGYyUnhrZw?oc=5",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "우리도 1.4만건 유출… 4대 은행 결국 다 해킹 피해 www.dt.co.kr",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "1bb1c43832e3b169",
       "publisher": "보안뉴스",
       "title": "보안 기업 트렌드마이크로 해킹 피해... 日 협력사 포털 이름·이메일·비밀번호 유출",
@@ -1919,6 +2216,17 @@
       "published": "2026-12-16",
       "priority": "기타",
       "excerpt": "서강대 찾은 송경희 위원장…\"개인정보 유출, 대학 선제 대응 중요\" m.edaily.co.kr",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c5ac3b6f5f85c82d",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데온, 고객 714만명 개인정보 유출…회원번호·전화번호 등 포함 - 뉴스통",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQVNWbFo5ZHJQMnd6UkoxR2RDaVdTNE5fTk5ub05oSEFXVGtGa2EyTVVYMV8zZ1VNSXZwcGJMWFJhc2ZHQmtOa01GRHZlLVM5ZDlXN2hOZnYwSEJjNXFUeEVEbEZ5VHZQQXNWam1PR212eURKSldYTzE2MUNRV2VibTQ0STNkVjZsdVdyTEp1OUZBQmZYS2pEQWd4Mm9qM3NDVHhKdVhfSmZZWUdJWlZxTzl5cHI?oc=5",
+      "published": "2026-12-16",
+      "priority": "기타",
+      "excerpt": "롯데온, 고객 714만명 개인정보 유출…회원번호·전화번호 등 포함 뉴스통",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -2705,6 +3013,28 @@
       "published": "2026-12-15",
       "priority": "기타",
       "excerpt": "법무부 전자여행허가 해킹…외국인 1만2000명 정보 유출 추정 애드뉴스인천",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "32f2010305289ef6",
+      "publisher": "구글뉴스 검색",
+      "title": "'전자여행허가' 신청 외국인 1만2천명 개인정보 유출 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYMXlJby16QldQekNFTXlLbzh5Vk85Y1R3d2Z6STQwN0txanF6bXZ5WEx3NlNNWC1NN2RPb1FBdFAzNGt6T1lUVTRWZW9xTFRYSTdHdUF3end2bUV2ejNNdtIBYEFVX3lxTFBYMXlJby16QldQekNFTXlLbzh5Vk85Y1R3d2Z6STQwN0txanF6bXZ5WEx3NlNNWC1NN2RPb1FBdFAzNGt6T1lUVTRWZW9xTFRYSTdHdUF3end2bUV2ejNNdg?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "'전자여행허가' 신청 외국인 1만2천명 개인정보 유출 연합뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "cf462ab8010206ce",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데 이어 현대카드 80만명 유출···한계 드러낸 금융권 보안점검 - 현대경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3SFBHRHY0T2hleTZZazcxNEFFUEs1MFNqbWl1SDhwei13LS0wbGRqcG0waU1IN3NlcGtsTjluMngxRW1nM1A3MHJTUHJ1MXlWU1JfQ05aeXFQN1pUUU80Qy1STnVjZFpB0gFrQVVfeXFMUDBqS3lGMlhLT2lIN044YXQzQVc0U3pfdTJneHVlRU5yZm1vLWhZcFBIbGZiTlFpTlU1dVItbktWdmU4MkhkMldSRWJDMUdvaml2TFFEUWF1RDBjT2tBaUt3VEtXTUtkSFJ4SnM?oc=5",
+      "published": "2026-12-15",
+      "priority": "금융관련",
+      "excerpt": "롯데 이어 현대카드 80만명 유출···한계 드러낸 금융권 보안점검 현대경제신문",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -3644,6 +3974,28 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "6e139ec008fd08d6",
+      "publisher": "구글뉴스 검색",
+      "title": "'714만명 정보 유출' 롯데온…피해자 공동소송으로 이어지나 - 조세일보",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EalZuQ1pTcjktbm1iY3NMMkNYRlAyZzlTY3l1TGhkVnNVaWt3Y25EbkJWblhwMFR1UlNiT3J3bHZ4WExVNlVmSG9ZMndwdUNGZWlHVFg4LTlJWVd0TWxiTk5IaTZId2dhbWh0TkRpY2IyUU1J?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "'714만명 정보 유출' 롯데온…피해자 공동소송으로 이어지나 조세일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0655a886b1eea168",
+      "publisher": "구글뉴스 검색",
+      "title": "엘케이파트너스, 롯데온 개인정보 유출 공동소송 참여자 모집…1인당 최소 30만원 청구 예정 - 한국면세뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LYzdIWlVIWHZ5R1NZSFdPaXoxcWI1VGtpOW14NWZreUVVdUJCZXF5cTBiLWcwQkhLVTFoZWplRjF3OFFlc0VSZzdyVDRoMUhHMUJxc3RibENGVWFvSm9TMTdGT0gxenhqYkE?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "엘케이파트너스, 롯데온 개인정보 유출 공동소송 참여자 모집…1인당 최소 30만원 청구 예정 한국면세뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "7045aa455f660ff3",
       "publisher": "보안뉴스",
       "title": "클라우드플레어, 저작권 차단 명령에 벨기에에서 1.1.1.1 철수",
@@ -4269,6 +4621,39 @@
       "published": "2026-12-13",
       "priority": "금융관련",
       "excerpt": "NHN페이코 해킹 후폭풍…카페24·메이크샵 신규 신청 중단 이데일리",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "8f68b3b913313a2c",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털렸다 - JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nRGNFX29tcWJqZGVVVWFVYzdJeGczbFpremt5cFkwRmh4VVFuMWxYR05VVGJBV0l6V2tVajdaWUZVTEpFMDd2eDdXbG0ydHdaVjZ5UjBrTDFDTm9MU19HNlZjY1JSUnNOamc?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털렸다 JTBC",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a3bd979e4baa8b01",
+      "publisher": "구글뉴스 검색",
+      "title": "페이코·기아샵부터 日 게임·야구단까지…NHN 해킹 후폭풍 확산 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3TTZRY2dSWmlkYmxpTEdpMlhFMWM2N1Q4M0FTWHpvb1dFTXRrWFZwMUY2ZHhYUWphSUZnZG1aUlJQSGU4WkY0M0RqSXdoLUx2YlVjTzFhWWh1Y3I1UFlzMNIBeEFVX3lxTFAxalh0eWJMN09Wb25uZmxyVDJzYkdjWFN6SmFiZi1HTXlCRWoyRHFBbnctd1g3WTZjQjhWVlFmWUZSNHpvek12eG0zMmk4NFlDTlNPc2hSSXRWdFR4NzBoMzM4dTloMDRrWFVuODdyTnVyY3JVZUpqdw?oc=5",
+      "published": "2026-12-13",
+      "priority": "금융관련",
+      "excerpt": "페이코·기아샵부터 日 게임·야구단까지…NHN 해킹 후폭풍 확산 뉴시스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "fbbf3b801f3c31be",
+      "publisher": "구글뉴스 검색",
+      "title": "안 쓰던 엄마 계정까지 털렸다…풀무원 57만명 정보 유출, 현관 비번도 - 세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53VDd1OW53el9vUEZ5LTFVczdBNG1ab0NQLTVoV3lnSnR0eUN4TC1xY293WUN1bWQ4bFJ6NlV2WE91Q25HVG5qZ2tXcFU2ZThfTEt4X0l6SjQ?oc=5",
+      "published": "2026-12-13",
+      "priority": "기타",
+      "excerpt": "안 쓰던 엄마 계정까지 털렸다…풀무원 57만명 정보 유출, 현관 비번도 세계일보",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -5321,6 +5706,17 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "527681d6ae5c09b0",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려 - 스페셜타임스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHRWJuQ2NxT25FM1NHT1drVHpMRng3NFRFX0duUzBOU3dLNVFWV19hb3cxdERwcW0zZDhfYXY0YWZ4Vm54ZzlseS1CR0VmUS1sZlRVVHk3TTVhdE9PRGFsdEdlYUcwVDI4ZmxUQnRCZno3UQ?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려 스페셜타임스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "b1610d7c9548b142",
       "publisher": "보안뉴스",
       "title": "파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행",
@@ -6247,6 +6643,17 @@
       "published": "2026-12-11",
       "priority": "기타",
       "excerpt": "강남언니, 고객 172만명 개인정보 유출…시술 정보·사진 포함 마이데일리",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "132dba1abe9392a7",
+      "publisher": "구글뉴스 검색",
+      "title": "[이슈&논란] 강남언니, 이미 7월 172만명 유출 9월 사고 후 조사에서 드러나…\"수술 이력은 이미 2달 전에 빠져나갔다\" - 뉴스스페이스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tdGREN09FazBEVWwzRlJPcjA2QU9vc3JNdXRQNVg3eGlTUEJ5dGdBZzRnb0RHeW5pVmZlR2tXdTdVSlkxNEtCYkNyLWN5UjZCRDhfR0x4dldpNTg?oc=5",
+      "published": "2026-12-11",
+      "priority": "금융관련",
+      "excerpt": "[이슈&논란] 강남언니, 이미 7월 172만명 유출 9월 사고 후 조사에서 드러나…\"수술 이력은 이미 2달 전에 빠져나갔다\" 뉴스스페이스",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
