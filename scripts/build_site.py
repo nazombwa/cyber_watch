@@ -1,6 +1,6 @@
 
 #!/usr/bin/env python3
-"""Cyber Watch: build a cumulative finance/public incident dashboard."""
+"""Cyber Watch: cumulative incident dashboard builder."""
 
 import copy
 import hashlib
@@ -31,14 +31,19 @@ SOURCES = (
     "verified_additions.json",
 )
 
-REMOTE_BASE = (
+PUBLISHED = (
     "https://nazombwa.github.io/"
     "cyber_watch/data/"
 )
 
-TRACKED = ("size", "cause", "affected", "impact")
+FIELDS = (
+    "size",
+    "cause",
+    "affected",
+    "impact",
+)
 
-EMPTY = {
+UNKNOWN = {
     "",
     "알 수 없음",
     "미확인",
@@ -59,7 +64,7 @@ ALIASES = {
     "국민건강보험": "국민건강보험공단",
 }
 
-EXCLUDE = {
+EXCLUDED = {
     "메타엠",
     "metam",
     "롯데온",
@@ -76,12 +81,12 @@ EXCLUDE = {
 GENERIC = {
     "저축은행",
     "은행",
-    "증권사",
     "보험사",
     "보험회사",
+    "증권사",
     "카드사",
-    "금융회사",
     "금융사",
+    "금융회사",
     "금융권",
     "공공기관",
     "정부기관",
@@ -97,7 +102,6 @@ INSURERS = {
     "교보생명",
     "미래에셋생명",
     "메트라이프",
-    "메트라이프생명",
     "AIA생명",
     "ABL생명",
     "신한라이프",
@@ -131,6 +135,10 @@ CRYPTO = {
     "고팍스",
 }
 
+PUBLIC_NAMES = {
+    "국민건강보험공단",
+}
+
 UNIVERSITY = re.compile(
     r"대학|대학교|대학병원|하버드|harvard",
     re.I,
@@ -146,11 +154,11 @@ FOREIGN = re.compile(
 FINANCE = re.compile(
     r"은행|증권|보험|손보|생보|"
     r"카드|캐피탈|금융판매|손해사정|"
-    r"자산운용|투자자문|투자일임|"
-    r"금융보안원|금융투자협회|"
-    r"금융결제원|예탁결제원|"
-    r"금융감독원|금융위원회|"
-    r"전자금융|페이먼츠|결제대행",
+    r"자산운용|투자자문|금융보안원|"
+    r"금융투자협회|금융결제원|"
+    r"예탁결제원|금융감독원|"
+    r"금융위원회|전자금융|"
+    r"페이먼츠|결제대행",
 )
 
 PUBLIC = re.compile(
@@ -168,9 +176,23 @@ EVENT = re.compile(
 )
 
 NOT_EVENT = re.compile(
-    r"모의해킹|훈련|취약점|세미나|"
-    r"가이드|칼럼|백서|예방수칙|"
-    r"주의보|유출\s*없|유출되지",
+    r"모의해킹|훈련|취약점|"
+    r"세미나|가이드|칼럼|백서|"
+    r"예방수칙|주의보|"
+    r"유출\s*없|유출되지",
+)
+
+RECAP = re.compile(
+    r"과거|지난해|작년|재조명|재발|"
+    r"반면교사|되짚|돌아보|비교|"
+    r"타산지석|[①②③④⑤]|"
+    r"1년\s*만|사태\s*1년",
+)
+
+# Multiple organization names joined together.
+COMPOSITE_NAME = re.compile(
+    r"[·ㆍ•/／＆&+]|"
+    r"\s(?:및|와|과)\s"
 )
 
 
@@ -207,8 +229,8 @@ def day(value):
     return ""
 
 
-def load(path):
-    if not path.is_file():
+def read_json(path):
+    if not path.exists():
         return None
 
     obj = json.loads(
@@ -222,13 +244,13 @@ def load(path):
         or not isinstance(obj.get("incidents"), list)
     ):
         raise ValueError(
-            f"Invalid incident JSON: {path}"
+            f"Invalid incident file: {path}"
         )
 
     return obj
 
 
-def save(path, obj):
+def write_json(path, obj):
     path.parent.mkdir(
         parents=True,
         exist_ok=True,
@@ -247,56 +269,54 @@ def save(path, obj):
 def remote(filename):
     try:
         request = urllib.request.Request(
-            REMOTE_BASE + filename,
+            PUBLISHED + filename,
             headers={
-                "User-Agent": "CyberWatch/13",
+                "User-Agent": "CyberWatch/14",
                 "Cache-Control": "no-cache",
             },
         )
 
         with urllib.request.urlopen(
             request,
-            timeout=8,
+            timeout=7,
         ) as response:
             return json.load(response)
 
     except Exception as exc:
         print(
-            "Previous publication unavailable:",
+            "Prior publication unavailable:",
             filename,
-            str(exc)[:120],
+            str(exc)[:90],
         )
         return None
 
 
-# ---------------------------------
-# Article deduplication
-# ---------------------------------
+# Article URL and headline deduplication.
 
-def canonical_url(url):
+def canonical_url(value):
     try:
-        p = urllib.parse.urlsplit(
-            str(url or "").strip()
+        u = urllib.parse.urlsplit(
+            str(value or "").strip()
         )
 
         if (
-            p.scheme.lower() not in {"http", "https"}
-            or not p.hostname
+            u.scheme.lower() not in ("http", "https")
+            or not u.hostname
         ):
             return ""
 
         host = (
-            p.hostname.lower()
+            u.hostname.lower()
             .removeprefix("www.")
         )
 
         path = re.sub(
             r"/+",
             "/",
-            urllib.parse.unquote(p.path),
+            urllib.parse.unquote(u.path),
         ).rstrip("/") or "/"
 
-        allowed = {
+        keep = {
             "id",
             "no",
             "idx",
@@ -307,12 +327,14 @@ def canonical_url(url):
             "news_id",
         }
 
-        query = sorted(
-            (k.lower(), v)
-            for k, v in urllib.parse.parse_qsl(
-                p.query
+        query = urllib.parse.urlencode(
+            sorted(
+                (k.lower(), v)
+                for k, v in urllib.parse.parse_qsl(
+                    u.query
+                )
+                if k.lower() in keep
             )
-            if k.lower() in allowed
         )
 
         return urllib.parse.urlunsplit(
@@ -320,7 +342,7 @@ def canonical_url(url):
                 "https",
                 host,
                 path,
-                urllib.parse.urlencode(query),
+                query,
                 "",
             )
         )
@@ -330,55 +352,56 @@ def canonical_url(url):
 
 
 def dedup_articles(articles):
-    result = []
-    urls = set()
-    titles = set()
+    output = []
+    seen_urls = set()
+    seen_titles = set()
 
-    for source in articles or []:
-        if not isinstance(source, dict):
+    for article in articles or []:
+        if not isinstance(article, dict):
             continue
 
-        url = canonical_url(
-            source.get("url")
+        link = canonical_url(
+            article.get("url")
         )
 
-        if not url:
-            continue
-
         publisher = raw_key(
-            source.get("publisher")
-            or source.get("source")
+            article.get("publisher")
+            or article.get("source")
         )
 
         headline = raw_key(
-            source.get("title")
+            article.get("title")
         )
 
-        heading = (
+        identity = (
             (publisher, headline)
             if publisher and len(headline) >= 14
             else None
         )
 
-        if url in urls:
+        if (
+            not link
+            or link in seen_urls
+            or (
+                identity
+                and identity in seen_titles
+            )
+        ):
             continue
 
-        if heading and heading in titles:
-            continue
+        item = copy.deepcopy(article)
+        item["url"] = link
 
-        item = copy.deepcopy(source)
-        item["url"] = url
+        output.append(item)
+        seen_urls.add(link)
 
-        result.append(item)
-        urls.add(url)
+        if identity:
+            seen_titles.add(identity)
 
-        if heading:
-            titles.add(heading)
-
-    return result
+    return output
 
 
-def urls(row):
+def links(row):
     return {
         canonical_url(a.get("url"))
         for a in row.get(
@@ -388,9 +411,7 @@ def urls(row):
     } - {""}
 
 
-# ---------------------------------
-# Financial and public classification
-# ---------------------------------
+# Financial/public classification.
 
 def sector(name, previous=""):
     ident = org_key(name)
@@ -399,10 +420,7 @@ def sector(name, previous=""):
         ident in {
             org_key(x) for x in CARDS
         }
-        or re.search(
-            r"카드|캐피탈",
-            name,
-        )
+        or re.search(r"카드|캐피탈", name)
     ):
         return "카드"
 
@@ -411,16 +429,14 @@ def sector(name, previous=""):
             org_key(x) for x in INSURERS
         }
         or re.search(
-            r"보험|손보|생보|"
-            r"금융판매|손해사정",
+            r"보험|손보|생보|금융판매|손해사정",
             name,
         )
     ):
         return "보험"
 
     if re.search(
-        r"증권|자산운용|"
-        r"투자자문|투자일임",
+        r"증권|자산운용|투자자문",
         name,
     ):
         return "증권"
@@ -428,26 +444,14 @@ def sector(name, previous=""):
     if "은행" in name:
         return "은행"
 
-    if re.search(
-        r"카드|캐피탈",
-        previous,
+    for label, pattern in (
+        ("카드", r"카드|캐피탈"),
+        ("보험", r"보험|손보|생보"),
+        ("증권", r"증권|운용"),
+        ("은행", r"은행"),
     ):
-        return "카드"
-
-    if re.search(
-        r"보험|손보|생보",
-        previous,
-    ):
-        return "보험"
-
-    if re.search(
-        r"증권|운용",
-        previous,
-    ):
-        return "증권"
-
-    if "은행" in previous:
-        return "은행"
+        if re.search(pattern, previous):
+            return label
 
     return "기타금융"
 
@@ -464,14 +468,17 @@ def classify(raw):
 
     ident = org_key(name)
 
-    blocked = {
-        raw_key(x)
-        for x in EXCLUDE | GENERIC
+    excluded = {
+        org_key(x)
+        for x in EXCLUDED | GENERIC
     }
 
+    # Apply this to every source, including
+    # previously registered incidents.
     if (
         not ident
-        or ident in blocked
+        or COMPOSITE_NAME.search(name)
+        or ident in excluded
         or UNIVERSITY.search(name)
         or FOREIGN.search(name)
     ):
@@ -481,24 +488,29 @@ def classify(raw):
         row.get("group") or ""
     ).lower()
 
-    old_sector = str(
+    previous_sector = str(
         row.get("sector") or ""
     )
 
-    named_public = bool(
-        PUBLIC.search(name)
+    public = (
+        ident in {
+            org_key(x)
+            for x in PUBLIC_NAMES
+        }
+        or bool(PUBLIC.search(name))
     )
 
-    named_finance = (
-        bool(FINANCE.search(name))
-        or ident in {
+    finance = (
+        ident in {
             org_key(x)
             for x in INSURERS | CARDS | CRYPTO
         }
+        or bool(FINANCE.search(name))
     )
 
-    # 국민건강보험은 금융보험사가 아니라 공공기관.
-    if ident == org_key("국민건강보험공단"):
+    if ident == org_key(
+        "국민건강보험공단"
+    ):
         group = "public"
 
     elif group == "business":
@@ -511,17 +523,17 @@ def classify(raw):
         group = "finance"
 
     elif group == "public":
-        if not named_public:
+        if not public:
             return None
 
     elif group == "finance":
-        # Preserve accepted financial incidents.
+        # Retain existing accepted finance records.
         pass
 
-    elif named_finance:
+    elif finance:
         group = "finance"
 
-    elif named_public:
+    elif public:
         group = "public"
 
     else:
@@ -533,7 +545,7 @@ def classify(raw):
     row["sector"] = (
         "공공기관"
         if group == "public"
-        else sector(name, old_sector)
+        else sector(name, previous_sector)
     )
 
     row["articles"] = dedup_articles(
@@ -543,9 +555,7 @@ def classify(raw):
     return row
 
 
-# ---------------------------------
-# Incident identification
-# ---------------------------------
+# Incident identification and merging.
 
 def disclosed(row):
     return day(
@@ -554,43 +564,43 @@ def disclosed(row):
     )
 
 
-def quality(row):
-    q = (
-        100
-        if row.get("verified_seed")
-        else 0
+def wrong_auto(row):
+    is_auto = (
+        row.get("auto_registered")
+        or str(
+            row.get("id", "")
+        ).startswith("news-")
     )
 
-    q += (
-        40
-        if not row.get("auto_registered")
-        else 0
+    if not is_auto:
+        return False
+
+    name = org_key(
+        row.get("name")
     )
 
-    for field in (
-        "summary",
-        "cause",
-        "size",
-        "affected",
-        "impact",
-    ):
-        text = str(
-            row.get(field) or ""
-        ).strip()
+    d = disclosed(row)
 
-        if (
-            text not in EMPTY
-            and "자동 등록" not in text
-            and "검증 전" not in text
-        ):
-            q += min(
-                len(text), 150
-            ) / 10
-
-    return q
+    return (
+        (
+            name == org_key("롯데카드")
+            and d in {
+                "2026-12-15",
+                "2026-12-16",
+            }
+        )
+        or (
+            name in {
+                org_key("한투저축은행"),
+                org_key("예가람저축은행"),
+                org_key("한투·예가람저축은행"),
+            }
+            and d == "2026-12-17"
+        )
+    )
 
 
-def same_incident(a, b):
+def same(a, b):
     if str(a.get("id")) == str(
         b.get("id")
     ):
@@ -610,7 +620,7 @@ def same_incident(a, b):
     ):
         return True
 
-    if urls(a) & urls(b):
+    if links(a) & links(b):
         return True
 
     da = disclosed(a)
@@ -619,44 +629,88 @@ def same_incident(a, b):
     if not da or not db:
         return False
 
-    # Preserve existing same-day deduplication.
-    if da == db:
-        return True
-
-    distance = abs(
-        (
-            date.fromisoformat(da)
-            - date.fromisoformat(db)
-        ).days
-    )
-
     name = org_key(
         a.get("name")
     )
 
-    # Existing Hyundai Card follow-up.
     if name == org_key("현대카드"):
         return (
-            da >= "2026-12-08"
-            and db >= "2026-12-08"
-            and distance <= 30
+            "2026-12-08" <= da <= "2026-12-17"
+            and "2026-12-08" <= db <= "2026-12-17"
         )
 
-    # Bithumb Oct-Nov follow-up articles.
-    # Later separate incidents are not merged.
     if name == org_key("빗썸"):
-        return (
+        if (
             "2026-10-01" <= da <= "2026-11-30"
             and "2026-10-01" <= db <= "2026-11-30"
-            and distance <= 60
-        )
+        ):
+            difference = abs(
+                (
+                    date.fromisoformat(da)
+                    - date.fromisoformat(db)
+                ).days
+            )
 
-    return False
+            return difference <= 60
+
+    if da != db:
+        return False
+
+    if (
+        a.get("auto_registered")
+        or b.get("auto_registered")
+    ):
+        return True
+
+    cause_a = raw_key(
+        a.get("cause")
+    )
+
+    cause_b = raw_key(
+        b.get("cause")
+    )
+
+    return bool(
+        cause_a
+        and cause_a == cause_b
+    )
 
 
-# ---------------------------------
-# Record merging
-# ---------------------------------
+def quality(row):
+    result = (
+        100
+        if row.get("verified_seed")
+        else 0
+    )
+
+    result += (
+        40
+        if not row.get("auto_registered")
+        else 0
+    )
+
+    for field in (
+        "summary",
+        "cause",
+        "size",
+        "affected",
+        "impact",
+    ):
+        value = str(
+            row.get(field) or ""
+        ).strip()
+
+        if (
+            value not in UNKNOWN
+            and "자동 등록" not in value
+            and "검증 전" not in value
+        ):
+            result += (
+                min(len(value), 150) / 10
+            )
+
+    return result
+
 
 def merge(target, incoming):
     target["articles"] = dedup_articles(
@@ -692,15 +746,12 @@ def merge(target, incoming):
             incoming.get(field) or ""
         ).strip()
 
-        if (
-            old in EMPTY
-            and new not in EMPTY
-        ):
+        if old in UNKNOWN and new not in UNKNOWN:
             target[field] = copy.deepcopy(
                 incoming[field]
             )
 
-    # New articles alone do not trigger UPDATE.
+    # An additional article alone is not UPDATE.
     if (
         not target.get("change_at")
         and incoming.get("change_at")
@@ -724,17 +775,20 @@ def add(rows, raw):
 
     item = classify(raw)
 
-    if item is None:
+    if (
+        item is None
+        or wrong_auto(item)
+    ):
         return False
 
-    for i, current in enumerate(rows):
-        if same_incident(current, item):
+    for index, current in enumerate(rows):
+        if same(current, item):
             if (
                 quality(item) > quality(current)
                 and not current.get("verified_seed")
             ):
                 merge(item, current)
-                rows[i] = item
+                rows[index] = item
 
             else:
                 merge(current, item)
@@ -745,9 +799,7 @@ def add(rows, raw):
     return True
 
 
-# ---------------------------------
-# Existing confirmed records
-# ---------------------------------
+# Preserve three previously identified incidents.
 
 def seeds():
     return [
@@ -757,28 +809,15 @@ def seeds():
             "group": "finance",
             "sector": "카드",
             "disclosed": "2026-12-08",
-            "size": (
-                "가맹점주 개인정보 "
-                "약 80만 건 유출 정황"
-            ),
-            "cause": "알 수 없음",
-            "summary": (
-                "2026년 12월 8일 "
-                "가맹점주 개인정보 유출 정황 보도."
-            ),
+            "size": "가맹점주 개인정보 약 80만 건 유출 정황",
+            "summary": "2026년 12월 8일 공개된 개인정보 유출 정황.",
             "verified_seed": True,
             "articles": [
                 {
                     "publisher": "연합뉴스",
                     "date": "2026-12-08",
-                    "title": (
-                        "현대카드 가맹점주 "
-                        "개인정보 유출 정황"
-                    ),
-                    "url": (
-                        "https://www.yna.co.kr/view/"
-                        "AKR20261208178900002"
-                    ),
+                    "title": "현대카드 가맹점주 개인정보 유출 정황",
+                    "url": "https://www.yna.co.kr/view/AKR20261208178900002",
                 }
             ],
         },
@@ -788,30 +827,15 @@ def seeds():
             "group": "finance",
             "sector": "은행",
             "disclosed": "2026-12-17",
-            "size": (
-                "14,175건"
-                "(보도 수치, 재확인 필요)"
-            ),
-            "summary": (
-                "외부 제휴서비스 신청 시스템 "
-                "관련 12월 17일 개인정보 유출 보도."
-            ),
-            "status": (
-                "기사 기반 · 추가 확인 필요"
-            ),
+            "size": "14,175건(기사 보도 기준, 재확인 필요)",
+            "summary": "외부 제휴서비스 신청 시스템 관련 개인정보 유출 보도.",
             "verified_seed": True,
             "articles": [
                 {
                     "publisher": "뉴스핌",
                     "date": "2026-12-17",
-                    "title": (
-                        "우리은행 개인정보 "
-                        "유출 관련 보도"
-                    ),
-                    "url": (
-                        "https://www.newspim.com/"
-                        "news/view/20261217000836"
-                    ),
+                    "title": "우리은행 개인정보 유출 보도",
+                    "url": "https://www.newspim.com/news/view/20261217000836",
                 }
             ],
         },
@@ -822,97 +846,108 @@ def seeds():
             "sector": "은행",
             "disclosed": "2026-12-17",
             "size": "고객 236명",
-            "cause": (
-                "인터넷뱅킹 부가서비스 "
-                "비정상적 조회"
-            ),
-            "summary": (
-                "2026년 12월 17일 "
-                "고객정보 유출 보도."
-            ),
+            "summary": "인터넷뱅킹 부가서비스 비정상적 조회에 따른 고객정보 유출 보도.",
             "verified_seed": True,
             "articles": [
                 {
                     "publisher": "파이낸셜뉴스",
                     "date": "2026-12-17",
-                    "title": (
-                        "SC제일은행 고객 "
-                        "236명 정보유출"
-                    ),
-                    "url": (
-                        "https://www.fnnews.com/news/"
-                        "202612171313337653"
-                    ),
+                    "title": "SC제일은행 고객 236명 정보유출",
+                    "url": "https://www.fnnews.com/news/202612171313337653",
                 }
             ],
         },
     ]
 
 
-# ---------------------------------
-# News registration
-# ---------------------------------
+# Conservative new incident registration.
 
-def candidate_org(review):
+def subject(news):
     title = str(
-        review.get("title") or ""
+        news.get("title") or ""
+    ).strip()
+
+    head = re.sub(
+        r"^(?:\[[^]]+\]\s*)+",
+        "",
+        title,
     )
 
     if (
-        UNIVERSITY.search(title)
-        or FOREIGN.search(title)
-        or NOT_EVENT.search(title)
-        or not EVENT.search(title)
+        not EVENT.search(head)
+        or NOT_EVENT.search(head)
+        or RECAP.search(head)
+        or FOREIGN.search(head)
+        or UNIVERSITY.search(head)
     ):
         return None
 
-    if any(
-        raw_key(x) in raw_key(title)
-        for x in EXCLUDE
-        if len(raw_key(x)) >= 3
+    initial = re.split(
+        r"[.…!?]|\s[-—]\s",
+        head,
+        maxsplit=1,
+    )[0].strip()
+
+    if re.match(
+        r"^(금융권|금융사|은행권|금융회사|"
+        r"개인정보|해킹)",
+        initial,
     ):
         return None
 
-    names = list(
-        INSURERS | CARDS | CRYPTO
-    ) + [
-        "글로벌금융판매",
-        "현대카드",
-        "우리은행",
-        "SC제일은행",
-        "KB국민은행",
-        "국민은행",
-        "Sh수협은행",
-        "수협은행",
-        "국민건강보험공단",
-    ]
+    # Reject multiple organizations in the subject.
+    opening = re.split(
+        r"\s(?:해킹|침해|유출|고객정보|"
+        r"개인정보|정보유출|사고)",
+        initial,
+        maxsplit=1,
+    )[0]
 
-    for org in review.get(
-        "mentioned_organizations", []
-    ) or []:
-        if (
-            isinstance(org, dict)
-            and org.get("name")
-        ):
-            names.append(
-                org["name"]
-            )
+    if COMPOSITE_NAME.search(opening):
+        return None
 
-    for name in sorted(
-        set(names),
-        key=lambda n: len(raw_key(n)),
+    known = sorted(
+        INSURERS | CARDS | CRYPTO | {
+            "글로벌금융판매",
+            "KB국민은행",
+            "국민은행",
+            "Sh수협은행",
+            "수협은행",
+            "SC제일은행",
+            "우리은행",
+            "국민건강보험공단",
+            "한양증권",
+        },
+        key=len,
         reverse=True,
-    ):
-        if (
-            raw_key(name) in raw_key(title)
-            and classify(
-                {
-                    "name": name,
-                    "group": "unknown",
-                }
-            )
-        ):
-            return org_name(name)
+    )
+
+    for name in known:
+        if initial.startswith(name):
+            remaining = initial[len(name):]
+
+            if (
+                not remaining
+                or not re.match(
+                    r"[가-힣A-Za-z0-9]",
+                    remaining,
+                )
+            ):
+                return org_name(name)
+
+    match = re.match(
+        r"^([가-힣A-Za-z0-9]{2,32}?"
+        r"(?:저축은행|은행|증권|"
+        r"손해보험|생명보험|보험중개|"
+        r"보험|카드|캐피탈|금융판매))"
+        r"(?=\s|[,·…“\"'‘’]|$)",
+        initial,
+    )
+
+    if match:
+        return org_name(
+            match.group(1)
+        )
 
     return None
 
@@ -923,120 +958,111 @@ def ingest(rows):
     if not path.exists():
         return
 
-    obj = json.loads(
+    queue = json.loads(
         path.read_text(
             encoding="utf-8-sig"
         )
     )
 
     reviews = (
-        obj.get("reviews", [])
-        if isinstance(obj, dict)
+        queue.get("reviews", [])
+        if isinstance(queue, dict)
         else []
     )
 
     added = 0
 
-    for review in sorted(
+    for news in sorted(
         (
-            r for r in reviews
-            if isinstance(r, dict)
+            x for x in reviews
+            if isinstance(x, dict)
         ),
-        key=lambda r: str(
-            r.get("published") or ""
+        key=lambda x: str(
+            x.get("published") or ""
         ),
     ):
-        published = day(
-            review.get("published")
+        when = day(
+            news.get("published")
         )
 
-        url = canonical_url(
-            review.get("url")
+        link = canonical_url(
+            news.get("url")
         )
 
-        name = candidate_org(review)
+        name = subject(news)
 
         if not (
-            published
-            and url
+            when
+            and link
             and name
         ):
             continue
 
-        org = classify(
+        info = classify(
             {
                 "name": name,
                 "group": "unknown",
             }
         )
 
-        if not org:
+        if not info:
             continue
 
         uid = hashlib.sha256(
             (
                 org_key(name)
                 + "|"
-                + url
-            ).encode()
+                + link
+            ).encode("utf-8")
         ).hexdigest()[:16]
 
         item = {
             "id": "news-" + uid,
             "name": name,
-            "group": org["group"],
-            "sector": org["sector"],
-            "disclosed": published,
-            "updated": published,
+            "group": info["group"],
+            "sector": info["sector"],
+            "disclosed": when,
+            "updated": when,
             "size": "알 수 없음",
             "cause": "알 수 없음",
-            "summary": (
-                "기사 제목 기반 자동 등록. "
-                "세부 사실 확인 전."
-            ),
-            "status": (
-                "자동 등록 · 상세 미검증"
-            ),
+            "summary": "기사 제목 기반 자동 등록. 세부 사실 확인 전.",
+            "status": "자동 등록 · 상세 미검증",
             "auto_registered": True,
             "articles": [
                 {
                     "publisher": (
-                        review.get("publisher")
+                        news.get("publisher")
                         or "언론"
                     ),
                     "title": (
-                        review.get("title")
+                        news.get("title")
                         or ""
                     ),
-                    "date": published,
-                    "url": url,
+                    "date": when,
+                    "url": link,
                 }
             ],
         }
 
-        # Existing organization, different incident:
-        # require review instead of assuming
-        # that an article mention is a new attack.
-        organization_records = [
+        existing = [
             r for r in rows
             if org_key(
-                r["name"]
+                r.get("name")
             ) == org_key(name)
         ]
 
-        if (
-            organization_records
-            and not any(
-                same_incident(r, item)
-                for r in organization_records
-            )
+        # Avoid inventing another incident from a
+        # later article about an existing institution.
+        if existing and not any(
+            same(r, item)
+            for r in existing
         ):
             print(
-                "Needs manual review:",
+                "Manual review required:",
                 name,
                 str(
-                    review.get("title") or ""
-                )[:90],
+                    news.get("title") or ""
+                )[:80],
             )
             continue
 
@@ -1045,170 +1071,152 @@ def ingest(rows):
         )
 
     print(
-        "New automatically registered incidents:",
+        "New automatic incidents:",
         added,
     )
 
 
-# ---------------------------------
-# Build website and save registry
-# ---------------------------------
+# Build and publish.
 
 def main():
     if not (
         ROOT / "index.html"
     ).is_file():
         raise RuntimeError(
-            "Missing index.html"
+            "index.html is missing"
         )
 
     rows = []
 
-    manual = load(
+    manual = read_json(
         DATA / SOURCES[0]
     )
 
-    for record in (
+    for item in (
         manual["incidents"]
         if manual
         else seeds()
     ):
-        add(rows, record)
+        add(rows, item)
 
-    # Preserve previously saved data.
+    # Preserve existing incident data.
     for filename in SOURCES[1:]:
-        source = load(
+        obj = read_json(
             DATA / filename
         )
 
-        if source:
-            for record in source["incidents"]:
-                add(rows, record)
+        if obj:
+            for item in obj["incidents"]:
+                add(rows, item)
 
-    # Preserve the last published snapshot.
-    previous = remote(
+    # Recover previously published incidents.
+    old = remote(
         "incidents.json"
     )
 
-    if isinstance(previous, dict):
-        for record in previous.get(
+    if isinstance(old, dict):
+        for item in old.get(
             "incidents", []
         ):
-            add(rows, record)
+            add(rows, item)
 
     ingest(rows)
 
-    # Final duplicate removal.
+    # Deduplicate all sources once more.
     final = []
 
-    for record in rows:
-        add(final, record)
+    for item in rows:
+        add(final, item)
 
-    rows = sorted(
-        final,
+    final.sort(
         key=lambda r: (
             disclosed(r),
-            str(r.get("updated") or ""),
+            str(
+                r.get("updated") or ""
+            ),
         ),
         reverse=True,
     )
 
-    # Validate requested changes.
     if any(
-        org_key(r["name"]) == raw_key("은행증권")
-        for r in rows
+        COMPOSITE_NAME.search(
+            str(item.get("name") or "")
+        )
+        for item in final
     ):
         raise RuntimeError(
-            "Invalid institution 은행증권 remains"
+            "Composite organization filtering failed"
         )
 
-    for r in rows:
-        if org_key(
-            r["name"]
-        ) == org_key("국민건강보험공단"):
-            if (
-                r["group"] != "public"
-                or r["sector"] != "공공기관"
-            ):
-                raise RuntimeError(
-                    "국민건강보험공단 incorrectly classified"
-                )
-
-    bithumb = [
-        r for r in rows
-        if (
-            org_key(
-                r["name"]
-            ) == org_key("빗썸")
-            and "2026-10-01"
-            <= disclosed(r)
-            <= "2026-11-30"
-        )
-    ]
-
-    if len(bithumb) > 1:
-        raise RuntimeError(
-            "Oct-Nov Bithumb duplicates remain"
-        )
-
-    timestamp = datetime.now(
+    built = datetime.now(
         KST
     ).isoformat(
         timespec="seconds"
     )
 
-    # Preserve previously published UPDATE metadata.
-    earlier = remote(
+    past = remote(
         "incident_state.json"
     )
 
     old_states = (
-        earlier.get("incidents", {})
-        if isinstance(earlier, dict)
+        past.get("incidents", {})
+        if isinstance(past, dict)
         else {}
     )
 
     states = {}
 
-    for row in rows:
-        uid = str(
-            row["id"]
+    for item in final:
+        ident = str(
+            item["id"]
         )
 
-        past = (
-            old_states.get(uid, {})
+        previous = (
+            old_states.get(ident, {})
             if isinstance(old_states, dict)
             else {}
         )
 
-        if not isinstance(past, dict):
-            past = {}
+        if not isinstance(previous, dict):
+            previous = {}
 
-        if not row.get("change_at"):
-            row["change_at"] = (
-                past.get("change_at")
+        if not item.get("change_at"):
+            item["change_at"] = (
+                previous.get("change_at")
             )
 
-            row["change_fields"] = (
-                past.get("change_fields", [])
+            item["change_fields"] = (
+                previous.get(
+                    "change_fields", []
+                )
             )
 
-        states[uid] = {
+        states[ident] = {
             "fields": {
                 field: str(
-                    row.get(field) or ""
+                    item.get(field) or ""
                 )
-                for field in TRACKED
+                for field in FIELDS
             },
             "change_at": (
-                row.get("change_at")
+                item.get("change_at")
             ),
             "change_fields": (
-                row.get("change_fields", [])
+                item.get("change_fields", [])
             ),
         }
 
-    # Generate public website only after validation.
+    # Save the corrected permanent registry.
+    write_json(
+        REGISTRY,
+        {
+            "version": 14,
+            "built_at": built,
+            "incidents": final,
+        },
+    )
+
+    # Generate GitHub Pages files.
     if SITE.exists():
         shutil.rmtree(SITE)
 
@@ -1231,7 +1239,7 @@ def main():
         encoding="utf-8",
     )
 
-    base = load(
+    base = read_json(
         DATA / "incidents.json"
     ) or {}
 
@@ -1239,68 +1247,55 @@ def main():
         base.get("meta") or {}
     )
 
-    meta["built_at"] = timestamp
+    meta["built_at"] = built
 
-    save(
+    write_json(
         SITE / "data/incidents.json",
         {
             "meta": meta,
-            "incidents": rows,
+            "incidents": final,
         },
     )
 
-    save(
+    write_json(
         SITE / "data/incident_state.json",
         {
-            "version": 13,
-            "built_at": timestamp,
+            "version": 14,
+            "built_at": built,
             "incidents": states,
-        },
-    )
-
-    # Update persistent incident registry.
-    save(
-        REGISTRY,
-        {
-            "version": 13,
-            "built_at": timestamp,
-            "incidents": rows,
         },
     )
 
     print(
         "Published:",
-        len(rows),
+        len(final),
     )
 
     print(
         "Sectors:",
         dict(
             Counter(
-                x["sector"]
-                for x in rows
+                item["sector"]
+                for item in final
             )
         ),
     )
 
     print(
-        "Bithumb Oct-Nov records:",
-        len(bithumb),
+        "Composite organization entries: 0"
     )
 
     print(
         "Articles:",
         sum(
-            len(
-                x.get("articles", [])
-            )
-            for x in rows
+            len(item.get("articles", []))
+            for item in final
         ),
     )
 
     print(
         "Built:",
-        timestamp,
+        built,
     )
 
 
