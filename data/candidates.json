@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-18T22:43+09:00",
+    "last_attempt": "2026-12-19T12:02+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 6,
+    "new_candidates": 8,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -21,7 +21,7 @@
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 34
+        "matching_articles": 36
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
@@ -31,7 +31,7 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 92
+        "matching_articles": 93
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
@@ -41,7 +41,7 @@
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 25
+        "matching_articles": 28
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
@@ -49,14 +49,106 @@
         "matching_articles": 31
       }
     ],
-    "search_last_attempt": "2026-12-18T22:43+09:00",
+    "search_last_attempt": "2026-12-19T12:02+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 1,
+    "search_added": 4,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
   "candidates": [
+    {
+      "id": "d74f8c4a1ca49078",
+      "publisher": "보안뉴스",
+      "title": "동성제약, 개인정보 유출... 랜섬웨어 감염 조사하다 8개월 전 유출도 확인",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148110",
+      "published": "2026-12-19",
+      "priority": "기타",
+      "excerpt": "동성제약에서 고객 개인정보가 유출됐다. 사내 랜섬웨어 감염 사고를 조사하는 과정에서 드러났다. 동성제약은 보유한 고객 개인정보가 유출된 사실을 확인했다고 18일 피해자들에게 공지했다. 이 회사는 14일 사내 파일서버의 랜섬웨어 감염 사실을 확인했다. 이후 조사를 위해 로그를 분석하는 과정에서 약 8개월 전인 4월 21일경 외부에서 권한 없이 파일서버에 접속해 고객 개인정보가 포함된 파일을 내려받은 사실을 파악했다는 설명이다. 현재 정확한 침입 경로와 추가 피해 여부를 조사하고 있다.이번 사고로 이름과 전화번호, 안심번호, 이메일,",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "78770ac65d16cfc2",
+      "publisher": "데일리시큐",
+      "title": "한컴위드 해킹으로 개인정보 2만5,903건 유출…홈페이지·이메일 백업 서버 침해",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210358",
+      "published": "2026-12-19",
+      "priority": "금융관련",
+      "excerpt": "정보보안 전문기업 한컴위드가 외부 해킹 공격으로 홈페이지 서버와 미사용 외부 이메일 백업 서버에 보관돼 있던 개인정보를 유출당한 것으로 확인됐다. 이메일 백업 서버에서 유출된 개인정보는 추가 조사 과정에서 총 2만5,903건으로 늘어났으며, 홈페이지 서버에서도 제품 문의 관련 개인정보 158건이 유출됐다.데일리시큐가 확보한 한컴위드의 개인정보 유출 안내문과 18일 오후 고객들에게 발송한 개별 통지 이메일에 따르면, 공격자는 지난 11월 25일부터 27일 사이 한컴위드의 미사용 외부 이메일 백업 서버에 불법 접근해 일부 이메일 계정의",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1706237905f226e0",
+      "publisher": "데일리시큐",
+      "title": "[단독] AI 비서 ‘피클’, 이용자 금융거래 문서 평문 저장 의혹…개인정보 보호체계 검증 필요",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210357",
+      "published": "2026-12-19",
+      "priority": "금융관련",
+      "excerpt": "국내에서 빠르게 이용자를 늘리고 있는 인공지능 비서 서비스 피클(Pickle)이 이용자의 카드 사용내역과 금융거래 관련 문서를 개별 파일 단위로 암호화하지 않은 채 서버 내 작업 공간에 보관하고 있다는 제보가 데일리시큐에 접수됐다.AI 비서가 이용자를 대신해 각종 업무를 수행하는 과정에서 수집한 금융 관련 문서가 어떤 보안체계 아래 저장·관리되고 있는지에 대한 의문이 제기된 것이다. 특히 로그인 비밀번호나 카드번호 등 인증정보뿐 아니라 AI가 업무 수행 과정에서 내려받은 금융거래 명세서와 임시 파일까지 충분한 보호조치가 적용되고 있",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e80b34d84dee896d",
+      "publisher": "데일리시큐",
+      "title": "저축은행중앙회 광고심의시스템 해킹…회원사 임직원 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210356",
+      "published": "2026-12-19",
+      "priority": "금융관련",
+      "excerpt": "저축은행중앙회의 광고심의시스템이 해킹 공격을 받아 회원사인 저축은행 임직원들의 개인정보가 유출됐다.저축은행중앙회는 지난 11월 28일 광고심의시스템에서 발생한 침해사고와 관련해 12월 18일 회원사에 개인정보 유출 사실을 통지했다.외부 공격자는 회원 계정을 탈취한 뒤 비인가 로그인을 통해 시스템에 접근한 것으로 파악됐다. 해당 시스템은 외부 위탁업체가 유지·관리하는 시스템으로 알려졌다.유출된 개인정보는 △저축은행명 △성명 △부서명 △직함 △아이디(ID) △이메일 주소 △사무실 전화번호 △휴대전화번호 등 총 8개 항목이다. 비밀번호는",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "9efecbe85fd93df4",
+      "publisher": "보안뉴스",
+      "title": "동성제약, 개인정보 유출... 랜섬웨어 감염 조사하다 8개월 전 유출도 확인 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwNHR1cnVTOWh6SEt2NzRyNXp0VlZxeTI1ZWtxRklVbHRmcWdzWVdJVktBZ0pnZ3ZQTkpJR3BwRERtUkRocDVYRmlmc25nQmx4cnJpT3BuQ0JuS29MQjE4T1BHRTlweldSOFln?oc=5",
+      "published": "2026-12-19",
+      "priority": "기타",
+      "excerpt": "동성제약, 개인정보 유출... 랜섬웨어 감염 조사하다 8개월 전 유출도 확인 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "76de29a131843d5a",
+      "publisher": "데일리시큐",
+      "title": "저축은행중앙회 광고심의시스템 해킹…회원사 임직원 개인정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ycFpyRnBPVEI2VldXSDBFaEpkQjNSWEJydnc1c0RNMnM0LTU4YVh4UXkyRHNNdENzQ3ZrLUl4STB6V202VzVOeS1WOXAyUHVJVWI3RklfUGNNVlMtQ2wyT2JjbzNxTDYzRWNIdg?oc=5",
+      "published": "2026-12-19",
+      "priority": "금융관련",
+      "excerpt": "저축은행중앙회 광고심의시스템 해킹…회원사 임직원 개인정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "7a874783aaa117b7",
+      "publisher": "데일리시큐",
+      "title": "한컴위드 해킹으로 개인정보 2만5,903건 유출…홈페이지·이메일 백업 서버 침해 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yQmdIUXpBekN1c0RwVVhCbVRyNjNiWDZBWF9sVWZEaG5UdGRTemxIQ21vU0paLUNYOFpkdWgzd3JEaGVNUW5EQWt1Xy1ka1I0dWNkbVZURUZUdnhaOTQwMjdta21HRURZMnhYaw?oc=5",
+      "published": "2026-12-19",
+      "priority": "금융관련",
+      "excerpt": "한컴위드 해킹으로 개인정보 2만5,903건 유출…홈페이지·이메일 백업 서버 침해 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "f265f1d1668c5acf",
+      "publisher": "데일리시큐",
+      "title": "[단독] AI 비서 ‘피클’, 이용자 금융거래 문서 평문 저장 의혹…개인정보 보호체계 검증 필요 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqMEpPSERiT1VDMmh6N3cxQnQzX3hnbUVfV2QwbUx3M2hGSTlSeHZBQ3I5QXpPMkpUdExOeUlqNDIyZXFiRDR6ODNfdHEtd0hpQ2dVR3FQN2QyS0RxOXZPRllYRG85RlYyT1BiZg?oc=5",
+      "published": "2026-12-19",
+      "priority": "금융관련",
+      "excerpt": "[단독] AI 비서 ‘피클’, 이용자 금융거래 문서 평문 저장 의혹…개인정보 보호체계 검증 필요 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
     {
       "id": "f5a99444b9ed64e3",
       "publisher": "데일리시큐",
@@ -4041,6 +4133,17 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "11cf6beb869883c1",
+      "publisher": "구글뉴스 검색",
+      "title": "법무부 전자여행허가 홈페이지 해킹… 외국인 1만2000명 정보 유출 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbXVCNmZmcVhieXJGZENON2phVm5jamtySjd2Y3N3MGpKWmJaOUJWTUhneDFXVENFbERXOHFqZEVHWjkwMWlHcVBUZUpBLUNkLTlpUVRSNDNvd2NiNUZfblgyZEF5bHpLUnQzS0MtcXo0M2VIYTVwY2tDUmM0SFhDcjFkVU5hREU?oc=5",
+      "published": "2026-12-14",
+      "priority": "금융관련",
+      "excerpt": "법무부 전자여행허가 홈페이지 해킹… 외국인 1만2000명 정보 유출 조선일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "7045aa455f660ff3",
       "publisher": "보안뉴스",
       "title": "클라우드플레어, 저작권 차단 명령에 벨기에에서 1.1.1.1 철수",
@@ -5791,6 +5894,28 @@
       "published": "2026-12-12",
       "priority": "기타",
       "excerpt": "풀무원 뚫리자 “집 현관문도 불안”…57만명 개인정보 유출 마이데일리",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "64c35db049428795",
+      "publisher": "구글뉴스 검색",
+      "title": "공동현관 비밀번호까지 털렸다…풀무원 고객 개인정보 유출 - 월간조선",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42TjZ2MUliQ0l1d19sTTRab0IyNjRSTkxicjBnNEZ5dmpZQ2JVZkotOTZYWHVWZ0k1aDdTekNuNU9YX0pDVHd4cGM5OWtUa1NWRG9FdWxVSFhFWl9BTlNvZFhkVzBWaHVzWkNNZA?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "공동현관 비밀번호까지 털렸다…풀무원 고객 개인정보 유출 월간조선",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "8f0a77ad5751f1c0",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원 고객정보 유출…주거 보안까지 파고든다 - 뉴스웍스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jbTJIS0lRUTRzVnQ5cUYxak44aGZCa1c0RnpDUFN3ejJHT0pjTzRUUmNUUjd2Y3p1aHpRSWZMMHNBTExRVlJVZV9KTXVaazJWb3gwQWp6M0l2cXdPQWkwUHRqcVdZWXBVc0ZBLXNmb9IBc0FVX3lxTE1XZXpxM055WmRlNThERHZUMDQzSlpTa0JiRHJoRHQ3dzF5dS1zMF9nbnZMTnRka1pySmU1Tko3UUhqVE1VWXJVNXRRUW9zV2p0VVNBTjBSR01RZDExLW50a3NVMFVMUjdPR09hLVNmZTBBR3M?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "풀무원 고객정보 유출…주거 보안까지 파고든다 뉴스웍스",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -19100,6 +19225,17 @@
       "publisher": "데일리시큐",
       "title": "[이슈] 랜섬웨어 조직 '하이플록' \"삼성그룹, 1TB 탈취·내부 시스템 암호화\" 주장...최근 반복적으로 보안이슈 발생하는 삼성",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=209659",
+      "published": "",
+      "priority": "기타",
+      "excerpt": "",
+      "review_status": "검토 대기",
+      "discovery_method": "데일리시큐 최근 기사 목록"
+    },
+    {
+      "id": "4713442548f0fc18",
+      "publisher": "데일리시큐",
+      "title": "클라우드 관리기업 옵스나우 해킹…고객정보와 AWS·Azure·GCP 연동 정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209911",
       "published": "",
       "priority": "기타",
       "excerpt": "",
