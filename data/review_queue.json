@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T12:02+09:00",
-    "candidate_count": 1652,
+    "generated_at": "2026-12-19T12:39+09:00",
+    "candidate_count": 1653,
     "counts": {
       "보험업권 검토": 24,
       "금융권 검토": 209,
       "공공기관 검토": 87,
-      "기타 검토": 1332
+      "기타 검토": 1333
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -14304,6 +14304,23 @@
       "keyword_evidence": [
         "유출",
         "고객정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "dc5d269565d88fdd",
+      "published": "2026-12-12",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 풀무원 유출 정보 57만명분…휴면 회원도 39만명 포함 - www.dt.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xZ2V5UmdvYlhjblJoWjR6YmM3RkdXbjVkQ3JlTXJNZm0xdjd4Rnd4Q2FIZFlneHJmRklCSHBobXdQcVFDYm9OTE9ObDBkQQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."

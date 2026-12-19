@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-19T12:02+09:00",
+    "last_attempt": "2026-12-19T12:39+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 8,
+    "new_candidates": 1,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -36,7 +36,7 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 90
+        "matching_articles": 91
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
@@ -49,10 +49,10 @@
         "matching_articles": 31
       }
     ],
-    "search_last_attempt": "2026-12-19T12:02+09:00",
+    "search_last_attempt": "2026-12-19T12:39+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 4,
+    "search_added": 0,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -5916,6 +5916,17 @@
       "published": "2026-12-12",
       "priority": "기타",
       "excerpt": "풀무원 고객정보 유출…주거 보안까지 파고든다 뉴스웍스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "dc5d269565d88fdd",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 풀무원 유출 정보 57만명분…휴면 회원도 39만명 포함 - www.dt.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xZ2V5UmdvYlhjblJoWjR6YmM3RkdXbjVkQ3JlTXJNZm0xdjd4Rnd4Q2FIZFlneHJmRklCSHBobXdQcVFDYm9OTE9ObDBkQQ?oc=5",
+      "published": "2026-12-12",
+      "priority": "기타",
+      "excerpt": "[속보] 풀무원 유출 정보 57만명분…휴면 회원도 39만명 포함 www.dt.co.kr",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },

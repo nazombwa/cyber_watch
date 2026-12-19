@@ -1,7 +1,39 @@
 {
-  "version": 15,
-  "built_at": "2026-12-19T12:02:57+09:00",
+  "version": 16,
+  "built_at": "2026-12-19T12:39:59+09:00",
   "incidents": [
+    {
+      "id": "manual-savings-bank-federation-20261218",
+      "incident_key": "savings-bank-federation-ad-review-20261128",
+      "name": "저축은행중앙회",
+      "group": "finance",
+      "sector": "기타금융",
+      "occurred": "2026-11-28",
+      "disclosed": "2026-12-18",
+      "updated": "2026-12-18",
+      "size": "알 수 없음",
+      "affected": "광고심의시스템 이용 회원사 임직원",
+      "cause": "광고심의시스템 회원 계정 탈취 및 비인가 접속",
+      "summary": "2026년 11월 28일 광고심의시스템 침해. 12월 18일 회원사에 개인정보 유출 사실을 통지. 유출 항목은 소속 저축은행명, 성명, 부서명, 직함, 아이디, 이메일 및 전화번호 등이며 피해 인원은 조사 중.",
+      "status": "유출 사실 보도 확인 · 피해 규모 조사 중",
+      "verified_seed": true,
+      "articles": [
+        {
+          "publisher": "뉴스1",
+          "title": "저축은행중앙회 광고심의시스템도 해킹…유출 규모 조사 중",
+          "date": "2026-12-18",
+          "url": "https://www.news1.kr/finance/general-finance/6392107"
+        },
+        {
+          "publisher": "데일리시큐",
+          "title": "저축은행중앙회 광고심의시스템 해킹…회원사 임직원 개인정보 유출",
+          "date": "2026-12-19",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210356"
+        }
+      ],
+      "change_at": null,
+      "change_fields": []
+    },
     {
       "id": "news-cf854f1853242936",
       "name": "상상인플러스저축은행",
