@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T12:39+09:00",
-    "candidate_count": 1653,
+    "generated_at": "2026-12-19T14:08+09:00",
+    "candidate_count": 1660,
     "counts": {
       "보험업권 검토": 24,
-      "금융권 검토": 209,
+      "금융권 검토": 210,
       "공공기관 검토": 87,
-      "기타 검토": 1333
+      "기타 검토": 1339
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -1531,6 +1531,29 @@
       ],
       "keyword_evidence": [
         "해킹"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "632f5a2f6748e364",
+      "published": "2026-12-14",
+      "publisher": "구글뉴스 검색",
+      "title": "NHN클라우드 해킹 여파 확산…페이코·티딜 이어 기아샵도 정보 유출 - 바이라인네트워크",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QZnZXVDlYYXZpNnBDR0VRLXY3Y3c4Tm5WLVdidkxSTzRTLTFJVlJSZGlIQmJleF9VSDgtRUVac0lHUHQ2dkVKODBiVHprZk0?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [
+        {
+          "name": "NHN페이코",
+          "category": "전자금융업 관련"
+        }
+      ],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
@@ -6852,6 +6875,120 @@
       "suggested_action": "신규 사고 여부 검토",
       "possible_existing_incidents": [],
       "keyword_evidence": [
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "446e0ca18e192a25",
+      "published": "2026-12-19",
+      "publisher": "데일리시큐",
+      "title": "서울대 텝스(TEPS) 홈페이지 해킹…회원 개인정보 유출, 서비스 중단",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210361",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "e4e7131e22acab93",
+      "published": "2026-12-19",
+      "publisher": "데일리시큐",
+      "title": "농협몰 해킹으로 고객 개인정보 유출…카드번호·CVC·계좌번호까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210360",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "afb64fc9b05c151c",
+      "published": "2026-12-19",
+      "publisher": "데일리시큐",
+      "title": "키스톤시큐리티, 美 캘리포니아주 상원의원 연말 행사 초청…현지 사업 협력 모색",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210359",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "개인정보",
+        "정보 노출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "c08c0dedcc728897",
+      "published": "2026-12-19",
+      "publisher": "구글뉴스 검색",
+      "title": "美 퀘스트 다이애그노스틱스, 개인정보 유출 피해자 245만명 달해 - 메디컬투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBocl9WWHEtV1laREEwNXA4YlU1TW9rR01DMFdnbGVDSXJfQ0QtU0VOa1lJVDU5Qkh1Y0J6eVR1eHZWTU5JNklCRkVTZ21HUHFLTTVwSzJwR1VpTHlHU2hBTjl0cWFwRmswQklLag?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "d4573cb0ba56739d",
+      "published": "2026-12-19",
+      "publisher": "데일리시큐",
+      "title": "서울대 텝스(TEPS) 홈페이지 해킹…회원 개인정보 유출, 서비스 중단 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoNWhHbUVMVXJPOE5vYi1qbUpKNlZMUHBjWG05YUt0SEtGd0V5NnVSM05UMURkaHBaT0hNcW0zSjBHeUl2al9DeEE4dk9yX1Zlc0lMeU5raGpKTlBNVEQ0R3EzYTVFaGFra3BISg?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "563e149984131a8f",
+      "published": "2026-12-19",
+      "publisher": "데일리시큐",
+      "title": "농협몰 해킹으로 고객 개인정보 유출…카드번호·CVC·계좌번호까지 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yNTNxbnpRX0lZWFNNYlY5SVgxMC1nS2xRekM2RWcwVjE4dDlub0QtUjQ0SzN1aWI1Q1NIdjZxUlY3aUdJS0FfYklfTjc3eXd6Rm80aDBZZDdKdndWOFUta2lMbl84bXVZMXZ5dQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
         "개인정보"
       ],
       "verification": "미검증",

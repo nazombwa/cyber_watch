@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-19T12:39+09:00",
+    "last_attempt": "2026-12-19T14:08+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 1,
+    "new_candidates": 5,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -21,7 +21,7 @@
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 36
+        "matching_articles": 39
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
@@ -36,23 +36,23 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 91
+        "matching_articles": 90
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 28
+        "matching_articles": 27
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 31
+        "matching_articles": 29
       }
     ],
-    "search_last_attempt": "2026-12-19T12:39+09:00",
+    "search_last_attempt": "2026-12-19T14:08+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 0,
+    "search_added": 2,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -145,6 +145,74 @@
       "published": "2026-12-19",
       "priority": "금융관련",
       "excerpt": "[단독] AI 비서 ‘피클’, 이용자 금융거래 문서 평문 저장 의혹…개인정보 보호체계 검증 필요 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "446e0ca18e192a25",
+      "publisher": "데일리시큐",
+      "title": "서울대 텝스(TEPS) 홈페이지 해킹…회원 개인정보 유출, 서비스 중단",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210361",
+      "published": "2026-12-19",
+      "priority": "금융관련",
+      "excerpt": "서울대학교 텝스관리위원회가 운영하는 영어능력평가시험 텝스(TEPS) 홈페이지가 해킹 공격을 받아 회원 개인정보가 유출됐다. 텝스관리위원회는 홈페이지 서비스를 일시 중단하고 사고 원인과 피해 범위 조사에 나섰다.텝스관리위원회는 19일 개인정보 유출 관련 안내를 통해 지난 14일 오전 0시 17분부터 16일 오전 10시 30분까지 외부의 비정상적인 접근 및 공격으로 회원 개인정보가 유출됐다고 밝혔다.위원회가 침해사고를 인지한 시점은 17일 오후 3시경이다.유출된 개인정보 항목은 ▲회원 아이디 ▲성명 ▲생년월일 ▲휴대전화번호 ▲회원가입",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e4e7131e22acab93",
+      "publisher": "데일리시큐",
+      "title": "농협몰 해킹으로 고객 개인정보 유출…카드번호·CVC·계좌번호까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210360",
+      "published": "2026-12-19",
+      "priority": "금융관련",
+      "excerpt": "농협의 온라인 쇼핑 플랫폼 농협몰(NH싱씽몰)이 외부 해킹 공격으로 고객 개인정보가 유출되는 사고를 당했다. 유출됐거나 유출 가능성이 있는 정보에는 회원 기본정보뿐 아니라 신용카드 번호와 유효기간, 카드 보안코드(CVC), 계좌번호, 농식품바우처 관련 정보까지 포함된 것으로 파악됐다.농협몰은 지난 15일 홈페이지에 ‘개인정보 유출등 사실 및 사과문’을 게시하고 외부의 불법적인 시스템 접근으로 일부 고객의 개인정보가 유출된 사실을 확인했다고 밝혔다.농협몰에 따르면 침해사고는 지난 12월 10일 오후 8시 10분 발생했다. 구체적인 공",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "afb64fc9b05c151c",
+      "publisher": "데일리시큐",
+      "title": "키스톤시큐리티, 美 캘리포니아주 상원의원 연말 행사 초청…현지 사업 협력 모색",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210359",
+      "published": "2026-12-19",
+      "priority": "기타",
+      "excerpt": "정보보안 전문기업 키스톤시큐리티가 지난 12월 2일(현지시간) 미국 캘리포니아주 오렌지카운티 어바인시에서 열린 캘리포니아주 상원의원의 크리스마스 오픈하우스 행사에 초청받았다.키스톤시큐리티는 이번 행사를 계기로 현지 네트워크를 확대하고 개인정보 노출 위험 점검 솔루션인 ‘프라이버시 스캔(Privacy Scan)’을 중심으로 미국 내 사업 협력 기회를 모색할 계획이다.최근 미국에서는 피싱과 사칭 등 사이버 범죄 피해가 증가하는 가운데 생성형 인공지능(AI) 도입에 따른 개인정보 노출 위험도 기업의 주요 보안 과제로 부상하고 있다.미국",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c08c0dedcc728897",
+      "publisher": "구글뉴스 검색",
+      "title": "美 퀘스트 다이애그노스틱스, 개인정보 유출 피해자 245만명 달해 - 메디컬투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBocl9WWHEtV1laREEwNXA4YlU1TW9rR01DMFdnbGVDSXJfQ0QtU0VOa1lJVDU5Qkh1Y0J6eVR1eHZWTU5JNklCRkVTZ21HUHFLTTVwSzJwR1VpTHlHU2hBTjl0cWFwRmswQklLag?oc=5",
+      "published": "2026-12-19",
+      "priority": "기타",
+      "excerpt": "美 퀘스트 다이애그노스틱스, 개인정보 유출 피해자 245만명 달해 메디컬투데이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d4573cb0ba56739d",
+      "publisher": "데일리시큐",
+      "title": "서울대 텝스(TEPS) 홈페이지 해킹…회원 개인정보 유출, 서비스 중단 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoNWhHbUVMVXJPOE5vYi1qbUpKNlZMUHBjWG05YUt0SEtGd0V5NnVSM05UMURkaHBaT0hNcW0zSjBHeUl2al9DeEE4dk9yX1Zlc0lMeU5raGpKTlBNVEQ0R3EzYTVFaGFra3BISg?oc=5",
+      "published": "2026-12-19",
+      "priority": "금융관련",
+      "excerpt": "서울대 텝스(TEPS) 홈페이지 해킹…회원 개인정보 유출, 서비스 중단 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "563e149984131a8f",
+      "publisher": "데일리시큐",
+      "title": "농협몰 해킹으로 고객 개인정보 유출…카드번호·CVC·계좌번호까지 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yNTNxbnpRX0lZWFNNYlY5SVgxMC1nS2xRekM2RWcwVjE4dDlub0QtUjQ0SzN1aWI1Q1NIdjZxUlY3aUdJS0FfYklfTjc3eXd6Rm80aDBZZDdKdndWOFUta2lMbl84bXVZMXZ5dQ?oc=5",
+      "published": "2026-12-19",
+      "priority": "금융관련",
+      "excerpt": "농협몰 해킹으로 고객 개인정보 유출…카드번호·CVC·계좌번호까지 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -4140,6 +4208,17 @@
       "published": "2026-12-14",
       "priority": "금융관련",
       "excerpt": "법무부 전자여행허가 홈페이지 해킹… 외국인 1만2000명 정보 유출 조선일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "632f5a2f6748e364",
+      "publisher": "구글뉴스 검색",
+      "title": "NHN클라우드 해킹 여파 확산…페이코·티딜 이어 기아샵도 정보 유출 - 바이라인네트워크",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QZnZXVDlYYXZpNnBDR0VRLXY3Y3c4Tm5WLVdidkxSTzRTLTFJVlJSZGlIQmJleF9VSDgtRUVac0lHUHQ2dkVKODBiVHprZk0?oc=5",
+      "published": "2026-12-14",
+      "priority": "금융관련",
+      "excerpt": "NHN클라우드 해킹 여파 확산…페이코·티딜 이어 기아샵도 정보 유출 바이라인네트워크",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
