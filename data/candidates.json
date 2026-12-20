@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-20T13:56+09:00",
+    "last_attempt": "2026-12-21T08:21+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 36,
+    "new_candidates": 21,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -16,43 +16,49 @@
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 31
+        "matching_articles": 32
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 43
+        "matching_articles": 41
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 20
+        "matching_articles": 18
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 59
+        "matching_articles": 51
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 59
+        "matching_articles": 53
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 33
+        "matching_articles": 28
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 27
+        "matching_articles": 25
       }
     ],
-    "search_last_attempt": "2026-12-20T13:56+09:00",
-    "search_requests_succeeded": 4,
-    "search_errors": [],
-    "search_added": 20,
+    "search_last_attempt": "2026-12-21T08:21+09:00",
+    "search_requests_succeeded": 3,
+    "search_errors": [
+      {
+        "publisher": "데일리시큐",
+        "period": "2026-12-19..2026-12-22",
+        "error": "HTTP Error 429: Too Many Requests"
+      }
+    ],
+    "search_added": 6,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -224,6 +230,243 @@
       "published": "2026-12-20",
       "priority": "기타",
       "excerpt": "탈잉, 외부 서비스 해킹으로 회원 101명 개인정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "1f4f33fc1db6be4e",
+      "publisher": "보안뉴스",
+      "title": "한수원, 시스템 침해로 임직원 1만7000명 정보 유출... 전자조달 시스템 인증 취약점 노려",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148117",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "원자력과 수력 발전 등 사업을 하는 공기업 한국수력원자력이 사이버 공격을 당해 직원 1만7000명의 개인정보가 유출됐다.전국 원자력발전소 등 제어망은 외부와 분리돼 있어 별다른 피해가 없다는 설명이다. 20일 한수원에 따르면, 17일 오후 7시50분께 정부 요청에 따라 긴급 보안 긴급 점검을 하다 전자조달 웹페이지 시스템의 인증 취약점을 통해 해커가 직원 정보를 조회한 사실이 확인됐다.정보 유출은 12일 오전 8시43분께 발생한 것으로 파악됐다. 이 사고로 한수원 전현직 임직원 약 1만7000명의 이름과 사번, 소속 부서 등의 정보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "161d030157c29e68",
+      "publisher": "보안뉴스",
+      "title": "보름 사이에 수정 공지 6번... 웅진씽크빅 개인정보 유출 어디까지?",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148115",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "웅진씽크빅 일부 서비스에 대한 침해와 개인정보 유출이 일어난 가운데,추가적으로 10개 시스템과 서비스에서도 침해 사실이 확인됐다. 웅진씽크빅은 19일 저녁 △웅진주니어 사이트 △브랜드 사이트 내 자료 다운로드·교사 모집 △기업 사이트 내 증명서 다운로드 △단행본 저자거리·창작자 정산 △AS 관련 웹사이트 △웅진씽크빅 인사정보(추가) △내부 관리자 사이트 △고객 이메일 발송 이력 등 10개 시스템과 서비스에서 개인정보가 유출됐다고 공지했다. 단행본 저자거리 사이트에서는 이름과 생년월일, 주소, 암호화된 주민등록번호 및 사업자번호, 계",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "9b1f4bbbec9e9cc8",
+      "publisher": "데일리시큐",
+      "title": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210382",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "일본 전국 서점 네트워크와 연계된 온라인 도서 판매 플랫폼 이혼(e-hon)이 외부 해킹 공격을 받아 약 300만명의 회원정보가 유출됐을 가능성이 있는 것으로 확인됐다.e-hon 운영사인 일본 대형 출판물 유통기업 도한(TOHAN)은 12월 18일 공식 공지를 통해 외부인의 무단 접근으로 회원정보가 추출된 흔적을 확인했다고 밝혔다.지난 12월 14일 발생한 이번 침해사고로 유출 가능성이 있는 개인정보는 회원 이름, 주소, 전화번호, 생년월일, 성별, 이메일, 로그인 비밀번호 등이다.현재까지 파악된 잠재적 피해 대상은 약 300만명으",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "aae8e03660724744",
+      "publisher": "데일리시큐",
+      "title": "일본 도쿄전력 위탁 법률사무소 해킹…핵물질 방호 조사 대상자 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210381",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "일본 도쿄전력홀딩스(TEPCO)가 업무를 위탁한 법률사무소의 해킹 사고로 핵물질 방호 관련 독립검증위원회의 설문조사 대상자 개인정보가 유출됐다.도쿄전력은 12월 18일 공식 공지를 통해 업무 위탁업체인 나가시마·오노·츠네마츠 법률사무소의 일부 시스템이 외부 공격을 받아 자사 직원과 퇴직자 등의 개인정보가 유출됐다고 밝혔다.유출된 정보는 도쿄전력이 2021년 6월 설치한 ‘핵물질 방호에 관한 독립검증위원회’가 같은 해 7월부터 8월까지 진행한 설문조사 대상자의 이름과 이메일이다. 설문 응답 내용의 유출은 확인되지 않았으며 전체 피해",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "37fd8bb0e547bd51",
+      "publisher": "데일리시큐",
+      "title": "일본 가전유통 대기업 노지마 해킹…고객정보 최대 1,848만건 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210380",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "일본 대형 가전제품 유통기업 노지마(Nojima)가 해킹 공격을 받아 최대 1,848만건의 고객정보와 직원 398명의 개인정보가 유출됐다.노지마는 12월 18일 공식 공지를 통해 지난 16일 내부 데이터 분석 시스템에 대한 외부인의 비인가 접근을 탐지하고 즉시 접속을 차단했으며, 17일 조사 과정에서 개인정보 유출 사실을 확인했다고 밝혔다.유출된 고객정보는 노지마 모바일 회원의 ▲이메일 ▲생년월일 ▲성별 ▲우편번호 및 일부 주소 ▲포인트카드 번호 등이다. 고객의 이름과 전화번호, 상세 주소, 신용카드 정보, 로그인 비밀번호는 유출",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "32d955f6183e3575",
+      "publisher": "데일리시큐",
+      "title": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210379",
+      "published": "2026-12-20",
+      "priority": "금융관련",
+      "excerpt": "일본 대형 할인점 돈키호테(Don Quijote)를 운영하는 팬퍼시픽 인터내셔널 홀딩스(PPIH)의 전자결제 서비스가 해킹을 당해 대규모 개인정보가 유출됐다. 유출 정보에는 고객의 이름과 연락처뿐만 아니라 여권번호, 신용카드 번호, 은행 계좌번호 등도 포함됐다.PPIH와 금융서비스 계열사는 12월 18일 공식 공지를 통해 전자화폐 서비스 마지카(majica)의 서버가 외부 공격을 받아 고객 상담 기록과 회원정보, 거래업체 정보 일부가 유출됐다고 밝혔다. 고객 상담 기록과 관련한 피해 규모는 총 74만8,515건으로 파악됐다. ◆ 여",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "cf7365164adc6018",
+      "publisher": "구글뉴스 검색",
+      "title": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oNjFuUzg4M3k2eEowNlRIQzVwdkZkVkpXa2hCcjUyb0l5bHVaSnZnN2oyOUIzelhJcDNDLTJFcmVIOFJ1UXNvRHc4ZXhjRU05WHJZTjVSMEJMaVRuZGpwV2JQRlgzRnRZMklwaQ?oc=5",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2c11e1cc42c4719a",
+      "publisher": "구글뉴스 검색",
+      "title": "산업인력공단 NCS 홈페이지 해킹…8만명 개인정보 유출 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQUZGZ0YzWjFTUjJwS2o4Z1VEdVZ5d3dzdnZjRHZBaExPdGwzbDFHSGNVSFJGVHNNM0NHVHZRYnZCSXNnclVJcHYxZGJKVWdwWG5vQTZsZEJNbGtCejc1SmgzdlJXcWM3Ujdma3o5VjgzVHdIY2pBUHhVcjZra1hQdA?oc=5",
+      "published": "2026-12-20",
+      "priority": "금융관련",
+      "excerpt": "산업인력공단 NCS 홈페이지 해킹…8만명 개인정보 유출 이데일리",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7e5f5162500a0cb7",
+      "publisher": "구글뉴스 검색",
+      "title": "한수원 임직원·퇴직자 1.7만명 개인정보 유출…\"원전 제어망은 이상無\" - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HNC1WZ004V2EtNW51MVE3VmVVbkI2NmF2Tkt2RlY2MzlSdnU5SzBGcTEzbFJSVV9NY3IwWnpybGU5SFBGUWRKR2JFRlFuWWQ3LUxwWlltUlFHTWRoX0x6NdIBeEFVX3lxTFBQeHlpb01QaVotZHowNTQ4ZUw5X1VkRlpNSXZhOTFPUDZPeE9NNmppS0pYUmFnNmNEd2hOMzJZUGc2X180cWRFSHJiV1ZPdHZGZHpjU0NCUTB0ajBDeUk0eE9vLThxOU9QcEQwMmhOYkdZZURuZGxUeQ?oc=5",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "한수원 임직원·퇴직자 1.7만명 개인정보 유출…\"원전 제어망은 이상無\" 뉴시스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0605f299a619d682",
+      "publisher": "구글뉴스 검색",
+      "title": "\"이름·생년월일·주소까지 털렸다\"…NCS·직무능력은행 8만명 정보 유출 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DMXZmQ2VGenhEMXAyUFhVbXhNaGFQeEZic3dQeTNTem9ZVlR5aF9QY3VwY2o5d0thTno3UTgyakV6MXM0dWVnalA2XzcxZUZ3SlpVS3g5cVd1aXk1eDZsTGRtWmZkaHNGckln0gFwQVVfeXFMTnFDOUU0NmhPeElsUldlc29TMzJkZjFQNk1HTjhCZXdWRHMxTVM4WC13M3VsRXBlNWVIOVlWOS13SXEtb1pCNm16aTZYeWdSOGRWQXFYVnZ5ZUdzeVZxVE5UcEEwakZ5WlZlNG9aZm9wTw?oc=5",
+      "published": "2026-12-20",
+      "priority": "금융관련",
+      "excerpt": "\"이름·생년월일·주소까지 털렸다\"…NCS·직무능력은행 8만명 정보 유출 머니투데이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1c9c8a81cf584289",
+      "publisher": "구글뉴스 검색",
+      "title": "산업인력공단 개인정보 유출, 8만839명 피해…내 정보도 포함됐나 - CBC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xUmdCc2diSWhQMVRoMUhhUkF4SzJHTE5ubXpkX1pVLUJNOWl3S3Zvbzc0bjdCQUt3Vm94bndmWncwSWkzcnR3YzRpVGdhY1Bfc2FzZzM3QmVVdEtUd2xBUFJGQkZma0ht?oc=5",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "산업인력공단 개인정보 유출, 8만839명 피해…내 정보도 포함됐나 CBC뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d9e3580a77bdcd59",
+      "publisher": "구글뉴스 검색",
+      "title": "산업인력공단 8만여명 정보유출…이름·생년월일·주소 등 9개 항목 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiQ2hPWTA4RjhfOHFSRm4tZVBFV3hsOEZ3bnprRW03cUhUTzJRSFZDNzU2a1V3MnNzanVjSDlibXVicjN4dTBuWlFDTDRqUW9wQ2ppcWx5STJXUGFaR3hnMdIBeEFVX3lxTE93VDVHQmdWWmVYZ2szamVUNmVXSzhTQVMtYVhvSjBwT01wT1BGWFZEa0lrdlREcU00MHFFSzYzUl9HTDlFUFFzM3Y1RWloXzVrODVYX0psLUxUa19tY2prQWExQ1VMeWgtellrWVRVcUJ4ZnZMZnpoRg?oc=5",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "산업인력공단 8만여명 정보유출…이름·생년월일·주소 등 9개 항목 뉴시스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "21d08132032f5ce8",
+      "publisher": "구글뉴스 검색",
+      "title": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OVDRhVWtEbFFSeHRDUEFPZmFNcXlrc1J5Y1Q2ZXBNYmpkTjZJZFpBU18yV05leEJ6NmVuN3ZJdGNFa3JqeGVMWnF5Q1U3NV9DNld1bFI5NWFlRmhyQ3lCejhoUUJzVDRWV3VFYQ?oc=5",
+      "published": "2026-12-20",
+      "priority": "금융관련",
+      "excerpt": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e498cbb9bc3750f5",
+      "publisher": "구글뉴스 검색",
+      "title": "일본 가전유통 대기업 노지마 해킹…고객정보 최대 1,848만건 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10RllfX3ZmU3RXUUM0NkxXZHhTNlRENG9QTUZ1Q2ZWenR3OXJPYkpKMlVGUHphM1QwTExZTm1zTm5zZ2FpZXQ1MFVpOC1NYUJPTzRGNXdpNHUwWmxjR1RTaDJQS3dDLWF6NnpRQw?oc=5",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "일본 가전유통 대기업 노지마 해킹…고객정보 최대 1,848만건 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "92a55cc7776cb40a",
+      "publisher": "구글뉴스 검색",
+      "title": "우체국 개인정보 유출 73만건…이름·주소·전화번호 등 - JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41M0l3c1h6OXdNUGktRU9BMFI4aV9EQjI1QUtialVMSzhLejV1d29GZU9QcmdYd3pvcGVfdUREWnNIenp6dGxuNHBOaFMzQXU0a2F6MkN3T3hNOTNhclhKWUVkQVE3aTQ5blE?oc=5",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "우체국 개인정보 유출 73만건…이름·주소·전화번호 등 JTBC",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "8f274f76bd90d377",
+      "publisher": "보안뉴스",
+      "title": "한수원, 시스템 침해로 임직원 1만7000명 정보 유출... 전자조달 시스템 인증 취약점 노려 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45d2puZzhCTGxXR0taaC0xYmZYVkdMMHk3RDc5MjgwblJleFlJVnl5ODFNQ1EtdlExMDlnMGpoNldnUHNKNm1GeUNHbHpRRmFkNHFBa0RaZmVPbHRPNzJ1Z1lhVlNoRlBxeGI0?oc=5",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "한수원, 시스템 침해로 임직원 1만7000명 정보 유출... 전자조달 시스템 인증 취약점 노려 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "23ddfe78e15e01f0",
+      "publisher": "보안뉴스",
+      "title": "보름 사이에 수정 공지 6번... 웅진씽크빅 개인정보 유출 어디까지? - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tLW5jVWJVcXp1cE1sN0tUckpqelMwS3ptUEVrSG81R3M0UTFDRFdjR3lYejlNWEh1SnZLQlRfakhuRW12bGRRbFlNeHc3N1JoT2wtTnhsdm95MTlOYWpMS0dTbGJ2UW42eEpB?oc=5",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "보름 사이에 수정 공지 6번... 웅진씽크빅 개인정보 유출 어디까지? 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "390668aeb3ede913",
+      "publisher": "데일리시큐",
+      "title": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oNjFuUzg4M3k2eEowNlRIQzVwdkZkVkpXa2hCcjUyb0l5bHVaSnZnN2oyOUIzelhJcDNDLTJFcmVIOFJ1UXNvRHc4ZXhjRU05WHJZTjVSMEJMaVRuZGpwV2JQRlgzRnRZMklwaQ?oc=5",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "ef7e6bdf0229af29",
+      "publisher": "데일리시큐",
+      "title": "일본 도쿄전력 위탁 법률사무소 해킹…핵물질 방호 조사 대상자 개인정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95Tkt2aXZicTZDOWVoUlVTTzZzOWd0UGVjRVFWeU9fWXZNWkFfSTRTNzNtQUxpVEM3U2szS3ZKNUxQN3ZCX1F5Y09XQUhNS2dBU1gyYjRodzk0Tl9PZ05hMUQ5bF8zMTJldGltMQ?oc=5",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "일본 도쿄전력 위탁 법률사무소 해킹…핵물질 방호 조사 대상자 개인정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "ab5fc7cf3cb1e5ec",
+      "publisher": "데일리시큐",
+      "title": "일본 가전유통 대기업 노지마 해킹…고객정보 최대 1,848만건 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10RllfX3ZmU3RXUUM0NkxXZHhTNlRENG9QTUZ1Q2ZWenR3OXJPYkpKMlVGUHphM1QwTExZTm1zTm5zZ2FpZXQ1MFVpOC1NYUJPTzRGNXdpNHUwWmxjR1RTaDJQS3dDLWF6NnpRQw?oc=5",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "일본 가전유통 대기업 노지마 해킹…고객정보 최대 1,848만건 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "907721fdfc5b4f86",
+      "publisher": "데일리시큐",
+      "title": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OVDRhVWtEbFFSeHRDUEFPZmFNcXlrc1J5Y1Q2ZXBNYmpkTjZJZFpBU18yV05leEJ6NmVuN3ZJdGNFa3JqeGVMWnF5Q1U3NV9DNld1bFI5NWFlRmhyQ3lCejhoUUJzVDRWV3VFYQ?oc=5",
+      "published": "2026-12-20",
+      "priority": "기타",
+      "excerpt": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -3803,6 +4046,17 @@
       "discovery_method": "RSS"
     },
     {
+      "id": "71ba14adf9321450",
+      "publisher": "구글뉴스 검색",
+      "title": "법무부 홈피서 외국인 1.2만명 정보 유출 - 세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1id1ItMkJvNmtXcFlsd0VCb0hMMjVKbHlXYWhwcUhGVGFTR0hMUmlyZV9jSzZlR0tvRjdFQk9mdkxVMlBRTndJc0xocjBxZlNwd202RE9nMHo?oc=5",
+      "published": "2026-12-15",
+      "priority": "기타",
+      "excerpt": "법무부 홈피서 외국인 1.2만명 정보 유출 세계일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "09a6728008a4dbf4",
       "publisher": "보안뉴스",
       "title": "[NHN클라우드 해킹] 기아샵·티딜·NHN페이코 ‘해킹 도미노’... 12월14일 현황",
@@ -4844,6 +5098,50 @@
       "published": "2026-12-14",
       "priority": "기타",
       "excerpt": "AI데이터센터 해킹 일파만파...기아·SKT도 뚫렸다 kmjournal",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "13aef3fc8f024f64",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원, 공식 온라인몰 외부 불법 접근 확인...고객 57만명 개인정보 유출 - 뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ETXcwb212aWJTTW1wczF3THFjbTB2THAtNUNSVXJwZ0tULXRGNjRIdzF1VzJIU21FdlRyWk9fb2VCWWl3V3UwY1NjTEVEdVNVYi0xMG1STkNubzQ?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "풀무원, 공식 온라인몰 외부 불법 접근 확인...고객 57만명 개인정보 유출 뉴스투데이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "05dd4c62ad03fe42",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원, 57만명 개인정보 유출 - 일요주간",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tZTdjNGY2OVA4dTkzejBHLWlQRzAtZmNiQS1IQm5YV1FGM1BnX3JfZERiajVnUWxrenpyNXQyUmV4a3pwNzZkM29mdk1pbHBYNHVveDdMc0IwdVZhRXl0VE0yVHYzQ3ZTSXE3aEt0VmEySnc5TkJscNIBckFVX3lxTE0yZHp1dlJ5Z0YyTmlISzZzdWl4cUUzendnbFZaZGlNTXp6bTNOYlhJS0sxQm9OWVVLYjBwY0FoNmlRVkdCS283TW1obnQ4SjlPWTUyZnJhTndsSkFuMTltMDkxdlRNZVZEVG5vR3d6NVRNdw?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "풀무원, 57만명 개인정보 유출 일요주간",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1f53d28b892cd6ea",
+      "publisher": "구글뉴스 검색",
+      "title": "\"공동현관 비밀번호까지 5800건 털렸다?\" 풀무원 57만명 개인정보 유출 날벼락 - 1분뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rYnBMbmhtV3hYUl9DRG5VNl9VVFgzUVZZZUhwUkZVSmNkeklMcGpNVEQzaVhUMmV0TnZuS1A0SFN3NElmVFpSbFJlUGNINHBmbGVsYTdvV1hxSGpSRWNKNTJZb0ZCd2cxTTZz?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "\"공동현관 비밀번호까지 5800건 털렸다?\" 풀무원 57만명 개인정보 유출 날벼락 1분뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7a81d224711a8e95",
+      "publisher": "구글뉴스 검색",
+      "title": "'안 쓰는 계정도 안전하지 않았다'…풀무원 유출 피해 69%가 휴면회원 - 조세일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wWjY4OHNLUUN3aVJkYllWeUhTOFFzcTlqR2E2V3hiMHVOZ1ZseEJRY2R4cFo0UzdXUmVTbjBoZmFRd3B0cEZqVXltYW5HekdRNW16U18tYWoyMnZGSGd2NEFYWkpDQzBzTnc?oc=5",
+      "published": "2026-12-14",
+      "priority": "기타",
+      "excerpt": "'안 쓰는 계정도 안전하지 않았다'…풀무원 유출 피해 69%가 휴면회원 조세일보",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -19962,6 +20260,17 @@
       "publisher": "데일리시큐",
       "title": "클라우드 관리기업 옵스나우 해킹…고객정보와 AWS·Azure·GCP 연동 정보 유출",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=209911",
+      "published": "",
+      "priority": "기타",
+      "excerpt": "",
+      "review_status": "검토 대기",
+      "discovery_method": "데일리시큐 최근 기사 목록"
+    },
+    {
+      "id": "ccc32d992759ff86",
+      "publisher": "데일리시큐",
+      "title": "랜섬웨어 조직 에베레스트, 코스닥 상장사 \"고영테크놀러지 해킹\" 주장…28일 데이터 공개 예고",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209763",
       "published": "",
       "priority": "기타",
       "excerpt": "",
