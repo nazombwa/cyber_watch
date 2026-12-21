@@ -69,45 +69,49 @@ h1 {
 
 .header-actions {
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
+  align-items: center;
   gap: 10px;
+  padding-top: 5px;
 }
 
 .updated {
   color: #c8d5eb;
   font-size: 12px;
+  text-align: right;
 }
 
+/* Small manual refresh icon */
 .manual-refresh {
+  width: 28px;
+  height: 28px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 7px;
-  padding: 10px 15px;
-  background: #ffffff;
-  color: #17345e;
-  border: 1px solid #d7e3f4;
-  border-radius: 9px;
-  font-weight: 800;
-  font-size: 13px;
+  flex-shrink: 0;
+  color: #c8d5eb;
   text-decoration: none;
-  white-space: nowrap;
+  border-radius: 7px;
+  transition: background 0.2s, color 0.2s;
 }
 
 .manual-refresh:hover {
-  background: #edf4ff;
+  background: rgba(255,255,255,0.12);
+  color: #ffffff;
 }
 
 .manual-refresh:focus-visible {
-  outline: 3px solid #76a9ff;
-  outline-offset: 3px;
+  outline: 2px solid #91baff;
+  outline-offset: 2px;
 }
 
-.refresh-description {
-  color: #aabdd9;
-  font-size: 11px;
-  text-align: right;
+.manual-refresh svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 main {
@@ -390,12 +394,17 @@ main {
     padding: 23px 0 20px;
   }
 
-  .header-actions {
-    align-items: flex-start;
-    width: 100%;
+  .header-top {
+    gap: 10px;
   }
 
-  .refresh-description {
+  .header-actions {
+    width: 100%;
+    justify-content: flex-start;
+    padding-top: 0;
+  }
+
+  .updated {
     text-align: left;
   }
 
@@ -451,6 +460,7 @@ main {
     </div>
 
     <div class="header-actions">
+
       <div class="updated" id="updated">
         최종 업데이트 확인 중
       </div>
@@ -460,14 +470,21 @@ main {
         href="https://github.com/nazombwa/cyber_watch/actions/workflows/hourly.yml"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="GitHub Actions 수동 갱신 실행 화면 열기"
+        title="수동 갱신 (GitHub Actions)"
+        aria-label="수동 갱신 실행 화면 열기"
       >
-        ↻ 수동 갱신
+        <svg
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path d="M20 11a8 8 0 0 0-14-5L4 8"/>
+          <path d="M4 4v4h4"/>
+          <path d="M4 13a8 8 0 0 0 14 5l2-2"/>
+          <path d="M20 20v-4h-4"/>
+        </svg>
       </a>
 
-      <div class="refresh-description">
-        GitHub 관리자 로그인 후 Run workflow 실행
-      </div>
     </div>
 
   </div>
