@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-21T21:53+09:00",
+    "last_attempt": "2026-12-22T08:08+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 5,
+    "new_candidates": 13,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -11,12 +11,12 @@
       {
         "source": "https://www.boannews.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 18
+        "matching_articles": 17
       },
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 32
+        "matching_articles": 31
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
@@ -31,32 +31,180 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 40
+        "matching_articles": 39
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 52
+        "matching_articles": 49
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 20
+        "matching_articles": 24
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 27
+        "matching_articles": 22
       }
     ],
-    "search_last_attempt": "2026-12-21T21:53+09:00",
+    "search_last_attempt": "2026-12-22T08:08+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 1,
+    "search_added": 7,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
   "candidates": [
+    {
+      "id": "2d0e20543c4147a8",
+      "publisher": "데일리시큐",
+      "title": "랜섬웨어 조직 ‘엠페라도르’, 보안제품 무력화 도구 활용…글로벌 기업 60곳 이상 공격 주장",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210415",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "신흥 랜섬웨어 조직 엠페라도르(Emperador)가 정상적으로 서명된 윈도우 드라이버를 악용해 보안 프로그램을 무력화한 뒤 랜섬웨어 공격을 수행하는 것으로 확인됐다.브로드컴 산하 시만텍 위협헌터팀은 지난 9일 공개한 분석 보고서에서 엠페라도르의 공격 기술과 기업 계열사 간 침해 확산 사례를 공개했다. 타타커뮤니케이션즈도 22일자 위협 인텔리전스 보고서에서 이 조직을 주요 위협으로 다뤘다.시만텍이 임페리알리스(Imperialis)라는 명칭으로 추적하는 이 조직은 올해 8월부터 활동했으며, 11월 말까지 전 세계 60곳 이상의 조직을",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5a64cbc589c91331",
+      "publisher": "데일리시큐",
+      "title": "공유기·네트워크 장비 취약점 악용하는 ‘VShell’ 백도어 공격…5개국 기업·기관 표적",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210414",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "인터넷에 노출된 네트워크 장비의 보안 취약점을 악용해 원격제어 악성코드를 설치하는 사이버공격이 확인됐다. 공격 대상에는 정부기관과 제조기업, 의료기관, 보안관제 서비스 업체 등이 포함됐다.포티넷(Fortinet)의 위협연구조직 포티가드랩스(FortiGuard Labs)는 지난 17일 공개한 보고서를 통해 네트워크 장비에 원격접근 트로이목마(RAT)인 VShell을 설치하는 공격 캠페인을 분석했다.연구진은 올해 10월부터 베트남, 브라질, 인도, 남아프리카공화국, 인도네시아 등 5개국을 겨냥한 공격 활동을 관측했다.◆ 네트워크 장비",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "8e21953e01d1e262",
+      "publisher": "데일리시큐",
+      "title": "해커 조직 N0n, 아마존 관련 데이터 1억237만 건 탈취 주장…아마존 “침해 증거 없어”",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210413",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "사이버범죄 조직 N0n이 글로벌 전자상거래 기업 아마존(Amazon)과 관련된 1억 건 이상의 데이터를 확보했다고 주장하며 12월 22일 공개를 예고했다. 아마존은 해당 주장을 조사하고 있으나 현재까지 자사 시스템에서 침해사고가 발생했다는 증거는 발견하지 못했다고 밝혔다.N0n이 지난 17일 공개한 주장에 따르면 탈취했다는 데이터는 다음과 같다.-스트리밍·쇼핑 관련 이용자 집단 데이터: 9,626만4,374건-마켓플레이스 판매자 관련 데이터: 86만8,545건-판매자 관련 분석정보: 1건-아마존 뮤직 관련 데이터: 524만4,473",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4cd3ef7849c4d5ed",
+      "publisher": "데일리시큐",
+      "title": "유럽 고속철도 유로스타 해킹…승객 개인정보·여행 예약정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210412",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "유럽 고속철도 운영기업 유로스타(Eurostar)가 외부 공급업체의 정보시스템에서 발생한 사이버 침해사고로 승객 개인정보가 노출됐을 가능성이 확인됐다고 밝혔다.유로스타에 따르면 지난 12월 17일 외부 공급업체가 제공하는 업무용 애플리케이션에서 비인가 접근 정황이 발견됐다. 회사는 사고 확인 직후 긴급 차단 조치를 실시하고 사이버보안 담당 조직을 중심으로 피해 범위와 침해 경위를 조사하고 있다.고객에게 전달된 통지 내용에 따르면 노출 가능성이 있는 정보는 승객의 이름, 이메일, 전화번호, 생년월일, 여행 일정, 이동 경로, 예약번호",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "570601da1c84307c",
+      "publisher": "데일리시큐",
+      "title": "메가존 호스팅케이알 해킹…고객 이름·이메일·도메인 정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210411",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "국내 도메인 등록 및 관리 서비스 업체인 메가존 호스팅케이알(HostingKR)이 외부 해킹 공격으로 고객 개인정보가 유출된 사실을 확인했다. 유출된 정보에는 고객 이름과 이메일, 도메인명이 포함됐으며 전체 피해 고객 수와 구체적인 침입 경로는 공개되지 않았다.호스팅케이알은 최근 공식 홈페이지에 개인정보 유출 사실 안내 및 사과문을 게시하고 지난 12월 17일 외부의 불법적인 접근 시도가 있었으며, 조사 결과 도메인 소유자 및 관리자 변경을 신청한 일부 고객의 정보가 외부로 유출된 사실을 확인했다고 밝혔다.■ 도메인 소유자·관리자",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1d166cd66b305676",
+      "publisher": "구글뉴스 검색",
+      "title": "유럽 세무당국·은행 줄줄이 해킹 당해…ECB \"현금 챙겨라\" - 조세금융신문",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPekl6NVl4YVpOSmlMZnVwNlA2Y3VvTkh2b1ZNdno1Y2dEbkwySndOVG53Znp2UUNKRjFYVWRXSlRpNHZWMkgyNmFMQWMwREo5OElQblVoTjlGSFJ6TWQwSlYwaw?oc=5",
+      "published": "2026-12-22",
+      "priority": "금융관련",
+      "excerpt": "유럽 세무당국·은행 줄줄이 해킹 당해…ECB \"현금 챙겨라\" 조세금융신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "19c641f432d38c7e",
+      "publisher": "구글뉴스 검색",
+      "title": "코나미 '코나미 스타일' 해킹… 고객정보 최대 224만건 유출 우려 - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEsyU09Tazh6dmNubWQzVjBTMkdFM09PWWk2ekZvV3IzM0NoWlRFUng1SjFYSDhDWEhib3lTc2ZQdnU1MFNGME1oRkY5ZWNYZm1ucGlwUHY5Z3gtX2ltMV9RRWpSdUVBY2diSjJtaHRBVVRtUnZhUE1tNURBVzZRX0JzTEdRYm9DMExTVWF5TWhXQ01RLURQX2g3QldXbndrTHl2ZHpMUmIyQXZ4NWc?oc=5",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "코나미 '코나미 스타일' 해킹… 고객정보 최대 224만건 유출 우려 CEO Economy",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0f8e7d8a34946f9e",
+      "publisher": "구글뉴스 검색",
+      "title": "[단독] 공공기관서 샌 개인정보 1000만건…62%가 이것 때문 - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zcm5HUFVFMWZMaE1ESkx3TDh6Z1o3NmhPUzV1cEphdGRtTTlmMkZXWDdMMDZuSnEzWHNDRTBDOFVjT2dZTzU5QjRrMnBvTTZJR1gwLXdR?oc=5",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "[단독] 공공기관서 샌 개인정보 1000만건…62%가 이것 때문 중앙일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "dfc5cb89f3474e75",
+      "publisher": "데일리시큐",
+      "title": "랜섬웨어 조직 ‘엠페라도르’, 보안제품 무력화 도구 활용…글로벌 기업 60곳 이상 공격 주장 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rRzR3S0dGeEdBTFdQeXNvUDFVQ0IyOFpiOUJzd0h6V2I1cWxYUGdubTNBUnZFeENIRVdFSE1HRkFCUzl1WF9nMnN0bjA1X0V5NWpZZWZ2Q0FiMjZvdVRHd2gzYVZrUldfdU5rSQ?oc=5",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "랜섬웨어 조직 ‘엠페라도르’, 보안제품 무력화 도구 활용…글로벌 기업 60곳 이상 공격 주장 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "cd26a2f0362ffe75",
+      "publisher": "데일리시큐",
+      "title": "메가존 호스팅케이알 해킹…고객 이름·이메일·도메인 정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10Q1FxVVhqNEttTWZmQmNnSUJSM2VQdkdqMThoT1BCYldGenFvX19jSWYtck5nNXlVeFY5TUIwZ1J2U0M4eExuNW9mZXlVM0I2U1U3d0lEVkI0dkZ6d19WVGR1R1VpamM5ZFJNbA?oc=5",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "메가존 호스팅케이알 해킹…고객 이름·이메일·도메인 정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "ddf418e328645d44",
+      "publisher": "데일리시큐",
+      "title": "유럽 고속철도 유로스타 해킹…승객 개인정보·여행 예약정보 유출 가능성 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ibU5ubWZnZHd6UHJuTFVtX0NPUTZUVzVwSW1mZVZyUWdCeEt4LU9wZGdiUmgxYTM0YU5mM2d0aU51b0RpMjFqVDd2bERBSGJtNnd1cjVPUmFWQnRCTG5OZHVIR1dUdExGcFlucA?oc=5",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "유럽 고속철도 유로스타 해킹…승객 개인정보·여행 예약정보 유출 가능성 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "0206f58812950ca5",
+      "publisher": "데일리시큐",
+      "title": "해커 조직 N0n, 아마존 관련 데이터 1억237만 건 탈취 주장…아마존 “침해 증거 없어” - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GVzRaOTVwdDJSV1h4NnRvS2Y3YlFKSjdvNXJZS1czS3hwcGYtMkduUUZkbndUdTJNb1g0TS03WTdzaDExMVB6STJZNG05TUVfb05mUUZDZUcyZDFiOWhqaW40THk0ZU9CdEpnSQ?oc=5",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "해커 조직 N0n, 아마존 관련 데이터 1억237만 건 탈취 주장…아마존 “침해 증거 없어” 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "066d35835cb8a763",
+      "publisher": "데일리시큐",
+      "title": "공유기·네트워크 장비 취약점 악용하는 ‘VShell’ 백도어 공격…5개국 기업·기관 표적 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1udVJ6dGtvdmxiLWZzeFY4WUctNVd2R2lRcjJCSWV0dkdEalhrblN5RFV2VTZ3MTFuaW1mZ2hYTzJmUVVncEFHVndxOTZ2eW9nNkc5NDN3ZHpJWDJaQl9EbW1hWnJ0THJCVnpoTQ?oc=5",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "공유기·네트워크 장비 취약점 악용하는 ‘VShell’ 백도어 공격…5개국 기업·기관 표적 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
     {
       "id": "f4120c8767ae0809",
       "publisher": "보안뉴스",
@@ -800,6 +948,85 @@
       "published": "2026-12-21",
       "priority": "기타",
       "excerpt": "커플 앱 ‘비트윈’ 해킹…이용자 개인정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "94a2883b08494e74",
+      "publisher": "구글뉴스 검색",
+      "title": "유럽 금융·공공기관 해킹 잇따라…ECB, 현금 확보 권고 - AMEET MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DY1RsVV9Qd2RaU1hMQ3B1bWZYVG9mQmVWSTU1ay1ZeGlfNXd1VXVNMHhRUTQ2TlY4ZHc5Q1dHQnpYR1ljVmM0dS1PSHZBTEthaWhIclFLTDB2VGItWjE0YUkxQks2MjFMeHVNcnVONnd3UXdTWTFZ?oc=5",
+      "published": "2026-12-21",
+      "priority": "금융관련",
+      "excerpt": "유럽 금융·공공기관 해킹 잇따라…ECB, 현금 확보 권고 AMEET MEDIA",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ea92a0d4ed997b84",
+      "publisher": "구글뉴스 검색",
+      "title": "벨기에 국세청·포르투갈 최대 은행도 해킹당해…“현금 챙겨두라” - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdTZNVFROZXJBVWU1RElrNlZrWmZtcGJkeFBsdkZCMTJscFZCbTJmSGdNX0ZXNlZtcjNmTFIzajNFamRmMU9XMkRNM2NuY3hoZFdsQlVOLWxhSWdiSzQtMVViYVFqd0wtTGFlcllfWklnbEFPVDN2b0RIYVM5MTdvMEx3?oc=5",
+      "published": "2026-12-21",
+      "priority": "금융관련",
+      "excerpt": "벨기에 국세청·포르투갈 최대 은행도 해킹당해…“현금 챙겨두라” 한겨레",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "f44c3be1c647c44e",
+      "publisher": "구글뉴스 검색",
+      "title": "유럽 금융권 사이버 공격 급증…은행 고객도 장애 대비해야 - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1reUlBZ3A0WjZCcHNac1NTbGdYdkh2ZzBCZ0xXQnYxTTdGTHFHanNfekdpMnFsbUF2a0pGNUl3M29ZY2dxdE5yMURTUQ?oc=5",
+      "published": "2026-12-21",
+      "priority": "금융관련",
+      "excerpt": "유럽 금융권 사이버 공격 급증…은행 고객도 장애 대비해야 재경일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b66b49a1f6b250a9",
+      "publisher": "구글뉴스 검색",
+      "title": "현대차증권도 해킹…고객 1.9만명 정보 유출 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16QVJuOWhqQlJ4SWJHbEhvdk1fY1lMcWljeng1QmNvREdHTzYwS3RkTzZqaXZxZWdELXduQlRjdHh1bWZsTmlnOXFGRVFzYkZWUm5MMTFfUll3TnVPaGZNdlh4Y2pBb0U?oc=5",
+      "published": "2026-12-21",
+      "priority": "금융관련",
+      "excerpt": "현대차증권도 해킹…고객 1.9만명 정보 유출 연합뉴스TV",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0c02fa2ba2287b6f",
+      "publisher": "구글뉴스 검색",
+      "title": "현대차증권도 해킹…고객 1.9만명 정보 유출 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jQi1TUjlwS2xGN0p5cl9NVVRQeUI0a1M1QnVnOXE5bEpCQUZRMFQteU5Oak1VMWE2VHlHRFF3UmFsLXZBTVlISU5kVUxienVIcVlOUjhVODM4UjDSAWBBVV95cUxOdGJiRHFacHJpSGQ1SUtYQTRLajU5aVkxckFubTZaQlpwTDZHYmtIUWpuZXhOOWl2UEI1bS00QXRud0FVSlMzbXdsV0NBQjRnUzVvbFhDNzZ3cEFkbkU3ZUE?oc=5",
+      "published": "2026-12-21",
+      "priority": "금융관련",
+      "excerpt": "현대차증권도 해킹…고객 1.9만명 정보 유출 연합뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e2ae816b96205724",
+      "publisher": "보안뉴스",
+      "title": "한전 해킹한 해커, 한국수자원공사 내부 데이터 탈취 주장 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZFZxNHlhbjh3dHM3SXlVUHZfeGlheWFBTWR4ZTU5YXNRWHhmYkN1a2xOWkRxeEpxdE9pc2hUNlVTaGduY29qNkRBVVZGX0xjWGRiQ0NBUDBKQUhKOUFDTGFQU1VDRU9Nb09J?oc=5",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "한전 해킹한 해커, 한국수자원공사 내부 데이터 탈취 주장 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "328706c7fd647c36",
+      "publisher": "보안뉴스",
+      "title": "카스퍼스키 “’네메스IIS‘ 취약점 공개 후 하루 만에 1000개 기업 공격 당했다” - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51Ni14V1FSU3FzMHpra2ZWVUh5TmRDRzF4d21PbjI1ZU9LS3hPMURCeVpiTGt3Yk1IMVdnWmw3TTJfV2Z5dmdTSC0wdmVuT2REN0h5SkdwMDg2dkRZT1hFQ1hfSUpGbW90WUhv?oc=5",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "카스퍼스키 “’네메스IIS‘ 취약점 공개 후 하루 만에 1000개 기업 공격 당했다” 보안뉴스",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
