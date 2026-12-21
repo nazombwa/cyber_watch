@@ -1,7 +1,6 @@
 
 #!/usr/bin/env python3
 """Cyber Watch: durable incident registry and verified publisher links."""
-
 import copy
 import hashlib
 import json
@@ -9,17 +8,16 @@ import re
 import shutil
 import urllib.parse
 import urllib.request
-
 from collections import Counter
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
+from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 SITE = ROOT / "_site"
 REGISTRY = DATA / "registered_incidents.json"
-
 KST = ZoneInfo("Asia/Seoul")
 START = date(2026, 10, 1)
 
@@ -31,12 +29,17 @@ SOURCES = (
     "verified_additions.json",
 )
 
-REMOTE_BASE = (
-    "https://nazombwa.github.io/"
-    "cyber_watch/data/"
-)
-
+REMOTE_BASE = "https://nazombwa.github.io/cyber_watch/data/"
 TRACKED = ("size", "cause", "affected", "impact")
+
+# Recheck only recent unverified incidents.
+RECHECK_DAYS = 7
+RECHECK_MAX_ARTICLES = 3
+TRUSTED_ARTICLE_DOMAINS = (
+    "boannews.com",
+    "dailysecu.com",
+    "news1.kr",
+)
 
 UNKNOWN = {
     "", "알 수 없음", "미확인",
@@ -169,11 +172,15 @@ AUTO_ID = re.compile(
 )
 
 
+# ----------------------------------
+# General utilities
+# ----------------------------------
+
 def key(value):
     return re.sub(
         r"[^0-9a-z가-힣]",
         "",
-        str(value or "").casefold(),
+        str(value or "").casefold()
     )
 
 
@@ -195,6 +202,7 @@ def valid_day(value):
         return ""
 
     today = datetime.now(KST).date()
+
     return (
         d.isoformat()
         if START <= d <= today
@@ -212,9 +220,7 @@ def read_json(path):
 
     if (
         not isinstance(data, dict)
-        or not isinstance(
-            data.get("incidents"), list
-        )
+        or not isinstance(data.get("incidents"), list)
     ):
         raise ValueError(
             f"Invalid incidents array: {path}"
@@ -226,16 +232,16 @@ def read_json(path):
 def write_json(path, data):
     path.parent.mkdir(
         parents=True,
-        exist_ok=True,
+        exist_ok=True
     )
 
     path.write_text(
         json.dumps(
             data,
             ensure_ascii=False,
-            indent=2,
+            indent=2
         ) + "\n",
-        encoding="utf-8",
+        encoding="utf-8"
     )
 
 
@@ -251,7 +257,7 @@ def remote(filename):
 
         with urllib.request.urlopen(
             req,
-            timeout=7,
+            timeout=7
         ) as response:
             return json.load(response)
 
@@ -259,7 +265,7 @@ def remote(filename):
         print(
             "Prior published file unavailable:",
             filename,
-            str(exc)[:100],
+            str(exc)[:100]
         )
         return None
 
@@ -269,7 +275,7 @@ def remote(filename):
 # ----------------------------------
 
 def publisher_link(url):
-    """Keep the original direct article URL."""
+    """Accept direct article URLs, not aggregator links."""
 
     text = str(url or "").strip()
 
@@ -281,8 +287,7 @@ def publisher_link(url):
         ).lower().removeprefix("www.")
 
         if (
-            parsed.scheme.lower()
-            not in {"http", "https"}
+            parsed.scheme.lower() not in {"http", "https"}
             or not host
         ):
             return ""
@@ -308,7 +313,10 @@ def publisher_link(url):
 
 
 def url_identity(url):
-    """Comparison key, not a replacement URL."""
+    """
+    Normalized comparison key only.
+    Do not replace the original article URL.
+    """
 
     text = publisher_link(url)
 
@@ -325,28 +333,22 @@ def url_identity(url):
     path = re.sub(
         r"/+",
         "/",
-        urllib.parse.unquote(p.path),
+        urllib.parse.unquote(p.path)
     ).rstrip("/") or "/"
 
     tracking = {
-        "utm_source",
-        "utm_medium",
-        "utm_campaign",
-        "utm_term",
-        "utm_content",
-        "fbclid",
-        "gclid",
-        "ref",
-        "source",
-        "from",
-        "input",
+        "utm_source", "utm_medium",
+        "utm_campaign", "utm_term",
+        "utm_content", "fbclid",
+        "gclid", "ref", "source",
+        "from", "input",
     }
 
     params = [
         (k.lower(), v)
         for k, v in urllib.parse.parse_qsl(
             p.query,
-            keep_blank_values=True,
+            keep_blank_values=True
         )
         if k.lower() not in tracking
     ]
@@ -374,21 +376,22 @@ def article_identity(article):
         r"(?:보안뉴스|데일리시큐|이데일리|"
         r"연합뉴스|파이낸셜뉴스)\s*$",
         "",
-        title,
+        title
     )
 
     title = re.sub(
         r"^\s*\[(?:단독|속보|종합)\]\s*",
         "",
-        title,
+        title
     )
 
     normalized = key(title)
 
-    if publisher and len(normalized) >= 14:
-        return publisher, normalized
-
-    return None
+    return (
+        (publisher, normalized)
+        if publisher and len(normalized) >= 14
+        else None
+    )
 
 
 def dedup_articles(articles):
@@ -456,27 +459,23 @@ def article_links(row):
 
 
 # ----------------------------------
-# Organization classification
+# Institution classification
 # ----------------------------------
 
 def category(name, old=""):
     ident = org_key(name)
 
-    institution_ids = {
+    if ident in {
         org_key(x)
         for x in FINANCE_INSTITUTIONS
-    }
-
-    if ident in institution_ids:
+    }:
         return "기타금융"
 
     if (
         ident in {
             org_key(x) for x in CARDS
         }
-        or re.search(
-            r"카드|캐피탈", name
-        )
+        or re.search(r"카드|캐피탈", name)
     ):
         return "카드"
 
@@ -485,16 +484,15 @@ def category(name, old=""):
             org_key(x) for x in INSURERS
         }
         or re.search(
-            r"보험|손보|생보|"
-            r"금융판매|손해사정",
-            name,
+            r"보험|손보|생보|금융판매|손해사정",
+            name
         )
     ):
         return "보험"
 
     if re.search(
         r"증권|자산운용|투자자문",
-        name,
+        name
     ):
         return "증권"
 
@@ -559,8 +557,7 @@ def classify(raw):
 
     elif group == "business":
         if ident not in {
-            org_key(x)
-            for x in CRYPTO
+            org_key(x) for x in CRYPTO
         }:
             return None
 
@@ -612,7 +609,7 @@ def classify(raw):
 
 
 # ----------------------------------
-# Incident matching and merging
+# Incident identity and merging
 # ----------------------------------
 
 def disclosed(row):
@@ -758,9 +755,7 @@ def quality(row):
             and "자동 등록" not in text
             and "검증 전" not in text
         ):
-            result += min(
-                len(text), 150
-            ) / 10
+            result += min(len(text), 150) / 10
 
     return result
 
@@ -835,12 +830,14 @@ def add(rows, raw):
 
     for i, current in enumerate(rows):
         if same_incident(current, item):
+
             if (
                 quality(item) > quality(current)
                 and not current.get("verified_seed")
             ):
                 merge(item, current)
                 rows[i] = item
+
             else:
                 merge(current, item)
 
@@ -947,7 +944,7 @@ def manual_seeds():
 
 
 def savings_center_seed():
-    """Confirmed disclosure; affected count still unknown."""
+    """December 18 disclosure; affected count is unknown."""
 
     return {
         "id": "manual-savings-bank-federation-20261218",
@@ -1012,7 +1009,7 @@ def savings_center_seed():
 
 
 # ----------------------------------
-# News collection registration
+# Automatic news registration
 # ----------------------------------
 
 def news_subject(news):
@@ -1023,7 +1020,7 @@ def news_subject(news):
     head = re.sub(
         r"^(?:\[[^]]+\]\s*)+",
         "",
-        title,
+        title
     )
 
     if (
@@ -1038,13 +1035,13 @@ def news_subject(news):
     prefix = re.split(
         r"[.…!?]|\s[-—]\s",
         head,
-        maxsplit=1,
+        maxsplit=1
     )[0].strip()
 
     if re.match(
         r"^(금융권|금융사|은행권|"
         r"금융회사|개인정보|해킹)",
-        prefix,
+        prefix
     ):
         return None
 
@@ -1052,7 +1049,7 @@ def news_subject(news):
         r"\s(?:해킹|침해|유출|고객정보|"
         r"개인정보|정보유출|사고)",
         prefix,
-        maxsplit=1,
+        maxsplit=1
     )[0]
 
     if COMPOSITE.search(opening):
@@ -1075,7 +1072,7 @@ def news_subject(news):
             "한양증권",
         },
         key=len,
-        reverse=True,
+        reverse=True
     )
 
     for name in known:
@@ -1086,7 +1083,7 @@ def news_subject(news):
                 not remain
                 or not re.match(
                     r"[가-힣A-Za-z0-9]",
-                    remain,
+                    remain
                 )
             ):
                 return name_of(name)
@@ -1097,13 +1094,14 @@ def news_subject(news):
         r"손해보험|생명보험|보험중개|"
         r"보험|카드|캐피탈|금융판매))"
         r"(?=\s|[,·…“\"'‘’]|$)",
-        prefix,
+        prefix
     )
 
-    if match:
-        return name_of(match.group(1))
-
-    return None
+    return (
+        name_of(match.group(1))
+        if match
+        else None
+    )
 
 
 def ingest(rows):
@@ -1133,7 +1131,7 @@ def ingest(rows):
         ),
         key=lambda r: str(
             r.get("published") or ""
-        ),
+        )
     ):
         when = valid_day(
             review.get("published")
@@ -1196,8 +1194,7 @@ def ingest(rows):
                         or "언론"
                     ),
                     "title": (
-                        review.get("title")
-                        or ""
+                        review.get("title") or ""
                     ),
                     "date": when,
                     "url": url,
@@ -1221,7 +1218,7 @@ def ingest(rows):
                 name,
                 str(
                     review.get("title") or ""
-                )[:90],
+                )[:90]
             )
             continue
 
@@ -1231,7 +1228,435 @@ def ingest(rows):
 
     print(
         "Automatically added incident records:",
-        added,
+        added
+    )
+
+
+# ----------------------------------
+# Recent unverified article recheck
+# ----------------------------------
+
+class ArticleHTMLParser(HTMLParser):
+    """Extract article text and metadata."""
+
+    def __init__(self):
+        super().__init__(
+            convert_charrefs=True
+        )
+
+        self.meta = []
+        self.text = []
+        self.capture = []
+        self.ignored = 0
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+
+        if tag in {
+            "script", "style", "nav", "footer"
+        }:
+            self.ignored += 1
+
+        if tag == "meta":
+            prop = (
+                attrs.get("property")
+                or attrs.get("name")
+                or ""
+            ).lower()
+
+            if prop in {
+                "description",
+                "og:description",
+                "twitter:description",
+            }:
+                self.meta.append(
+                    attrs.get("content", "")
+                )
+
+        if tag in {
+            "article", "section", "div"
+        }:
+            identifier = (
+                attrs.get("id", "")
+                + " "
+                + attrs.get("class", "")
+            ).lower()
+
+            is_content = (
+                tag == "article"
+                or any(
+                    x in identifier
+                    for x in (
+                        "article-body",
+                        "articlebody",
+                        "article_view",
+                        "article-view",
+                        "article_txt",
+                        "view_content",
+                        "view-content",
+                        "news_content",
+                        "news-content",
+                        "articlecontent",
+                        "article_content",
+                        "article-content",
+                    )
+                )
+            )
+
+            self.capture.append(
+                is_content or any(
+                    self.capture
+                )
+            )
+
+        if (
+            tag in {"p", "br"}
+            and self.capture
+            and self.capture[-1]
+            and not self.ignored
+        ):
+            self.text.append("\n")
+
+    def handle_endtag(self, tag):
+        if tag in {
+            "script", "style", "nav", "footer"
+        }:
+            self.ignored = max(
+                0,
+                self.ignored - 1
+            )
+
+        if (
+            tag in {
+                "article", "section", "div"
+            }
+            and self.capture
+        ):
+            self.capture.pop()
+
+        if (
+            tag in {"p", "br"}
+            and self.capture
+            and self.capture[-1]
+            and not self.ignored
+        ):
+            self.text.append("\n")
+
+    def handle_data(self, data):
+        if (
+            self.capture
+            and self.capture[-1]
+            and not self.ignored
+        ):
+            self.text.append(data)
+
+
+def permitted_article_url(url):
+    url = publisher_link(url)
+
+    if not url:
+        return False
+
+    try:
+        host = (
+            urllib.parse.urlsplit(url).hostname
+            or ""
+        ).lower()
+
+        return any(
+            host == domain
+            or host.endswith("." + domain)
+            for domain in TRUSTED_ARTICLE_DOMAINS
+        )
+
+    except ValueError:
+        return False
+
+
+def fetch_article_text(url):
+    """
+    Fetch bounded article HTML.
+    Restrict redirects to known news domains.
+    """
+
+    if not permitted_article_url(url):
+        return ""
+
+    try:
+        request = urllib.request.Request(
+            url,
+            headers={
+                "User-Agent": (
+                    "Mozilla/5.0 "
+                    "(compatible; CyberWatchBot/1.0)"
+                ),
+                "Accept": (
+                    "text/html,"
+                    "application/xhtml+xml"
+                ),
+            }
+        )
+
+        with urllib.request.urlopen(
+            request,
+            timeout=7
+        ) as response:
+            if not permitted_article_url(
+                response.geturl()
+            ):
+                return ""
+
+            raw = response.read(500_000)
+
+            charset = (
+                response.headers.get_content_charset()
+                or "utf-8"
+            )
+
+        html = raw.decode(
+            charset,
+            errors="replace"
+        )
+
+        parser = ArticleHTMLParser()
+        parser.feed(html)
+
+        body = " ".join(
+            " ".join(parser.text).split()
+        )[:15_000]
+
+        description = " ".join(
+            " ".join(parser.meta).split()
+        )[:1000]
+
+        if len(body) < 180:
+            return ""
+
+        return (
+            description + " " + body
+        ).strip()
+
+    except Exception as exc:
+        print(
+            "Article fetch skipped:",
+            str(exc)[:110]
+        )
+
+        return ""
+
+
+def is_unverified(row):
+    summary = str(
+        row.get("summary") or ""
+    )
+
+    status = str(
+        row.get("status") or ""
+    )
+
+    return (
+        "세부 사실 확인 전" in summary
+        or "세부 사실 확인전" in summary
+        or "상세 미검증" in status
+    )
+
+
+def recent_for_recheck(row, today):
+    value = disclosed(row)
+
+    if (
+        not value
+        or not is_unverified(row)
+    ):
+        return False
+
+    age = (
+        today - date.fromisoformat(value)
+    ).days
+
+    return (
+        0 <= age <= RECHECK_DAYS
+    )
+
+
+def evidence_facts(text, name):
+    """
+    Strict evidence extraction.
+    No guessed numbers or causes.
+    """
+
+    namekey = org_key(name)
+
+    if namekey not in key(
+        text[:2000]
+    ):
+        return {}
+
+    sentences = [
+        x.strip()
+        for x in re.split(
+            r"[.!?。\n]",
+            text
+        )
+        if len(x.strip()) >= 15
+    ]
+
+    personal = {
+        "성명": r"성명|이름",
+        "고객 ID": (
+            r"고객\s*(?:아이디|ID)|"
+            r"이용자\s*ID"
+        ),
+        "계좌번호": r"계좌\s*번호",
+        "통장 비밀번호": r"통장\s*비밀번호",
+        "이메일": r"이메일|전자우편",
+        "전화번호": (
+            r"전화번호|휴대전화번호|연락처"
+        ),
+        "주민등록번호": r"주민등록번호",
+        "주소": r"주소",
+    }
+
+    details = []
+
+    for sentence in sentences:
+        if not re.search(
+            r"유출|노출|탈취|"
+            r"유출된\s*정보|유출\s*항목",
+            sentence
+        ):
+            continue
+
+        if re.search(
+            r"유출되지|유출\s*없|"
+            r"유출한\s*적\s*없|"
+            r"유출\s*가능성\s*없",
+            sentence
+        ):
+            continue
+
+        hits = [
+            label
+            for label, pattern in personal.items()
+            if re.search(
+                pattern,
+                sentence,
+                re.I
+            )
+        ]
+
+        for hit in hits:
+            if hit not in details:
+                details.append(hit)
+
+    if not details:
+        return {}
+
+    return {
+        "impact": (
+            "기사에서 언급된 유출 정보 항목: "
+            + ", ".join(details[:7])
+        ),
+        "summary": (
+            "개인정보 유출 보도 확인. "
+            "유출 정보 항목: "
+            + ", ".join(details[:7])
+            + ". 피해 규모와 경위는 별도 확인 필요."
+        ),
+    }
+
+
+def recheck_recent_unverified(rows):
+    today = datetime.now(KST).date()
+
+    checked = 0
+    updated = 0
+
+    for row in rows:
+        if not recent_for_recheck(
+            row,
+            today
+        ):
+            continue
+
+        checked += 1
+
+        articles = sorted(
+            [
+                article
+                for article in row.get(
+                    "articles", []
+                )
+                if (
+                    isinstance(article, dict)
+                    and permitted_article_url(
+                        article.get("url")
+                    )
+                )
+            ],
+            key=lambda article: str(
+                article.get("date", "")
+            ),
+            reverse=True
+        )[:RECHECK_MAX_ARTICLES]
+
+        for article in articles:
+            body = fetch_article_text(
+                article.get("url")
+            )
+
+            if not body:
+                continue
+
+            facts = evidence_facts(
+                body,
+                row.get("name", "")
+            )
+
+            if not facts:
+                continue
+
+            changed = []
+
+            for field, value in facts.items():
+                old = str(
+                    row.get(field) or ""
+                ).strip()
+
+                if (
+                    old in UNKNOWN
+                    or "세부 사실 확인 전" in old
+                    or "자동 등록" in old
+                ):
+                    row[field] = value
+                    changed.append(field)
+
+            if changed:
+                row["status"] = (
+                    "상세 미검증 · 기사 일부 사실 확인"
+                )
+
+                row["updated"] = (
+                    today.isoformat()
+                )
+
+                row["change_at"] = (
+                    datetime.now(KST).isoformat(
+                        timespec="seconds"
+                    )
+                )
+
+                row["change_fields"] = changed
+
+                updated += 1
+
+            break
+
+    print(
+        "Recent unverified reviewed:",
+        checked,
+        "updated:",
+        updated
     )
 
 
@@ -1260,9 +1685,10 @@ def main():
     ):
         add(rows, record)
 
-    # Always include the confirmed
-    # December 18 savings federation incident.
-    add(rows, savings_center_seed())
+    add(
+        rows,
+        savings_center_seed()
+    )
 
     for filename in SOURCES[1:]:
         source = read_json(
@@ -1273,7 +1699,9 @@ def main():
             for record in source["incidents"]:
                 add(rows, record)
 
-    prior = remote("incidents.json")
+    prior = remote(
+        "incidents.json"
+    )
 
     if isinstance(prior, dict):
         for record in prior.get(
@@ -1288,12 +1716,17 @@ def main():
     for record in rows:
         add(final, record)
 
+    # Only recent unverified incidents.
+    recheck_recent_unverified(final)
+
     final.sort(
-        key=lambda r: (
-            disclosed(r),
-            str(r.get("updated") or ""),
+        key=lambda row: (
+            disclosed(row),
+            str(
+                row.get("updated") or ""
+            )
         ),
-        reverse=True,
+        reverse=True
     )
 
     built = datetime.now(
@@ -1319,7 +1752,10 @@ def main():
 
         prev = (
             old_states.get(ident, {})
-            if isinstance(old_states, dict)
+            if isinstance(
+                old_states,
+                dict
+            )
             else {}
         )
 
@@ -1332,7 +1768,10 @@ def main():
             )
 
             row["change_fields"] = (
-                prev.get("change_fields", [])
+                prev.get(
+                    "change_fields",
+                    []
+                )
             )
 
         states[ident] = {
@@ -1342,9 +1781,12 @@ def main():
                 )
                 for field in TRACKED
             },
-            "change_at": row.get("change_at"),
+            "change_at": row.get(
+                "change_at"
+            ),
             "change_fields": row.get(
-                "change_fields", []
+                "change_fields",
+                []
             ),
         }
 
@@ -1353,7 +1795,7 @@ def main():
 
     (SITE / "data").mkdir(
         parents=True,
-        exist_ok=True,
+        exist_ok=True
     )
 
     shutil.copy2(
@@ -1381,7 +1823,7 @@ def main():
         {
             "meta": meta,
             "incidents": final,
-        },
+        }
     )
 
     write_json(
@@ -1390,7 +1832,7 @@ def main():
             "version": 16,
             "built_at": built,
             "incidents": states,
-        },
+        }
     )
 
     write_json(
@@ -1399,10 +1841,13 @@ def main():
             "version": 16,
             "built_at": built,
             "incidents": final,
-        },
+        }
     )
 
-    print("Published:", len(final))
+    print(
+        "Published:",
+        len(final)
+    )
 
     print(
         "Sectors:",
@@ -1411,7 +1856,7 @@ def main():
                 x["sector"]
                 for x in final
             )
-        ),
+        )
     )
 
     print(
@@ -1421,10 +1866,13 @@ def main():
                 x.get("articles", [])
             )
             for x in final
-        ),
+        )
     )
 
-    print("Built:", built)
+    print(
+        "Built:",
+        built
+    )
 
 
 if __name__ == "__main__":
