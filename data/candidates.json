@@ -1,27 +1,36 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-21T08:21+09:00",
-    "successful_feeds": 6,
+    "last_attempt": "2026-12-21T14:36+09:00",
+    "successful_feeds": 4,
     "failed_feeds": [],
-    "new_candidates": 21,
+    "new_candidates": 17,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
-    "failed_sources": [],
+    "failed_sources": [
+      {
+        "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    ],
     "source_stats": [
       {
         "source": "https://www.boannews.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 20
+        "matching_articles": 19
       },
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 32
+        "matching_articles": 29
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 41
+        "matching_articles": 39
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
@@ -29,40 +38,232 @@
         "matching_articles": 18
       },
       {
-        "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
-        "status": "ok",
-        "matching_articles": 51
-      },
-      {
-        "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
-        "status": "ok",
-        "matching_articles": 53
-      },
-      {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 28
+        "matching_articles": 16
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 25
+        "matching_articles": 27
       }
     ],
-    "search_last_attempt": "2026-12-21T08:21+09:00",
-    "search_requests_succeeded": 3,
+    "search_last_attempt": "2026-12-21T14:37+09:00",
+    "search_requests_succeeded": 0,
     "search_errors": [
+      {
+        "publisher": "보안뉴스",
+        "period": "2026-12-19..2026-12-22",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "publisher": "보안뉴스",
+        "period": "2026-12-19..2026-12-22",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
       {
         "publisher": "데일리시큐",
         "period": "2026-12-19..2026-12-22",
-        "error": "HTTP Error 429: Too Many Requests"
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "publisher": "데일리시큐",
+        "period": "2026-12-19..2026-12-22",
+        "error": "HTTP Error 503: Service Unavailable"
       }
     ],
-    "search_added": 6,
+    "search_added": 0,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
   "candidates": [
+    {
+      "id": "f4120c8767ae0809",
+      "publisher": "보안뉴스",
+      "title": "[단독] 여행 플랫폼 ‘투어비스’, 보안 취약점 악용 공격으로 고객 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148132",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "여행 플랫폼 투어비스(운영사 타이드스퀘어)가 외부 공격으로 고객 개인정보가 유출된 사실을 확인하고 21일 안내 메일을 발송했다.타이드스퀘어에 따르면 사고는 17일 오후 11시경부터 18일 오전 5시 30분경까지 약 6시간 30분간 이어졌다. 외부 공격자가 서비스 보안 취약점을 이용해 로그인 확인 절차를 우회한 뒤 고객 정보를 무단 조회한 것으로 파악됐다.유출 항목은 △이름 △아이디(ID) △회원번호 △휴대전화번호 △이메일 주소 △회원 상태 등 6개다. 결제 정보와 신용카드 정보 등은 유출되지 않았다고 회사는 밝혔다. 다만 피해 규모",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "77c09f6e97ac448e",
+      "publisher": "보안뉴스",
+      "title": "석유·가스 시설 노린 러시아 해킹 조직에 돈 댄 러시아인... 미국서 징역 100개월",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148119",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "러시아 정부가 후원하는 해킹 조직과 손잡고 미국과 유럽의 석유·가스 시설을 노린 러시아인이 미국에서 징역 100개월을 선고받았다. 미국 법무부는 모스크바 출신 아르템 레벤스키(Artem Revenskii·31)에게 이같이 선고됐다고 최근 밝혔다. 레벤스키는 5월 14일 통신사기 공모, 컴퓨터 무단 손상 공모, 가중 신원도용 혐의를 인정했고 2025년 11월부터 연방 당국에 구금돼 있었다. 사건은 캘리포니아 중부지검이 맡았고 연방수사국(FBI)이 수사했다.법무부에 따르면 레벤스키는 2025년 2~10월 해킹 조직 ‘섹터16’(Sect",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5f0cbeef5e460b81",
+      "publisher": "보안뉴스",
+      "title": "생체인증으로 출입과 업무 PC 인증 함께... 유니온바이오메트릭스, 융합보안 솔루션 ‘오피스가드’ 상용화",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148131",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "건물을 출입할 땐 얼굴이나 지문으로 신원을 확인하면서 업무용 PC엔 ID와 비밀번호만으로 접속하는 기업이 적지 않다. 물리보안과 정보보안이 개별적으로 운영되는 환경에서는 계정정보가 유출되거나 도용될 경우 실제 사용자에 대한 확인 없이 내부 정보시스템에 접근할 가능성이 있다.AI 생체인식 보안 전문기업 유니온바이오메트릭스(대표 신요식)는 이러한 보안 사각지대를 줄이기 위해 물리보안과 정보보안을 통합한 융합보안 솔루션 ‘오피스가드’(OfficeGuard)를 내년 1월 상용화한다고 21일 밝혔다.오피스가드는 얼굴과 지문 등 생체인증 기술",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "96caedfadc342ad1",
+      "publisher": "보안뉴스",
+      "title": "CTI 업계, 모의해킹 속속 출시 왜?... “노이즈 거른 알맹이 보안”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148109",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "국내 사이버 위협 인텔리전스(CTI) 업계가 속속 ‘모의해킹’ 서비스를 출시하며 CTI와의 연동 시너지 전략을 펼치고 있다. CTI의 정보 수집 능력과, 수집된 정보를 활용하는 모의해킹을 더해 유의미한 실존 위협을 정교하게 가려내 차별력을 더한다는 전략이다.늘 보안 자원 부족에 시달리는 조직들이 쏟아지는 정보 속에 노이즈를 거둬내 실질적 위협을 선명하게 볼 수 있게 해준다는 게 CTI 기업들의 제안이다. 단순 위협 정보 대시보드 넘어 ‘CTI+알파’ 속속18일 SOC레이더(SOCRadar) 관계자에 따르면, 이 회사는 오는 1월 A",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4abef9fde7266c08",
+      "publisher": "데일리시큐",
+      "title": "공공부문 해킹 신고 102건…개인정보위, 중앙행정기관 50곳 긴급 대응 강화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210406",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "올해 공공부문의 해킹으로 인한 개인정보 유출 신고 건수가 지난해 전체 신고 건수의 두 배를 넘어선 것으로 나타났다. 정부는 중앙행정기관과 소속·산하기관을 대상으로 개인정보 보호 긴급대응체계를 운영하고 보안 취약점에 대한 집중 점검을 실시한다.개인정보보호위원회(위원장 송경희)는 21일 정부서울청사에서 중앙행정기관 50곳의 개인정보보호책임자(CPO)가 참석한 가운데 개인정보 보호 정책협의회를 개최하고, 최근 개인정보 유출 사고 동향과 공공부문 대응 강화 방안을 논의했다.인공지능(AI)을 활용한 사이버공격에 대한 우려가 커지고 개인정보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "be315eab526c89a8",
+      "publisher": "데일리시큐",
+      "title": "산업부·과기정통부, 사이버침해 기술유출 대응 TF 출범…국가핵심기술 보유기업 집중 점검",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210405",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "정부가 인공지능(AI)을 활용한 해킹과 사이버침해로부터 국가핵심기술을 보호하기 위해 민관 합동 대응체계를 가동한다. 국가핵심기술을 보유한 기업뿐 아니라 주요 협력사까지 점검 대상에 포함해 산업 공급망 전반의 보안 취약점을 파악하고 개선한다는 방침이다.산업통상부(장관 김정관)와 과학기술정보통신부는 21일 박동일 산업부 차관을 단장으로 하는 ‘사이버침해 기술유출 대응 태스크포스(TF)’를 출범한다고 밝혔다.최근 AI를 활용한 사이버공격이 고도화되는 가운데 기업의 AI·클라우드 도입과 국내외 사업장 및 협력사 간 정보시스템 연결이 확대되",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "000bc00a514ac93d",
+      "publisher": "데일리시큐",
+      "title": "티머니모빌리티 해킹 여파…서울시 바로녹색결제 결제정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210404",
+      "published": "2026-12-21",
+      "priority": "금융관련",
+      "excerpt": "티머니모빌리티의 전자지급결제대행(PG) 시스템 해킹 사고로 서울시 교통시설 자동결제 서비스인 ‘바로녹색결제’ 이용자의 결제정보 252건이 유출된 것으로 확인됐다.서울시는 바로녹색결제 공식 홈페이지를 통해 결제대행사인 티머니모빌리티에서 발생한 결제정보 유출 사실을 공지했다. 서울시 자체 시스템에서 발생한 정보유출 사고는 아니라고 설명했다.바로녹색결제는 차량번호와 결제수단을 사전에 등록하면 공영주차장 이용료와 유료도로 통행료 등 교통시설 이용요금을 자동으로 결제할 수 있는 서비스다.■ 결제정보 252건 유출…피해 이용자 개별 통지공지에",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2eaff0b3b768fae7",
+      "publisher": "데일리시큐",
+      "title": "갓루트, 레드팀·글로벌 화이트해커·OffSec 교육 연계…오펜시브 보안 사업 강화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210402",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "사이버보안 전문기업 갓루트(대표 윤웅)가 기존 레드팀·모의해킹 서비스에 글로벌 화이트해커 기반 상시 취약점 점검과 실전형 보안 교육을 결합한 통합 오펜시브 보안 사업을 강화한다.2022년 1월 설립된 갓루트는 전체 임직원 42명 가운데 23명(55%)이 레드팀 전문 인력이다. 마이터 어택 기반 자체 방법론인 ‘G-KillChain’을 활용해 초기 침투부터 권한 상승, 내부 이동, 핵심 자산 접근까지 실제 공격자 관점에서 기업의 보안 취약점을 검증한다.2025년 매출은 40억 4천만원으로 3년 만에 7.5배 성장했으며, 2025~20",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "f41a4f5a4f8c0556",
+      "publisher": "데일리시큐",
+      "title": "지란지교소프트, 생성형 AI 정보유출 방지 솔루션 ‘AX필터 2.0’ 조달 등록",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210399",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "지란지교소프트(대표 박승애, 유병완)는 생성형 AI 정보유출 방지 솔루션 ‘AX필터 2.0’이 조달청과 제3자단가계약을 체결하고 디지털서비스몰에 등록됐다고 21일 밝혔다.공공기관의 생성형 AI 활용이 확대되면서 개인정보와 내부 업무자료 등 민감정보가 외부 AI 서비스로 전송되는 것을 방지하는 보안 기술의 중요성이 커지고 있다. 지란지교소프트는 이번 조달 등록을 통해 공공기관의 생성형 AI 보안 솔루션 도입을 지원하고 관련 시장을 확대할 계획이다.계약 기간은 2026년 12월 14일부터 2029년 12월 13일까지 3년이다. 납품요구",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3408783386ab3bcc",
+      "publisher": "데일리시큐",
+      "title": "MS IIS 취약점 패치 공개 수시간 만에 대규모 공격…전 세계 1,000개 이상 조직 겨냥",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210398",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "마이크로소프트가 인터넷 정보 서비스(IIS)의 보안 취약점을 해결하기 위한 업데이트를 공개한 지 불과 수시간 만에 전 세계 1,000개 이상 조직을 겨냥한 대규모 사이버 공격이 발생했다. 공격자들은 기업이 보안 패치를 검증하고 실제 시스템에 적용하기까지 발생하는 시간적 공백을 노렸다.카스퍼스키(Kaspersky)는 자사 위협 연구팀이 12월 9일 오전 9시(UTC·한국시간 오후 6시)경부터 전 세계 1,000개 이상 조직에서 마이크로소프트 IIS 취약점 ‘네메시스(NemesIIS·CVE-2026-142748)’를 악용한 공격 활동을",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "15e185a316539316",
+      "publisher": "데일리시큐",
+      "title": "포티넷, 아르텍스·오픈AI 모델로 AI 해킹 실험…“기존 공격 도구 중심 탐지 한계”",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210396",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "AI 에이전트가 공격에 필요한 도구를 직접 제작하고 공격 실패 시 새로운 방법을 찾아 재시도하는 등 사이버 공격의 자동화 수준이 높아지고 있다. 기존에 알려진 악성코드나 해킹 도구의 특성을 기반으로 하는 탐지 방식만으로는 이 같은 공격에 효과적으로 대응하기 어려울 수 있다는 분석이 나왔다.포티넷(Fortinet)은 기업 내부망을 구현한 액티브 디렉터리(Active Directory, AD) 테스트 환경에서 오픈AI(OpenAI)의 데이브레이크 레드(Daybreak Red) 모델과 자율 침투테스트 플랫폼 아르텍스(ARTEX)를 각각",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ef613cbe6131b624",
+      "publisher": "데일리시큐",
+      "title": "나루씨큐리티, ‘글로벌 팁스’ 선정…74억 5천만원 투입해 AI 자율방어 기술 개발",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210395",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "사이버위협관리 전문기업 나루씨큐리티(대표 김혁준)가 인공지능(AI) 기반 사이버 공격에 대응하는 자율형 보안관제 기술 개발에 본격 착수한다. 숙련된 보안 전문가의 판단과 침해사고 대응 경험을 AI로 구현해 위협 탐지부터 분석, 격리, 복구까지 자동화하고 글로벌 시장으로 사업을 확대한다는 전략이다.나루씨큐리티는 중소벤처기업부의 투·융자 연계 연구개발(R&D) 지원 사업인 ‘2026 글로벌 팁스(Global TIPS)’ 일반형 과제에 선정됐다고 21일 밝혔다.글로벌 팁스는 민간 투자와 정부의 연구개발 지원을 연계해 기술 경쟁력을 갖춘",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "dd142ac651e6947c",
+      "publisher": "데일리시큐",
+      "title": "엔키화이트햇, 국립한국해양대와 맞손…AI·정보보호 실무 인재 양성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210391",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "AI 기반 모의해킹 자동화 플랫폼 전문기업 엔키화이트햇(대표 이성권)이 국립한국해양대학교와 손잡고 지역 정보보호 전문인력 양성과 사이버보안 역량 강화에 나선다.엔키화이트햇은 지난 18일 국립한국해양대학교 해사정보보호특성화대학사업단(단장 이대성)과 정보보호·인공지능 전문인력 양성을 위한 업무협약(MOU)을 체결했다고 밝혔다.이번 협약은 AI 기술을 활용한 사이버 공격이 고도화·자동화되는 가운데 산업 현장에서 요구하는 실무형 보안 인재를 육성하고, 상대적으로 보안 인력과 인프라가 부족한 지역 공공기관 및 중소기업의 보안 역량을 강화하기",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0ee43e886f015544",
+      "publisher": "데일리시큐",
+      "title": "유니온바이오메트릭스, 융합보안 솔루션 ‘오피스가드’ 1월 상용화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210388",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "AI 생체인식 보안 전문기업 유니온바이오메트릭스(대표 신요식)는 물리보안과 정보보안을 통합한 융합보안 솔루션 ‘오피스가드(OfficeGuard)’를 2027년 1월부터 상용화하고 기업·기관 대상 시장 공략에 나선다고 21일 밝혔다.최근 AI를 활용한 사이버 공격이 고도화되면서 외부 웹서비스와 서버뿐만 아니라 업무용 PC, 사용자 계정 등 다양한 접근 경로에 대한 보안 강화가 중요해지고 있다. 특히 건물 출입에는 생체인증을 적용하면서 업무용 PC는 ID와 비밀번호로 관리하는 환경의 경우 계정정보 탈취 및 도용에 따른 보안 사각지대가",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "029c64009863d1f1",
+      "publisher": "데일리시큐",
+      "title": "[연재기획 8회] 2026년 보안 잔혹사… 한전 152만 명 유출과 공시·규제 강화까지, 기업을 지키는 확실한 명분 ‘제이탑스(J-TOPS)’",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210387",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "2026년 한 해가 저물어가고 있다. 올해 대한민국 보안 업계는 연초부터 연말까지 쉴 새 없이 터져 나온 대형 보안사고들로 그 어느 때보다 가혹한 시간을 보냈다. 민간 대기업과 금융권은 물론, 국가 핵심 기반시설인 공기업까지 뚫리면서 감독기관의 규제와 처벌 수위는 역대 최고치로 치솟았다. 2026년을 돌아본 실제 보안 사고 통계와 최근 이슈, 그리고 한층 촘촘해진 제도 변화를 되짚어보며 다가올 새해 기업과 경영진이 반드시 갖춰야 할 생존 전략을 짚어본다.■ 통계와 최신 사고로 보는 2026년 보안 잔혹사: 민간에 이어 한전 152만",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7c7ffa091f01148a",
+      "publisher": "데일리시큐",
+      "title": "[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어부터 바꿔야 한다",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210386",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "최근 AI를 활용한 소프트웨어 취약점 탐색 및 공격 기술이 빠르게 발전하면서 기존 사이버보안 방식의 근본적인 변화가 요구되고 있다. 취약점을 발견하고 보안 패치를 적용하는 기존의 사후 대응 방식만으로는 AI의 공격 속도를 감당하기 어려워지고 있기 때문이다. 이제는 취약점을 얼마나 빨리 찾아내느냐뿐만 아니라, 애초에 취약점이 발생하지 않도록 시스템을 설계하는 것이 중요해지고 있다.이러한 관점에서 주목할 만한 것이 프로그래밍 언어인 러스트(Rust)다.Rust는 C/C++에 버금가는 실행 성능을 제공하면서도 메모리 안전성(Memory",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "8246eb7cf255e817",
+      "publisher": "데일리시큐",
+      "title": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출…공공기관 해킹 잇따라",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210385",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "한국수력원자력(한수원)과 한국산업인력공단이 잇따라 사이버 공격을 받아 대규모 개인정보가 유출된 사실이 확인됐다. 두 공공기관이 20일 밝힌 피해 인원은 각각 1만6,993명과 8만839명으로, 단순 합산하면 9만7,832명에 달한다.한수원은 외부 인터넷망에 위치한 시스템의 인증 취약점이 악용됐으며, 한국산업인력공단은 정상적인 인증 절차를 거치지 않은 외부 접근으로 고객 개인정보가 유출된 것으로 파악했다.■ 한수원, 전·현직 임직원 1만6,993명 개인정보 유출…원전 제어망 영향 없어한수원은 지난 12월 12일 오전 8시 43분경 외",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
     {
       "id": "31add941e38dd07b",
       "publisher": "보안뉴스",
@@ -301,15 +502,16 @@
       "discovery_method": "RSS"
     },
     {
-      "id": "cf7365164adc6018",
-      "publisher": "구글뉴스 검색",
+      "id": "390668aeb3ede913",
+      "publisher": "데일리시큐",
       "title": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성 - 데일리시큐",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oNjFuUzg4M3k2eEowNlRIQzVwdkZkVkpXa2hCcjUyb0l5bHVaSnZnN2oyOUIzelhJcDNDLTJFcmVIOFJ1UXNvRHc4ZXhjRU05WHJZTjVSMEJMaVRuZGpwV2JQRlgzRnRZMklwaQ?oc=5",
       "published": "2026-12-20",
       "priority": "기타",
       "excerpt": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성 데일리시큐",
       "review_status": "검토 대기",
-      "discovery_method": "RSS"
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
     },
     {
       "id": "2c11e1cc42c4719a",
@@ -367,26 +569,28 @@
       "discovery_method": "RSS"
     },
     {
-      "id": "21d08132032f5ce8",
-      "publisher": "구글뉴스 검색",
+      "id": "907721fdfc5b4f86",
+      "publisher": "데일리시큐",
       "title": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출 - 데일리시큐",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OVDRhVWtEbFFSeHRDUEFPZmFNcXlrc1J5Y1Q2ZXBNYmpkTjZJZFpBU18yV05leEJ6NmVuN3ZJdGNFa3JqeGVMWnF5Q1U3NV9DNld1bFI5NWFlRmhyQ3lCejhoUUJzVDRWV3VFYQ?oc=5",
       "published": "2026-12-20",
-      "priority": "금융관련",
+      "priority": "기타",
       "excerpt": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출 데일리시큐",
       "review_status": "검토 대기",
-      "discovery_method": "RSS"
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
     },
     {
-      "id": "e498cbb9bc3750f5",
-      "publisher": "구글뉴스 검색",
+      "id": "ab5fc7cf3cb1e5ec",
+      "publisher": "데일리시큐",
       "title": "일본 가전유통 대기업 노지마 해킹…고객정보 최대 1,848만건 유출 - 데일리시큐",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10RllfX3ZmU3RXUUM0NkxXZHhTNlRENG9QTUZ1Q2ZWenR3OXJPYkpKMlVGUHphM1QwTExZTm1zTm5zZ2FpZXQ1MFVpOC1NYUJPTzRGNXdpNHUwWmxjR1RTaDJQS3dDLWF6NnpRQw?oc=5",
       "published": "2026-12-20",
       "priority": "기타",
       "excerpt": "일본 가전유통 대기업 노지마 해킹…고객정보 최대 1,848만건 유출 데일리시큐",
       "review_status": "검토 대기",
-      "discovery_method": "RSS"
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
     },
     {
       "id": "92a55cc7776cb40a",
@@ -424,18 +628,6 @@
       "source_verified": true
     },
     {
-      "id": "390668aeb3ede913",
-      "publisher": "데일리시큐",
-      "title": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성 - 데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oNjFuUzg4M3k2eEowNlRIQzVwdkZkVkpXa2hCcjUyb0l5bHVaSnZnN2oyOUIzelhJcDNDLTJFcmVIOFJ1UXNvRHc4ZXhjRU05WHJZTjVSMEJMaVRuZGpwV2JQRlgzRnRZMklwaQ?oc=5",
-      "published": "2026-12-20",
-      "priority": "기타",
-      "excerpt": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성 데일리시큐",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
       "id": "ef7e6bdf0229af29",
       "publisher": "데일리시큐",
       "title": "일본 도쿄전력 위탁 법률사무소 해킹…핵물질 방호 조사 대상자 개인정보 유출 - 데일리시큐",
@@ -443,30 +635,6 @@
       "published": "2026-12-20",
       "priority": "기타",
       "excerpt": "일본 도쿄전력 위탁 법률사무소 해킹…핵물질 방호 조사 대상자 개인정보 유출 데일리시큐",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "ab5fc7cf3cb1e5ec",
-      "publisher": "데일리시큐",
-      "title": "일본 가전유통 대기업 노지마 해킹…고객정보 최대 1,848만건 유출 - 데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10RllfX3ZmU3RXUUM0NkxXZHhTNlRENG9QTUZ1Q2ZWenR3OXJPYkpKMlVGUHphM1QwTExZTm1zTm5zZ2FpZXQ1MFVpOC1NYUJPTzRGNXdpNHUwWmxjR1RTaDJQS3dDLWF6NnpRQw?oc=5",
-      "published": "2026-12-20",
-      "priority": "기타",
-      "excerpt": "일본 가전유통 대기업 노지마 해킹…고객정보 최대 1,848만건 유출 데일리시큐",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "907721fdfc5b4f86",
-      "publisher": "데일리시큐",
-      "title": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출 - 데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OVDRhVWtEbFFSeHRDUEFPZmFNcXlrc1J5Y1Q2ZXBNYmpkTjZJZFpBU18yV05leEJ6NmVuN3ZJdGNFa3JqeGVMWnF5Q1U3NV9DNld1bFI5NWFlRmhyQ3lCejhoUUJzVDRWV3VFYQ?oc=5",
-      "published": "2026-12-20",
-      "priority": "기타",
-      "excerpt": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
