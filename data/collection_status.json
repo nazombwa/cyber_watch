@@ -1,13 +1,13 @@
 {
-  "last_attempt": "2026-12-22T08:08+09:00",
-  "last_success": "2026-12-22T08:08+09:00",
+  "last_attempt": "2026-12-22T08:23+09:00",
+  "last_success": "2026-12-22T08:23+09:00",
   "successes": 6,
   "failures": [],
-  "candidates_added": 13,
-  "news_search_last_attempt": "2026-12-22T08:08+09:00",
+  "candidates_added": 0,
+  "news_search_last_attempt": "2026-12-22T08:23+09:00",
   "news_search_succeeded": 4,
   "news_search_failed": 0,
-  "news_search_added": 7,
+  "news_search_added": 0,
   "index_successes": 2,
   "source_stats": [
     {
@@ -33,7 +33,7 @@
     {
       "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
       "status": "ok",
-      "matching_articles": 39
+      "matching_articles": 38
     },
     {
       "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",

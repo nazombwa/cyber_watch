@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T08:08+09:00",
-    "candidate_count": 1841,
+    "generated_at": "2026-12-22T08:23+09:00",
+    "candidate_count": 1839,
     "counts": {
       "보험업권 검토": 24,
       "금융권 검토": 238,
       "공공기관 검토": 119,
-      "기타 검토": 1460
+      "기타 검토": 1458
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -6022,6 +6022,23 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "e2ae816b96205724",
+      "published": "2026-12-21",
+      "publisher": "보안뉴스",
+      "title": "한전 해킹한 해커, 한국수자원공사 내부 데이터 탈취 주장 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZFZxNHlhbjh3dHM3SXlVUHZfeGlheWFBTWR4ZTU5YXNRWHhmYkN1a2xOWkRxeEpxdE9pc2hUNlVTaGduY29qNkRBVVZGX0xjWGRiQ0NBUDBKQUhKOUFDTGFQU1VDRU9Nb09J?oc=5",
+      "scope": "공공기관 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "b60456b04b6d1489",
       "published": "2026-12-21",
       "publisher": "데일리시큐",
@@ -6044,23 +6061,6 @@
       "publisher": "구글뉴스 검색",
       "title": "유럽 금융·공공기관 해킹 잇따라…ECB, 현금 확보 권고 - AMEET MEDIA",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DY1RsVV9Qd2RaU1hMQ3B1bWZYVG9mQmVWSTU1ay1ZeGlfNXd1VXVNMHhRUTQ2TlY4ZHc5Q1dHQnpYR1ljVmM0dS1PSHZBTEthaWhIclFLTDB2VGItWjE0YUkxQks2MjFMeHVNcnVONnd3UXdTWTFZ?oc=5",
-      "scope": "공공기관 검토",
-      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
-      "mentioned_organizations": [],
-      "suggested_action": "신규 사고 여부 검토",
-      "possible_existing_incidents": [],
-      "keyword_evidence": [
-        "해킹"
-      ],
-      "verification": "미검증",
-      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
-    },
-    {
-      "candidate_id": "e2ae816b96205724",
-      "published": "2026-12-21",
-      "publisher": "보안뉴스",
-      "title": "한전 해킹한 해커, 한국수자원공사 내부 데이터 탈취 주장 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZFZxNHlhbjh3dHM3SXlVUHZfeGlheWFBTWR4ZTU5YXNRWHhmYkN1a2xOWkRxeEpxdE9pc2hUNlVTaGduY29qNkRBVVZGX0xjWGRiQ0NBUDBKQUhKOUFDTGFQU1VDRU9Nb09J?oc=5",
       "scope": "공공기관 검토",
       "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
       "mentioned_organizations": [],
@@ -8403,23 +8403,6 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
-      "candidate_id": "85fb46185025d445",
-      "published": "2026-12-21",
-      "publisher": "보안뉴스",
-      "title": "한전 해킹한 해커, 한수원 내부 데이터 탈취 주장 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZFZxNHlhbjh3dHM3SXlVUHZfeGlheWFBTWR4ZTU5YXNRWHhmYkN1a2xOWkRxeEpxdE9pc2hUNlVTaGduY29qNkRBVVZGX0xjWGRiQ0NBUDBKQUhKOUFDTGFQU1VDRU9Nb09J?oc=5",
-      "scope": "기타 검토",
-      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
-      "mentioned_organizations": [],
-      "suggested_action": "신규 사고 여부 검토",
-      "possible_existing_incidents": [],
-      "keyword_evidence": [
-        "해킹"
-      ],
-      "verification": "미검증",
-      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
-    },
-    {
       "candidate_id": "9072aa4449928fd0",
       "published": "2026-12-21",
       "publisher": "보안뉴스",
@@ -8474,10 +8457,10 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
-      "candidate_id": "d0f8e8e794a40b92",
+      "candidate_id": "328706c7fd647c36",
       "published": "2026-12-21",
       "publisher": "보안뉴스",
-      "title": "카스퍼스키 “’네임스IIS‘ 취약점 공개 후 하루 만에 1000개 기업 공격 당했다” - 보안뉴스",
+      "title": "카스퍼스키 “’네메스IIS‘ 취약점 공개 후 하루 만에 1000개 기업 공격 당했다” - 보안뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51Ni14V1FSU3FzMHpra2ZWVUh5TmRDRzF4d21PbjI1ZU9LS3hPMURCeVpiTGt3Yk1IMVdnWmw3TTJfV2Z5dmdTSC0wdmVuT2REN0h5SkdwMDg2dkRZT1hFQ1hfSUpGbW90WUhv?oc=5",
       "scope": "기타 검토",
       "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
@@ -8707,21 +8690,6 @@
         "유출",
         "개인정보"
       ],
-      "verification": "미검증",
-      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
-    },
-    {
-      "candidate_id": "328706c7fd647c36",
-      "published": "2026-12-21",
-      "publisher": "보안뉴스",
-      "title": "카스퍼스키 “’네메스IIS‘ 취약점 공개 후 하루 만에 1000개 기업 공격 당했다” - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51Ni14V1FSU3FzMHpra2ZWVUh5TmRDRzF4d21PbjI1ZU9LS3hPMURCeVpiTGt3Yk1IMVdnWmw3TTJfV2Z5dmdTSC0wdmVuT2REN0h5SkdwMDg2dkRZT1hFQ1hfSUpGbW90WUhv?oc=5",
-      "scope": "기타 검토",
-      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
-      "mentioned_organizations": [],
-      "suggested_action": "신규 사고 여부 검토",
-      "possible_existing_incidents": [],
-      "keyword_evidence": [],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
