@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-22T15:42+09:00",
+    "last_attempt": "2026-12-22T17:22+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 32,
+    "new_candidates": 6,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -16,12 +16,12 @@
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 24
+        "matching_articles": 23
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 30
+        "matching_articles": 31
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
@@ -31,7 +31,7 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 47
+        "matching_articles": 49
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
@@ -41,7 +41,7 @@
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 13
+        "matching_articles": 15
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
@@ -49,10 +49,10 @@
         "matching_articles": 22
       }
     ],
-    "search_last_attempt": "2026-12-22T15:42+09:00",
+    "search_last_attempt": "2026-12-22T17:22+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 15,
+    "search_added": 1,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -678,6 +678,62 @@
       "published": "2026-12-22",
       "priority": "기타",
       "excerpt": "시큐아이, 2027년 보안 트렌드 발표…“AI 공격 속도에 맞춘 자율형 방어체계 부상” 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "d3b76cb3c938b133",
+      "publisher": "보안뉴스",
+      "title": "가입자 1억900만 명 통화 기록 노출... AT&T, FCC와 합의하고 보안에 7500만달러",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148167",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "미국 통신사 AT&T가 2024년 데이터 유출 사고를 조사해 온 연방통신위원회(FCC)와 합의하고 사이버·데이터 보안에 7500만달러를 투자하기로 했다. FCC는 21일(현지시각) 이런 합의 내용을 발표하며 AT&T가 미국 재무부에 1500만달러도 자발적으로 내기로 했다고 밝혔다. FCC에 따르면 AT&T는 그동안 추가 보안 조치에 이미 4500만달러 넘게 썼고, 개인정보·데이터 보안에 최소 7500만달러를 더 투자한다.이 사고로 AT&T 무선 가입자 1억900만 명가량의 통화·문자 기록 정보(메타데이터)가 새어 나갔다. 미국 통신",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0dd98f4ccb81db05",
+      "publisher": "데일리시큐",
+      "title": "현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210439",
+      "published": "2026-12-22",
+      "priority": "금융관련",
+      "excerpt": "현대차증권(대표 배형근)이 외부 해킹 공격을 받아 고객 1만9225명의 개인정보가 유출되는 사고가 발생했다. 유출 정보에는 고객 이름과 연락처, 주소뿐 아니라 증권계좌 번호와 암호화된 실명확인번호, 계좌 비밀번호까지 포함됐다.현대차증권은 21일 고객 개인정보 유출 사실을 공개하고 전사적 비상대응체계를 가동해 관련 서비스 운영 중단과 보안 점검에 착수했다고 밝혔다.■ 모바일 홈페이지 비로그인 조회 서비스 침해…고객정보 11개 항목 유출현대차증권에 따르면 지난 12월 18일 오후 11시경 모바일 홈페이지의 일반고객 대상 서비스에서 외부",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "97dbeeca96bf4f71",
+      "publisher": "구글뉴스 검색",
+      "title": "80만명 유출 16일 만에…정태영 늑장 사과에 점주들 '분통' - 포쓰저널",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Ral9KRzRvYTBGVTR4MEpPcjZUcmV6Skc2QXExZU9qTy1Idk54bUhnalBHS3NLSlktS25Tb29wN0JYUUJrQjc5NkxLdy1uY0M1UEtyS2ZlcXRzSmo1MXdDZVRURGY?oc=5",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "80만명 유출 16일 만에…정태영 늑장 사과에 점주들 '분통' 포쓰저널",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "605d05c2dee48189",
+      "publisher": "구글뉴스 검색",
+      "title": "\"저희가 부족했습니다\" 정태영 현대카드 부회장, 개인정보 유출 사과 - https://www.catchnews.kr/",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yWTcteGt5ODlkc0w0dzA0QVZYSnNBSW9kbEJYUXp1V0E3Z1dIQmRVelhUTUxOU0c0Y2RmRnFWa3VxQmx4dnFTajloM0xNY3hPV1ZCX0J4TFhDSFhjbkxEZjdWN2otNW40dUNB?oc=5",
+      "published": "2026-12-22",
+      "priority": "금융관련",
+      "excerpt": "\"저희가 부족했습니다\" 정태영 현대카드 부회장, 개인정보 유출 사과 https://www.catchnews.kr/",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "26a6362b4384b9fd",
+      "publisher": "데일리시큐",
+      "title": "현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85a3pMcmFncW5YdWp2NmxEUlU0ZFB1bHdvaTQ0NXNRWk8yLUNMNTVaRTd2NG1lNWFEUDVHX2tuRW5na0Flaml0Z2VIejg4Y2hRRjZpTGtrNDZEaDVvd1dpVVh4eDFNY2FfWnkzVA?oc=5",
+      "published": "2026-12-22",
+      "priority": "금융관련",
+      "excerpt": "현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -1511,6 +1567,28 @@
       "publisher": "구글뉴스 검색",
       "title": "유럽 세무당국·은행 연달아 해킹…ECB “현금 챙겨라” - 경향신문",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxc0tqUEFjbVcybmZlckQ4RkRPUUlhaWs1NFRHa1BYVVRnVHM3NWtiblZZR3lGOHRvdDBJVE4yZ2xzbUlmWkRvNzBuS2tVNVczVTlfQlNheENUeldCQ0c40gFfQVVfeXFMUHFzS2pQQWNtVzJuZmVyRDhGRE9RSWFpazU0VEdrUFhVVGdUczc1a2JuVllHeUY4dG90MElUTjJnbHNtSWZaRG83MG5La1U1VzNVOV9CU2F4Q1R6V0JDRzg?oc=5",
+      "published": "2026-12-21",
+      "priority": "금융관련",
+      "excerpt": "유럽 세무당국·은행 연달아 해킹…ECB “현금 챙겨라” 경향신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "62dedb8df230cf86",
+      "publisher": "구글뉴스 검색",
+      "title": "벨기에 세무당국도 해킹 피해…60만명 개인정보 유출 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92T2xfcUxfMDdlc3VuUnBsTzBMaXpERVRNUW9vaDdlY1RiVzlURWh2TUVrOVM4d1JFRkRwMllrdWxHRjh1b1VIbmdJNVhEUmFLSzlOcGNmMDJqOGPSAWBBVV95cUxNY295TkVfZ2tLU0YyQnRsZGg1ODh3OEd4ck9telZvU2lTaHlnSHBDNWVfbDhZbXNaVW5uOUtKTzRXRDhwVk16U1pOUGtocWIwaTV5OU5lSi1XYURSTThIR1E?oc=5",
+      "published": "2026-12-21",
+      "priority": "기타",
+      "excerpt": "벨기에 세무당국도 해킹 피해…60만명 개인정보 유출 연합뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3e5e5b769699ab45",
+      "publisher": "구글뉴스 검색",
+      "title": "유럽 세무당국·은행 연달아 해킹…ECB “현금 챙겨라” - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83R2Y3bDRCT3Z0SkswXzA1eGtMUGNqYWFtRVNKN01vVFpuaEx1X3l0dzA2U2VBN211YnFsaVJiQ3hSUXZsWE5kcTZiT0QyTFJXb3hROWdEQWZKZ9IBX0FVX3lxTFBxc0tqUEFjbVcybmZlckQ4RkRPUUlhaWs1NFRHa1BYVVRnVHM3NWtiblZZR3lGOHRvdDBJVE4yZ2xzbUlmWkRvNzBuS2tVNVczVTlfQlNheENUeldCQ0c4?oc=5",
       "published": "2026-12-21",
       "priority": "금융관련",
       "excerpt": "유럽 세무당국·은행 연달아 해킹…ECB “현금 챙겨라” 경향신문",
