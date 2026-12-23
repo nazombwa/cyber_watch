@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-22T17:22+09:00",
+    "last_attempt": "2026-12-23T14:58+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 6,
+    "new_candidates": 27,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -11,12 +11,12 @@
       {
         "source": "https://www.boannews.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 16
+        "matching_articles": 15
       },
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 23
+        "matching_articles": 21
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
@@ -31,32 +31,317 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 49
+        "matching_articles": 45
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 51
+        "matching_articles": 52
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 15
+        "matching_articles": 18
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 22
+        "matching_articles": 19
       }
     ],
-    "search_last_attempt": "2026-12-22T17:22+09:00",
+    "search_last_attempt": "2026-12-23T14:58+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 1,
+    "search_added": 17,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
   "candidates": [
+    {
+      "id": "848c091d1b96cb1a",
+      "publisher": "보안뉴스",
+      "title": "[카드뉴스] \"비행기는 멀쩡한데 116편 결항?\"… 해킹 아닌 '단일 IT 시스템 오류'가 부른 일본항공 대란",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148196",
+      "published": "2026-12-23",
+      "priority": "금융관련",
+      "excerpt": "전 세계 항공사가 사용하는 아마데우스(Amadeus) 여객 시스템의 인프라 설정 변경 오류로 일본 내 50여 개 공항 수속이 마비되며 일본항공(JAL) 국내선 116편이 결항(약 1만 4천여 명 피해)되었다. 이번 사고는 외부 해킹이 아닌 기술적 오류로 확인되었으나, 단일 핵심 플랫폼에 의존하는 구조에서는 단 한 번의 설정 실수만으로도 국가 간 항공망이 동시에 멈출 수 있음을 보여주었다. 해킹보다 무서운 단일 시스템 의존을 극복하기 위한 백업 체계 구축이 중요하며, 승객은 전산 장애 시 수기 수속을 빠르게 진행할 수 있도록 모바일",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "6cd75fdbb2e74056",
+      "publisher": "보안뉴스",
+      "title": "스페인 교통총국 사이버 공격에 ‘miDGT’ 앱·민원 포털 멈춰",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148157",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "스페인 교통총국(DGT)이 사이버 보안 사고로 일부 서비스를 제한해 운영하고 있다. 연휴 이동이 2390만 건을 넘을 것으로 예상되는 성탄절 교통 특별 대책(Operación Navidad) 기간에 터진 사고다.교통총국은 엑스(X)에 글을 올려 사이버 보안 사고로 앞으로 며칠간 일부 서비스를 제한해 운영한다고 밝혔다. 시스템을 지키고 시민의 정보를 보호하려고 ‘예외적 조치’를 했다는 설명이다. 어떤 공격을 받았는지, 개인정보가 새어 나갔는지는 밝히지 않았다.차질은 모바일 앱 ‘miDGT’와 전자민원 포털(sede electrónic",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "fe70ec76c263c934",
+      "publisher": "보안뉴스",
+      "title": "크리스마스 앞둔 영국 기업들 줄줄이 뚫려... 열흘 새 브랜드 22곳 이상 사고 알려",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148125",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "크리스마스를 앞두고 영국에서 영업하는 브랜드 최소 22곳이 열흘 새 고객들에게 사이버 사고를 알렸다. 상당수는 거래하던 외부 기술 업체가 뚫리면서 피해가 고객사로 번진 경우다.마케팅 소프트웨어 업체 욧포(Yotpo)는 10일 침입을 발견해 나흘 뒤 차단했다. 욧포를 쓰던 셔츠 브랜드 TM루윈, 축구 구단 리버풀FC, 윔블던 대회 쇼핑몰, 앤서머스의 고객들이 피해를 봤다. TM루윈은 고객들에게 해커가 이름, 이메일 주소, 전화번호에 접근했을 수 있다고 알렸다. 욧포 최고경영자는 어떤 침해였는지 확인해 주지 않았지만, 공격자들이 일부",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "892dbb2628f7f0a4",
+      "publisher": "데일리시큐",
+      "title": "미·유럽 방산 공급사 130여 곳, AI 활용 공격 표적에…항공업체 서버서 명령 실행 흔적",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210462",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "미국과 유럽의 방산·항공우주 공급사 130여 곳을 표적으로 삼은 공격자의 작업환경에서 인공지능(AI) 에이전트 운용 기록이 발견됐다.보안기업 헌트아이오(Hunt.io)는 12월 21일 공개한 보고서에서 사람이 공격 범위를 정하면 AI가 표적의 우선순위를 매기고, 시도 결과를 평가해 다음 작업을 선택한 흔적을 확인했다고 밝혔다.■ 표적 명단 130여 곳…침해가 확인된 기업 수는 미공개연구진은 외부에 노출된 공격자 작업환경 4곳을 분석했다. 이 중 한 곳에서 발견된 보고서에는 방산·항공우주 공급사 130여 곳 가운데 42곳을 시험했고",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "cafe60ebab6bf4dc",
+      "publisher": "데일리시큐",
+      "title": "W3C, HTML 검사 서버 통해 내부망 침해…전체 계정 비밀번호 초기화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210461",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "웹 표준화 기구인 월드와이드웹컨소시엄(W3C)은 웹페이지의 HTML 문법을 검사하는 공개 서비스 ‘누 HTML 체커(Nu HTML Checker)’의 취약점을 통해 내부망 일부가 침해됐다고 12월 21일 밝혔다.공격자는 19~20일 검사 서버에서 명령을 실행하고 W3C 계정의 비밀번호 해시가 저장된 디렉터리를 복사했다. W3C는 20일 침입을 탐지해 당일 접근을 차단하고, 예방 조치로 전체 계정의 비밀번호를 초기화했다. 피해는 계정정보에 그치지 않았다. 회원·참여자 기록을 담은 내부 데이터베이스와 일부 직원·이사의 이메일, 비공개",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5e9adaf1e999cdbc",
+      "publisher": "데일리시큐",
+      "title": "스마트카라, A/S 관리시스템 해킹으로 고객정보 유출…기존 시스템 폐쇄 결정",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210454",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "음식물처리기 전문기업 스마트카라(대표 이은지)가 A/S 접수 관리시스템에 대한 외부 해킹 공격으로 고객 개인정보가 유출되는 사고를 당했다. 회사는 침해가 발생한 기존 A/S 접수 시스템의 운영을 영구 종료하고 보관 중인 고객정보도 파기하기로 했다.스마트카라는 지난 21일 대표이사 명의의 개인정보 유출 안내 및 사과문을 공식 홈페이지에 게시하고 사고 경위와 유출 항목, 대응 조치 등을 공개했다.■ 시스템 접속 정보 외부 노출…고객 주소부터 A/S 문의 내용까지 유출스마트카라에 따르면 지난 12월 18일 A/S 접수 관리시스템의 접속",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "afea3167c98a91c8",
+      "publisher": "데일리시큐",
+      "title": "교보문고 학회 홈페이지 해킹 여파…한국외국어교육학회도 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210453",
+      "published": "2026-12-23",
+      "priority": "금융관련",
+      "excerpt": "교보문고의 학회 홈페이지 서비스에서 발생한 개인정보 유출 사고와 관련해 한국외국어교육학회도 피해 사실을 공식적으로 알렸다. 회원들의 기본 개인정보뿐 아니라 일부 평문 상태의 비밀번호와 온라인 논문투고서비스 아이디까지 유출된 것으로 확인됐다.한국외국어교육학회는 지난 12월 20일 공식 홈페이지에 교보문고 학술논문 담당 명의의 개인정보 유출 안내문을 게시했다. 교보문고가 19일 작성한 안내문을 통해 사고 경위와 유출 항목, 피해 예방을 위한 조치 등을 회원들에게 전달했다.■ 외부 비인가 접근으로 회원정보 유출…일부 평문 비밀번호 포함교",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e65188f51df65185",
+      "publisher": "데일리시큐",
+      "title": "[단독] 랜섬웨어 조직 ‘건라’, 국내 채용 전문기업 해킹 주장…50GB 데이터 유출 의혹",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210452",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "랜섬웨어 조직 건라(Gunra)가 국내 종합 인적자원관리(HR) 서비스 전문기업 커리어넷을 해킹해 50GB 규모의 데이터를 확보했다는 주장이 제기됐다.해외 사이버 위협 인텔리전스 플랫폼 팔콘피즈(FalconFeeds)는 22일 오후 6시 55분(한국시간) 공식 블루스카이 계정을 통해 커리어넷이 건라 랜섬웨어 조직의 공격 대상에 포함됐다고 공개했다. 게시물에는 피해 주장 기업의 도메인과 함께 침해 데이터 규모가 50GB로 명시됐다.다만 공격자가 주장하는 데이터의 구체적인 구성과 실제 반출 여부, 개인정보 포함 여부는 관계 기관의 조사",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "875fb0db34af7256",
+      "publisher": "데일리시큐",
+      "title": "해킹조직 ‘실버폭스’, 텔레그램 피싱으로 공격 범위 확대…밸리 RAT 유포",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210451",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "해킹조직 실버폭스(Silver Fox)가 텔레그램을 통해 원격 접근 트로이목마인 밸리 RAT를 유포하며 공격 범위를 확대하고 있는 것으로 나타났다. 기존 악성코드를 재사용하면서 공격 대상 지역의 메신저 환경에 맞춰 유포 경로를 변경하는 방식으로, 다른 국가에서도 유사한 공격이 발생할 가능성이 제기됐다.글로벌 사이버보안 기업 카스퍼스키(Kaspersky, 한국지사장 이효은)는 지난 10월 벨라루스에서 실버폭스와 연관된 악성코드 감염 시도를 탐지하고 새로운 공격 캠페인을 확인했다고 23일 밝혔다.앞선 연구에서 실버폭스의 활동 범위가 러",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "924be2ce1d5441e1",
+      "publisher": "데일리시큐",
+      "title": "플레인비트·성균관대, macOS 증거인멸 행위 탐지 기술 개발",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210448",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "디지털 포렌식 및 침해사고 대응 전문기업 플레인비트(대표 김진국)가 성균관대학교 연구진과 함께 macOS 환경에서 디지털 증거인멸에 활용되는 안티포렌식(Anti-Forensics) 도구의 사용 흔적을 수집하고 탐지하는 포렌식 기술을 개발했다고 밝혔다.이번 연구는 과학기술정보통신부 재원으로 정보통신기획평가원(IITP)이 지원하는 ‘디지털 환경에서의 증거인멸행위 증명 및 대응 기술 개발’ 연구사업(RS-2024-00398745)의 일환으로 진행됐다.안티포렌식은 디지털 증거를 삭제하거나 은닉해 포렌식 조사를 방해하는 기술과 행위를 의미한",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "750f473fd3a332e5",
+      "publisher": "데일리시큐",
+      "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210447",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "외국어 학습 플랫폼 ‘마이풀(MYPOOL)’을 운영하는 이카이스(주)가 외부 해킹 공격으로 회원들의 개인정보가 유출된 사실을 확인했다. 유출 정보에는 회원의 이름과 연락처뿐 아니라 비밀번호, 로그인 토큰, SNS 로그인 연결 정보, 기업 소속 회원의 학습 기록 등도 포함됐다.이카이스는 지난 12월 17일 공식 홈페이지에 ‘개인정보 유출 안내 및 사과’라는 제목의 공지문을 게시하고 사고 경위와 유출 항목, 대응 조치 등을 공개했다.■ 업체용 관리시스템·강의 검색 기능 침해…세 차례 유형의 비인가 조회 확인회사 측에 따르면 지난 10월",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a08480c991bbba85",
+      "publisher": "데일리시큐",
+      "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210446",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "외국어 학습 플랫폼 ‘마이풀(MYPOOL)’을 운영하는 이카이스(주)가 외부 해킹 공격으로 회원들의 개인정보가 유출된 사실을 확인했다. 유출 정보에는 회원의 이름과 연락처뿐 아니라 비밀번호, 로그인 토큰, SNS 로그인 연결 정보, 기업 소속 회원의 학습 기록 등도 포함됐다.이카이스는 지난 12월 17일 공식 홈페이지에 ‘개인정보 유출 안내 및 사과’라는 제목의 공지문을 게시하고 사고 경위와 유출 항목, 대응 조치 등을 공개했다.■ 업체용 관리시스템·강의 검색 기능 침해…세 차례 유형의 비인가 조회 확인회사 측에 따르면 지난 10월",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b38308a5c75f12ab",
+      "publisher": "구글뉴스 검색",
+      "title": "정태영 현대카드 부회장, ‘80만명 개인정보 유출’ 공개 사과 - https://www.ppss.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwVFhFam1nLVFkREl2VlZfRDFhZWFQM2hCaVloNXpLWVVKNjNsell4eTJ6MDRtNzQ2OFV3enBiRE5QVmRWRkpkTUhLYXRteEZYdUZvcFBlVGI3TVdvcmZHZDlkY3o?oc=5",
+      "published": "2026-12-23",
+      "priority": "금융관련",
+      "excerpt": "정태영 현대카드 부회장, ‘80만명 개인정보 유출’ 공개 사과 https://www.ppss.kr/",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "12a8a23280452718",
+      "publisher": "구글뉴스 검색",
+      "title": "벨기에 재무부 해킹에 60만명 정보 유출…ECB는 현금 권고 - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ta0JfRGlWeGZYcHp0S01GbUttTTZoaWRVN2dZMnJnUEs5RmFFMGFFRnh1UVExNHpvaHRxMkhOSUJXU2NvMFh4bWlVUQ?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "벨기에 재무부 해킹에 60만명 정보 유출…ECB는 현금 권고 재경일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1e775c365aaf963d",
+      "publisher": "구글뉴스 검색",
+      "title": "일본 스타벅스 \"회원 웹서비스 부정접속 발생\"…개인정보 유출 우려 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDU2ctQ3lXcmd0cVd0RzRkemNUOGFyWUhHNWlER3ljTkR3RUU2dEllMERwVzJmbzFnMm1pZW9aNWFrMTMzQ3RyTTFCVl9CWGVydHFCZ0JB?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "일본 스타벅스 \"회원 웹서비스 부정접속 발생\"…개인정보 유출 우려 지디넷코리아",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a4c0d09c71b730d6",
+      "publisher": "보안뉴스",
+      "title": "[카드뉴스] \"비행기는 멀쩡한데 116편 결항?\"… 해킹 아닌 '단일 IT 시스템 오류'가 부른 일본항공 대란 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1INmdFeXpZMzd3LS1pQ0RoSmFtdHVpSGhOcXZTd3JGQ0tVUUZIN1ZTQ1R3SUpOUENfcFpLYThoSFlJa0gzNi1lM0ZZMERPR1VZZmthZGlyNklFdFhKcmVzbm0yRzIxb21TTW53?oc=5",
+      "published": "2026-12-23",
+      "priority": "금융관련",
+      "excerpt": "[카드뉴스] \"비행기는 멀쩡한데 116편 결항?\"… 해킹 아닌 '단일 IT 시스템 오류'가 부른 일본항공 대란 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "8f5201cf76917114",
+      "publisher": "보안뉴스",
+      "title": "스페인 교통총국 사이버 공격에 ‘miDGT’ 앱·민원 포털 멈춰 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14MmJiRFdPNWRsUHY5SDF3eU8wNlltQlZTWXJRZGhOU1lLMGp3UWJZc2ctZlN2enE0Nk00SUdNRjJ0enFrZnpXOW5JQTJDY0E2VjlsVW0tVnk3cnpUTXdqUWtyT09ocnozdTVV?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "스페인 교통총국 사이버 공격에 ‘miDGT’ 앱·민원 포털 멈춰 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "4e41cb9031877083",
+      "publisher": "보안뉴스",
+      "title": "갓루트, 공격자 관점 보안 운영으로 글로벌 시장 접점 넓혀 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHaVdXNlBuMnAyOUltZXUybFJKOW1TYmpqZzNxbnJLRy1Ud195RFpmM2RFNnlMUzRGbEg0S2ZsUkdOdFdzUnBmQXZ3Z3hTdmhOVE5KbVY3QnNSa2UzVnlvVElEWFRaQ0o0dnV3?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "갓루트, 공격자 관점 보안 운영으로 글로벌 시장 접점 넓혀 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "1f0d7b61b71967ef",
+      "publisher": "데일리시큐",
+      "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zeGVTQkNscDZUUTNYdzRFOGJWTEZxVllQcEllM1plejJabHNILVdRNkZ1RzQyR0RhLUlodHZsVVF4MjBaSGxnMzByWjlmbnJPdjRUdzFoR2IxeUJSUTdhOFFkY0xfQWxQdTl0Xw?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "643305034d132506",
+      "publisher": "데일리시큐",
+      "title": "W3C, HTML 검사 서버 통해 내부망 침해…전체 계정 비밀번호 초기화 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MS2JuN3YyR0JaUFBRbE9oUWJSaVpEdURDcnJLbUxYbUxscXFpM3RKWDR6NTFaYUFSYmlhS1JraWx2b0EzaTBtNFM2bFRQYzVKV2F1SlFKbFo0ZjJvWkYyUUUwSTItbC1RRnFFdw?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "W3C, HTML 검사 서버 통해 내부망 침해…전체 계정 비밀번호 초기화 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "48f76f74727722ca",
+      "publisher": "데일리시큐",
+      "title": "[단독] 랜섬웨어 조직 ‘건라’, 국내 채용 전문기업 해킹 주장…50GB 데이터 유출 의혹 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56QXJ1cHc1RFU2VHNvX0NvV0xTcHlOc1dOeG1JMTYtY2tKdDAtNUJ5bGY2aG5mZGg3bFpsN3NFQ0JCSHpYNFlxVXFkbnhERUM5Y1NWLTlWYk1zTHdaOFFtb19UTjlLQktzWEx1TQ?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "[단독] 랜섬웨어 조직 ‘건라’, 국내 채용 전문기업 해킹 주장…50GB 데이터 유출 의혹 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "7c982fb966c90735",
+      "publisher": "데일리시큐",
+      "title": "교보문고 학회 홈페이지 해킹 여파…한국외국어교육학회도 개인정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhV1NfYVlrNkc0b0NBdUFRUEtzZUI4N09jemVzWE13Undub2l2SU02ZlVYRGJnb01IMW9vbHVLWXgydGU3UzhnVmZhUjBjazFJZTRIVDdHNEdvc1dvb2pOQ2tYMGpRUmllNk1qUQ?oc=5",
+      "published": "2026-12-23",
+      "priority": "금융관련",
+      "excerpt": "교보문고 학회 홈페이지 해킹 여파…한국외국어교육학회도 개인정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "2f6a561faf06af25",
+      "publisher": "데일리시큐",
+      "title": "스마트카라, A/S 관리시스템 해킹으로 고객정보 유출…기존 시스템 폐쇄 결정 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFZXJKZFZDNGNjYUVQLWhyZFVoYm1UUDg3RFFYbVRfWTBVTGZreDNNQ2pEdnNkQTRVeVhhNmlReTk5VWgwY0dVZ3hXZ1c2VW1mZ3FYN2otQ1VneFB5cU1TYlJzaTZTaGlWajUwdg?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "스마트카라, A/S 관리시스템 해킹으로 고객정보 유출…기존 시스템 폐쇄 결정 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "ea87a31b4a32cea4",
+      "publisher": "데일리시큐",
+      "title": "해킹조직 ‘실버폭스’, 텔레그램 피싱으로 공격 범위 확대…밸리 RAT 유포 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MY2JpWTd1cllDRzVKVnNXaWd2TGJ1SThvLXFnUTkzTTZMSGE5QUxLdXVsbUhHLVAyZWdTMGZhZXotS2o3a1dPVjUyT1Y0d2hPRlNldUFlYkhzVXRXV2oyNWxuNHpZbU1uQTRuWQ?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "해킹조직 ‘실버폭스’, 텔레그램 피싱으로 공격 범위 확대…밸리 RAT 유포 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "e42c6862edbf55b0",
+      "publisher": "데일리시큐",
+      "title": "미·유럽 방산 공급사 130여 곳, AI 활용 공격 표적에…항공업체 서버서 명령 실행 흔적 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93ZFVOQm1HNGd5OXVUallvMWRQSjZNRjdYbUdCTHQyaWpac25ITkxZUjdNaEJhWDB0UU9LUUdtX05ubVB1bDdhNkgtQ1pROXJvZjRtMFhsTVNQOXdqY1dlSlpITVlLNlJDRDlpYw?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "미·유럽 방산 공급사 130여 곳, AI 활용 공격 표적에…항공업체 서버서 명령 실행 흔적 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
     {
       "id": "2d0e20543c4147a8",
       "publisher": "데일리시큐",
@@ -734,6 +1019,222 @@
       "published": "2026-12-22",
       "priority": "금융관련",
       "excerpt": "현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "258ee3b3e693bc94",
+      "publisher": "보안뉴스",
+      "title": "명품 시계 롤렉스, 국내 고객 개인정보 유출... 본사 시스템 무단 접근",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148181",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "명품 시계 브랜드 롤렉스의 스위스 본사 IT 시스템에 신원 미상의 제3자가 무단 접근해 국내 고객 개인정보가 유출된 사실이 확인됐다.한국로렉스는 22일 고객 안내문을 내고 이달 초 스위스 본사(Rolex SA)가 운영하는 일부 IT 시스템에서 외부 무단 접근과 정보 유출이 발생했다고 밝혔다. 회사는 관련 법적 의무에 따라 개인정보 보호 감독기관에 이 사실을 신고한 상태다.유출 가능성이 있는 정보 항목은 성명, 생년월일, 전화번호, 주소, 이메일주소 등이다. 다만 한국로렉스는 비밀번호나 은행 계좌, 지불 정보 등 민감한 금융 정보에는",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a70ca9e62de28fa8",
+      "publisher": "보안뉴스",
+      "title": "“선제적 보호체계 갖추면 과징금 감경하겠다”... 개인정보위, 네카오 등 CPO들 만나",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148179",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "개인정보보호위원회(위원장 송경희)가 네이버, 카카오 등 민간과 공공 부문 개인정보 보호책임자(CPO)들을 만나 과징금 감경을 내세우며 선제적 보호체계 운영을 주문했다. 개인정보위는 22일 서울 중구 더그랜드롯데 서울에서 40개 기업 및 공공기관 CPO와 정책 소통 간담회를 열고 최근 개인정보 유출사고 동향 및 특성, 개인정보 유출 긴급 대응 추진 방향, 전사적·상시적 개인정보 보호역량 강화 방안을 논의했다.이번 간담회는 최근 개인정보 유출사고 증가와 사이버 위협 확산에 따라 앞서 진행된 플랫폼 CEO 간담회, 대학 개인정보보호 강화",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2c645e68e98f072b",
+      "publisher": "데일리시큐",
+      "title": "개인정보위, 공공·민간 CPO에 20개 보안조치 긴급 점검 주문…CEO 책임 강화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210445",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "개인정보보호위원회(위원장 송경희)가 국내 주요 기업과 공공기관의 개인정보보호책임자(CPO)들에게 개인정보 유출 예방을 위한 20개 우선조치 사항을 제시하고 긴급 보안 점검을 주문했다. 최고경영자(CEO) 책임 아래 전사적·상시적 개인정보 위험관리 체계를 구축하도록 하고, 선제적인 개인정보보호 활동은 향후 과징금 투자 감경에도 반영할 방침이다.개인정보위는 22일 오후 4시 서울 롯데호텔에서 기업 27곳과 공공기관 13곳의 CPO가 참석한 정책 소통 간담회를 개최했다.이날 간담회에는 네이버, 카카오, 메타코리아, 우아한형제들, 삼성카드",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b332abf9f30d693a",
+      "publisher": "데일리시큐",
+      "title": "SPC 계열 섹타나인, 개인정보 추가 유출 확인…주민등록번호·계좌번호·카드정보까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210444",
+      "published": "2026-12-22",
+      "priority": "금융관련",
+      "excerpt": "SPC그룹의 IT·마케팅 계열사 섹타나인이 지난 11월 발생한 가맹점 관리자 계정 침해사고를 조사하는 과정에서 추가 개인정보 유출 사실을 확인했다. 이번 추가 유출 공지에는 주민등록번호와 계좌번호, 카드번호, 카드 유효기간, 가맹점 계정 비밀번호 등 금융거래 및 계정 보안과 직결되는 정보가 포함됐다.섹타나인은 전자지급결제대행(PG) 서비스 고객을 대상으로 개인정보 추가 유출 안내 및 사과문을 공개하고 금융정보 악용에 따른 2차 피해에 각별히 주의해 달라고 당부했다.■ 사고 발생 44일 만에 추가 유출 확인…금융정보 포함 14개 항목",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1ec94cf6f67689ce",
+      "publisher": "데일리시큐",
+      "title": "AI 기업 업스테이지, 개발자 콘솔 이용자 개인정보·결제정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210443",
+      "published": "2026-12-22",
+      "priority": "금융관련",
+      "excerpt": "국내 인공지능 전문기업 업스테이지가 외부 해킹 공격을 받아 개발자용 서비스 이용자들의 개인정보와 일부 결제 관련 정보가 유출되는 사고가 발생했다.이번 사고는 업스테이지의 AI 응용프로그램 인터페이스(API)를 이용하는 개발자와 기업 고객을 위한 콘솔 서비스와 관련된 것으로, 전체 콘솔 이용자의 약 1%가 영향을 받은 것으로 파악됐다.■ 사내 운영용 사이트 통해 침입…내부 업무용 로그에 남아 있던 고객정보 노출업스테이지는 지난 12월 15일 신원 미상의 공격자가 내부 시스템에 접근해 콘솔 이용자들의 개인정보와 결제 기록 등을 무단으로",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c05250b8f8133645",
+      "publisher": "데일리시큐",
+      "title": "글로벌 사모펀드 운용사 아디안 해킹…한국 고객 개인정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210442",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "프랑스에 본사를 둔 글로벌 사모투자 운용사 아디안(Ardian)이 외부 해킹 공격을 받아 고객관계관리시스템(CRM)이 침해되는 사고가 발생했다. 아디안은 한국에 소재한 정보주체의 개인정보도 영향을 받았을 가능성이 있다며 공식 홈페이지를 통해 한국어 개인정보 유출 가능성 안내문을 공개했다.아디안에 따르면 지난 12월 17일 오전 8시 50분(파리 현지시간) 권한 없는 제3자가 자사의 CRM에 무단으로 접근한 사실을 인지했다. 현재 외부 사이버보안 전문가를 투입해 침해 경위와 피해 범위를 조사하고 있으며, 구체적으로 어떤 개인정보가 영",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "bf9ab9b33b9a87a4",
+      "publisher": "데일리시큐",
+      "title": "스위스 롤렉스 본사 해킹…한국 고객도 개인정보 유출 피해",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210441",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "스위스 명품 시계 제조기업 롤렉스(Rolex)가 외부 해킹 공격을 받아 고객 개인정보가 유출되는 사고가 발생했다. 스위스 본사가 운영하는 IT시스템이 침해되면서 한국을 비롯해 영국, 호주, 싱가포르 등 각국 고객에게도 개인정보 유출 관련 통지가 이뤄지고 있다.롤렉스는 2026년 12월 초 외부의 제3자가 자사 IT시스템에 무단으로 접근해 데이터를 외부로 반출한 사실을 확인했다. 이후 침해사고 조사와 보안조치를 진행했으며 지난 18일부터 개인정보 유출 피해 가능성이 있는 고객들에게 개별 통지를 시작했다.■ 스위스 본사 IT시스템 침해",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5b59ba5b3faa40b4",
+      "publisher": "데일리시큐",
+      "title": "국립국제교육원 해킹…한국유학종합시스템 회원 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210440",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "교육부 소속 국립국제교육원이 운영하는 한국유학종합시스템(Study in Korea)이 외부 해킹 공격을 받아 회원 개인정보가 유출되는 사고가 발생했다. 국립국제교육원은 개인정보 유출 사실을 회원들에게 통지하고 추가 피해 방지를 위한 긴급 보안조치에 나섰다.국립국제교육원 한국유학지원팀은 개인정보 유출 통지문을 통해 지난 12월 18일 한국유학종합시스템 홈페이지가 비정상적인 외부 공격을 받아 회원들의 개인정보가 유출된 사실을 확인했다고 밝혔다.한국유학종합시스템은 외국인 유학생을 대상으로 국내 대학과 교육기관의 유학 정보, 입학 지원,",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b1764d0e42ece897",
+      "publisher": "구글뉴스 검색",
+      "title": "정태영 현대카드 부회장, 해킹 2주 만에 고개 숙여…네거티브 버리고 포지티브로 `제로 세팅` - 매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NSjVnRTExbjJYcWppX01zVDd6STluaG13TzNPaFZDcXhxRUQ5VXkzc3ExdFduVV8tSmFSNGJwbmJYX0RpWW5IRTZFNnNlOVc1LWpkRmhFOU5fUW9UVnFzWUtn?oc=5",
+      "published": "2026-12-22",
+      "priority": "금융관련",
+      "excerpt": "정태영 현대카드 부회장, 해킹 2주 만에 고개 숙여…네거티브 버리고 포지티브로 `제로 세팅` 매일신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d8ae92e59be31ec3",
+      "publisher": "구글뉴스 검색",
+      "title": "유럽 금융·공공기관 해킹 확산…ECB “비상용 현금 준비해야” - 엠에스투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XUnF3NXU1WmhRREtUSnNYOGUtaGotRkNlMFZYM3R0VFdoQ0sxVXVPMlktc2lwbGprYVpLTVRkaldVME41dTNfSWhJNTVYZUd5RlVBUElIOXFOTllLOG5SZFZjN0ZTZkRxc0xKVNIBcEFVX3lxTFBlQXZ1SWFrWEVfQV93dkl3MkFoWnYwSG94SGNyQnBTMkl2cHl0LW1Kd1BIQ1pseWF5dkJqUm1ia3VqRlJGN3R5dHFacU5sbGlVYi1aTXN2eGtTTjVWNWxxSVR5RThiU2dvblk0bUV4Zks?oc=5",
+      "published": "2026-12-22",
+      "priority": "금융관련",
+      "excerpt": "유럽 금융·공공기관 해킹 확산…ECB “비상용 현금 준비해야” 엠에스투데이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "99c520bd5c09bad9",
+      "publisher": "구글뉴스 검색",
+      "title": "섹타나인 PG 고객 개인정보 추가 유출 확인 - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94eUtUNlZyZE9DbEgzX2EwTjdOQ3E4djVNYkhzUlAzVFRCS3FNSDFydFFXRWF6bWV4Nmhha2NkSnVlQXQyZ1BTMjAwYw?oc=5",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "섹타나인 PG 고객 개인정보 추가 유출 확인 재경일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "9991e72c21cb838f",
+      "publisher": "구글뉴스 검색",
+      "title": "정태영 현대카드 부회장, 개인정보 유출 사과…보안 체계 전면 재정비 - 직썰",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EVnA2c2NIU1VTUWZOLWp6Q3NGN25ra0ZaNHJmSlRoTjh3c2JGNlZDTUFfVThQNjRpLVJPb2RWd25KcU5kUFlpZmhWS3Q2VUJiUnU0dDNXMzU0X0ZuU2JRMEVMYXFRM1JS0gFsQVVfeXFMTXFNVHRtczZxYkxacjZOMzUydmlMejZvU3laYW1MenM1M1lRdWFlZ0oxWDYtVGd0RnZLWVNjTVdjbDNPazR3OTJXd3hNN0s0dTNGN0FEOWhibUdEWnViZmtvYlRwUEt5TTB0UEw2?oc=5",
+      "published": "2026-12-22",
+      "priority": "금융관련",
+      "excerpt": "정태영 현대카드 부회장, 개인정보 유출 사과…보안 체계 전면 재정비 직썰",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "293acc5c261e8cff",
+      "publisher": "보안뉴스",
+      "title": "명품 시계 롤렉스, 국내 고객 개인정보 유출... 본사 시스템 무단 접근 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ybzE5NXlidVZWWG5odkdjWm1XODdGdXNNR0lxa2c2Sm41Y2xtV3Y3amNvV2xnQU1DLTNuT09ucGp1OVQzbTNQNE1neU84WkFfdVJMQzhWdWI4QzdNckZKWlBUMmxiY3d2akJz?oc=5",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "명품 시계 롤렉스, 국내 고객 개인정보 유출... 본사 시스템 무단 접근 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "40946c634c31c7a1",
+      "publisher": "보안뉴스",
+      "title": "“선제적 보호체계 갖추면 과징금 감경하겠다”... 개인정보위, 네카오 등 CPO들 만나 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11NDhLODNhb1gtZHdmRVBqWnlVdjhTc01oZl9PaldZWUNvWE05a2FwR2FRNUJybDZrTFVYQ3hwYnhsOHpMVWNqTzloYVFGclRiZDh0VWxGZHVpdkZEdVdRWmR5VzNldEVYSE1F?oc=5",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "“선제적 보호체계 갖추면 과징금 감경하겠다”... 개인정보위, 네카오 등 CPO들 만나 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "2be396bd9bab28c4",
+      "publisher": "데일리시큐",
+      "title": "글로벌 사모펀드 운용사 아디안 해킹…한국 고객 개인정보 유출 가능성 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93aGR2Ni1ia1V1UThzZkIxQlpBMTdnN1F5Nk5fTGlsVXFvMGZrYmRfeVpIUUlZZDkxMHlFbng4emVjaTdoWGlKTVNaT1ZmakQ5V3M1TmVITzFsOFVrS0FOcFg2YWw4eXpmUXBfSg?oc=5",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "글로벌 사모펀드 운용사 아디안 해킹…한국 고객 개인정보 유출 가능성 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "0db4c14ce114027e",
+      "publisher": "데일리시큐",
+      "title": "국립국제교육원 해킹…한국유학종합시스템 회원 개인정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAybkU5aVFhUlk3YzQ3OEhqWWpzcnBna2pKbXoxTmMtUzRVUVR1QVNQS3F3V2txcFlmaS14U1lfZjNxOW50R2EtTVRmY01vQjEtTTJHNC1GSmoteVRoMGdhUFJDRlM3S082Tk5ZMw?oc=5",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "국립국제교육원 해킹…한국유학종합시스템 회원 개인정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "8c9a6fe58b31bcdf",
+      "publisher": "데일리시큐",
+      "title": "스위스 롤렉스 본사 해킹…한국 고객도 개인정보 유출 피해 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yNi1hM08xV3Rlb2xoMFBwS2VOYkJRcGhTV0Vhby11MVRzaV9CcHdDcGRjVWFqMFpLU1hvS2pQZmZxUFJfMGYxa2FELWFJa1Y0UW43M0l4UV91WTA2S1l5emRXckNlaXdhcENQSg?oc=5",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "스위스 롤렉스 본사 해킹…한국 고객도 개인정보 유출 피해 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "16f99846db4e65d4",
+      "publisher": "데일리시큐",
+      "title": "AI 기업 업스테이지, 개발자 콘솔 이용자 개인정보·결제정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZT0lRaGpqc0RUOUlYbmlBb1Ruc3RDRWpua3k4ZUgwLXluYlFfNklHNF9uVllCTjZKVFVWOFhfUmRmSzVpNl90VGxLVnlYcmxuLTl1Z09sV3lLQnBwcEFKdDNvWFJLZHByU0FGWg?oc=5",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "AI 기업 업스테이지, 개발자 콘솔 이용자 개인정보·결제정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "d8f2faf6b19dc1ec",
+      "publisher": "데일리시큐",
+      "title": "개인정보위, 공공·민간 CPO에 20개 보안조치 긴급 점검 주문…CEO 책임 강화 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrNkR3Z3ZBM3FMSUFnalFaNHJ3MUw1amIzbS1jWFRNa24yelk4bXk0LXN6SG9hYW00SGlScHdZTWs0OUdNWHZvMkJTN3IyVlFUaHBGd2xzQTVWd0ptQ1VwWXRhLW9FbENQNjUxTw?oc=5",
+      "published": "2026-12-22",
+      "priority": "기타",
+      "excerpt": "개인정보위, 공공·민간 CPO에 20개 보안조치 긴급 점검 주문…CEO 책임 강화 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
