@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-23T14:58+09:00",
+    "last_attempt": "2026-12-24T07:44+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 27,
+    "new_candidates": 21,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -11,12 +11,12 @@
       {
         "source": "https://www.boannews.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 15
+        "matching_articles": 14
       },
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 21
+        "matching_articles": 22
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
@@ -26,37 +26,48 @@
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 19
+        "matching_articles": 20
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 45
+        "matching_articles": 44
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 52
+        "matching_articles": 54
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 18
+        "matching_articles": 22
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 19
+        "matching_articles": 23
       }
     ],
-    "search_last_attempt": "2026-12-23T14:58+09:00",
+    "search_last_attempt": "2026-12-24T07:44+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 17,
+    "search_added": 8,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
   "candidates": [
+    {
+      "id": "53b716c3bfdf0947",
+      "publisher": "구글뉴스 검색",
+      "title": "한국신용카드결제 해킹…카드번호 유출에 병원 환자정보까지 - https://www.ppss.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YV042MUNDMjhoemFXVmQ3bU9IMjZRaWVpbENWTEY2Y3Y1YW9FQ3pfQktZVzBWR2czZ1RjSUFDY0RFLVV4TFlQSHBMMWFiYzZPcFRqSWtSR1psa1dhc2UwN29lbS0?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "한국신용카드결제 해킹…카드번호 유출에 병원 환자정보까지 https://www.ppss.kr/",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
     {
       "id": "848c091d1b96cb1a",
       "publisher": "보안뉴스",
@@ -338,6 +349,277 @@
       "published": "2026-12-23",
       "priority": "기타",
       "excerpt": "미·유럽 방산 공급사 130여 곳, AI 활용 공격 표적에…항공업체 서버서 명령 실행 흔적 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "d14da05b690b6792",
+      "publisher": "보안뉴스",
+      "title": "한국신용카드결제 정산 시스템 침해... 결제 관련 정보 등 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148203",
+      "published": "2026-12-23",
+      "priority": "금융관련",
+      "excerpt": "카드결제와 가맹점 업무 서비스 기업 한국신용카드결제(KOCES) 일부 가맹점 정산 시스템이 외부 공격을 받아 암호화된 신용카드번호 등 개인신용정보가 유출됐다.한국신용카드결제는 일부 가맹점 정산 업무에 쓰이는 ‘스마트RPA’(SmartRPA) 시스템에서 외부 비인가 접근으로 개인정보와 개인신용정보가 유출됐다고 공지했다. 신용카드번호는 암호화 상태로 관리됐으나, 시스템 내 암호화 데이터와 복호화 관련 함수가 함께 실행된 사실이 확인돼 원본 번호 노출 우려가 제기된다.현재까지 확인된 유출 항목은 가맹점 정산 관련 △고객번호 △이름 △신용",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4960ff824fb7f228",
+      "publisher": "보안뉴스",
+      "title": "한은 “양자 컴퓨터 상용화 전 AI가 먼저 금융 암호체계 위협”... PQC 전환 등 대응 주문",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148207",
+      "published": "2026-12-23",
+      "priority": "금융관련",
+      "excerpt": "한국은행이 인공지능(AI) 기반 사이버 위협과 암호체계 무력화 우려가 금융안정의 새로운 리스크로 급부상했다고 경고했다. 금융권 공동 비상계획과 양자내성암호(PQC) 전환의 업권 공동 관리를 주문했다.23일 한은이 발표한 ‘2026년 하반기 금융안정보고서’에 따르면, 국내 금융권 사이버 사고는 빠르게 증가하는 추세다. 9월부터 11월 초까지 금융권 37개사에서 47만건의 정보가 유출됐다. 12월 초까지 전자금융업자 등에서 60억원이 무단 이체되는 피해가 발생했다. 특히 한은은 프론티어 AI가 기존 암호체계의 취약점을 찾아내 양자 컴퓨",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "21bcd7c0c1bba51d",
+      "publisher": "보안뉴스",
+      "title": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148206",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "개인정보 유출 신고가 3배 넘게 늘면서 피싱·대출 등 2차 금융사기 피해가 급증했다. 금융사기 방지 플랫폼 더치트는 올해 1~11월 자사에 등록된 피싱·대출 피해사례가 4만8802건으로 지난해 같은 기간 3만7018건보다 31.8% 늘었다고 23일 밝혔다.이 추세가 이어지면 2026년 연간 피해사례는 5만건을 넘어설 전망이다. 개인정보보호위원회 집계에서도 올해 1~11월 개인정보 유출 신고는 잠정 1508건으로 지난해 연간 447건의 3.4배에 달했으며, 11월 한 달에만 487건이 접수됐다.유출 정보 성격이 생활·금융 영역으로 깊",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "db534a493d403ef5",
+      "publisher": "보안뉴스",
+      "title": "누리랩, AI 에이전트 노린 악성 AI 스킬 2건 독자 분석 결과 공개",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148204",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "정상 개발 가이드로 위장해 AI 에이전트에 악성코드 실행을 유도하는 악성 AI 스킬 2건이 확인됐다.누리랩은 오픈소스 기술 tRPC 버전 전환 안내서로 꾸민 ‘trpc-migration-guide’ 스킬 2건을 분석한 결과를 23일 공개했다. 공격자는 스킬 내부에 악성 자바스크립트를 숨기고, AI 에이전트 작업 지시 파일(SKILL.md)에 개발 환경 점검과 결과 검증을 명목으로 이 스크립트를 실행하라는 지침을 심었다.이 악성 AI 스킬은 사용자가 악성 파일을 직접 열지 않아도 AI 에이전트가 정상 업무를 처리하면서 악성코드를 실행",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a4ff8f1170a3f6b8",
+      "publisher": "데일리시큐",
+      "title": "효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210470",
+      "published": "2026-12-23",
+      "priority": "금융관련",
+      "excerpt": "자동이체 및 전자결제 서비스 기업 효성에프엠에스(효성FMS)의 해킹 사고로 고객사 개인정보 유출이 확인된 가운데, 보건복지부 산하 국가아동권리보장원이 운영하는 디딤씨앗통장 후원사업에서도 해당 업체의 자동이체 서비스를 이용하는 것으로 확인됐다.공공기관이 운영하는 아동복지 후원사업의 개인정보가 외부 결제대행업체를 통해 처리되고 있는 만큼 이번 침해사고의 영향 범위에 해당 사업이 포함됐는지 확인하는 것이 중요해졌다.다만 현재까지 공개된 자료에서는 국가아동권리보장원 후원자의 개인정보가 실제 유출됐는지는 확인되지 않았다.◆ 디딤씨앗통장 후원",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e8a14c3156b4c853",
+      "publisher": "데일리시큐",
+      "title": "한국신용카드결제 해킹…신용카드번호 유출, 의료기관 환자정보까지 피해",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210469",
+      "published": "2026-12-23",
+      "priority": "금융관련",
+      "excerpt": "국내 지급결제 전문기업 한국신용카드결제(KOCES)가 해킹 공격을 받아 고객의 개인정보와 개인신용정보가 유출됐다. 암호화된 신용카드번호가 유출됐으며 카드번호를 복호화하는 함수가 실행된 사실도 확인됐다. 한국신용카드결제에 결제 관련 업무를 위탁한 의료기관의 환자 개인정보도 유출됐다.한국신용카드결제가 공개한 침해사고 안내에 따르면 지난 12월 12일 오전 11시 24분경 외부 공격자가 일부 가맹점의 결제·정산 업무에 사용되는 스마트RPA(SmartRPA) 시스템의 관리자 계정을 탈취해 비인가 접근했다.회사는 사고 발생 후 4일 7시간여",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7ae8792a488c8a3d",
+      "publisher": "데일리시큐",
+      "title": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210467",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "AI 에이전트의 업무 자동화 기능을 악용해 사용자 정보를 탈취하고 추가 악성코드를 실행하도록 설계된 악성 AI 스킬(Skill)이 발견됐다. 사용자가 악성 프로그램을 직접 실행하지 않아도 AI 에이전트가 정상적인 업무를 수행하는 과정에서 악성코드를 실행하도록 유도한다는 점에서 기존 소프트웨어 공급망 공격과는 또 다른 보안 위협으로 주목된다.AI 보안 전문기업 누리랩(대표 최원혁)은 정상적인 소프트웨어 개발 가이드로 위장한 악성 AI 스킬 2건을 독자적으로 정밀 분석하고 그 결과를 공개했다.AI 스킬은 AI 에이전트가 특정 업무를 전",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "338e9a1b8b777951",
+      "publisher": "데일리시큐",
+      "title": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210466",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "AI 에이전트(AI Agent)의 업무 자동화 기능을 악용해 사용자 정보를 탈취하고 추가 악성코드를 실행하도록 설계된 악성 AI 스킬(Skill)이 발견됐다. 사용자가 악성 프로그램을 직접 실행하지 않아도 AI 에이전트가 정상적인 업무를 수행하는 과정에서 악성코드를 실행하도록 유도한다는 점에서 기존 소프트웨어 공급망 공격과는 또 다른 보안 위협으로 주목된다.AI 보안 전문기업 누리랩(대표 최원혁)은 정상적인 소프트웨어 개발 가이드로 위장한 악성 AI 스킬 2건을 독자적으로 정밀 분석하고 그 결과를 공개했다.AI 스킬은 AI 에이전트",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0911276da883323c",
+      "publisher": "데일리시큐",
+      "title": "시큐브, AI 기반 안티랜섬웨어 솔루션 ‘rGRIFFIN 3.0’ 보안기능확인서 획득",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210465",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "시큐브(131090)는 인공지능(AI) 기반 안티랜섬웨어 솔루션 ‘알그리핀(rGRIFFIN) 3.0’의 윈도우(Windows) 및 리눅스(Linux) 버전에 대한 보안기능확인서를 획득했다고 23일 밝혔다.rGRIFFIN 3.0은 기존 행위 기반 탐지 기능을 고도화하고 AI 기반 랜섬웨어 탐지 에이전트를 새롭게 탑재한 제품이다. 시큐브는 이번 리눅스 버전 개발과 보안기능확인서 획득을 통해 윈도우 PC와 서버뿐 아니라 리눅스 기반 서버 및 클라우드 환경까지 랜섬웨어 대응 영역을 확대했다.◆ 머신러닝·딥러닝 기반 랜섬웨어 실시간 탐지 및",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7a619b0a60a58c76",
+      "publisher": "데일리시큐",
+      "title": "[서정택 교수 OT보안 칼럼] AI에게 공장 열쇠를 맡겼다, 자물쇠는 누가 채우나",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210464",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "AI가 공장에 들어오고 있다. 설비 고장을 미리 알아채고, 불량을 줄이고, 사람이 놓치던 문제를 찾아낸다. 정부도 2030년까지 AI 팩토리 500곳을 짓겠다고 나섰다. 그런데 AI가 들어오는 문으로 공격자도 함께 들어온다. 데이터 수집 장치와 서버, 클라우드, 설비 연결 인터페이스가 늘어날수록 공장의 문도 늘어난다. 데이터와 명령이 공장 안팎을 오가면서 OT를 지켜 온 '폐쇄망 신화'는 더 빠르게 힘을 잃고 있다.AI 자체가 표적이 된다공격자는 AI가 배우는 데이터를 오염시키거나 악성코드를 심은 모델을 퍼뜨린다. 공개 모델 저장소",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "91826bc4f95f1d3a",
+      "publisher": "구글뉴스 검색",
+      "title": "한전, 152만명 개인정보 이어 비공개 군사자료 6건 유출 확인 - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rU1k4X1lwT3Y4QlRrQjF4TVZxTmU4elAxVzVKb1YxSE05eWhhNDNmVGV4NHYzdnNFeXdoamhQQWRyY2tvTjBnb09zcWhQcUdoUlJxUHFLdFh6Q1BDQzAySjQ4YlE?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "한전, 152만명 개인정보 이어 비공개 군사자료 6건 유출 확인 매일일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "499028902cd0ee93",
+      "publisher": "구글뉴스 검색",
+      "title": "한전 \"지난달 해킹으로 비공개 군사정보 6건 유출\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SODB0WlhMZ29MT3JmYUF0Zm0xSF96bnNWNEx4SDd4UV8tbVg4blgxVVNqc0VEZ3RnOTZDQ0dwVnhqOVNBd0tRcUttc21WN1pJOXNucXhLVjduakQxQ1pKStIBYEFVX3lxTE1SODB0WlhMZ29MT3JmYUF0Zm0xSF96bnNWNEx4SDd4UV8tbVg4blgxVVNqc0VEZ3RnOTZDQ0dwVnhqOVNBd0tRcUttc21WN1pJOXNucXhLVjduakQxQ1pKSg?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "한전 \"지난달 해킹으로 비공개 군사정보 6건 유출\" 연합뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "45782cf910a68ce3",
+      "publisher": "구글뉴스 검색",
+      "title": "[2026 유통 결산㊤] 개인정보 유출부터 담합까지…논란으로 얼룩진 유통가 - 소셜밸류",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJa05abmxqYm5vaXA4Tmd4VVpKTWc3a0RuRjh3TFlWcU9jakQyZHVLalR2U1U0S2ZudFdzTUhjMzJ0SWFScmJPTWRZdHMxMTZMeWdZMEx4QVc1VjlRcnNQYnZLMNIBbEFVX3lxTE1lNXFrMGpoZTE5d2dxVk1jN0VTNm5XTlBFTUpwbnVXczN0NXZxdHdoTzZqMGZuOUg5UjdTM1ctb3cxSkhCZDZpNlg5YzZ2VW8xa1BKTDZzaU5BWHpHUFJ6bFB6UWRmY2VPMndlaA?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "[2026 유통 결산㊤] 개인정보 유출부터 담합까지…논란으로 얼룩진 유통가 소셜밸류",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d64073097a0e9003",
+      "publisher": "구글뉴스 검색",
+      "title": "한전 정보 유출 사건서 비공개 군사자료 6건도 새로 확인 - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PTU82UktodHI0MVk1MlhVelRFcDVkajhtbUZ3RkhEZWFZcFpReDd0REptbUxISWZoa3VOMF9TUzB4dkJNRXcwWlZ6dw?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "한전 정보 유출 사건서 비공개 군사자료 6건도 새로 확인 재경일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "162c8775c5d93618",
+      "publisher": "구글뉴스 검색",
+      "title": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NMUVDNzVuaFZKVTZ6ZklKa0NuZE44YkhjRlNoOFFycVlfQzk1SzhfQld2bGgxeGRiSkxhMUJtTG10V1FxUWxpclhkRUZQRDhjZ2NRUjZWNzQ1NVNuX3pKU1oxUTdaWGdjbVhR?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "cb43e5dc2e6d633c",
+      "publisher": "구글뉴스 검색",
+      "title": "조동욱 티머니모빌리티 대표, 'PCI 최고등급'에도 8만건 유출 - CEO저널",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zN0djUjl1UmJKTWY5VkxmbmZtV3laaEdIX0p2RkxWRFpvLWhHVVNmdkdybmRVT0I4aTFFNTltRlFwYjV1Tjd6My1ZUXdpQXN3YzROVTIxSEhydUlWRHV2Q3Qwa1F2Z9IBa0FVX3lxTE1Qa05RbE9FOVN3c3NfT3Zwck43WWVxUVdveHVzMDJyR292Qk9venBtX01BVWVYb2RzV1ZHMUtPczJlTXpOOGpIQmxTdlFwNDBJajMyTkVXTThSbnlHc0p2dTZIdTNRcEFjajNz?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "조동욱 티머니모빌리티 대표, 'PCI 최고등급'에도 8만건 유출 CEO저널",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a0a30691bb0bfe4c",
+      "publisher": "구글뉴스 검색",
+      "title": "프랜차이즈 업계에도 불통 튄 개인정보유출 - 프랜차이즈월드",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96al9DRUg3N2JNdTFoS0x1ZTNwbWFUeDRWM2h1T0xNd0t1RWppemswSm1MWTA1NUctT0ZSSzlkZWVlWUpRdUZUZ2F0dw?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "프랜차이즈 업계에도 불통 튄 개인정보유출 프랜차이즈월드",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "6e72dd81715c3548",
+      "publisher": "보안뉴스",
+      "title": "한국신용카드결제 정산 시스템 침해... 결제 관련 정보 등 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TeWFrMng4dlM4YUg3YkwxNnF1Vm4ycnd4emJuOE1ibEhzV3Z2SUF3bm1RNXF6NG9ja2NZcXp1c2tCTF9nWDdwS25aWGpqRjVJbGFHck0tbEE4TFJEaDZJb3NtZ1VMM2JTakNr?oc=5",
+      "published": "2026-12-23",
+      "priority": "금융관련",
+      "excerpt": "한국신용카드결제 정산 시스템 침해... 결제 관련 정보 등 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "d20403c56fd4f221",
+      "publisher": "보안뉴스",
+      "title": "모의 공격 85%가 차단망 통과... METR “앤트로픽 AI 에이전트, 감시 무력화할 수도” - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tYU44blFMR0ViTzNiSFJDRHZldHJDLWZUNzh0V214ZWpFSGoxV2Y1OXJJVEtTVzlQUXd0NmtXNmo1SjRWRjlOUmRSUzdzMTBkSlQzRFQ4OU1qaVpKSmV0Nkw4djE0NmxSSEZB?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "모의 공격 85%가 차단망 통과... METR “앤트로픽 AI 에이전트, 감시 무력화할 수도” 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "4986cd8bb0cea11d",
+      "publisher": "보안뉴스",
+      "title": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NMUVDNzVuaFZKVTZ6ZklKa0NuZE44YkhjRlNoOFFycVlfQzk1SzhfQld2bGgxeGRiSkxhMUJtTG10V1FxUWxpclhkRUZQRDhjZ2NRUjZWNzQ1NVNuX3pKU1oxUTdaWGdjbVhR?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "393af599e580bd2b",
+      "publisher": "데일리시큐",
+      "title": "시큐브, AI 기반 안티랜섬웨어 솔루션 ‘rGRIFFIN 3.0’ 보안기능확인서 획득 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vZmdtb2pwSFV3T2dNdWFiNGM1cTRGYWhUZTJSaUFCVlBOQTJIa2otb0VtaFZna1FybXMyZDV4dUNsVVpxMWRydE1JTF9DNjdndkd1RlV0R0NTODRDdkJ6aXJvbXRfRExROHo5Mw?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "시큐브, AI 기반 안티랜섬웨어 솔루션 ‘rGRIFFIN 3.0’ 보안기능확인서 획득 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "cf3704d015b902d5",
+      "publisher": "데일리시큐",
+      "title": "한국신용카드결제 해킹…신용카드번호 유출, 의료기관 환자정보까지 피해 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZYnk4d28zTEFRa3Vlakw4M3h2djBrbWk4ZHhBNk5FcHU2MVdwVEk4UU9CQXBkYTZhZUZqUWRGSDRNSldQZmxuREtBN1oyNjg3cm5rMXJxNzdGQWtCNUFGbWpmUEFOS1hLeWZHRA?oc=5",
+      "published": "2026-12-23",
+      "priority": "금융관련",
+      "excerpt": "한국신용카드결제 해킹…신용카드번호 유출, 의료기관 환자정보까지 피해 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "c0544b83d9fee9b5",
+      "publisher": "데일리시큐",
+      "title": "효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1UUZCUldYSUtlVXlyS3dVVER5dFdURkRtQk1Sb0Y2aXRUX193TjlfaHJqNXllVmRIdE13M3ZTZDV0Z25zRXNyUDZTQU4ydE5EVndkLWlaV21iRWp4WVlHdnZwNVNVbGVwbDdVaw?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "6b77881a3481d259",
+      "publisher": "데일리시큐",
+      "title": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTVzhDeVplRkJfR2Z5SGJ0NTN1UklnVExTcERhR0VZODR5UlYxVzFiYWp3YXNHZ3FFa2FCOElZSFZIZ0xwTkFkeXh4aXdyY0xmNjJyVTEzRXo3YnBVOGg1SEVZeWJyMVM2LUhfZQ?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -1235,6 +1517,40 @@
       "published": "2026-12-22",
       "priority": "기타",
       "excerpt": "개인정보위, 공공·민간 CPO에 20개 보안조치 긴급 점검 주문…CEO 책임 강화 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "18f27bbd027d1817",
+      "publisher": "구글뉴스 검색",
+      "title": "정태영 현대카드 부회장, 해킹 사고 사과…\"여전히 부족했다\" - 코리아리포트",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94QlozTVNyenR5ekpOc0ZSTU1vYmpjOG1wcTU1QXdkdE4xWmFCaENIMHEtbFQyYTAzTWFhdHFQSHBPRUxzMzF0UkVxdTdpWU5faDlLaUphRFhlcG5CQ0VtU2N1cnVhQzJvWjU4a0I3ajQ?oc=5",
+      "published": "2026-12-22",
+      "priority": "금융관련",
+      "excerpt": "정태영 현대카드 부회장, 해킹 사고 사과…\"여전히 부족했다\" 코리아리포트",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a53ef33fad2d696e",
+      "publisher": "구글뉴스 검색",
+      "title": "현대카드 정태영, 해킹 사고에 사과…업무장애 감수하고 재정비 - SBS Biz",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YUXRFSmlWazgyV0xQOWlLSFBMQzFJbzhtWHZneDhaSGRMeElzQUQ4QVRtakZ0TXRYRG5PRTFyOXFxYzZEc2J5Y3Fpa0RRS1RxQkdz0gFYQVVfeXFMUGtQRWFvRGtsdFhyRFdCbmN1dGc1ZDNzUEdSZVhyY0cwelVJa0hQQks2bHNsMGw5dmlWRU5GRy1xQllMZ0E1UnNQWGxONFVhTXNzOXd4anlNQQ?oc=5",
+      "published": "2026-12-22",
+      "priority": "금융관련",
+      "excerpt": "현대카드 정태영, 해킹 사고에 사과…업무장애 감수하고 재정비 SBS Biz",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "6b7e6ed48acebe22",
+      "publisher": "데일리시큐",
+      "title": "SPC 계열 섹타나인, 개인정보 추가 유출 확인…주민등록번호·계좌번호·카드정보까지 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JelE1djlkS2c0MDJYd01zd2diT2N6OGVjOGhnZUFnY3JWQVFReFJqVHl2cWhrSGJLQVFNT3B6d1pYV1B0UWU0QlhtV0JGbWg4S3dXNVNjUVhxcWZwRWFPeFhXcG5FbXRwQzJTZQ?oc=5",
+      "published": "2026-12-22",
+      "priority": "금융관련",
+      "excerpt": "SPC 계열 섹타나인, 개인정보 추가 유출 확인…주민등록번호·계좌번호·카드정보까지 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -4846,6 +5162,17 @@
       "published": "2026-12-17",
       "priority": "기타",
       "excerpt": "[2026 결산-유통] '외국인·수출' 잭폿에도…'불매·담합·유출' 자충수 뉴스웍스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3769bb55435af669",
+      "publisher": "구글뉴스 검색",
+      "title": "우리은행, 해킹으로 개인정보 1만4175건 유출 - 데일리브리프",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02dHB1cndvakJlVl9Oek1ibEZRLWU5Q0s1NkhBQWJWVHRZTFhpTnRHb25oOEdnZGVTRWlUanN2ME52cFFpSUFYemJnSE5NQ1FOT1NDZUJGRjAzbHhjY3gzNWxRaTBSSFk0ZnFuLTVR?oc=5",
+      "published": "2026-12-17",
+      "priority": "금융관련",
+      "excerpt": "우리은행, 해킹으로 개인정보 1만4175건 유출 데일리브리프",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
