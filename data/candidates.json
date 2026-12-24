@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-24T20:02+09:00",
+    "last_attempt": "2026-12-25T07:42+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 1,
+    "new_candidates": 12,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -41,28 +41,147 @@
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 21
+        "matching_articles": 27
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 19
+        "matching_articles": 22
       }
     ],
-    "search_last_attempt": "2026-12-24T20:02+09:00",
-    "search_requests_succeeded": 3,
-    "search_errors": [
-      {
-        "publisher": "보안뉴스",
-        "period": "2026-12-22..2026-12-25",
-        "error": "HTTP Error 429: Too Many Requests"
-      }
-    ],
-    "search_added": 0,
+    "search_last_attempt": "2026-12-25T07:42+09:00",
+    "search_requests_succeeded": 4,
+    "search_errors": [],
+    "search_added": 6,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
   "candidates": [
+    {
+      "id": "30ff74450bdc9676",
+      "publisher": "데일리시큐",
+      "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "데일리시큐가 앞서 랜섬웨어 조직의 해킹 주장을 단독 보도한 국내 채용 전문기업 커리어넷에서 실제 개인정보 유출 사고가 발생한 것으로 확인됐다.특히 취업포털 ‘커리어’뿐 아니라 인공지능 기반 직무역량검사 서비스인 ‘C16’에서도 개인정보가 유출된 것으로 파악됐다.커리어넷은 24일 오후 공식 홈페이지를 통해 이날 오전 6시 50분경 개인정보 유출 사실을 인지했으며 정확한 피해 대상과 범위를 조사하고 있다고 밝혔다.■ 구직자 이력서부터 AI 직무역량검사 결과까지 유출데일리시큐가 커리어넷의 서비스별 공지를 확인한 결과, 취업포털 커리어에서",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d1438417e969a0e4",
+      "publisher": "데일리시큐",
+      "title": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210493",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "대원엔터테인먼트가 운영하는 일본 콘텐츠 전문 방송 채널J의 홈페이지 관리자 페이지가 약 45시간 동안 외부에서 접근 가능한 상태로 노출됐던 사실이 확인됐다.채널J는 24일 오후 6시 24분 공식 홈페이지에 사과문을 게시하고 회원 개인정보 유출 가능성을 공개했다.사고는 지난 21일 오후 1시경부터 23일 오전 10시까지 발생했다. 홈페이지 로그인 방식을 변경하는 과정에서 관리자 인증 절차가 정상적으로 작동하지 않은 것이 원인이다.유출 가능성이 있는 개인정보는 이름, 생년월일, 성별, 연락처, 주소, 이메일 등 6개 항목이다.채널J는",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "fa152704b68897bd",
+      "publisher": "데일리시큐",
+      "title": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210492",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "대원엔터테인먼트가 운영하는 일본 콘텐츠 전문 방송 채널J의 홈페이지 관리자 페이지가 약 45시간 동안 외부에서 접근 가능한 상태로 노출됐던 사실이 확인됐다.채널J는 24일 오후 6시 24분 공식 홈페이지에 사과문을 게시하고 회원 개인정보 유출 가능성을 공개했다.사고는 지난 21일 오후 1시경부터 23일 오전 10시까지 발생했다. 홈페이지 로그인 방식을 변경하는 과정에서 관리자 인증 절차가 정상적으로 작동하지 않은 것이 원인이다.유출 가능성이 있는 개인정보는 이름, 생년월일, 성별, 연락처, 주소, 이메일 등 6개 항목이다.채널J는",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "69dadb03f9ca3d2a",
+      "publisher": "데일리시큐",
+      "title": "극동대, 개인정보 추가 유출 정황…주민등록번호 포함 입시·생활관 자료 11만여 건",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210491",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "극동대학교에서 개인정보 유출 의심 정황이 추가로 확인됐다. 입시 지원자의 주민등록번호와 보호자 정보는 물론 생활관 이용 학생들의 개인정보까지 유출됐을 가능성이 제기됐다.극동대학교는 24일 오후 7시 7분 공식 홈페이지를 통해 입시시스템과 생활관 홈페이지에서 추가적인 개인정보 유출 정황을 확인했다고 밝혔다.지난 9일 학생역량강화시스템의 개인정보 유출 정황을 공개한 이후 교내 정보시스템을 전수 점검하고 정밀 조사하는 과정에서 추가로 확인된 내용이다.대학이 공개한 유출 추정 규모는 입시시스템 데이터 9만1529행과 생활관 학생 명단 2만",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b2fa3930e062fec2",
+      "publisher": "데일리시큐",
+      "title": "서울대병원, 결제 위탁업체 해킹으로 환자정보 유출…부산교통공사도 모바일앱 뚫려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "서울대학교병원과 부산교통공사가 24일 잇따라 개인정보 유출 및 침해사고 관련 사실을 공개했다. 서울대병원은 외부 카드결제 위탁업체의 해킹으로 일부 환자의 개인정보가 유출됐으며, 부산교통공사는 부산도시철도 모바일 애플리케이션에서 외부의 불법 접근에 따른 개인정보 유출 의심 정황을 확인했다.◇ 서울대병원, 카드결제 위탁업체 해킹…2014년 카드정보도 유출서울대병원은 카드결제 업무를 위탁한 한국결제네트웍스의 가맹점 업무 서비스 시스템(SmartRPA)에서 지난 12일 오전 6시 58분경 외부인의 비인가 접근이 발생했다고 밝혔다.병원은 사",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "aa49ccffb398ab3b",
+      "publisher": "구글뉴스 검색",
+      "title": "은행연합회도 털렸다…대출모집인 5.9만명 개인정보 유출 - 프레시안",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HVW5JXzlvSFJteC0wMGV3OHhqZXRPWUw0Zk1Qb29YbDBYR0JVR0NjVkFJVmd3TFZOYmNRRjJlWmNtcVlwYmZnNUV0aTJnT2lOOUdDNHl1b3dndHI3TF94c3RZeXhBTHl3aG5QdzkwT2d5MlU2dG5hWVpQVjhjMVU?oc=5",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "은행연합회도 털렸다…대출모집인 5.9만명 개인정보 유출 프레시안",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "198e809def96c179",
+      "publisher": "구글뉴스 검색",
+      "title": "은행연합회도 털렸다…대출모집인 5.9만명 개인정보 유출 - 프레시안",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FQ00xZ3BvQXdaNDBRQV9KYnVEWm1VUlpzUmRIaW9sR2lJeGlsLUEyUWk4c2NyUk9DNmk3T2VsYm1oQXFGZVg3VlI5VVN1d1BMLWczRTAtNUlpTWFOTVRXZ0I5d2NZbzFqVlJn?oc=5",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "은행연합회도 털렸다…대출모집인 5.9만명 개인정보 유출 프레시안",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4661257b75240422",
+      "publisher": "데일리시큐",
+      "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5INUlXRUYtR2ZQc01ycGNFVkpJQW96YUxhd3lvZHhQbHZ1R0RxaE5jYmREck9EejY2NTV5WnpENDgyNUFKdVN1cHU2U1MtdEhxajJDdTZDczRSUVpTODdiQUQ0Y1Zza0EzTTJsUA?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "7896890409c8fd5e",
+      "publisher": "데일리시큐",
+      "title": "극동대, 개인정보 추가 유출 정황…주민등록번호 포함 입시·생활관 자료 11만여 건 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aZERRNGNBd2l4WVRxSkZ2TXE3ZGhFZER1WW1UVllvcENFVm9FUjROS0g3R1JBT2FicUlqdnZCbVU0SGVLOEVGOGdvMFhOZXZPWkJERDR4eDRzZjF1MWdPMnowem1PSjRMM3dPQQ?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "극동대, 개인정보 추가 유출 정황…주민등록번호 포함 입시·생활관 자료 11만여 건 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "053d4124734f10de",
+      "publisher": "데일리시큐",
+      "title": "서울대병원, 결제 위탁업체 해킹으로 환자정보 유출…부산교통공사도 모바일앱 뚫려 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ITG1yQnZkdjkyYWVjWUQtTzQ3ZkxDdUhMTEp2b1JLWXdEbTRwdVUxV2V0NUJBcWZobHVWbXRzcEpVSzFvTzc1VC12MHVrYTBzVDZqZUVWN240TW1BTGNEYnlsS0FWMmxZZUlOUQ?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "서울대병원, 결제 위탁업체 해킹으로 환자정보 유출…부산교통공사도 모바일앱 뚫려 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "3cce67efecfe351a",
+      "publisher": "데일리시큐",
+      "title": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrUnVVcEpYeTgzRC1yb28yTUpibHM0UFJXT0pqWTF6dVhrT1V6YnFYMGtrbjJfWkJQR1NILVQ4UlZ3MDZEUVRDUTUzQTU2anJ3N1B3Vy02ZHp6cm9YVUwzVnd4TUpQeURZTjc2Xw?oc=5",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
     {
       "id": "53b716c3bfdf0947",
       "publisher": "구글뉴스 검색",
@@ -717,6 +836,74 @@
       "source_verified": true
     },
     {
+      "id": "0ef48fc5522239cd",
+      "publisher": "데일리시큐",
+      "title": "일본 호텔 체인 토요코인, 호텔 위탁 시스템 해킹…629개 시설 영향, 한국 여행객도 피해 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210489",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "국내에서도 다수의 호텔을 운영하는 일본 호텔 체인 토요코인(Toyoko Inn)이 외부 위탁업체의 시스템 침해사고로 고객 개인정보가 유출됐을 가능성이 있다고 밝혔다. 일본을 방문한 한국인 여행객도 피해 대상에 포함됐을 가능성이 있어 주의가 요구된다.토요코인은 지난 17일 한국어 공식 홈페이지를 통해 위탁업체인 액티밸류즈(ActiValues)가 운영하는 시스템에서 12월 5일 외부인의 불법 접근이 확인됐다고 공지했다.사고 영향 대상은 2026년 4월 13일부터 12월 5일까지 체크인 시간 변경, 결제 오류 신고, 외국어 문의 서비스를",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7a95828940b0f39a",
+      "publisher": "데일리시큐",
+      "title": "[단독] 국민체육진흥공단 사이버 침해 정황…외부 인력 모집 공고에 서버 65대 보안 위협 명시",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210488",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "국민체육진흥공단(KSPO)에서 사이버 침해사고가 발생한 것으로 의심되는 정황이 포착됐다. 외부 IT 전문인력 모집 공고에 국민체육진흥공단의 침해사고 후속 조치 업무와 구체적인 서버 위협 발견 규모가 명시된 사실이 확인됐다.24일 데일리시큐가 공개된 IT 인력 모집 자료를 확인한 결과, 인력 매칭 플랫폼 링크어스에 국민체육진흥공단의 침해사고 후속 조치를 담당할 보안 전문인력 긴급 모집 공고가 게시돼 있었다.공고에는 대응 대상 서버 230대 가운데 65대에서 보안 위협이 발견됐다는 내용이 포함됐다. 전체 대상 서버의 약 28.3%에 해",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "dd7556e3ebf1e04a",
+      "publisher": "구글뉴스 검색",
+      "title": "은행연합회, 대출모집인 5.9만명 개인정보 유출 - 딜사이트",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5ZGx1YVQxX0J0YkQtZkpFU2NBdlcyQk9BanFfaE5zT0c3eWZpalJ5NDFmdjU5M0pyNWhRY0daZHhYS196UlU5d1RJWEN4VDA?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "은행연합회, 대출모집인 5.9만명 개인정보 유출 딜사이트",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ad631258fa850b0e",
+      "publisher": "구글뉴스 검색",
+      "title": "일본 경륜 해킹에 전국 8곳 74경기 중단, 회원 60만명 정보 유출 우려 - 제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxWnFNRDFlLUd2ZVhvQ0lvT3F3WTRZak4wdUdQSVV0ZkxiTy1xVnY5SzdKWWQzNnl4MFZTcVlqWThqbDBrUTRLckRMMjh4U2JyYkNBSmlKczJXTkctc0lFNTNBM0hNbmc?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "일본 경륜 해킹에 전국 8곳 74경기 중단, 회원 60만명 정보 유출 우려 제민일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "42364262830a22de",
+      "publisher": "데일리시큐",
+      "title": "[단독] 국민체육진흥공단 사이버 침해 정황…외부 인력 모집 공고에 서버 65대 보안 위협 명시 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5V1dyX1BwZGNqQkgzd2IwdlVxcjdZSU9LRzNFQlBRV1h4R2pYTGVuSHhYbkp1R3dETTgzeXNqNGQteVFGY2FQNXREem9BVlRyVDhsYkdMWG95UXJNUmFnaXVfc3RkQnJfN3pRZA?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "[단독] 국민체육진흥공단 사이버 침해 정황…외부 인력 모집 공고에 서버 65대 보안 위협 명시 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "f08b260746708a96",
+      "publisher": "데일리시큐",
+      "title": "일본 호텔 체인 토요코인, 호텔 위탁 시스템 해킹…629개 시설 영향, 한국 여행객도 피해 우려 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZTTFLMG1VYVlidWdXVmp1SUFmck1YWEIxOXh1WFZNLXdIc1Y0VExWdFAzS0pMT25jUmFVbThwenhDalZwSGFtM1l4NGI2bEhJUTFsOVJRWXo1dlVxOHNMZk1ZTHNjRVItOE1peQ?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "일본 호텔 체인 토요코인, 호텔 위탁 시스템 해킹…629개 시설 영향, 한국 여행객도 피해 우려 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
       "id": "848c091d1b96cb1a",
       "publisher": "보안뉴스",
       "title": "[카드뉴스] \"비행기는 멀쩡한데 116편 결항?\"… 해킹 아닌 '단일 IT 시스템 오류'가 부른 일본항공 대란",
@@ -1260,6 +1447,17 @@
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
+    },
+    {
+      "id": "7646d8e41850353e",
+      "publisher": "구글뉴스 검색",
+      "title": "152만명 개인정보 털린 한전…비공개 군사자료까지 유출 - 한국경제TV",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yc0dDR0twSGdnaExHVFZpNkpocXZlQUNsU19jQjVTdS1MMVJXN0x1Z0lOWTJoWkFJbGdBYzRYVzFEMUU1MGlmUldVZVZhWmUyOERVR0N4QXZZblBlUUdadG41ai1JbklUTVM1RnNnNWlUTjlzMl93?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "152만명 개인정보 털린 한전…비공개 군사자료까지 유출 한국경제TV",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
     },
     {
       "id": "2d0e20543c4147a8",
