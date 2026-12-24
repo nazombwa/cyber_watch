@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-24T15:00+09:00",
+    "last_attempt": "2026-12-24T18:06+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 6,
+    "new_candidates": 17,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -16,17 +16,17 @@
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 20
+        "matching_articles": 22
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 32
+        "matching_articles": 34
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 19
+        "matching_articles": 18
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
@@ -36,23 +36,23 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 51
+        "matching_articles": 53
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 19
+        "matching_articles": 21
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 23
+        "matching_articles": 19
       }
     ],
-    "search_last_attempt": "2026-12-24T15:00+09:00",
+    "search_last_attempt": "2026-12-24T18:06+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 4,
+    "search_added": 7,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -435,6 +435,277 @@
       "published": "2026-12-24",
       "priority": "금융관련",
       "excerpt": "은행연합회 해킹…대출모집인 5만9천여 명 개인정보 유출, 주민등록번호까지 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "2b87dd4797920ae2",
+      "publisher": "보안뉴스",
+      "title": "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148240",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "SGI서울보증, 인하대 등을 공격했던 랜섬웨어 조직 ‘건라’(GUNRA)가 한국직업능력연구원이 운영하는 진로·진학 정보 플랫폼 커리어넷을 공격, 내부 데이터·회원 개인정보를 탈취했다. 협상 기한이 지나자 자신들이 탈취했다고 주장하는 50GB 규모 데이터 중 개인정보가 포함된 샘플 데이터를 공개했다. 24일 취재를 종합하면 건라는 최근 커리어넷 내부 데이터 및 개인회원 정보를 캡처한 이미지 6장을 자신들의 다크웹 유출 전용 사이트(DLS)에 업로드했다. 앞서 건라는 22일 커리어넷을 피해 기업으로 등록하고 50GB 데이터",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e372de5507906fce",
+      "publisher": "보안뉴스",
+      "title": "연말 선물 택배로 위장한 ‘스미싱’ 주의보... 피싱 사이트서 정보 빼간다",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148233",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "“운송장에 기재된 우편번호가 실제 운영 중인 배송 구역과 일치하지 않아 배송이 중단됐습니다.”연말연시 택배량이 늘어나는 시점을 노려 CJ대한통운 등 택배사를 사칭한 스미싱 공격이 기승을 부리고 있다. 24일 SNS 등에선 CJ대한통운을 사칭한 스미싱 공격을 당했다는 경험담을 어렵지 않게 찾을 수 있다. 문자메시지는 택배 안내, 배송 보류, 재배송 신청 등을 이유로 링크에 접속해 주소 등 개인정보를 수정하라고 안내하지만, 이는 피싱 사이트로 연결된다. 개인정보를 입력하면 이를 빼가는 수법이다. 보관 기한이 지나면 반송된다고 하는 등",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d449f14d72a6d231",
+      "publisher": "보안뉴스",
+      "title": "공공부문 데이터 회복성 강화... 코넥시·정보통신행정연구원, 데이터 재해복구 공동사업 추진",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148239",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "분산형 데이터 재해복구 솔루션 기업 코넥시(대표 최영일)는 정보통신행정연구원(대표 원성만)과 공공기관 및 민간기업 사이버보안과 개인정보 보호, 재해복구 체계 강화를 위한 업무협약(MOU)을 체결했다고 24일 밝혔다.이번 협약은 코넥시가 보유한 분산형 데이터 재해복구 플랫폼 ‘데이타크’(DatArk)와 정보통신행정연구원의 사이버보안 및 개인정보 보호 컨설팅 역량을 결합해 기관과 기업의 실질적 재해복구 능력을 강화하고, 정보보호 관련 평가 및 감사에 필요한 증빙체계 구축을 지원하기 위해 마련됐다.정보통신행정연구원은 공공기관 및 관공서를",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a4facf8cacba61d6",
+      "publisher": "보안뉴스",
+      "title": "시큐브, AI 기반 안티랜섬웨어 ‘rGRIFFIN 3.0’ 보안기능확인서 획득",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148237",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "시큐브(대표 이규호)가 AI 기반 안티랜섬웨어 솔루션 ‘알그리핀 3.0’(rGRIFFIN 3.0)의 윈도우(Windows) 및 리눅스(Linux) 버전에 대한 보안기능확인서를 획득했다고 23일 밝혔다.알그리핀 3.0은 기존 행위 기반 탐지 기능을 고도화하고 AI 기반 랜섬웨어 탐지 에이전트를 새롭게 탑재한 제품이다. 이번 리눅스 버전 개발과 보안기능확인서 획득을 통해 윈도우와 리눅스 운영체제를 모두 지원하는 랜섬웨어 대응 솔루션을 제공할 수 있게 됐다.새롭게 적용된 AI 기반 랜섬웨어 공격 분석 및 탐지 기술은 머신러닝과 딥러닝 알",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "54490df5466b363c",
+      "publisher": "데일리시큐",
+      "title": "남양주시 교통약자이동지원센터 개인정보 훼손…백업까지 손상돼 서비스 중단",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210487",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "남양주시 교통약자이동지원센터에서 바우처택시 관제시스템의 데이터가 훼손되는 사고가 발생했다. 장애인 등 교통약자의 개인정보뿐 아니라 백업 파일까지 손상되면서 이동지원 서비스가 일시 중단됐다.센터의 22일자 개인정보 훼손 사고 안내문에 따르면, 지난 12월 19일 오후 6시 15분경 관제시스템의 보안을 강화하기 위한 서버 교체 작업 중 데이터가 훼손됐다.백업 파일도 손상돼 즉각적인 데이터 복원이 불가능했으며, 결국 20일부터 바우처택시 서비스가 일시 중단됐다.바우처택시는 보행에 어려움을 겪는 장애인 등 교통약자의 이동을 지원하는 서비스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "bd865776f4e6c1f3",
+      "publisher": "데일리시큐",
+      "title": "국제성모병원도 환자정보 유출…한국신용카드결제 해킹 피해 확산",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210486",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "가톨릭관동대학교 국제성모병원에서도 한국신용카드결제(KOCES) 해킹 사고로 환자 개인정보가 유출된 사실이 확인됐다. 결제 서비스 제공업체의 보안 사고가 의료기관의 개인정보 유출로 이어진 사례다.국제성모병원의 23일자 개인정보 유출 사고 안내문에 따르면, 지난 12월 12일 오전 11시 24분경 외부 공격자가 한국신용카드결제의 가맹점 업무 시스템인 스마트RPA(SmartRPA)에 무단으로 접근해 해당 시스템에서 관리하던 정보가 유출됐다.국제성모병원은 카드 결제와 현금영수증 발급 업무에 한국신용카드결제의 서비스를 이용해 왔다.병원은 사",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1cc318ae8424c51a",
+      "publisher": "데일리시큐",
+      "title": "개인정보위, 아동·청소년 ‘디지털 잊힐 권리’ 법제화…부모가 올린 자녀 사진도 삭제 지원",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210485",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "정부가 아동·청소년의 개인정보 보호를 강화하기 위해 디지털 잊힐 권리의 법제화를 추진한다. 부모가 사회관계망서비스(SNS) 등에 게시한 자녀의 사진과 영상에 대해서도 삭제를 지원하는 시범사업을 추진하고, 자녀의 개인정보를 온라인에 공개하는 보호자의 책임을 법률에 명시할 방침이다.개인정보보호위원회(위원장 송경희)는 지난 23일 제25회 전체회의에서 ‘아동·청소년 개인정보 보호 제도개선 방안’을 보고했다고 24일 밝혔다.인공지능(AI)과 SNS 등 디지털 서비스가 확산되면서 아동·청소년의 개인정보를 수집하고 분석하는 방식이 다양해지고",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "37882382fd37aa35",
+      "publisher": "데일리시큐",
+      "title": "API 호출량 10만 배 폭증에도 한 달 넘게 미탐지…델인터내셔널에 과징금 6억3,400만 원",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210484",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "글로벌 IT 기업 델의 한국법인 델인터내셔널이 고객 1만6,420명의 개인정보 유출 사고와 관련해 6억3,400만 원의 과징금 처분을 받았다. 해커의 공격으로 응용프로그램 인터페이스(API) 호출량이 평상시보다 최대 10만 배까지 증가했지만 회사는 한 달 넘게 이를 탐지하거나 대응하지 못한 것으로 드러났다.개인정보보호위원회(위원장 송경희)는 지난 23일 제25회 전체회의를 열고 개인정보보호법상 안전조치 의무를 위반한 델인터내셔널에 과징금 6억3,400만 원과 공표명령을 부과하기로 의결했다고 24일 밝혔다.◇ 탈취 계정 악용해 고객지",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "cae7d9be50317557",
+      "publisher": "데일리시큐",
+      "title": "이반티 연동 키로 고객사 MS 클라우드 침입…새로 만든 인증키로 재접속",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210483",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "이반티(Ivanti)의 클라우드 IT 서비스 관리 시스템에 보관된 인증정보가 고객사의 마이크로소프트(MS) 클라우드 침해로 이어졌다. 마이크로소프트는 12월 22일 공개한 조사 보고서에서 공격자가 탈취한 연동 키로 고객 환경에 들어간 뒤, 다른 애플리케이션에 새 인증키를 추가해 실제 로그인에 사용했다고 밝혔다.최초 진입에 쓰인 키는 고객사가 이반티 서비스와 자사 시스템을 연결하기 위해 맡긴 인증정보였다. 직원이 비밀번호를 입력하지 않아도 애플리케이션이 부여받은 권한으로 메일 등 다른 서비스에 접속할 수 있게 해주는 키다. 이반티는",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7bc199ed4cb60fec",
+      "publisher": "데일리시큐",
+      "title": "미 오마하·더글러스카운티, 공동 행정망 랜섬웨어 피해…자료 탈취 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210481",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "미국 네브래스카주 오마하시와 더글러스카운티는 12월 13일부터 행정 서비스에 차질을 빚은 원인이 랜섬웨어 공격이었다고 밝혔다. 존 유잉 주니어 오마하 시장과 로저 가르시아 더글러스카운티 의회 의장은 22일(현지시간) 공동성명에서 공격자가 자료를 탈취한 사실을 확인했다. 어떤 자료가 빠져나갔는지, 몇 명이 영향을 받았는지는 조사 중이다.공격을 받은 곳은 두 지방정부가 함께 사용하는 전산망이다. 전산망 운영기관인 닷컴(DOTComm)의 데릭 크루즈 최고정보책임자는 공격자가 마이크로소프트 웹서버 환경의 취약점인 ‘네메시스(NemesIIS",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7f854fad775de00f",
+      "publisher": "데일리시큐",
+      "title": "스텔스몰, AI 기반 자동화 침투 테스트 ‘ARTEX’ 실전 교육 2027년 1월 7일 개최",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210480",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "사이버 위협 인텔리전스 전문기업 스텔스몰(StealthMole)은 오는 2027년 1월 7일 AI 기반 자동화 침투 테스트 프레임워크 ‘아르텍스(ARTEX)’ 실전 교육을 개최한다.최근 인공지능(AI) 기술의 발전으로 사이버 공격 방식이 빠르게 진화하면서 취약점 탐지와 침투 테스트 등 공격형 보안 분야에서도 AI 기술 활용이 확대되고 있다.이번 교육은 최신 사이버 공격 동향과 주요 해킹 사례를 분석하고 AI 에이전트(AI Agent)를 활용한 자동화 침투 테스트 기술에 대한 이해와 실무 활용 역량을 높이기 위해 마련됐다.◆ 최신 해",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "728dabd1569dda50",
+      "publisher": "구글뉴스 검색",
+      "title": "은행연합회서 6만명 가까운 대출모집인 개인정보 유출 - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TV3B2Sm51NEZxZDJnQXo4V1VNa1N6S2ZZLW1iY2Qwb1drajkwbE5ZcHo2OVMxUnZBYkZqcllZQXcwZm1kMElRcmpndm8zMlZybDZHWVhyOEpNd9IBX0FVX3lxTE53Ymh1Vm9QRHdNSnRxYjZST3R5VmRWMXJRaS1HUUVCZXRMN2ZiX3gwd09Yb2kxQVVrVi0wMl82QXR0SWZMTno4WG1vUzhSYnZzWDJyWWxsaC1WclBVLW1n?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "은행연합회서 6만명 가까운 대출모집인 개인정보 유출 경향신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5563caaf7d19fa40",
+      "publisher": "구글뉴스 검색",
+      "title": "은행연합회도 해킹…대출모집인 5.9만명 개인정보 유출 - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pZ0U3Q3ZfZW9pOGZtZHpKM1hPSWpYZXo2Zm5EUjlTclFMN0dmMWlDcGt2bW9MR1UyeE5PRlNDLWhmOW1BQjlfT1dnVldkc0FHY0HSAVNBVV95cUxNRlJPdXVza0luQVYzeU1EQ3NNR0F4a3I5d2haZHZ5VWdhaDA2N3h3ZWJVcVpyT0RjUTAycW5oR3UyVENpd1RDVkN5b0hQS2x3UFZ6dw?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "은행연합회도 해킹…대출모집인 5.9만명 개인정보 유출 서울경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c7bb96c783a18632",
+      "publisher": "구글뉴스 검색",
+      "title": "박종복 회장 취임 한달도 안돼 연합회 해킹...5.9만명 정보유출 - 데일리브리프",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmd1VLUmQ4NFFwSjF3ZldkMDBsa1RSZmRSYmZBUEJ0MzFxdVBCSHJhMjFLUHV2S012dmk5ZHZVRmFBaDVVMXBjc3lTUUNLb2RNekF6VnJicU5KREF4LXJoYkRXWjlKcnBnREFlTnlB?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "박종복 회장 취임 한달도 안돼 연합회 해킹...5.9만명 정보유출 데일리브리프",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c74a750c58e7e911",
+      "publisher": "구글뉴스 검색",
+      "title": "고객 1만6420명 정보 유출…델인터내셔널에 과징금 6억3400만 원 - 뉴스후플러스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zeFA5TUxBRS0teEpscUdOY20xTTNGeHVEU3dCZGFpRjcxRm9mU250SWF3THZUTzU3SlhmX0hRRm5VTGx5Qi1fR1VnM3g3RjNaQXBRTnBwYjl2REpoU3V0VVl3TW9tSkpSQzFVQmd3?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "고객 1만6420명 정보 유출…델인터내셔널에 과징금 6억3400만 원 뉴스후플러스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7c7db72d3bc3e247",
+      "publisher": "구글뉴스 검색",
+      "title": "롯데카드, 고객정보 유출 위험 빼고 1700억 회사채 공모…증선위 ‘단언적·회피적’ 지적 - www.ppss.kr",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2UUdkZGE2bW9kRGgxUXNIeEZwSk1UdnV5cnBreW5LZTVRNGpXOWQ2a2hhcExrZmJaZFZRZXh5Q1ZaM0JUTnpWZDNmTUJHUEZwRnQxV1A1SlNWbk83MWxFbFJneFE?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "롯데카드, 고객정보 유출 위험 빼고 1700억 회사채 공모…증선위 ‘단언적·회피적’ 지적 www.ppss.kr",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b68a0fd8cc362e35",
+      "publisher": "구글뉴스 검색",
+      "title": "정태영 현대카드 부회장, 해킹 사과…80만건 유출 - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tckRfRVA4TDhPOXFqYVlkMlVqdDg1ajMwN1FCRjRUWUdSUWRJd3lLYzZXd0NEY1ljdkhvaDVqLU9OQldWWFpaRFNFTQ?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "정태영 현대카드 부회장, 해킹 사과…80만건 유출 재경일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d92da5d05102a456",
+      "publisher": "보안뉴스",
+      "title": "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xTmkzTGJQVWt5eGZDTlRVLVFlY3c3VjNQWWtMcTFHTnQyZXpFc2FjT1ZZU0lHNUJ0YUlvMVpDQ1BaenktRER2UF85MUd3VnNpYmhaS2FpeWlGZDB3X1FWR1lvbk9YVk9YQjVJ?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "b36a764ff7262e3c",
+      "publisher": "보안뉴스",
+      "title": "시큐브, AI 기반 안티랜섬웨어 ‘rGRIFFIN 3.0’ 보안기능확인서 획득 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jNlB5cFBIMkhpOThQZk9OWVZvOUlGaXY2X0RYUnA1d3RpMk0yaFlhU2JiTDNmdnFGdndqQ2RFSjhDMjU2bXdfMmF4TWJXWXlLenVPT0M0eU04UHpFbUJfZVZuMUpWRFlFcmVR?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "시큐브, AI 기반 안티랜섬웨어 ‘rGRIFFIN 3.0’ 보안기능확인서 획득 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "06b3a758a39e006d",
+      "publisher": "데일리시큐",
+      "title": "지슨, 무선백도어 해킹 탐지 시스템 나라장터 첫 등록…공공 보안시장 확대 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCVHVYSDd0UUtzQ3VObzdKUXJsWGgyVjZXanMyQTV5b3hDeklhYWM3d1podzgwMk9xMnhVcVAwN2dXeW5wc2c1ZTg3WDVHdUVhVDl0TnBJUzlrSmZBdHpKdEdUWVZlMHpLN01QVg?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "지슨, 무선백도어 해킹 탐지 시스템 나라장터 첫 등록…공공 보안시장 확대 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "52f8efe125dcc32b",
+      "publisher": "데일리시큐",
+      "title": "국제성모병원도 환자정보 유출…한국신용카드결제 해킹 피해 확산 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sSm8xb2NQWEhhd3ZIdWpYcmd5WXdDQ0stYkxGMW4wRVdyQkpNemZ5UFFSbm1aSWVSanl1QzhEdC15a0JSaUxic2pleDBHOVJEOHNpNGdQaGp4Z1FaNmtHODB6QkdtMThWRDdjeA?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "국제성모병원도 환자정보 유출…한국신용카드결제 해킹 피해 확산 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "98fe60f32cbe18e0",
+      "publisher": "데일리시큐",
+      "title": "미 오마하·더글러스카운티, 공동 행정망 랜섬웨어 피해…자료 탈취 확인 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOM3VtQmVDM3Z3WjdPd2FQZDRQWWZFZTVNZzVDVURiRkQ2cVlGVEwxQjQ1elptaFBrUlA2ZDNnNWFnTUkxckVzSXhBZ1kxNW5WU2NFWXI5X2doNmtNNm1KaWZSbHJ0TTcxbzU5NQ?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "미 오마하·더글러스카운티, 공동 행정망 랜섬웨어 피해…자료 탈취 확인 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "1631460d512febc5",
+      "publisher": "데일리시큐",
+      "title": "개인정보위, 아동·청소년 ‘디지털 잊힐 권리’ 법제화…부모가 올린 자녀 사진도 삭제 지원 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxNnhDQkFCUi1wNEVIdEhJUFlTVGNGTkxpR3VMWGpoQUdYMFpUSWV6U2lxRHdPX1pDbUZYOXZOY0doSndMYUxlV0hRR0dxQk1WaEViTU5hYks4U09RQXN2b3RaWm41cUFHUE5PcA?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "개인정보위, 아동·청소년 ‘디지털 잊힐 권리’ 법제화…부모가 올린 자녀 사진도 삭제 지원 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "b06c8f9147c71c90",
+      "publisher": "데일리시큐",
+      "title": "남양주시 교통약자이동지원센터 개인정보 훼손…백업까지 손상돼 서비스 중단 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NVzdkb1dIeUc0VFJZZWNNQXo3b0RoUEh3RWQ1VnJyaEFmclZIcElsdVlIa1pXbDRhbmxTWjlZWF90c2NJeENXSW5ZWmdsTHJYNkZvT2xPMF9NMUhTYTZOZEZhRHI2VEd2WFZJRg?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "남양주시 교통약자이동지원센터 개인정보 훼손…백업까지 손상돼 서비스 중단 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
