@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-24T07:44+09:00",
+    "last_attempt": "2026-12-24T13:25+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 21,
+    "new_candidates": 19,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -11,48 +11,48 @@
       {
         "source": "https://www.boannews.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 14
+        "matching_articles": 15
       },
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 22
+        "matching_articles": 21
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 31
+        "matching_articles": 32
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 20
+        "matching_articles": 19
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 44
+        "matching_articles": 41
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 54
+        "matching_articles": 52
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 22
+        "matching_articles": 19
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 23
+        "matching_articles": 24
       }
     ],
-    "search_last_attempt": "2026-12-24T07:44+09:00",
+    "search_last_attempt": "2026-12-24T13:25+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 8,
+    "search_added": 4,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -67,6 +67,263 @@
       "excerpt": "한국신용카드결제 해킹…카드번호 유출에 병원 환자정보까지 https://www.ppss.kr/",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
+    },
+    {
+      "id": "8b7f30a1108ea2fe",
+      "publisher": "보안뉴스",
+      "title": "AI 학습 ‘콴다’ 11만5000여명 개인정보 추가 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148230",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "인공지능(AI) 학습 플랫폼 콴다(QANDA)를 운영하는 에듀테크 스타트업 메스프레소에서 12만명 이상의 개인정보 유출 사고가 발생했다. 당초 9500여명 개인정보 유출 사고로 조사를 하던 중 추가 유출이 확인된 것이다. 매스프레소는 “17일 외부 공격자가 콴다 시스템에 침입해 회원 개인정보를 조회한 사고와 관련해 조사를 이어가다가 같은 침입으로 회원 11만5258명의 개인정보가 추가로 유출된 것을 확인했다”고 24일 공지했다. 앞서 매스프레소는 17일 내부 시스템 해킹으로 회원 9490명의 개인정보가 유출됐다고 밝힌 바 있다. 이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a6dd348bcd1bb308",
+      "publisher": "보안뉴스",
+      "title": "은행연합회도 뚫려... 대출모집인 5만9000명 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148227",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "금융 업계에 연쇄 해킹 비상이 걸린 가운데, 이번에는 은행연합회 내부 시스템이 뚫리며 대규모 개인정보 유출 사태가 벌어졌다.24일 은행연합회에 따르면, 최근 대출모집인 조회 시스템이 외부 공격을 받아 대출모집인 약 5만9000명의 개인정보가 빠져나간 것으로 파악됐다. 연합회는 유출 사실을 인지한 직후 관계 당국에 신고 절차를 밟았으며, 피해자들에게 개별적으로 알렸다.이번 사고는 22일 오전 연합회 보안관제 시스템에 이상 신호가 감지되면서 수면 위로 드러났다. 자체 조사 결과 대출모집인 조회 시스템을 경유한 정보 탈취가 확인됐고, 연",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "bab9bcf401280382",
+      "publisher": "보안뉴스",
+      "title": "왓챠, 694명 개인정보 유출... ‘크리덴셜 스터핑’에 회원 계정 무단 접속도",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148226",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "온라인 동영상 서비스(OTT) 플랫폼 왓챠에서 694명의 개인정보 유출 사고가 발생했다.왓챠는 23일 공지사항을 내고 “21일 외부 공격으로 회원 694명이 보낸 개별구매 선물하기 정보와 회원 1명의 계정 정보가 유출됐다”고 밝혔다. 유출된 정보는 회원 694명이 보낸 개별구매 선물하기 1289건으로, △선물 카드 메시지 △콘텐츠 코드 △결제수단 종류 △결제 금액 △선물 상태 정보 등이다. 개인정보가 유출된 회원 1명의 경우 △계정 △로그인 인증값 △구독권 상태 △결제 시각 △프로필 등이 유출됐다.공격자는 왓챠가 운영하는 개별구매",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "477afdb64e3a1909",
+      "publisher": "보안뉴스",
+      "title": "홈플러스, 8700명 임직원 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148221",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "홈플러스에서 사내 정보시스템 해킹으로 임직원 약 8700명의 개인정보가 유출되는 사고가 발생했다.홈플러스는 23일 임직원들에게 문자 메시지를 보내 20일 외부 공격자의 불법 접근으로 개인정보가 유출된 사실을 확인했다고 안내했다. 유출 규모는 현재 재직 중인 임직원 전체에 달하는 약 8700명 수준이다. 고객 관련 정보는 유출되지 않은 것으로 알려졌다. 유출된 정보는 직원 이름, 생년월일, 휴대전화번호, 암호화된 비밀번호 등이다. 홈플러스는 20일 새벽 침해사고가 발생했으며, 관계당국에 신고를 완료했다고 밝혔다. 앞서 21일엔 해외",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "9c494d74aeb5fa49",
+      "publisher": "보안뉴스",
+      "title": "이반티 “ITSM 고객 자격증명 모두 바꿔야”... 마이크로소프트 “AI 공격 도구로 자동화”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148187",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "이반티(Ivanti)의 클라우드 IT 서비스 관리(ITSM) 플랫폼을 노린 공격이 AI 공격 도구로 자동화됐다는 분석이 나왔다. 마이크로소프트는 21일(현지시각) 이 공격 활동에 ‘스톰-3429(Storm-3429)’라는 이름을 붙여 추적하고 있다고 밝혔다. 이반티는 22일 모든 상용 고객에게 ITSM에 맡긴 자격증명을 유출된 것으로 보고 바꾸라고 권고했다.ITSM은 기업의 전산 지원 업무를 관리하는 서비스다. 마이크로소프트에 따르면 공격은 19일부터 계정 관리 서비스 엔트라 ID(Entra ID)에 등록된 이반티 앱 계정과 앱 연",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "57e90b71d13f934d",
+      "publisher": "보안뉴스",
+      "title": "API 권한 인증 미흡... 델인터내셔널 6억3400만원 과징금",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148224",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "1만6420명의 개인정보 유출이 발생한 델인터내셔널에 6억3400만원의 과징금이 부과됐다. 개인정보보호위원회(개인정보위)는 23일 제25회 전체회의를 거쳐 개인정보보호 법규를 위반한 델인터내셔널에 과징금 6억3400만원과 함께 공표 명령 부과를 의결했다고 밝혔다. 델인터내셔널을 공격한 해커는 2024년 2월경 제품 보증 및 고객 업무를 지원하는 포털에 최초 접속해 제품 정보를 조회하는 API를 호출, 기업 고객 소속 직원 및 개인 고객 개인정보를 조회·다운로드했다. 이로 인해 성명, 주소, 주문정보 및 보증정보 등의 개인정보가 유출",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "626ebadd68d630c3",
+      "publisher": "데일리시큐",
+      "title": "은행연합회 해킹…대출모집인 5만9천여 명 개인정보 유출, 주민등록번호까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210473",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "전국은행연합회가 해킹 공격을 받아 대출모집인 약 5만9,000명의 개인정보가 유출됐다. 유출 정보에는 이름과 휴대전화번호뿐 아니라 주민등록번호와 일부 대출모집인의 등록심사 관련 증빙서류에 기재된 정보도 포함됐다.은행연합회는 대출모집인 조회 시스템에 대한 외부 침해로 개인정보가 유출된 사실을 확인하고 관계기관 신고와 피해자 개별 통지를 진행했다고 24일 밝혔다.◇ 21일 외부 비정상 접근…22일 새벽 개인정보 유출 확인이번 침해사고는 지난 12월 21일 발생했다. 은행연합회는 22일 새벽 보안관제 시스템에서 이상징후를 탐지했으며, 같",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7bf84459bebff953",
+      "publisher": "데일리시큐",
+      "title": "[김승주 교수 칼럼] 각국의 사이버 위기 대비 권고, 국가 붕괴가 아닌 일시적 마비에 대비하라는 것",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210471",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "유럽연합(EU)은 2025년 3월 26일 전쟁과 지정학적 위기, 홍수·산불·지진 등의 자연재해, 감염병과 보건 위기, 사이버 공격 및 핵심 기반시설 마비 등 다양한 위기 상황에 대비하기 위한 '유럽연합 위기대비 전략(EU Preparedness Union Strategy)'을 발표했다. 핵심 내용 중 하나는 위기 발생 시 정부가 긴급구호와 피해 복구에 나서는 동안 시민들이 최소 72시간 동안 스스로 기본적인 생활을 유지할 수 있도록 사전에 대비하라는 것이다.이러한 위기대비 정책은 EU 차원뿐만 아니라 개별 국가 차원에서도 추진되고",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "596a77e48f180c8d",
+      "publisher": "구글뉴스 검색",
+      "title": "은행연합회, 대출모집인 5.9만명 개인정보 유출 - 아시아투데이",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04NlVDaDByS1ZzZk9FbHAwdVdDLTYyb2RILWlOelJ3VHAxSlNHSmdkOV9MYVVYZ3otOXNxV0gycm9qRXhJNndsQUdtUHg0bWFWQXZCTXNzTzV1bklWdzhoNl9iVGR6LTVJM3ZsQmt3?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "은행연합회, 대출모집인 5.9만명 개인정보 유출 아시아투데이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "68ff977f5edbf252",
+      "publisher": "구글뉴스 검색",
+      "title": "한전 '152만명 정보유출'로 모자랐나 … 비공개 군사자료까지 - 세이프타임즈",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CRG9scktVNkEwNFhOSFdEWWw2MWx6eFAxZEtmS1dPV1hoMUdrdWFTMXZmdy1EMXFrc2htNUhOakFqQlh2S2dDdnZiRWI3V0RnZS1HSzB1aEI4LVQzQUxfQmhJaWppX2dEVFFZcDVPVdIBc0FVX3lxTFBXSDBHMFpuV1BYSEhDdl81ZHNBR18zQk5PRHFveEpsQmZHT0Z3Z1l5MUIyUlJvNDVfOGVNbWFwV09jdkgyMUZHNV9ocjRQaGl0T19lS2hvdk10a08xTktxTE1qZms2MGNfd3Q0YjBkQWtfR2s?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "한전 '152만명 정보유출'로 모자랐나 … 비공개 군사자료까지 세이프타임즈",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "81a045afc5d9f631",
+      "publisher": "구글뉴스 검색",
+      "title": "AI 학습 플랫폼 콴다, 11.5만명 추가 정보 유출⋯피해 규모 13배로 - 아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50QzhjNVBiQV82eU80Uy1PRnNXZWIzLUxZemQ5WDRLQlhYcTM0WG01eHpsRWpRWHN1WWJlYm1PSi1MVy0wMTJDUnZuQQ?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "AI 학습 플랫폼 콴다, 11.5만명 추가 정보 유출⋯피해 규모 13배로 아이뉴스24",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1bc8116fd2bd59d7",
+      "publisher": "구글뉴스 검색",
+      "title": "은행연합회 해킹에 대출모집인 5.9만명 정보 유출…주민번호 포함 - 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aMFVRYVdmSWZTTnEwTXMxdzRDeGJWbW8wWF9MMVU4NzZEdEZLel9QdWgzS1hFZlpETnJwVkdNOUpoWE56ZDdpeXVkRWVIQU1GUVRVQW5hR1ZTaFZxRjAwbXdjT2hveVlBNjlFWE9OSdIBZkFVX3lxTE9fYnhGRExxSkVfc2VPUmxnQ1FnbU1fVXplNUdscVh1amxyejZVSFAycjNoX0NBWTkyZGpCckxrb1lvckdSM0o2b1VTODNJX0dqVnFXU2Y2cjVkNmxrS21IMkxySndEZw?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "은행연합회 해킹에 대출모집인 5.9만명 정보 유출…주민번호 포함 동아일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "8c15b9d3cc0c5199",
+      "publisher": "구글뉴스 검색",
+      "title": "152만명 정보 털린 한전, 비공개 군사자료도 유출 - 서울파이낸스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xT1BSX0RWaTJEVi1GOFhpWFlmZ0M2NVpqRVBzSFlrVklVcDNLQUhyaHl1emRTWVNRczdfZWhwRGFyU1hqYS15R1JpV19qRy1fMS1wa2tmVGRIU0c3dDRiUzFBSXU2QnQzZ2c?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "152만명 정보 털린 한전, 비공개 군사자료도 유출 서울파이낸스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "405be556249e51c4",
+      "publisher": "구글뉴스 검색",
+      "title": "은행연합회 해킹침해사고..대출모집인 5.9만명 정보유출 - 스마트투데이",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oV0IzU0lsZ3RTNU1DLVJKSnZlZUZvSHBiRGJsX1lfV1lBUkRrU05idkJ0RFE3VHZaVl9vVWhhRUxXTmJQc1I3UGp4M2Y0R2JNR215WkJFay1RQmh3QnRv?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "은행연합회 해킹침해사고..대출모집인 5.9만명 정보유출 스마트투데이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "8747a106fe742371",
+      "publisher": "구글뉴스 검색",
+      "title": "AI 학습 플랫폼 콴다, 11.5만명 추가 정보 유출⋯피해 규모 13배로 - 아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9jQ2xJckgtMk1MTEJKVTI4UHBqd1RITDFpYzlxdHJteHl1TUNuelVSVGl5bmhxT1h2d2xfa3poV012YWVldWR3bQ?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "AI 학습 플랫폼 콴다, 11.5만명 추가 정보 유출⋯피해 규모 13배로 아이뉴스24",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "6a0c94e0aa7757c7",
+      "publisher": "구글뉴스 검색",
+      "title": "협회도 줄줄이 해킹…금융권 '맏형' 은행연합회서 5.9만명 정보 유출(종합) - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUd0ZVZXA0WGFIWVVOdkthMTVITXFhbTNPMXZrcEJyWU1iSDZNRGRkSmxfdEFWMHdyZDVObVdBRmFzOS1zR2VUejF5Y0NPSmM5bmo2REEzOTRqaGdGNExwZTB3?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "협회도 줄줄이 해킹…금융권 '맏형' 은행연합회서 5.9만명 정보 유출(종합) 뉴스1",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b52528f8d39ad4c3",
+      "publisher": "구글뉴스 검색",
+      "title": "한전, 개인정보 이어 비공개 군사자료까지 유출…“기존 공개 자료와 별개” - CBC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RNkpya0hsMWJGZGVObi1QaHNOTzJBdmdkUHVOdnp4bUphdVV1SFZtUTh3eFZsOXF0SHAyTFdESDZMS28tQkVpNHlPY3J5b05qWnhJejFHMGlLYThsU3BKSDhXenNXQTJl?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "한전, 개인정보 이어 비공개 군사자료까지 유출…“기존 공개 자료와 별개” CBC뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d4b797ca9bbb5be5",
+      "publisher": "구글뉴스 검색",
+      "title": "[개인정보 유출시대 생존법] ① 은행·카드사·OTT·한전까지 줄줄이 뚫렸다...2026 유출 연표 - 빅데이터뉴스",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQVDZxWGh0Q0pKNHFsOERCclFoUFRPWWhHN1N4YVlyLXZBLVJlWHVvT1FscnRTSWowRTJsejN5ZndveGd0XzVlZXREeDJFNnQ1d0RlcXhLZXBndkNuNWVhaFpPUEpEeE9TVnRmRjdjNVR1X0hZUjFrV1FTb3o?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "[개인정보 유출시대 생존법] ① 은행·카드사·OTT·한전까지 줄줄이 뚫렸다...2026 유출 연표 빅데이터뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5d240f37d259e16c",
+      "publisher": "구글뉴스 검색",
+      "title": "현대카드 가맹점주 정보 80만건 유출…정태영 “여전히 부족했다” - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11VVVEdEh2Y2pXbFQ0NlVwRFlOSjU2RWJ3VzlacU5nMW1YTnVZTXNXTEVVMkEyZ09VYnA2bmItZWJybU95R09hMzdzWQ?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "현대카드 가맹점주 정보 80만건 유출…정태영 “여전히 부족했다” 재경일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2e6d73e70189bc9c",
+      "publisher": "보안뉴스",
+      "title": "은행연합회도 뚫려... 대출모집인 5만9000명 개인정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTVkZMSEU5LWxXOWZFWnp2VGdUaTN0TUxSRGVCaklLMUtIUkZaNXFaeEFlUGJQbkJrSllQeWhTZFRLRk0xczh3RWdyWU5Mc2JnWjJMRzQtMDJWVEFTcVJMWnN6T19fM2ViV0NV?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "은행연합회도 뚫려... 대출모집인 5만9000명 개인정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "457af99b00cf46b8",
+      "publisher": "보안뉴스",
+      "title": "홈플러스, 8700명 임직원 개인정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qMHdNZnh4SkpiSXJoOFU5QktHWTRtQjRzbXhzMXB6RUdyLVpOZUU3S2E5R0pzcHY2RWNSSlJSVWd1Z0g0QjNORzRqY0ppQTBDQ3U1WGpOY3B0U21ncXhzT0NsdUR5OC1FUGdZ?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "홈플러스, 8700명 임직원 개인정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "bf715c257b97f661",
+      "publisher": "보안뉴스",
+      "title": "왓챠, 694명 개인정보 유출... ‘크리덴셜 스터핑’에 회원 계정 무단 접속도 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VUVhuX1poNFVDb21Xb3JDOVlpY2w4NXowTk4xN19XYlp2R1JienZ0U1NlRlFSdTlwTFZSaE9zVWZHTnJLNmxCWV80eHZFRUZLVTF2ZEkzUzFwblYzWHFJMUVsQWlVaUxxeEZz?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "왓챠, 694명 개인정보 유출... ‘크리덴셜 스터핑’에 회원 계정 무단 접속도 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "20cf1563732c4b26",
+      "publisher": "보안뉴스",
+      "title": "이반티 “ITSM 고객 자격증명 모두 바꿔야”... 마이크로소프트 “AI 공격 도구로 자동화” - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mc2g4TklITkNJYUFuaTF2YWRHd1NjNDN1X1pyRzAwb2xtMUZFcHQyY2xfVDdCMUF4VHRXUjBzUjJPWTQ5YTRWODdCaUxuZ2x6eTU1UjUyOEpJd2llV2g2VlVWZF9XbW9BUWVv?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "이반티 “ITSM 고객 자격증명 모두 바꿔야”... 마이크로소프트 “AI 공격 도구로 자동화” 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
     },
     {
       "id": "848c091d1b96cb1a",
@@ -508,15 +765,16 @@
       "discovery_method": "RSS"
     },
     {
-      "id": "162c8775c5d93618",
-      "publisher": "구글뉴스 검색",
+      "id": "4986cd8bb0cea11d",
+      "publisher": "보안뉴스",
       "title": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞 - 보안뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NMUVDNzVuaFZKVTZ6ZklKa0NuZE44YkhjRlNoOFFycVlfQzk1SzhfQld2bGgxeGRiSkxhMUJtTG10V1FxUWxpclhkRUZQRDhjZ2NRUjZWNzQ1NVNuX3pKU1oxUTdaWGdjbVhR?oc=5",
       "published": "2026-12-23",
       "priority": "기타",
       "excerpt": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞 보안뉴스",
       "review_status": "검토 대기",
-      "discovery_method": "RSS"
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
     },
     {
       "id": "cb43e5dc2e6d633c",
@@ -560,18 +818,6 @@
       "published": "2026-12-23",
       "priority": "기타",
       "excerpt": "모의 공격 85%가 차단망 통과... METR “앤트로픽 AI 에이전트, 감시 무력화할 수도” 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "4986cd8bb0cea11d",
-      "publisher": "보안뉴스",
-      "title": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NMUVDNzVuaFZKVTZ6ZklKa0NuZE44YkhjRlNoOFFycVlfQzk1SzhfQld2bGgxeGRiSkxhMUJtTG10V1FxUWxpclhkRUZQRDhjZ2NRUjZWNzQ1NVNuX3pKU1oxUTdaWGdjbVhR?oc=5",
-      "published": "2026-12-23",
-      "priority": "기타",
-      "excerpt": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞 보안뉴스",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
