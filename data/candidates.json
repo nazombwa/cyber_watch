@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-24T13:25+09:00",
+    "last_attempt": "2026-12-24T15:00+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 19,
+    "new_candidates": 6,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -16,7 +16,7 @@
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 21
+        "matching_articles": 20
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
@@ -31,12 +31,12 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 41
+        "matching_articles": 43
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 52
+        "matching_articles": 51
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
@@ -46,10 +46,10 @@
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 24
+        "matching_articles": 23
       }
     ],
-    "search_last_attempt": "2026-12-24T13:25+09:00",
+    "search_last_attempt": "2026-12-24T15:00+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
     "search_added": 4,
@@ -321,6 +321,120 @@
       "published": "2026-12-24",
       "priority": "기타",
       "excerpt": "이반티 “ITSM 고객 자격증명 모두 바꿔야”... 마이크로소프트 “AI 공격 도구로 자동화” 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "5741f1c8b7495238",
+      "publisher": "보안뉴스",
+      "title": "영국 집권 노동당 데이터 침해... 당원·지지자 개인정보 일부 무단 접근",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148191",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "영국 집권 노동당이 22일(현지시각) 데이터 침해 사고를 확인하고, 일부 당원에게 개인정보를 누군가 열람했을 수 있다고 알렸다.노동당은 당원들에게 보낸 이메일에서 당원과 지지자의 개인정보 일부가 침해됐다고 밝혔다. 이번 사고로 온라인 선거운동 도구와 당원 관리 도구는 가동을 멈췄다. 노동당은 핵심 당원 관리·후원 시스템과 그 안의 금융 정보엔 누구도 무단 접근하지 않았다고 설명했다. 다만 당의 다른 디지털 시스템에 있던 일부 데이터엔 누군가 접근했고, 여기엔 앞서 당에 제공된 개인정보 일부도 들어 있었다고 밝혔다.일부 수신자에게 따",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ebad929cf422beb2",
+      "publisher": "데일리시큐",
+      "title": "지슨, 무선백도어 해킹 탐지 시스템 나라장터 첫 등록…공공 보안시장 확대",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210475",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "AI 기반 융합보안 전문기업 지슨(대표 한동진)은 무선백도어 해킹 탐지 시스템 ‘ALPHA-H6G’에 대해 조달청과 우수조달물품 제3자단가계약을 체결했다고 23일 밝혔다.지슨에 따르면 무선백도어 해킹 탐지 제품이 나라장터 종합쇼핑몰에 등록된 것은 이번이 처음이다. 이번 계약으로 공공기관은 2028년 9월 18일까지 구매 금액에 관계없이 수의계약을 통해 해당 제품을 도입할 수 있다.제3자단가계약은 조달청이 공급기업과 사전에 단가를 정해 계약을 체결하는 방식이다. 공공기관은 별도의 입찰이나 가격 협상 없이 나라장터 종합쇼핑몰을 통해 납",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2da88eb28cb426dd",
+      "publisher": "데일리시큐",
+      "title": "대웅제약 그룹사 아이디에스앤트러스트 ERP 시스템 침해…임직원·협력사 개인정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210474",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "대웅제약 그룹사이자 IT 솔루션 전문기업인 아이디에스앤트러스트(IDS&TRUST)의 전사적자원관리(ERP) 시스템에서 침해사고가 발생했다. 이번 사고로 전·현직 임직원과 협력사, 거래처 관계자의 개인정보가 외부로 유출됐을 가능성이 있는 것으로 확인됐다.데일리시큐가 24일 아이디에스앤트러스트 공식 홈페이지에 게시된 침해사고 안내문을 확인한 결과, 회사는 지난 12월 11일 ERP 시스템에서 침해 정황을 발견하고 긴급 대응에 나섰다.◇ 전·현직 임직원 및 협력사 관계자 개인정보 유출 가능성회사 측이 공개한 유출 가능 개인정보는 전·현직",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5b86c362fea08eeb",
+      "publisher": "구글뉴스 검색",
+      "title": "은행연합회 해킹에 대출모집인 5.9만명 개인정보 유출 - 디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrbGhEX0VuZFg0YUpjUjVaLVUxN3NNczJSQ1dTejk3VHU3Z3ZMY05PazY4Z2RhcWpWLWZwUXhSTWp4OC1JczhLM2lzR2J3Tjk5QTJFNllnRG95djFid2o5MkRNY1E?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "은행연합회 해킹에 대출모집인 5.9만명 개인정보 유출 디지털데일리",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3c9e085ede51c0f0",
+      "publisher": "구글뉴스 검색",
+      "title": "은행연합회도 해킹사고···모집인 5.9만명 정보 유출 - 서울파이낸스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZdVVGMV9zOGVBalRmekJrNmFTQ2ZOZ2ZTX0xfbjE0REVWQXdXSlozR2I4MWdUaHNtaGVEYUpBVFZRbF9PVmpIdVBNXzhvQXlOcUo4U08yak1GMmJPN042MUFCVTdtWTJSNmc?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "은행연합회도 해킹사고···모집인 5.9만명 정보 유출 서울파이낸스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "944a778690b5f211",
+      "publisher": "구글뉴스 검색",
+      "title": "연말 국내외 금융권 해킹 피해 속출…정보유출·자금탈취·서비스중단 - 라온신문",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pZXZhcDRGU0NWcFY4bXdwQ3FOX0hXd2FiX1l3T3JJLTVoQnczdE0yaWtQWXNRUVNkWVZ6cHNMMkRjM2Fpb0pMN1Vrb0JoYnM4X1kzQjdVZFBQWXpPa1duVA?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "연말 국내외 금융권 해킹 피해 속출…정보유출·자금탈취·서비스중단 라온신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ac0fe187c7312436",
+      "publisher": "보안뉴스",
+      "title": "영국 집권 노동당 데이터 침해... 당원·지지자 개인정보 일부 무단 접근 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZS0xnMVN6QXBpaXh6RmNBRnhnRnQxdVdnS21nSUxmcmpXQ0V4LTRqSnV0dl9tbF95N1ZISS1FdmRjOUtaWFVtS0ZueUh0WlotNmxYeVJRMG10U3R0czJaNF9UdzRieHdSX1Nj?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "영국 집권 노동당 데이터 침해... 당원·지지자 개인정보 일부 무단 접근 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "402696b2abc347ac",
+      "publisher": "보안뉴스",
+      "title": "AI 학습 ‘콴다’ 11만5000여명 개인정보 추가 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9idWhmY2U5RUFhTTBlSnhYanBGSXVLdUFDY1QyOUIzelY0dkRsS0ItU0ZLdWoyWTl1REdidXpnZUFHeTNGbnMtZXJ6YkhnNm91TlJQcEtLbjRUdVZGN2toSDJlLXNBS0tadWR3?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "AI 학습 ‘콴다’ 11만5000여명 개인정보 추가 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "5ca7cd293321b1ff",
+      "publisher": "데일리시큐",
+      "title": "대웅제약 그룹사 아이디에스앤트러스트 ERP 시스템 침해…임직원·협력사 개인정보 유출 가능성 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xZVVRVDVNYk1fQVl6Y1U4b1gyWTRLdkRaRU9aa3pLTXVqeGI5VGgyRXFHbEF3bXNHYkU5Y1EzV056ZFlxQ1NhYS1wRWdFMGNTYWJyS0NQa19CVGNUcXpqN21ZX3czODdBM0xJTA?oc=5",
+      "published": "2026-12-24",
+      "priority": "기타",
+      "excerpt": "대웅제약 그룹사 아이디에스앤트러스트 ERP 시스템 침해…임직원·협력사 개인정보 유출 가능성 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "5ad8dacafeaccf3c",
+      "publisher": "데일리시큐",
+      "title": "은행연합회 해킹…대출모집인 5만9천여 명 개인정보 유출, 주민등록번호까지 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FVmV6QlVPc1ExUlRFMDFWRDRCYjE2T1Z3UzVneDI2YlJuZl93endEbkREZDVLcVNwaXlWa29vd19MTmwyYTRDTHFRUHdZTVQ4eTh4R2U3TkFwQmN6UkdqVHpHS3RtLURVM1dNaQ?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "은행연합회 해킹…대출모집인 5만9천여 명 개인정보 유출, 주민등록번호까지 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
