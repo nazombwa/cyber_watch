@@ -1,19 +1,19 @@
 {
-  "last_attempt": "2026-12-25T07:42+09:00",
-  "last_success": "2026-12-25T07:42+09:00",
+  "last_attempt": "2026-12-25T14:57+09:00",
+  "last_success": "2026-12-25T14:57+09:00",
   "successes": 6,
   "failures": [],
-  "candidates_added": 12,
-  "news_search_last_attempt": "2026-12-25T07:42+09:00",
+  "candidates_added": 4,
+  "news_search_last_attempt": "2026-12-25T14:57+09:00",
   "news_search_succeeded": 4,
   "news_search_failed": 0,
-  "news_search_added": 6,
+  "news_search_added": 3,
   "index_successes": 2,
   "source_stats": [
     {
       "source": "https://www.boannews.com/rss/S1N2.xml",
       "status": "ok",
-      "matching_articles": 15
+      "matching_articles": 14
     },
     {
       "source": "https://www.boannews.com/rss/allArticle.xml",
@@ -33,12 +33,12 @@
     {
       "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
       "status": "ok",
-      "matching_articles": 43
+      "matching_articles": 42
     },
     {
       "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
       "status": "ok",
-      "matching_articles": 52
+      "matching_articles": 48
     },
     {
       "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
@@ -48,7 +48,7 @@
     {
       "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
       "status": "ok",
-      "matching_articles": 22
+      "matching_articles": 23
     }
   ]
 }

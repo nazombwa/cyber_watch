@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-25T07:42+09:00",
+    "last_attempt": "2026-12-25T14:57+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 12,
+    "new_candidates": 4,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -11,7 +11,7 @@
       {
         "source": "https://www.boannews.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 15
+        "matching_articles": 14
       },
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
@@ -31,12 +31,12 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 43
+        "matching_articles": 42
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 52
+        "matching_articles": 48
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
@@ -46,13 +46,13 @@
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 22
+        "matching_articles": 23
       }
     ],
-    "search_last_attempt": "2026-12-25T07:42+09:00",
+    "search_last_attempt": "2026-12-25T14:57+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 6,
+    "search_added": 3,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -178,6 +178,86 @@
       "published": "2026-12-25",
       "priority": "금융관련",
       "excerpt": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "56e5c75fc77daa76",
+      "publisher": "보안뉴스",
+      "title": "서울대병원, 외부 결제 수탁업체 개인정보 유출 사고... 환자번호·카드정보 일부 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148241",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "서울대학교병원의 카드 결제 서비스를 위탁 운영했던 한국결제네트웍스(KPN)에서 외부인의 비인가 접근에 따른 개인정보 유출 사고가 발생했다.서울대학교병원은 24일 공식 홈페이지를 통해 외부 결제 수탁업체 개인정보 유출 사고 안내문을 게시하고, 사고 개요와 유출 항목, 대응 조치 및 피해 예방 방법 등을 안내했다.이번 사고는 2026년 12월 12일 오전 6시 58분경 한국결제네트웍스(KPN)가 운영하는 가맹점 업무 서비스 시스템(SmartRPA)에 외부인이 비인가 접근하면서 발생했다. 이로 인해 해당 시스템에서 관리하던 일부 고객의",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "861e8ace240a7946",
+      "publisher": "보안뉴스",
+      "title": "원격 코드를 메모리에서 곧장 실행... 마이크로소프트, 러시아 시크릿 블리자드 계열 백도어 해부",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147972",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "마이크로소프트가 백도어 ‘섀도레이스’(ShadowWraith)를 분석해 최근 공개했다. 섀도레이스를 쓰는 그룹은 러시아 국가 배후 해킹 조직 시크릿 블리자드(Secret Blizzard)의 하위 조직으로 추정된다. 백도어는 공격자가 몰래 드나들려고 심는 악성코드다. 마이크로소프트는 시크릿 블리자드의 또 다른 하위 조직이 쓰는 개발 플랫폼 닷넷 기반 악성코드 ‘프로스티스태시’(FrostyStash)와 난독화 도구 ‘프로스티모프’(FrostyMorph)도 함께 분석했다.시크릿 블리자드는 다른 보안 업체들이 털라(Turla), 스네이크",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "fa59518e25511e3d",
+      "publisher": "데일리시큐",
+      "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210495",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "연세대학교가 지난 10월 대규모 개인정보 유출 사고를 겪은 지 약 두 달 만에 또다시 사이버 공격을 당했다. 이번에는 랜섬웨어 공격으로 추정되는 가운데 일부 구성원의 개인정보가 유출됐을 가능성도 제기됐다. 대표 홈페이지와 학사정보시스템 접속이 제한되면서 성적 발표를 앞둔 재학생들의 불편과 혼란도 커지고 있다.연세대학교는 24일 낮 12시경 대표 홈페이지에 대한 외부의 비정상적인 접근 정황을 확인했다. 이후 금전을 요구하는 취지의 협박성 이메일까지 접수되면서 경찰에 수사를 요청했다.서울경찰청 사이버수사대는 24일 저녁 신고를 접수하고",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "657310adc875c84a",
+      "publisher": "구글뉴스 검색",
+      "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzbmxVZERYVHN4TEc2MmNBZWdlbTVWWUtXQVFQSWVvbkNpXzI4dm9ycUNfajRVOXllWkxYSVBJOE9ZbE5OcWl3XzN3cEdpLU90MTZQdmJKUmRLOTQ?oc=5",
+      "published": "2026-12-25",
+      "priority": "보험관련",
+      "excerpt": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월 연합뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e5295af817243b37",
+      "publisher": "보안뉴스",
+      "title": "서울대병원, 외부 결제 수탁업체 개인정보 유출 사고... 환자번호·카드정보 일부 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HSF9QNlJTS2Mzd0s4VTFPLUIzM3hyY1hqUGJDMHRUVFgtZzlwQ05LckJGR2U5Tm14VGE0aVFqR0VUVVNMeFhzdUJ4VkpJSWNHbnlfaGhST00ydzl1X3JieHRjaE5CSzZrUVUw?oc=5",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "서울대병원, 외부 결제 수탁업체 개인정보 유출 사고... 환자번호·카드정보 일부 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "4870e32252a45dd0",
+      "publisher": "보안뉴스",
+      "title": "AI 자동화 공격에 당한 이반티 ITSM 클라우드, 복구 시점 아직 못 잡아 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0Y1psbHhGeWpEUFIzN0dsaDR4RnppX0JZUk5aWDgweGNEaTZKd0VKbWYwajR1ZnZBZEdaWXFfM0hpWGt0NFN4NEtHNzVKZEc5YXhWOEFiSG1rRzNmaGlYSjBHZC1PbU1OeFNz?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "AI 자동화 공격에 당한 이반티 ITSM 클라우드, 복구 시점 아직 못 잡아 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "cbc6effffe689298",
+      "publisher": "데일리시큐",
+      "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81aUN6dEJGaFd0NVhTRHRmdlliQ21sbXJHOW1COGNPRFNnYjc1bm9EZ1RyYkF0RnpBTlRkU090VkdaY2EtOHhsZERUV2pkTjh3c2xTUG81NlJ6TVFnYTVuZlk2M1FMWUxKME53Sg?oc=5",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
