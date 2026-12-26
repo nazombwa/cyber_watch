@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T14:57+09:00",
-    "candidate_count": 2048,
+    "generated_at": "2026-12-26T09:01+09:00",
+    "candidate_count": 2147,
     "counts": {
       "보험업권 검토": 24,
-      "금융권 검토": 282,
-      "공공기관 검토": 134,
-      "기타 검토": 1608
+      "금융권 검토": 285,
+      "공공기관 검토": 139,
+      "기타 검토": 1699
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -640,6 +640,52 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "36ed189e1177acaa",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청·한전·한국은행까지…공공부문 개인정보 유출 확산 - 데이터넷",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IV29MaW10dWRqa3Y4QWhYT3pJSm9SeFNqcXpWeWpieEgzcmVCOXhRMGxvSHRYVkZyMjNTUG9IVktxX1V0dXh2V0VhaHVzX2o5N1lneloweUZ1QTlRMWR4UlcycGI1U2RaZUU1Nw?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "147a5445186ef481",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "현대카드 개인정보 유출 154만건?... ‘개발 실수’ 원인·해커 먹잇감 된 허술한 보안 시스템 - 이슈인팩트",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MdTByc0dlVkdOa0ZlOV95NlE2STdndjZKdmplSkdPNldGMjNqeWl6ei1xb3FYYXN4NXZfRElrMzhEREJpMUZFWU9NcUZKSjBGTHFwU1NnT2M5U2tueVZCQ0hfOVBzRFJQXzIwbQ?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [
+        {
+          "name": "현대카드",
+          "category": "카드"
+        }
+      ],
+      "suggested_action": "기존 사고 후속 여부 검토",
+      "possible_existing_incidents": [
+        {
+          "incident_id": "hyundai-card-20261208",
+          "name": "현대카드"
+        }
+      ],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "a6dd348bcd1bb308",
       "published": "2026-12-24",
       "publisher": "보안뉴스",
@@ -966,6 +1012,25 @@
       "suggested_action": "신규 사고 여부 검토",
       "possible_existing_incidents": [],
       "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "7e66e8c96b752aa9",
+      "published": "2026-12-24",
+      "publisher": "구글뉴스 검색",
+      "title": "은행연합회도 해킹…대출모집인 5.9만명 개인정보 유출 - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GUk91dXNrSW5BVjN5TURDc01HQXhrcjl3aFpkdnlVZ2FoMDY3eHdlYlVxWnJPRGNRMDJxbmhHdTJUQ2l3VENWQ3lvSFBLbHdQVnp30gFTQVVfeXFMTUZST3V1c2tJbkFWM3lNRENzTUdBeGtyOXdoWmR2eVVnYWgwNjd4d2ViVXFack9EY1EwMnFuaEd1MlRDaXdUQ1ZDeW9IUEtsd1BWenc?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
         "유출",
         "개인정보"
       ],
@@ -6693,6 +6758,100 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "d53e27b7c0786602",
+      "published": "2026-12-25",
+      "publisher": "보안뉴스",
+      "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148245",
+      "scope": "공공기관 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "1d0811c7cedf957e",
+      "published": "2026-12-25",
+      "publisher": "보안뉴스",
+      "title": "연말연시 사이버위협 비상... 청와대 국가안보실, 민·관·군 대응태세 점검",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148244",
+      "scope": "공공기관 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보",
+        "사이버공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "5be3cf324357512a",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청도 뚫렸다…정부기관 개인정보 보호망 비상 - 법치뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0WmQ0UVM3V2R5YWR6RVZsV0NqelhFa0VYVzk4VjhJTTUzX2pYOFNNMllHY1FPQkNFQjE0NjFvbFNyaUc5M0FuTm1VNGdBd01VNU5sVGh0c0Z1M3NFcXV5NndlMTPSAWhBVV95cUxQMFg2S1ZfcjlLTnJCTVE5OWtuZ3lMZHJ4ejVnUTF2OGdfRmNXeFB0QXVNMFhGd3VNbDlKNjVJUGUxS3h0ZVBBM1F6T2xjVjBxR3k0RzhYMmFtN1h4c2U4QW5YY096dndXcw?oc=5",
+      "scope": "공공기관 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "db6172ac742e0497",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청에 세관신고한 86만명 개인 정부 유출...세관신고 웹사이트 해킹 - BBS불교방송",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sckU1VkUxRWh2dUxNUlZSQWxKNmtUemJnMWEzOWE4cmlrbHpnNktQS3JQeXVONXNHbnF6aFI0YnlfalNUdWhPaTdjektYRE1USl84VWlGNzdXTnhWaENKenAxeE5PZjV4b3Uw?oc=5",
+      "scope": "공공기관 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "6fcd9d2b15f5e5c4",
+      "published": "2026-12-25",
+      "publisher": "보안뉴스",
+      "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zNVRkaXpHTkllOEdGOXVwbjlvRmxxTV9sVjBESXE5ZzB6QTB0Y1FpeklFSGkyNkFraVFXQnpESm9JZnBwZ2hLTF9faW5jb0x2VnlIVDk2eEprZktkNVpjd0ozNVZpYmxsYlpB?oc=5",
+      "scope": "공공기관 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "7bf84459bebff953",
       "published": "2026-12-24",
       "publisher": "데일리시큐",
@@ -9065,6 +9224,98 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "3221871caa7d266f",
+      "published": "2026-12-26",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청도 뚫렸다, 세관신고 웹 86만명 개인정보 유출 - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NT3RKeU9TX19VYi12amJKYnB0RXFUbGkyckxuOGNYVVBqaXM5OW1Yd0xKQUVsTE44NWtZQXBjNVRXd1hJeDJ3R1BhY3RpUEFwVzJzZnhR?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "99a49e6b533c2ccd",
+      "published": "2026-12-26",
+      "publisher": "구글뉴스 검색",
+      "title": "세관신고 웹 해킹…여행자 86만명 개인정보 유출 추정 - 경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yQkpNOWhKT0Vxb3Q0SGo2OGE3NkU3cnA3c0tMX0pPcGlKMXUtMXBfM01FZUxnNlpzTWp3Sk1hc2pyaVF4akxUVUNueWxtR0FKLVA5cWR0LUlaUQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "60d3b25e5f8718ce",
+      "published": "2026-12-26",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 사이트 해킹…입국자 86만명 개인정보 유출 - 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sTXdfYXB2YVNseEUydVBGUmxmZ0lqUUdxNjV0X1ZGUFRpUTMxRWMtc0lvYk5pOWxrdEJKT2NqYUtSVUh3NTRoajVRS09rN0IxcXNXYUIya2hLR3FBXzhpLThjMm1kMThleDJlel94MlJWOThBVHfSAWZBVV95cUxOdVpUTS1CbzJyTjJoank1ckVzQmlETzZYVFIxRTc2c1dxNnRmUkVUSWpKQkpNSjlhTkd3RktLMXNlT3U0SHVMMHg4WUJGcVhuMjRmd3JucEZaLVpnb3BheUx0c1pMSmc?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "bee3e431606f7c51",
+      "published": "2026-12-26",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출 - AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tSFJPZC1NYnpxN2FZOUFOWHBsTThIOVFJWXZrSjNpNFlmekpsbXdPcVNnZU5FcTNKeFRQZG1yTUtxTDNBcHlubDFEc2FFVmlqWW92b2M3LTlyaEF1ZWVuN1lrQmJCNU9xdWc?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "ca2fce99d077f380",
+      "published": "2026-12-26",
+      "publisher": "구글뉴스 검색",
+      "title": "‘수학 문제 찍으면 AI가 풀이’ 콴다 정보 유출 18만명 규모…학부모 대처법은 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaVV6b0hIQlpRSzJlNWpicEdQMFBIMmo1NUlJYUtkYk9kOTA4cGtXcjRUSUJURXhURDZwNXpXWkRfYld5bkJCWS0yc2ZRdkFqSDB5czVtdzZJUm9BWFhyUDRBZHhzMGh5bnhvUlpqc2I3MjJxZ24xeE05aVNYbHZ5QQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "30ff74450bdc9676",
       "published": "2026-12-25",
       "publisher": "데일리시큐",
@@ -9314,6 +9565,1538 @@
       "keyword_evidence": [
         "해킹",
         "랜섬웨어"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "a51e2118777bc05e",
+      "published": "2026-12-25",
+      "publisher": "보안뉴스",
+      "title": "결제 버튼 누르면 카드 정보 빼돌려... 디지서트 장바구니에 탈취 코드 심겨",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148213",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "010dbd201783fd03",
+      "published": "2026-12-25",
+      "publisher": "보안뉴스",
+      "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148243",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "40185a09f5556db8",
+      "published": "2026-12-25",
+      "publisher": "보안뉴스",
+      "title": "연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148242",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "침해",
+        "랜섬웨어",
+        "사이버 공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "ffd72d411a2dc7a2",
+      "published": "2026-12-25",
+      "publisher": "보안뉴스",
+      "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148164",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "20b30ce4989f7c50",
+      "published": "2026-12-25",
+      "publisher": "데일리시큐",
+      "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "9cbc04472880d2d6",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtTERPRTh6NjhiMWdYM3ZHRnRsLWkyTWNqa3FWdmQxSHpENEpvQTRiZzN4ZUpBU3c1NjBPVndrQzNzRmxmOS1QeXVwOHcwaTh4WWVINkpPbFY2MHPSAWBBVV95cUxPN3l1a29sbUVYMENkX2labzQ0QzY2MnlIUkNwVUxhTHk2SHhTdFFndF9BQ282SWJ6LVVyTEo1RWZhRTJjZHBPSWY1d3NuWGxMSUh0WXBsNE1LQ3hlcmtJd2E?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "0c1b151763adef23",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청도 털렸다…86만명 이름·여권번호 일부 등 개인정보 유출 - JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55YU5wVE5pYVV0Tlc4YWNlNFlQdUtWN2diTW5MNHNBVGhWYmtFbHlDNWVnSWFrMWpscTBXMUwwQkVqWk9ZT1d1V0ZRV1JNRVdSTXBvWQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "ce4011acdacd695b",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWElwekdRd3J5dDFyMEllenRidkhySkJYWGMwX2JDdVhlaUZxMUlFcVJtLVVuWnhDbm5qelpUeFJJUkRCeXRYQ0o0Z0RWYWZqckQ0UndsNW9id2NLb0Z4bjZmMUNJMnp0bGVj?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "7300013c6133a74f",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "AI 해킹에 뚫린 관세청 “86만명 개인정보 유출 추정” - 주간경향",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vNjFhZjZSZ1hZMUJEbm1yV2Fpc1M3ZTdmekZ4RERSZ21CZ2g5d0RzVU9KQnR2enMtbXFIYjMwdjB0bFZubEM5M2xKOXFHZC11eGFSbWhXNVc0dlBiMGc?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "430b622133def80d",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청마저 AI 해킹에 뚫렸다 … 여행자 86만명 개인정보 유출 추정 - 뉴데일리 경제",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSZjMzMGJIOWRqZldocVZiTUU3VlJCQnBqUTdoRlVTVFZKNXl4amszc2M1bUxTQ0Z1NGFxS2pBRTVXamVrck9FbWZ4VUlXcjhUczNmX3hISnAzc3h5LUQ5cWFzenIzbEFYZkxFdWR2dnY2UlhuYk5vMzl4b9IBgAFBVV95cUxPWHRiYmJkTU1KMktzZWFlVGVlUExNZzBhaEZjb0c5Y1VWMVNlb2ZWQnJLYXZCU2FNVmMxT29GVFF0ZTdWMFJLb3IzSXEySVEzS2VqbEItY2xUcUxicnJidnZWajZxVWZ3LXliNWsxT3VBSnlXRm5NTHNER0JIWkJRcA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "cf03efe2642ce016",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹사이트 해킹…86만명 개인정보 유출 추정 - 에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5S1k4SmZBTW9zYS13R3AzRlF4SmhMc3lMeFNzYkJKQWJuNk90bUdCX0RRWmZXei1PdkpKcjRVTDU2OS02WEpLdlE0UVl5MlJSc25qMlFsQkI1WTQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "41b117cc1a9153c7",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 해킹…개인정보 86만명 유출 추정 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tNmhRQldyV2MwWkxqNG5zT1lRNkRLMUloUDg5MW1saUVJbjNodnJQU21PMjdvdFB1UWkyVzlUdXNHODc5QlZWaTFvazFnbjM5Z19rSFFVTkpia3lDWTVHNXp1SFVLU1c3aU5wLWQ0dw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "a9084fd2d21bd144",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청도 AI 해킹에 뚫렸다…86만명 개인정보 유출 추정 - www.ebn.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uQ3A1N0p1MnFRMmU1X3F0d0RrVlFGb25IYWtHNkUwSFBVZmJaWWo0dkk2b0pRY2lVMW12aGw1NVhkSDV0cE1nLTNtS0RJd09tbnFoX1NCS09QdmVkTnJtWU5nREhUOVEz?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "1092570731ae34ba",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 해킹…86만명 개인정보 유출 추정 - 강원도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55V1dwY21iZnd0MDBXenlNWGtfcThpbnF5LUZQZTJIblJaWFJiX2h3UWN5OWs0V3JqWVUwV0wxWHRQSWVWby1WNXNYcDFNVC1qYlY4N18zRnlSNUU2VUl5TnZ6aTJKUVk?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "fe3ae0b90d8cce85",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹에 86만명 개인정보 유출 - 서울신문",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82ZGFib2tGQVFRbFJ3VDhqVnpKU3VJSzFDRW14MzE0SFM4NjdzZmZmN084YTV4ZUpUZW5QQVlNWnFYbUV2YmhSdW4weDF6ejFQS1ppQjZ4WUdMc0hKYU1BMzE3RHlpUjZpNmF4NmV4OA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "7ce77532c971848c",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "'AI 해킹'에 뚫린 관세청, 86만명 개인정보 유출 추정 - 프라임경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NTGZJMGJwRlBxT0dQYU15bEw2dWZ1dzl2QVFUejNLS0RGUWZVVzlVTmlBOUpFanU5aWxxbS1vZkdsTnRYUTRkX3oweEJwTWZ2VldWUW95N2NKRkpPVWlsbTFKNWJHQnJzdDI0TQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "964989e33f707c3a",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청, 여행자 세관신고 웹 해킹…86만명 개인정보 유출 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BZTBDRkJiTnFjeXBjb0hiUnZVN3BUTlQySldvdENsRkstRGs2RlBibGU1cW1EX1dDZDVCSVczMkNLeWxJOS1JSVBBMmI3TmdHanBvV3pn?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "6a8f81f9c9e60fef",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 - 경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiSGtsWG9zeWw1YllZTWdzQUhhUlk1T1I2bkhUMW9CLV9rblQ4ZE42RUgyWTFTU3lUNGN0LThKMUpKQlM3RlExR3dOWDRYRG9qOEc5dElfYXlubTQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "0231738d977dc8fe",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합) - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zY1RvVG9NYXN6THlVeXBQRU1SMlptaVEtRlMwSlU3WVhGRXZNYXhPR0wxMENJOGJUWFl4LVRScmptT1FaNmloU3hnRzNEOFJySGhWMEhBdGF4Mk3SAWBBVV95cUxOM1dMWDZXLXMxMUZLb1Y5WXhoYzNpZmJobUhMc2RmNjVXc3phY3hNTGdBQ3M0X2pCNzJKU0RBd3l3YWloc1dmNjlEZGN6TTZDUFdjVnRpc0ZKTzMxRmxZaUw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "824f160743d1c4d8",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정” - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jT2JQRWRnMkczbXJHODNEZ3Y4YWxlY0QwN0hhb2dRNGZGVkVfQ0NGZUpPZlB5ZzE2TVptakZJMlZhSm9ES3c4NHRYN3o1TzgtOWNkTFRR?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "1c655155429926ef",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 'AI 해킹' 정황…86만명 개인정보 유출 추정 - www.hidomin.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBya1dfWWRSak1BV2tvM1daRnJGOVNZeGdiNnFhN2VObDlDWVpiVGtnTUliN3BvdU1sVk5OUjJ0N0VvNkxFMjJObExKM1d6N08tSk56YzBIcGVzejV4TFVFelNqcHdKb3Z4d3c?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "41eb6cb31ac80485",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "여행자 세관신고 웹 AI해킹…86만명 개인정보 유출 추정 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rekdpZ2ZHbkZEWGN0VmdnVmlpNVh3MXRNLU5NUlE5R3pVOGtRYTlXOGJSTFFFNmdpY1AwWGZENnZYSV9BVEhjNUh1TlJZVWk4a3FtYUZaZjhnZTFHZlplUNIBeEFVX3lxTE9VM0FiMzFvVjVMWDQtTjFJWWtuSXZzeTdGS2ZBM1dGOVFwRmhfNklYZGtXRHRXQk91T1JuaWtvXzhlYnc2UWVYLWtoSUxtQmxWeGttUFJHQkkxZXR1WnhEU3R4R0lXdnV2M1NqODdJSFFUZGtPRS1fdA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "adbe28e25b9bfbe2",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹, 'AI 해킹에 뚫렸다...86만명 개인정보 유출 추정 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05NV9rMzJZbWxDQ0RTOTd3d3JrVzdRUUNBb3BybXR0dXIwbmFqTWJCOXZpWFFwdU1jNWFaVU10ZDQzbjlWN09pa0VkMW1nRGxnMVV1Yl92SmdOZw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "afc34cfa1ce1c42f",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청, 세관신고 웹 AI 해킹 정황…86만명 개인정보 유출 추정 - 매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6MmVHTU1xWGxGQW1haTc3TG1nUjVOX3VMVFNudmVOMFFGTzUtZkM1aHloWGExUEpjMHFJb01JSTE2UzlmY0pxckYtRjB1SGdnZ3A0UERkU0sycm40ZE13M1hB?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "05ae2604673f5465",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹도 뚫렸다...86만명 개인정보 유출 추정 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2VC1pOXZKQmgxcVUyM3RPTGdxWENfeFJ0b0lXMVVDcHNLQ0NCc2FYVDdkNjdpNWpsMTdCYnJneXZhVXNEbThIVm1JUFdVQ0lLTldKb3YxXzhnUQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "88d65cb9927ea82b",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청, 여행자 세관신고 웹 해킹..86만명 개인정보 유출 추정 - 브레이크뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBUSkhQd2tDc0tCS2x3dnNyUGlQTHU3TUV5dHBhdzBHN19faWRSYThYMU9ya0VRZ2lVU1k1eHZZMEk3bHliNDl6ZQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "2d81613e770957c4",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 - 서울파이낸스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91WkYzQzRPNUV5Vk4wXzJieVFYM2ZXMGxzWFRhMjRQQ1JWM3g5RTRmS2dIM05JSElUYW9tc2V6UjRGMHV1TGpkTnJqdl95am13OUNVZEJKM2Jwbm91WHhMUFRGRFdnMmRoTVE?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "ce426ffbc0ff7a7f",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "여행자·승무원 86만명 개인정보 유출…관세청 세관신고 웹 해킹 - 조세일보",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jMzBfX2xTM1N6R0lmRXhqUll6R2wxN0xyZ1QtZ24wWEUxM3lRdWY5ZzlzOXh6N0NRbDZHNERRNkxBNEZscDdVd3BKZms0WGUwZGJ6NlJaVHRCTmNWSEVn?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "60711d1e59123f9d",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "AI 해킹에 뚫린 관세청…여행자 86만명 5년치 정보 유출 추정 - 아시아투데이",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ldFVZekNGNnNBY3JZUm5Id1NKdTV6eTdpVFh1bEVmMEo3UHFjQkgwVm5jREhRWjJZUHdKd3M0aFp1dGp5WHFENG1CZUk1NDRKbkVtTExRa2pRbFZOU3VTVnhsQ01zQ2YxOGR5dTFR?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "3ff1d83654c55d50",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 해킹…86만명 정보 유출 추정 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ya3BuVC12VnNoMHhuQ1ZJNTFmdUJNNnVGU0s0UVpMVC0wSHBGMGdlQjkzWGZ5bjJ0M2tTR1pyNUo5SWdxVU44WjlpRmtPVnQxaDNjUzFMXzMtQnFHLXUyTU1BZXI2YjA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "e8e9bd1268ae8736",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\" - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01MmJqWV9XMC1BQ21rb0RPTGdZc0NEeHdTejRxZnp5QmZnOFhpVzVuVTNDU3lFQjBOaUFjTkplLV9UeU04QktaUGlGcE1UUHRzZEN1TmxaMjNaZw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "359139416810356e",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정” - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zdmxpRWZIcTZVVjUwVHdWZmJTVWhSZXFtbkVxaElUQWFobDZ0U3FUX004aWlrSl9Hd3h0YVlpU0tINFNVQVJWbGVYV0NVM2ItMnFZbDhJMlg3d9IBX0FVX3lxTE10RWdiN251NUg1QUUxemhwc2FCMnp1SXRNQlR5TVdkY2tpaVYxSF8xZUNvMjVjZFlpRkg3eVdGUHBBYnE5Z0xZOEJVV2xSOVJqM1NvVmw1OTF3ZzZTazZr?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "401695f41557f0f6",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "여행자 세관신고 웹 해킹…86만명 이름·여권번호 유출 추정 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nSTlnOWtVWmN2aEtMRUpWdGxQWTJLMG5IQkJBYjBlSXJfYlZDaVE3TGJ4azZwZTdvYTN5b0xsb2VGMmFTNThuVnFXUTIzb0dJWW14ZE9FVkZzT1NtOWN6YkFVOFlMYkU?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "4926c5d351c62401",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "해킹·개인정보 유출에 사이버보험 성장…패키지보험 45% 급증 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRYVpJSFd2YnIxdjZGTzNxbjlCZ2tPUUNuNHFQZEFtV25qUjkzQVdGTF9zQS0zYkhIc0hhOFZERXlhOUJ5U1VJUE1pOXRuQ251U2x2UURWdGJVaGFUNUFLbmUzdXRmUFloNjgyQUI0OA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "322b7b6353b2d5a5",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 뚫렸다…86만명 개인정보 유출 추정 - https://www.sisaworld.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ya1hjOFAyWnNDajRjZTZkamo2MnNMVUQydFRFOTA5Z2RqMW5sN0t1T2hzSUI0VzI2cnJFRHp2SWlLUlhFMEI0RG1RYUtidkhqSy1HWnB5WFI2RTlHTXFQM0l0YUVEVDhtTWc?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "93db2a8251cbdb10",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhZGJjX25QWnlCR3JQNHlpaDc4VGs2ODgwS25Cd0dSS1kwVDRMRUlCdGU1WXlGUnlDQUNTR0pTVXpncUpuNWFmeHRsMC1ldjhHX1R3b0Z2RnNFOUtT?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "e8f05b71db6cb41c",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 ‘AI 해킹’…86만명 개인정보 유출 추정 - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sS21sZnBNZlNralB2cWx3QWtaT1NCRm9pcV9WWWZTZjhvbXdhSlBPVnozbk9ZSXVJRmRoU1JtbHN4NlhnQ2lGbDFFbFRHYW9FYUpSakdlWEplaHBSZDdFdQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "c3e91dfe80398878",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 여권번호 등 유출 추정 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeGc0YlpNczhxTkVweGpIUFRCa0xqbDJlVnBFNHZRNFlYbzBMcU1VYWxWMlBQLWlSdHZlcHVCUmJGYkxwS0Q3ZV8xWU93WlBySHdFWTVyamwyZHB6emNqM3h0SnNfRXpSdm1CMmMxLWR2SzFpTEJ5ckFEUWZkdmZaeHZFdVN2RHJ0bUtJWUNR?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "4dc31a469d399dec",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 - Daily NTN",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JMnpQSG9iZ3FfMjZlUlFXek5WT2RzT0pDUUk3ZHk1MTd3aHF5U1hGUnllbThHVnhMUnlrWWlnQVFmcmRaMEZDM0taQkVwLVE1V25XRElkZzBadXZRMmN5R0VuV2tHV3diMVE?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "59a565ddea56e494",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "AI 해킹에 뚫린 관세청, 여행자 86만명 정보 유출 '정황' - 세이프타임즈",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mSlBNZmhFX2UxRU9RTWJsQ3hfZG1XWTRyazNCSjliT1JKVUU0NHJsaUszWnlpTXQ0NXlZYW1ucjd3a3RkRlVfX1RMUnN3eU5aWmpZWlU5RFV6XzRuUEV1bWQtVmhYdTl6MGN2WjJxZ9IBc0FVX3lxTFBpbkVDT1VSeVM4VjQ5T3otR3FhdTJOVDVEZEwtOWZOZTR0c0hKS29fMEk1RXdRMVdkM2txeU5nTmhwT1lkb3NyaHV5ckdZdXNHNEFwQzhCZ2Nldk1UUXhuVWNEVHZZYlZBazRSSVkxbmRQNG8?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "92c22a3e1d839135",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 “세관신고 웹 AI 해킹…86만명 개인정보 유출 추정” - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CVXJqZDUwRF9EU1d0VmU1RmJnbkdjVnJ1bFdXYW0xUE5FTnJOVVlYUHN3eFotVVB6ZV9sMFEwWmtyblQ0NzFvc2R5aHV0SlhGRXVaelIwaXAtVDhnekJoWTJEQ1BfS2tRT29aMnBVa0FYZw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "fbce389daed9104a",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 해킹에 86만명 정보 유출 추정…세관신고 웹에 AI 활용 추정 해킹 - 디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TeE80SjlXZG1DbEVTMnNfZ2xyU2J1UVBMdU80QmV3Ym5fT0ItS1BzUUM4LVZPOHp6RFhSQ18tVFZoemhrOHkxb19vLXpXbld4RlM0NXpfQk9yaU5tUUxXY3ZB?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "ffa8b7ecb346240b",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청도 털렸다…86만명 개인정보 유출 추정 - 뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JclhDTC1vRHdQdzlFa2lRcDAxand2cllUbFlsaTVkM0dITnhnSk5JbkRma0drOTI1MkJ1ZTM2dDNkWHJfclhDRFdvbnQzdDVKS0pIZEJpcEU4R2t6NVE?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "3df79e93c10e4554",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 해킹… 86만명 개인정보 유출 추정 - 전국매일신문",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vZHJTd1Z4VGQ2X0cySjNLeVNOSFV3UWVqUlIta2xXWFp6b0RwLVUyMElEYV85S2VfQ1ZMZE5tVDZHOHRaLWI3a2U3cXZOZ1dFUzhWRlctQ0V6blJxVGdIQmtnQlVmMTFuUkVlSFhn?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "863a54220477f98b",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 해킹…개인정보 약 86만명 유출 추정 - 주간시사매거진",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VWjBLYWVFeWxpSTBYeVNfNlNtQzFrUTlsdWZtTGx0dU5kVE9sNWctOVd1NUpSOW1IaWlZVFBvRU4xTU1Ec1JvX1ZHcERkQXJfdWwtbnNycGNuR19yLVZoenZiY0liU0k4TklPYkZn?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "6522d32e6ada4d35",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청마저 뚫렸다…여행자 86만명 개인정보 유출 추정 - https://www.ppss.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yVkhGV3JxcC1MT3F5Y1JNcUFXY2w2SEVFUjRpZGl1TkMwbENGXzJWR1lCbzJsNkN3LUJTMWR4ckhYLURZam9EZTRaczBfYzZjNndJVnV2OUdpblJSWUR1WktiXzk?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "562788a366b00a44",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "‘관세청마저 뚫렸다’ AI 해킹에 여행자 86만명 개인정보 유출 추정 - 데일리안",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOdVdlcU1RWjRZdTEwOTBtLWd1ZUR5VHhIZDZlZDFMX1pIRFRkZWdvbnJSVVJrdGpEczU3c2M3anNvenJUX29ZNWlvRE4yNnJCMVJiQmVoWUt4QjRyNS1XVHZ2Nlg2Z2dDUTdZUHU5SU9hUHJWOFhWdXBsNG9Kd3RRVGVtZ2ZGODJlcWJZeThFZ3FpTGxobmJaN2pIUW9BNG9nUkozdkNnZUNfUkwxd3dWZmxzQ0RhTEtrcVp5elJZZG0tSEVHb2NQcXBxaUNqNlhvM0NOZzFTMW8yYjJBZmhyUGdXbURQY0FSZm50TWJJR183UGRjOUoyT1hXZmRSV2J6aXBYdVBfdl9VUUtlclE?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "e57c2d4fc5cb9a80",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 사이트 해킹…약 86만명 개인정보 유출 - 제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16M3RJTWx0dE9qSUVuTldSUnpRVndKMW9JUEFvRVNlSkNpY01kdi1YZDJicENvVHFVd2REcDAtaERXcjBwYVhUckt1cVo4bmhWWmllQzVTRUVlU3hTVFVuMGJzZ0VGZjA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "2dcb72c3191e9a9c",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "한국 관세청 \"AI 활용 추정 해킹으로 여행객 86만명 정보 유출\" - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGVYOUpBWk9IQ1c3cGNuekFGMWg1c29rWnFvOVJDc0xLQnJ0SzBLbHI0akNrbDI5Y2E2RFh3MGJfRk5yalBhT1d0MkJsb3NyeS1zTUNUN2Z0VlJiLUxkUjV4M2ZFTEdZZzlDc0swVmtmdmxTZ245RmhYcm8tXzNMOUFocF85VHIwb0pxT25TMkdJaXlBdGlnd0RIazVRN09lSVpkZ05lYW1sSDVWNHhDaA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "2892f32457d1883c",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정” - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1icHhPZUxQbkZGWEM1SkpBTDJ6Ukg2NU11eDFZS1NneHc5cHRsSnRIZi1HM0g2S0FzcC1rZWozcnhPb3QzbkhQeFRib3FhR2VLVFE1Zw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "d555a1b6521eb808",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…개인정보 86만명분 유출 추정 - 직썰",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iUExITFphZEI5VUhtNmJHZmc1c0dpS2t2bG8xRnBPSktUYmF4SXhtT182bmNLYThyNWdFNlNfUU9ZcGlUQWxLYjlQMmV0RDFDakIyYkR1ejIwem9OOVgtM3dNUlpETC020gFsQVVfeXFMT0VXOWtQdnhBaU1mMG9zUm9BVG9mUGNZZFZ0OTJCMFJYc1hEY1NyeWFvVXJmd3ZfNTFkNXpwX2VpcnZyQ1NtTm1iZjhGanpwaGwzOFdPajlQLVlvWThSeG9sNEI1QzBUN1YtUmZH?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "a936975a91fa86ab",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "여행자 세관신고 웹 뚫려… 86만명 정보 유출 추정 - 대전일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xZmhBLVVQd05lbGtrUElnWDZBSzYzUG1RUEhiczNRT0hnWDhBNXhMNUdHamV4ZUhuWXJzeUs4SUNxdllUZ0c2U2p4YXhNQ0JRZ0lmcXlnWUp5bHJGOTJ1emFJSVlXbVFuLWNnVWpkRdIBc0FVX3lxTFBfTGk5WWliSy1LeTlUZFoyTVhjRVdGcGU2YXZmb2V1ZVp0ZmJqWXFVMUZ4dkZ5ZGFyY1J5ZkZXb3JRb0lqTWV5RWFvejI3XzNQSmZ3ekltbGtKTEUxd2ZRRHJJUG92b0FhNEdqMFdieXdXRVk?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "78e29cfbe76739c6",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청도 AI 해킹에 뚫렸다…86만명 정보 유출 추정 - 포쓰저널",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iVlZSTFZpZDVUV2RVYVlnLVdiM0lWU0VxTFVCRDRLbzVWX29hWlpTV1NTWnliTWxRaFEzZUVKUHRueFRHREkwZ1ppN3d5bjc1alowa0pQQml3U3ZHVWFPS1paWEI?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "cae156411fcc726b",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정” - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyODZfdnllb0hjOFZ3YXgzbk9NalRKcHp3OTVYbDVlSHJZOUljN3Jxck5xUlAzUG5UUlpGQU9pWndXbzRFR3Vnb0UtTURBeHVJQ1HSAVNBVV95cUxQQUtGSzRfMTZLZjlKenhPT3k0QjhWdjJPSXo2YjVTYlotOEFwX2tDSmtOTEtSXzdkYmZCcXI0dl8tSFpJYlBXRzMycnIwRElCM2VxZw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "68c52f8055494b58",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "AI 해킹에 뚫린 관세청⋯여행자 86만명 개인정보 유출 추정 - 국민일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EN0hMRXJTWHRpYzVLWkpjakJyNG9uQS1SODUxSlVFOEloTnlYcm5va0sxbVVjaW9tdEdWZ2J5Q1EwWDFxSXJrLUFnWGpBZmU5Tm1DMWUyT3c?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "d7290efcf63892e3",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청, 세관신고 웹 뚫렸다…86만명 이름, 여권번호 일부 등 유출 - 미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sNkd2YlBmRHVtY00xanVKaG8yUzVLcmxmUjFyXzNzZzdVWHhQOUNITlR1UlU2UVJodHd2YWc1OHhPbGQwZjdma2ttaGIzaFk3LVIzdzVZS1RISTEwWVhfdDhR?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "9c50a85efdf52f2f",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "‘韓 주민번호’ 격 日 마이넘버 30만명 개인정보 유출 - 국민일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ULTRMY0NqUUIwQzc0R2NfTkZWMEtVT3M3NUJtbnd0d0M3cXRfek10MWVmbVVyUFdoOHJqOFFVbTBmMjRpSEtzN3FtYmN4c3dLY3FVV0NzX2M?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "27be0278e63cac57",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 “여행자 휴대품 세관신고 웹 해킹 피해…86만명 개인정보 유출 추정” - 세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15dE1JcldMcE55Y2JTeVQxbC1lNnVFdzhTVHZlMkNla2dLeVNfYzkwMEI1TWtRV1pXNHc1TGFOaVFhS0Y3OXAtNEk1ZjY4V2MxbzVDdEtrQkI?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "9e35a6edbef2aec7",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 \"여행자 세관신고 웹 AI 해킹… 86만명 정보 유출 추정\" - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ESlhFcUFEMktaUXZYcDd6STF5Ri1BeUc1RjFEdC1EN2lJeTNoUy1mbldNM3RRRXB0ZWZxTk1sT081NXVnbmQ0TDRUVUNKSXdIeGotUnRLa2NDTWl2dTlWR0tncF9xX3d5OGtHN2JB0gFzQVVfeXFMTndKZnNyR2ZEVktod1prQ0ZkbS1CUnR3WFQ1QUxieC1ndE42VUZFdEQ2LUkwSkhscnU1R1FfRmp2UnRRQWJWR204Q2Q4UTlIek5HRnNfN21OQ3BkYUpFbTFIM3VtUVk0U2dGSV9vMU5DLUdvMA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "a7ca111cb817d3e4",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정” - 미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqZFZjajhSb1NoU1RZS2ptSFpBa053YnpyMF9DUmJhbHpsSlI3MjJaZHZhUjhaZWh6Yk9aSDVPMTZzN2pLZlZnd25NeVU3UEtBc1hvV0RpNENWSlFEN1BfYjFn?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "56cd5d117169747e",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 해킹…여행자 86만명 개인정보 털렸다 - 세계비즈",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96U1ZVdkhWMW94c1VjUFpiTWNRcFJwYk11VzhROVpkcVpSQWdXQTV2RmQtZXNkMWxJN3VRVkRVb0ZJR0hnU0w1bS0yNERmaTE1aU5pWWRWaw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "ae17697dcf89e85c",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\" - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZYTVHLWJVYlFTalRvY0FFcklWZ3ZJYUJfWHFPMW80LUEyY2MtWi1HOHVqb1hLNnE5MXJfYlJjSGFkNFZFbDJQSHRXSHc1R1dkd0JVTFVR?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "651229e2302196de",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 웹 해킹에 86만명 정보유출 추정…이름·여권번호 등(종합) - 국제신문",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVTJ4ZDlhQVN2MGZ0VVo0SVJ6NmpzVVpCWmhRNUxCcWk1NVdjRTN0c1RRTHNUWmx2Qkp0REZpUjNDeDdIdFI4UXdIcXdwelBDSkZySTBQeERXQVJ0M2ROV0gzaU9mTmxKNllsUk1zUDJYUS11RjVBQlB3SDJDMWxlMjhvMXRLbWRRNnFTTlNB?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "4f7f65d606059aa1",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청도 털렸다…86만명 개인정보 노출 추정 - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KdWM3bEhRZXhCVWlQMlRnVjZybHNaa1k3NXNuMWRNTkEycXRwOVdaelRvSEZ0Q0NIaVdKN1lIaXN1RWVWa25ZYkNscXh0VXNHb0ZDU1F4dG5xS092ZjFlMWUzdEtseFhSWFNJ0gFvQVVfeXFMT1EzcjJfX19NejRXVWRqVDE3cUdRZXZoMTJoTGlLaXpmNFpEZW5KcFFUVnVma0hSSVFlR3VDOENqNUVwMTZ2S1JsUnpYSmNsZWczNG8zSkg3cFI0WHhDU0JBdjN1ZHVNUEs4aHpYZjh3?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "개인정보",
+        "정보 노출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "67ee3d8fbb2b93d3",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청, 세관신고 웹 뚫렸다…86만명 이름, 여권번호 일부 등 유출 - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UQUE2UFVJV2RlTTJpY3kwbkpYSUFmZHpuOXRfbjhMTV9YU2lMeU0zU2VxVFRHRWdJWFo1cFYzM2F0MnVRcm1tU0hCZXdHUkdBaHJhWlRn?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "4228197edb5af6a9",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "여행자 세관신고 웹 해킹…관세청 “86만명 이름·여권번호 유출 추정” - 브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hMnRzM19oczFFZWh6eXRGbWNqVnVRT2xJS3lwb0VaN2JQUFRYSXRnbGdKWEIwakI5QUp3RklPT1p4WndLNnpoR3NBdVByT0FtT052WWJQY1NtZw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "cafc423c84bb0373",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 AI해킹… 86만명 개인정보 노출 추정 - IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15TTViVThPZmNER0t6QXhaMC1qOHJ5V2NITDQ1WjN0X05oaVgwUGVyRUMtNmVvYnZObE9hZTRWWXVfMGVhMFlLdHpSTmJ6QXZzMzI0NXpmNENyUUpNbW5SOWNiS1ZLbHVzOVJJSEJ2aUXSAXRBVV95cUxPcTNqQkRDaUpfTXRscTJEWWhwSGwtcDExXzBGaTNfV2FadVlnQlBveFZuSHpCblI4eWdCR3NpWXNzUmQ1aXRFT04wNTJJTTRCTVRLRW94WjF3a3lLSEpkTk01LU02Y1dCcml4UjV5SUhfOC1Fcg?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "개인정보",
+        "정보 노출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "3b6f7c25edfa167b",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "세관신고 웹 해킹…관세청 86만명 개인정보 유출 - 톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CQ3ZUdWlqQXRvZmJEcFlyV1ZRWWgwRWw2Y096MzVQOGl3YkxHWldRVExkeHJtbThxOTZHUjh3emhCMlE3TkNDMDk2b2FZV1dpd2ZhWjA0Z0ZqVUk3RDhiOE9YNEQwM1pIZW1Zdlg4Z3FWQQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "2f500e9f428be990",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iY0duUmFLcXBDSEhUVGpHYl9jT0p0RlZ6c3MzcFpxb25sNnc1RURIZjZRMVc0N3ZtejNMU1FiaENtWm5JWTQ0dXo3bXNId0s1TE1IQQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "87af8fc11932b64e",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 관세청 세관신고 웹도 뚫렸다⋯86만명 여권번호 등 유출 추정 - 아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3RERKN3BpemFyVUFTOWZLRWIyVHBIVHJxUFR0UktrdDdPellkUFpOVDk4NWc3WDFwUi1STlNQSDQ5dnlwenotRVZwSQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "36f228a0d2748e3b",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 '여행자 세관신고 웹', ‘AI 해킹’ 추정 공격에 86만명 개인정보 노출 - 조세금융신문",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OSk1Kb0V5WEQ5NTN1djdSaDRtTDNxOU82dFYzeFRwRXdWaUNpTlAwZUp2WmhLNTVUOGMzQ3pRYVdrRXR5ek5rX2ZkSS1VeGd0M2JYYWRWUUFsaGRfWjNUbVhDZw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "개인정보",
+        "정보 노출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "4297d3dd5289041a",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "해외여행객 86만명 정보 유출 추정…이름·생년월일에 세관신고 내역까지 - 콕스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RYkxVTFJ4TXZGZmtRTGFpVlg0cFhtODBmU2czNUlPcGUtNE1TT1hEYy0wWEtSajlabkFHZ01KbXpYVTlzcEhlcTMySnhMRWdjbEJmLWo0OEs4UHZ4REJBcUFJS1VnQUJjRVE?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "68eb199c08c52de3",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "세관신고 웹 해킹에 86만명 정보 유출…연말 해외여행객 비상 - 지피코리아",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iYV9hUWtkVS10Znp6N1dsd0hVX0NZa01QQW1LdkpaNlJYaXZTSlhqQ00tNG92QnEzZUhjVWd4QnR1emtKWXM3QjNHTXpnekJaVllndzlpMFQxc0NsbzlXUlpBUnVqa3BqRXfSAW5BVV95cUxPaGdaek1PM3VReHV0U1JGY3k2Um1ReFloSE40WlhJYXVHdlVtRWZabXVGeHM0alVvV3JVSE1JQkJkR3ZoSzJKS0ljMXVUZkt1bHBQcG16bGdqeWNhelAxR1dWdzlSTVdKU2wyU0ItZw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "415610578cb89644",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rblJMUGg4SlpyZ0pMNmxXRVQ1N2J2RmFqQVUydllPQTFHTkhiNU1CTFNuTDdscGhGbkJ1UFBBQ3p5VGdCRGxrQV9QVDN1c19YbEE?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "36c63dba180e2939",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "일본 식품업체 후지코, 고객정보 243만여건 유출…경찰에 피해신고 방침 - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWJ6cGVPcEdPQTFmcVlDMFRYUkFFZ2wtNTZwelREbUdrWmdrX1J3ZGwyMmRfUzVTQWNHVTdJYTk3bGFHbl95NkxKOHpFUXN1ZmpLLUpteTQ4dE0yMWVHTWlubnJscVBJSzdrTlpQQjRGVHplUmVINzN6NnR6ZWFqYTFpUHhENGE1aDlFVVNXeUtzVE5odHNGQ1VEYmRZOEpqaFZvSVl5UktXdk5C?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "고객정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "b346061c00e55e01",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "조만호 무신사 총괄대표, 29CM 정보 19만건 유출…광고 재소환 - CEO저널",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIQjJyVkxPdVROMzE3RWE5QUYzQkdVaGNVWEZlSDVHWmt4Tl94UFpmaUMyVllsUU9LT2VobTZ4dkx0Si15TzcwZnJRRHFvWEowVWRiekhDVHFrTmtqS19TOWtOMTJzXzTSAWtBVV95cUxNNE4xZkxpMUo4bVFYbWhoVDlua3NQRVpkZkprbmZiQ0hJdnZURmtXRkFDbU9OSEtKYmNRX1RfT1A5cmV6aUtpOTAydTdRSE13MWNDWmRjTS1nM1FlLVVrbnpHeGRFODZsMmJkTQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "41fd6747b7981f84",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 관세청도 뚫렸다…86만명 세관신고 정보 등 유출 - 한국경제TV",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3Y1BvQnF1OU1saGZESTl2MlQwV09ZRVVObjBjV211S1ZxTnd2XzktSkZYWTNCU0lOV3RvTkhtMjF2SXAwbFExamZTOGNqTkcxLU5VQXFieDBJNWdFYTUtSDg0a2RDNGhWemsyMk9TdzFYdFRhZHU0?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "10057b5f6eced461",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹 정황…86만명 정보 유출 추정 - 스페셜타임스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JZnlLMXlITURWeGl2dUtGMXVHRGs0bUl3WVcwNzdnOUJwMjZKS0FKUm15em5vYnhPVmItN01HRHdiWlRMNFRvTVdPT1dYRHA0WEltbklMdTdWWl9xRnFtZHVfNDVQZVZ6Z1RfUHFtT2RYVWM?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "0e922f2a97ff2b27",
+      "published": "2026-12-25",
+      "publisher": "구글뉴스 검색",
+      "title": "日 마이나포털 신청 시스템 침해, 30만명 정보 유출 우려 - 토큰포스트",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HaWI5ZlZVVHRHc3VLQnBRUFllSF9jbXNnNS1kRmZTMExpcHRLX3pNNDA1aVJkRFJyX0NGM0p0RnA2SzJBQUxvVHo4dXd0a293OWhLR0I4c3XSAV5BVV95cUxNLUhBeGlVSjlyMnZmcHRocUJHTGw5OUU4SW41c25hZkcxWDREMzJDVVIyUEJlUldUTVI2UGU1VENJLUpNY21GajJoNi0wNHpMVkpPLUQ2UTFNSl9EUDZn?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "12fd4cdf5adf3c01",
+      "published": "2026-12-25",
+      "publisher": "보안뉴스",
+      "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWElwekdRd3J5dDFyMEllenRidkhySkJYWGMwX2JDdVhlaUZxMUlFcVJtLVVuWnhDbm5qelpUeFJJUkRCeXRYQ0o0Z0RWYWZqckQ0UndsNW9id2NLb0Z4bjZmMUNJMnp0bGVj?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "71b34620171aba1c",
+      "published": "2026-12-25",
+      "publisher": "보안뉴스",
+      "title": "연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’ - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvcVA5dDBBdHh3b1N6ZEppakE2NThvMlloRlV2XzRJN3FmRlVfSk1ZNERnMDBvMUhRQ3l3eVI3ZWNyZWtYNkFVY1QwU3kzaUFtQWVneTVzT2VlMWtNZFN0eTZqaTloYjExYV9n?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "55a0c7c620c7f472",
+      "published": "2026-12-25",
+      "publisher": "보안뉴스",
+      "title": "결제 버튼 누르면 카드 정보 빼돌려... 디지서트 장바구니에 탈취 코드 심겨 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZdThRQWppWHA2enZUYlpSWVBETk1VMVFrRXZWNHRaTXhYa2NBVk9YQnZjUEpWUncwMkx4NmE5OG5fTUQ3WFdqMU0zU2hhWE1KdjRqZUxwNDVpbXJoOGtZMGpfMVdoN3VhVkN3?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "4560e0dff9099e4a",
+      "published": "2026-12-25",
+      "publisher": "보안뉴스",
+      "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYb01aVzBaeWl0ZE5MNG91b192VUpPMFgtVjBsckJPU0N2SEZzY0VycDBwN1owUjM0QV9tSWhzc1FZTDk3QzBHN2loNF9hdm93ZWhfOTFKeEwtd2o3TjRtX0M0Wnp5bzUzUm9B?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "54bf555c81d5d0df",
+      "published": "2026-12-25",
+      "publisher": "데일리시큐",
+      "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92OHRFcXNIdHgtX1JJZ0oxb2IxbUowYUZRMlRMVVJocXc4Qk1iTHJSSnJIQUFSZWxXNFI5aVFGcDlfWE5tZG92cGE3OEM3WGRlYy1vWVE4Y3lYRTN5bjRBSklQSG1qczVJeFQtRA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "침해"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
@@ -10800,6 +12583,23 @@
       "keyword_evidence": [
         "유출",
         "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "0335b919e2cc22c1",
+      "published": "2026-12-23",
+      "publisher": "구글뉴스 검색",
+      "title": "조동욱 티머니모빌리티 대표, 'PCI 최고등급'에도 8만건 유출 - CEO저널",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pTkh1WE1NVW5iRDJfYjJsODFvOExNZ2EtT3pHb0Vzay03M0Q5a2dvR3E3aVBoT1ZscUtLblE1WHJ5b2pqV0VqLVc3ZEQycFpfYUFRNUZWaWEyQUlVMFRoZWp2c3VYQVnSAWtBVV95cUxNUGtOUWxPRTlTd3NzX092cHJON1llcVFXb3h1czAyckdvdkJPb3pwbV9NQVVlWG9kc1dWRzFLT3MyZU16TjhqSEJsU3ZRcDQwSWozMk5FV004Um55R3NKdnU2SHUzUXBBY2ozcw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
@@ -37485,6 +39285,24 @@
       "keyword_evidence": [
         "해킹",
         "랜섬웨어"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "84aaab8b100fbce2",
+      "published": "",
+      "publisher": "데일리시큐",
+      "title": "LG그룹 해킹 비상…LG엔솔 생산 중단, LG CNS 클라우드PC 침해 여파로 LG그룹 주요 계열사 긴급 보안 대응",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210019",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "침해"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."

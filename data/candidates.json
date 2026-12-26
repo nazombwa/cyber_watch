@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-25T14:57+09:00",
+    "last_attempt": "2026-12-26T09:01+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 4,
+    "new_candidates": 93,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -11,12 +11,12 @@
       {
         "source": "https://www.boannews.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 14
+        "matching_articles": 16
       },
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 22
+        "matching_articles": 25
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
@@ -31,17 +31,17 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 42
+        "matching_articles": 99
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 48
+        "matching_articles": 74
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 27
+        "matching_articles": 28
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
@@ -49,14 +49,80 @@
         "matching_articles": 23
       }
     ],
-    "search_last_attempt": "2026-12-25T14:57+09:00",
-    "search_requests_succeeded": 4,
-    "search_errors": [],
-    "search_added": 3,
+    "search_last_attempt": "2026-12-26T09:01+09:00",
+    "search_requests_succeeded": 2,
+    "search_errors": [
+      {
+        "publisher": "보안뉴스",
+        "period": "2026-12-24..2026-12-27",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "publisher": "데일리시큐",
+        "period": "2026-12-24..2026-12-27",
+        "error": "HTTP Error 429: Too Many Requests"
+      }
+    ],
+    "search_added": 6,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
   "candidates": [
+    {
+      "id": "3221871caa7d266f",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청도 뚫렸다, 세관신고 웹 86만명 개인정보 유출 - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NT3RKeU9TX19VYi12amJKYnB0RXFUbGkyckxuOGNYVVBqaXM5OW1Yd0xKQUVsTE44NWtZQXBjNVRXd1hJeDJ3R1BhY3RpUEFwVzJzZnhR?oc=5",
+      "published": "2026-12-26",
+      "priority": "기타",
+      "excerpt": "관세청도 뚫렸다, 세관신고 웹 86만명 개인정보 유출 중앙일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "99a49e6b533c2ccd",
+      "publisher": "구글뉴스 검색",
+      "title": "세관신고 웹 해킹…여행자 86만명 개인정보 유출 추정 - 경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yQkpNOWhKT0Vxb3Q0SGo2OGE3NkU3cnA3c0tMX0pPcGlKMXUtMXBfM01FZUxnNlpzTWp3Sk1hc2pyaVF4akxUVUNueWxtR0FKLVA5cWR0LUlaUQ?oc=5",
+      "published": "2026-12-26",
+      "priority": "기타",
+      "excerpt": "세관신고 웹 해킹…여행자 86만명 개인정보 유출 추정 경북매일",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "60d3b25e5f8718ce",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 사이트 해킹…입국자 86만명 개인정보 유출 - 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sTXdfYXB2YVNseEUydVBGUmxmZ0lqUUdxNjV0X1ZGUFRpUTMxRWMtc0lvYk5pOWxrdEJKT2NqYUtSVUh3NTRoajVRS09rN0IxcXNXYUIya2hLR3FBXzhpLThjMm1kMThleDJlel94MlJWOThBVHfSAWZBVV95cUxOdVpUTS1CbzJyTjJoank1ckVzQmlETzZYVFIxRTc2c1dxNnRmUkVUSWpKQkpNSjlhTkd3RktLMXNlT3U0SHVMMHg4WUJGcVhuMjRmd3JucEZaLVpnb3BheUx0c1pMSmc?oc=5",
+      "published": "2026-12-26",
+      "priority": "기타",
+      "excerpt": "관세청 세관신고 사이트 해킹…입국자 86만명 개인정보 유출 동아일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "bee3e431606f7c51",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출 - AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tSFJPZC1NYnpxN2FZOUFOWHBsTThIOVFJWXZrSjNpNFlmekpsbXdPcVNnZU5FcTNKeFRQZG1yTUtxTDNBcHlubDFEc2FFVmlqWW92b2M3LTlyaEF1ZWVuN1lrQmJCNU9xdWc?oc=5",
+      "published": "2026-12-26",
+      "priority": "기타",
+      "excerpt": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출 AI타임스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ca2fce99d077f380",
+      "publisher": "구글뉴스 검색",
+      "title": "‘수학 문제 찍으면 AI가 풀이’ 콴다 정보 유출 18만명 규모…학부모 대처법은 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaVV6b0hIQlpRSzJlNWpicEdQMFBIMmo1NUlJYUtkYk9kOTA4cGtXcjRUSUJURXhURDZwNXpXWkRfYld5bkJCWS0yc2ZRdkFqSDB5czVtdzZJUm9BWFhyUDRBZHhzMGh5bnhvUlpqc2I3MjJxZ24xeE05aVNYbHZ5QQ?oc=5",
+      "published": "2026-12-26",
+      "priority": "기타",
+      "excerpt": "‘수학 문제 찍으면 AI가 풀이’ 콴다 정보 유출 18만명 규모…학부모 대처법은 이데일리",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
     {
       "id": "30ff74450bdc9676",
       "publisher": "데일리시큐",
@@ -258,6 +324,1013 @@
       "published": "2026-12-25",
       "priority": "금융관련",
       "excerpt": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "d53e27b7c0786602",
+      "publisher": "보안뉴스",
+      "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148245",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "국내 대표 클라우드 서비스 제공사(CSP)인 네이버클라우드의 공공기관용 클라우드 서비스에서 외부 침해사고가 발생해 일부 고객사의 관리자 정보가 유출된 것으로 확인됐다.최근 NHN클라우드에서도 침해사고가 발생한 데 이어 주요 클라우드 사업자가 잇따라 해킹 공격의 표적이 되면서 공공·민간 전반의 클라우드 공급망 보안에 대한 우려가 커지고 있다.네이버클라우드 측은 공공기관용 클라우드의 ‘관리형 쿠버네티스 서비스(NKS)’에서 외부 공격자의 비정상적인 접근 시도를 인지했다고 25일 밝혔다. 네이버클라우드는 사고 인지 직후 개인정보보호위원회",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a51e2118777bc05e",
+      "publisher": "보안뉴스",
+      "title": "결제 버튼 누르면 카드 정보 빼돌려... 디지서트 장바구니에 탈취 코드 심겨",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148213",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "카드 탈취 조직 ‘퀵페치(QuickFetch)’가 인증서 발급 업체 디지서트(DigiCert)의 온라인 장바구니에 카드 정보를 빼돌리는 코드를 심었다. 전자상거래 보안 기업 샌섹(Sansec)은 22일(현지시각) 이 코드를 발견했다고 밝혔다.코드는 디지서트가 쓰는 번역 서비스를 거쳐 들어왔다. 트랜스퍼펙트(TransPerfect)의 원링크(OneLink)는 고객사마다 설정 파일을 따로 보관하는데, 공격자는 디지서트 설정 파일의 모든 언어 버전에 코드를 끼워 넣었다. 이 코드는 외부 서버 wxqzav[.]com에서 스크립트를 불러온다",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "010dbd201783fd03",
+      "publisher": "보안뉴스",
+      "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148243",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청이 운영하는 여행자 휴대품 세관신고 웹 시스템이 외부 해킹 공격을 받아 약 86만명의 개인정보가 유출된 것으로 추정된다.특히 이번 사고는 인공지능(AI)을 활용한 해킹 정황이 의심되면서, 공공 대민 서비스 보안과 지능형 사이버 위협 대응 체계에 대한 경각심이 커지고 있다.관세청은 25일 보도자료를 통해 “지난 22일 여행자 휴대품 세관신고 웹에서 인공지능(AI)을 활용한 해킹으로 판단되는 비정상적 접근을 확인하고 즉시 긴급 차단 등 보안 조치를 실시했다”고 밝혔다.현재까지 관세청이 파악한 유출 추정 규모는 약 86만명 수준이다",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "40185a09f5556db8",
+      "publisher": "보안뉴스",
+      "title": "연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148242",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "연세대학교가 약 두 달 만에 또다시 외부 사이버 공격을 받은 정황이 포착된 가운데, 대표 홈페이지 접속 장애까지 이어지면서 학내외 혼란이 커지고 있다.25일 오후 2시 기준 연세대 대표 홈페이지 접속이 원활하지 않은 상황이 지속되고 있다. 대학 측은 지난 12월 24일 오후 서버 해킹 사실을 인지한 뒤 경찰에 수사를 요청하고 관계기관에 사고를 신고한 상태다.이번 공격은 랜섬웨어로 추정되는 서버 침해 형태로 파악됐다. 연세대는 신고 접수 이후 교육부 사이버안전센터와 한국인터넷진흥원(KISA)에도 관련 내용을 알렸고, 서울경찰청 사이버",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ffd72d411a2dc7a2",
+      "publisher": "보안뉴스",
+      "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148164",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "AI 코딩 에이전트용 지침 모음인 ‘스킬’로 위장한 악성코드가 대량으로 퍼지고 있다. 보안 기업 제이프로그(JFrog)는 스킬을 모아 둔 사이트 skills.sh에서 악성 스킬 9100개가량을 찾았다며 실제 규모는 더 클 수 있고 공격도 아직 진행 중이라고 밝혔다.skills.sh는 스킬 설치 도구가 익명으로 보내는 설치 횟수를 바탕으로 ‘인기’와 ‘급상승’ 순위를 매긴다. 공격자는 무료 호스팅 서비스 surge.sh의 사이트 33곳에 3778개, 이름이 ‘-kit’로 끝나는 깃허브 저장소 448곳에 5327개를 올렸다. surge",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1d0811c7cedf957e",
+      "publisher": "보안뉴스",
+      "title": "연말연시 사이버위협 비상... 청와대 국가안보실, 민·관·군 대응태세 점검",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148244",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "최근 공공·민간·의료·교육 분야를 가리지 않고 사이버 침해사고가 잇따르는 가운데, 정부가 연말연시 연휴 기간 보안 공백을 노린 사이버공격에 대비해 비상 대응태세 점검에 나섰다.청와대 국가안보실은 25일 연말연시 사이버위협에 대비한 관계기관 합동 대응태세 강화 조치를 발표했다.이번 조치는 최근 서울대학교병원 결제 수탁사 개인정보 유출, 연세대학교 서버 해킹 및 대표 홈페이지 접속 장애, 관세청 여행자 휴대품 세관신고 웹 해킹 추정 사고 등 굵직한 보안 사고가 연이어 발생한 상황에서, 보안 관리가 상대적으로 소홀해질 수 있는 연휴 기간",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "20b30ce4989f7c50",
+      "publisher": "데일리시큐",
+      "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "국내 주요 클라우드 서비스 사업자인 네이버클라우드(NAVER Cloud)에서 사이버 침해사고가 발생한 사실이 데일리시큐 취재 결과 확인됐다. 네이버클라우드 측은 24일 개인정보보호위원회에 침해사고 사실을 신고했다. 25일 데일리시큐가 네이버클라우드의 해킹 관련 정보를 입수하고 한국인터넷진흥원(KISA)에 사실관계를 확인한 결과, KISA 관계자는 지난 12월 23일 네이버클라우드에서 침해사고가 발생했으며 현재 관련 조사를 진행하고 있다고 밝혔다.구체적인 공격 경로와 침해 대상 시스템, 피해 규모, 고객사 정보 및 개인정보 유출 여부",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "9cbc04472880d2d6",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtTERPRTh6NjhiMWdYM3ZHRnRsLWkyTWNqa3FWdmQxSHpENEpvQTRiZzN4ZUpBU3c1NjBPVndrQzNzRmxmOS1QeXVwOHcwaTh4WWVINkpPbFY2MHPSAWBBVV95cUxPN3l1a29sbUVYMENkX2labzQ0QzY2MnlIUkNwVUxhTHk2SHhTdFFndF9BQ282SWJ6LVVyTEo1RWZhRTJjZHBPSWY1d3NuWGxMSUh0WXBsNE1LQ3hlcmtJd2E?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 연합뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0c1b151763adef23",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청도 털렸다…86만명 이름·여권번호 일부 등 개인정보 유출 - JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55YU5wVE5pYVV0Tlc4YWNlNFlQdUtWN2diTW5MNHNBVGhWYmtFbHlDNWVnSWFrMWpscTBXMUwwQkVqWk9ZT1d1V0ZRV1JNRVdSTXBvWQ?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청도 털렸다…86만명 이름·여권번호 일부 등 개인정보 유출 JTBC",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ce4011acdacd695b",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWElwekdRd3J5dDFyMEllenRidkhySkJYWGMwX2JDdVhlaUZxMUlFcVJtLVVuWnhDbm5qelpUeFJJUkRCeXRYQ0o0Z0RWYWZqckQ0UndsNW9id2NLb0Z4bjZmMUNJMnp0bGVj?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7300013c6133a74f",
+      "publisher": "구글뉴스 검색",
+      "title": "AI 해킹에 뚫린 관세청 “86만명 개인정보 유출 추정” - 주간경향",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vNjFhZjZSZ1hZMUJEbm1yV2Fpc1M3ZTdmekZ4RERSZ21CZ2g5d0RzVU9KQnR2enMtbXFIYjMwdjB0bFZubEM5M2xKOXFHZC11eGFSbWhXNVc0dlBiMGc?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "AI 해킹에 뚫린 관세청 “86만명 개인정보 유출 추정” 주간경향",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "430b622133def80d",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청마저 AI 해킹에 뚫렸다 … 여행자 86만명 개인정보 유출 추정 - 뉴데일리 경제",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSZjMzMGJIOWRqZldocVZiTUU3VlJCQnBqUTdoRlVTVFZKNXl4amszc2M1bUxTQ0Z1NGFxS2pBRTVXamVrck9FbWZ4VUlXcjhUczNmX3hISnAzc3h5LUQ5cWFzenIzbEFYZkxFdWR2dnY2UlhuYk5vMzl4b9IBgAFBVV95cUxPWHRiYmJkTU1KMktzZWFlVGVlUExNZzBhaEZjb0c5Y1VWMVNlb2ZWQnJLYXZCU2FNVmMxT29GVFF0ZTdWMFJLb3IzSXEySVEzS2VqbEItY2xUcUxicnJidnZWajZxVWZ3LXliNWsxT3VBSnlXRm5NTHNER0JIWkJRcA?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청마저 AI 해킹에 뚫렸다 … 여행자 86만명 개인정보 유출 추정 뉴데일리 경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "cf03efe2642ce016",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹사이트 해킹…86만명 개인정보 유출 추정 - 에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5S1k4SmZBTW9zYS13R3AzRlF4SmhMc3lMeFNzYkJKQWJuNk90bUdCX0RRWmZXei1PdkpKcjRVTDU2OS02WEpLdlE0UVl5MlJSc25qMlFsQkI1WTQ?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 세관신고 웹사이트 해킹…86만명 개인정보 유출 추정 에너지경제신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "41b117cc1a9153c7",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 해킹…개인정보 86만명 유출 추정 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tNmhRQldyV2MwWkxqNG5zT1lRNkRLMUloUDg5MW1saUVJbjNodnJQU21PMjdvdFB1UWkyVzlUdXNHODc5QlZWaTFvazFnbjM5Z19rSFFVTkpia3lDWTVHNXp1SFVLU1c3aU5wLWQ0dw?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 세관신고 웹 해킹…개인정보 86만명 유출 추정 전남일보|진일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a9084fd2d21bd144",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청도 AI 해킹에 뚫렸다…86만명 개인정보 유출 추정 - www.ebn.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uQ3A1N0p1MnFRMmU1X3F0d0RrVlFGb25IYWtHNkUwSFBVZmJaWWo0dkk2b0pRY2lVMW12aGw1NVhkSDV0cE1nLTNtS0RJd09tbnFoX1NCS09QdmVkTnJtWU5nREhUOVEz?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청도 AI 해킹에 뚫렸다…86만명 개인정보 유출 추정 www.ebn.co.kr",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1092570731ae34ba",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 해킹…86만명 개인정보 유출 추정 - 강원도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55V1dwY21iZnd0MDBXenlNWGtfcThpbnF5LUZQZTJIblJaWFJiX2h3UWN5OWs0V3JqWVUwV0wxWHRQSWVWby1WNXNYcDFNVC1qYlY4N18zRnlSNUU2VUl5TnZ6aTJKUVk?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 세관신고 웹 해킹…86만명 개인정보 유출 추정 강원도민일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "fe3ae0b90d8cce85",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹에 86만명 개인정보 유출 - 서울신문",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82ZGFib2tGQVFRbFJ3VDhqVnpKU3VJSzFDRW14MzE0SFM4NjdzZmZmN084YTV4ZUpUZW5QQVlNWnFYbUV2YmhSdW4weDF6ejFQS1ppQjZ4WUdMc0hKYU1BMzE3RHlpUjZpNmF4NmV4OA?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 세관신고 웹 해킹에 86만명 개인정보 유출 서울신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7ce77532c971848c",
+      "publisher": "구글뉴스 검색",
+      "title": "'AI 해킹'에 뚫린 관세청, 86만명 개인정보 유출 추정 - 프라임경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NTGZJMGJwRlBxT0dQYU15bEw2dWZ1dzl2QVFUejNLS0RGUWZVVzlVTmlBOUpFanU5aWxxbS1vZkdsTnRYUTRkX3oweEJwTWZ2VldWUW95N2NKRkpPVWlsbTFKNWJHQnJzdDI0TQ?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "'AI 해킹'에 뚫린 관세청, 86만명 개인정보 유출 추정 프라임경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "964989e33f707c3a",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청, 여행자 세관신고 웹 해킹…86만명 개인정보 유출 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BZTBDRkJiTnFjeXBjb0hiUnZVN3BUTlQySldvdENsRkstRGs2RlBibGU1cW1EX1dDZDVCSVczMkNLeWxJOS1JSVBBMmI3TmdHanBvV3pn?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청, 여행자 세관신고 웹 해킹…86만명 개인정보 유출 지디넷코리아",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "6a8f81f9c9e60fef",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 - 경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiSGtsWG9zeWw1YllZTWdzQUhhUlk1T1I2bkhUMW9CLV9rblQ4ZE42RUgyWTFTU3lUNGN0LThKMUpKQlM3RlExR3dOWDRYRG9qOEc5dElfYXlubTQ?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 경기일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0231738d977dc8fe",
+      "publisher": "구글뉴스 검색",
+      "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합) - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zY1RvVG9NYXN6THlVeXBQRU1SMlptaVEtRlMwSlU3WVhGRXZNYXhPR0wxMENJOGJUWFl4LVRScmptT1FaNmloU3hnRzNEOFJySGhWMEhBdGF4Mk3SAWBBVV95cUxOM1dMWDZXLXMxMUZLb1Y5WXhoYzNpZmJobUhMc2RmNjVXc3phY3hNTGdBQ3M0X2pCNzJKU0RBd3l3YWloc1dmNjlEZGN6TTZDUFdjVnRpc0ZKTzMxRmxZaUw?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합) 연합뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "824f160743d1c4d8",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정” - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jT2JQRWRnMkczbXJHODNEZ3Y4YWxlY0QwN0hhb2dRNGZGVkVfQ0NGZUpPZlB5ZzE2TVptakZJMlZhSm9ES3c4NHRYN3o1TzgtOWNkTFRR?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정” 중앙일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1c655155429926ef",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 'AI 해킹' 정황…86만명 개인정보 유출 추정 - www.hidomin.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBya1dfWWRSak1BV2tvM1daRnJGOVNZeGdiNnFhN2VObDlDWVpiVGtnTUliN3BvdU1sVk5OUjJ0N0VvNkxFMjJObExKM1d6N08tSk56YzBIcGVzejV4TFVFelNqcHdKb3Z4d3c?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 세관신고 웹 'AI 해킹' 정황…86만명 개인정보 유출 추정 www.hidomin.com",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "41eb6cb31ac80485",
+      "publisher": "구글뉴스 검색",
+      "title": "여행자 세관신고 웹 AI해킹…86만명 개인정보 유출 추정 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rekdpZ2ZHbkZEWGN0VmdnVmlpNVh3MXRNLU5NUlE5R3pVOGtRYTlXOGJSTFFFNmdpY1AwWGZENnZYSV9BVEhjNUh1TlJZVWk4a3FtYUZaZjhnZTFHZlplUNIBeEFVX3lxTE9VM0FiMzFvVjVMWDQtTjFJWWtuSXZzeTdGS2ZBM1dGOVFwRmhfNklYZGtXRHRXQk91T1JuaWtvXzhlYnc2UWVYLWtoSUxtQmxWeGttUFJHQkkxZXR1WnhEU3R4R0lXdnV2M1NqODdJSFFUZGtPRS1fdA?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "여행자 세관신고 웹 AI해킹…86만명 개인정보 유출 추정 뉴시스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "adbe28e25b9bfbe2",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹, 'AI 해킹에 뚫렸다...86만명 개인정보 유출 추정 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05NV9rMzJZbWxDQ0RTOTd3d3JrVzdRUUNBb3BybXR0dXIwbmFqTWJCOXZpWFFwdU1jNWFaVU10ZDQzbjlWN09pa0VkMW1nRGxnMVV1Yl92SmdOZw?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 세관신고 웹, 'AI 해킹에 뚫렸다...86만명 개인정보 유출 추정 파이낸셜뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "afc34cfa1ce1c42f",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청, 세관신고 웹 AI 해킹 정황…86만명 개인정보 유출 추정 - 매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6MmVHTU1xWGxGQW1haTc3TG1nUjVOX3VMVFNudmVOMFFGTzUtZkM1aHloWGExUEpjMHFJb01JSTE2UzlmY0pxckYtRjB1SGdnZ3A0UERkU0sycm40ZE13M1hB?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청, 세관신고 웹 AI 해킹 정황…86만명 개인정보 유출 추정 매일신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "05ae2604673f5465",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹도 뚫렸다...86만명 개인정보 유출 추정 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2VC1pOXZKQmgxcVUyM3RPTGdxWENfeFJ0b0lXMVVDcHNLQ0NCc2FYVDdkNjdpNWpsMTdCYnJneXZhVXNEbThIVm1JUFdVQ0lLTldKb3YxXzhnUQ?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 세관신고 웹도 뚫렸다...86만명 개인정보 유출 추정 파이낸셜뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "88d65cb9927ea82b",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청, 여행자 세관신고 웹 해킹..86만명 개인정보 유출 추정 - 브레이크뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBUSkhQd2tDc0tCS2x3dnNyUGlQTHU3TUV5dHBhdzBHN19faWRSYThYMU9ya0VRZ2lVU1k1eHZZMEk3bHliNDl6ZQ?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청, 여행자 세관신고 웹 해킹..86만명 개인정보 유출 추정 브레이크뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2d81613e770957c4",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 - 서울파이낸스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91WkYzQzRPNUV5Vk4wXzJieVFYM2ZXMGxzWFRhMjRQQ1JWM3g5RTRmS2dIM05JSElUYW9tc2V6UjRGMHV1TGpkTnJqdl95am13OUNVZEJKM2Jwbm91WHhMUFRGRFdnMmRoTVE?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 서울파이낸스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ce426ffbc0ff7a7f",
+      "publisher": "구글뉴스 검색",
+      "title": "여행자·승무원 86만명 개인정보 유출…관세청 세관신고 웹 해킹 - 조세일보",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jMzBfX2xTM1N6R0lmRXhqUll6R2wxN0xyZ1QtZ24wWEUxM3lRdWY5ZzlzOXh6N0NRbDZHNERRNkxBNEZscDdVd3BKZms0WGUwZGJ6NlJaVHRCTmNWSEVn?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "여행자·승무원 86만명 개인정보 유출…관세청 세관신고 웹 해킹 조세일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "60711d1e59123f9d",
+      "publisher": "구글뉴스 검색",
+      "title": "AI 해킹에 뚫린 관세청…여행자 86만명 5년치 정보 유출 추정 - 아시아투데이",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ldFVZekNGNnNBY3JZUm5Id1NKdTV6eTdpVFh1bEVmMEo3UHFjQkgwVm5jREhRWjJZUHdKd3M0aFp1dGp5WHFENG1CZUk1NDRKbkVtTExRa2pRbFZOU3VTVnhsQ01zQ2YxOGR5dTFR?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "AI 해킹에 뚫린 관세청…여행자 86만명 5년치 정보 유출 추정 아시아투데이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3ff1d83654c55d50",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 해킹…86만명 정보 유출 추정 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ya3BuVC12VnNoMHhuQ1ZJNTFmdUJNNnVGU0s0UVpMVC0wSHBGMGdlQjkzWGZ5bjJ0M2tTR1pyNUo5SWdxVU44WjlpRmtPVnQxaDNjUzFMXzMtQnFHLXUyTU1BZXI2YjA?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 세관신고 웹 해킹…86만명 정보 유출 추정 연합뉴스TV",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e8e9bd1268ae8736",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\" - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01MmJqWV9XMC1BQ21rb0RPTGdZc0NEeHdTejRxZnp5QmZnOFhpVzVuVTNDU3lFQjBOaUFjTkplLV9UeU04QktaUGlGcE1UUHRzZEN1TmxaMjNaZw?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\" 한국경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "359139416810356e",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정” - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zdmxpRWZIcTZVVjUwVHdWZmJTVWhSZXFtbkVxaElUQWFobDZ0U3FUX004aWlrSl9Hd3h0YVlpU0tINFNVQVJWbGVYV0NVM2ItMnFZbDhJMlg3d9IBX0FVX3lxTE10RWdiN251NUg1QUUxemhwc2FCMnp1SXRNQlR5TVdkY2tpaVYxSF8xZUNvMjVjZFlpRkg3eVdGUHBBYnE5Z0xZOEJVV2xSOVJqM1NvVmw1OTF3ZzZTazZr?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정” 경향신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "401695f41557f0f6",
+      "publisher": "구글뉴스 검색",
+      "title": "여행자 세관신고 웹 해킹…86만명 이름·여권번호 유출 추정 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nSTlnOWtVWmN2aEtMRUpWdGxQWTJLMG5IQkJBYjBlSXJfYlZDaVE3TGJ4azZwZTdvYTN5b0xsb2VGMmFTNThuVnFXUTIzb0dJWW14ZE9FVkZzT1NtOWN6YkFVOFlMYkU?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "여행자 세관신고 웹 해킹…86만명 이름·여권번호 유출 추정 연합뉴스TV",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4926c5d351c62401",
+      "publisher": "구글뉴스 검색",
+      "title": "해킹·개인정보 유출에 사이버보험 성장…패키지보험 45% 급증 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRYVpJSFd2YnIxdjZGTzNxbjlCZ2tPUUNuNHFQZEFtV25qUjkzQVdGTF9zQS0zYkhIc0hhOFZERXlhOUJ5U1VJUE1pOXRuQ251U2x2UURWdGJVaGFUNUFLbmUzdXRmUFloNjgyQUI0OA?oc=5",
+      "published": "2026-12-25",
+      "priority": "보험관련",
+      "excerpt": "해킹·개인정보 유출에 사이버보험 성장…패키지보험 45% 급증 전남일보|진일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "322b7b6353b2d5a5",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 뚫렸다…86만명 개인정보 유출 추정 - https://www.sisaworld.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ya1hjOFAyWnNDajRjZTZkamo2MnNMVUQydFRFOTA5Z2RqMW5sN0t1T2hzSUI0VzI2cnJFRHp2SWlLUlhFMEI0RG1RYUtidkhqSy1HWnB5WFI2RTlHTXFQM0l0YUVEVDhtTWc?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 세관신고 웹 뚫렸다…86만명 개인정보 유출 추정 https://www.sisaworld.kr/",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "93db2a8251cbdb10",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhZGJjX25QWnlCR3JQNHlpaDc4VGs2ODgwS25Cd0dSS1kwVDRMRUlCdGU1WXlGUnlDQUNTR0pTVXpncUpuNWFmeHRsMC1ldjhHX1R3b0Z2RnNFOUtT?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 뉴스핌",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e8f05b71db6cb41c",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 ‘AI 해킹’…86만명 개인정보 유출 추정 - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sS21sZnBNZlNralB2cWx3QWtaT1NCRm9pcV9WWWZTZjhvbXdhSlBPVnozbk9ZSXVJRmRoU1JtbHN4NlhnQ2lGbDFFbFRHYW9FYUpSakdlWEplaHBSZDdFdQ?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 세관신고 웹 ‘AI 해킹’…86만명 개인정보 유출 추정 아시아경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c3e91dfe80398878",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 여권번호 등 유출 추정 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeGc0YlpNczhxTkVweGpIUFRCa0xqbDJlVnBFNHZRNFlYbzBMcU1VYWxWMlBQLWlSdHZlcHVCUmJGYkxwS0Q3ZV8xWU93WlBySHdFWTVyamwyZHB6emNqM3h0SnNfRXpSdm1CMmMxLWR2SzFpTEJ5ckFEUWZkdmZaeHZFdVN2RHJ0bUtJWUNR?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 세관신고 웹 해킹…86만명 여권번호 등 유출 추정 조선일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4dc31a469d399dec",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 - Daily NTN",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JMnpQSG9iZ3FfMjZlUlFXek5WT2RzT0pDUUk3ZHk1MTd3aHF5U1hGUnllbThHVnhMUnlrWWlnQVFmcmRaMEZDM0taQkVwLVE1V25XRElkZzBadXZRMmN5R0VuV2tHV3diMVE?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 Daily NTN",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "59a565ddea56e494",
+      "publisher": "구글뉴스 검색",
+      "title": "AI 해킹에 뚫린 관세청, 여행자 86만명 정보 유출 '정황' - 세이프타임즈",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mSlBNZmhFX2UxRU9RTWJsQ3hfZG1XWTRyazNCSjliT1JKVUU0NHJsaUszWnlpTXQ0NXlZYW1ucjd3a3RkRlVfX1RMUnN3eU5aWmpZWlU5RFV6XzRuUEV1bWQtVmhYdTl6MGN2WjJxZ9IBc0FVX3lxTFBpbkVDT1VSeVM4VjQ5T3otR3FhdTJOVDVEZEwtOWZOZTR0c0hKS29fMEk1RXdRMVdkM2txeU5nTmhwT1lkb3NyaHV5ckdZdXNHNEFwQzhCZ2Nldk1UUXhuVWNEVHZZYlZBazRSSVkxbmRQNG8?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "AI 해킹에 뚫린 관세청, 여행자 86만명 정보 유출 '정황' 세이프타임즈",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "92c22a3e1d839135",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 “세관신고 웹 AI 해킹…86만명 개인정보 유출 추정” - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CVXJqZDUwRF9EU1d0VmU1RmJnbkdjVnJ1bFdXYW0xUE5FTnJOVVlYUHN3eFotVVB6ZV9sMFEwWmtyblQ0NzFvc2R5aHV0SlhGRXVaelIwaXAtVDhnekJoWTJEQ1BfS2tRT29aMnBVa0FYZw?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 “세관신고 웹 AI 해킹…86만명 개인정보 유출 추정” 한겨레",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "fbce389daed9104a",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 해킹에 86만명 정보 유출 추정…세관신고 웹에 AI 활용 추정 해킹 - 디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TeE80SjlXZG1DbEVTMnNfZ2xyU2J1UVBMdU80QmV3Ym5fT0ItS1BzUUM4LVZPOHp6RFhSQ18tVFZoemhrOHkxb19vLXpXbld4RlM0NXpfQk9yaU5tUUxXY3ZB?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 해킹에 86만명 정보 유출 추정…세관신고 웹에 AI 활용 추정 해킹 디지털데일리",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ffa8b7ecb346240b",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청도 털렸다…86만명 개인정보 유출 추정 - 뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JclhDTC1vRHdQdzlFa2lRcDAxand2cllUbFlsaTVkM0dITnhnSk5JbkRma0drOTI1MkJ1ZTM2dDNkWHJfclhDRFdvbnQzdDVKS0pIZEJpcEU4R2t6NVE?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청도 털렸다…86만명 개인정보 유출 추정 뉴스투데이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3df79e93c10e4554",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 해킹… 86만명 개인정보 유출 추정 - 전국매일신문",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vZHJTd1Z4VGQ2X0cySjNLeVNOSFV3UWVqUlIta2xXWFp6b0RwLVUyMElEYV85S2VfQ1ZMZE5tVDZHOHRaLWI3a2U3cXZOZ1dFUzhWRlctQ0V6blJxVGdIQmtnQlVmMTFuUkVlSFhn?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 세관신고 웹 해킹… 86만명 개인정보 유출 추정 전국매일신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "863a54220477f98b",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 해킹…개인정보 약 86만명 유출 추정 - 주간시사매거진",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VWjBLYWVFeWxpSTBYeVNfNlNtQzFrUTlsdWZtTGx0dU5kVE9sNWctOVd1NUpSOW1IaWlZVFBvRU4xTU1Ec1JvX1ZHcERkQXJfdWwtbnNycGNuR19yLVZoenZiY0liU0k4TklPYkZn?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 세관신고 웹 해킹…개인정보 약 86만명 유출 추정 주간시사매거진",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5be3cf324357512a",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청도 뚫렸다…정부기관 개인정보 보호망 비상 - 법치뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0WmQ0UVM3V2R5YWR6RVZsV0NqelhFa0VYVzk4VjhJTTUzX2pYOFNNMllHY1FPQkNFQjE0NjFvbFNyaUc5M0FuTm1VNGdBd01VNU5sVGh0c0Z1M3NFcXV5NndlMTPSAWhBVV95cUxQMFg2S1ZfcjlLTnJCTVE5OWtuZ3lMZHJ4ejVnUTF2OGdfRmNXeFB0QXVNMFhGd3VNbDlKNjVJUGUxS3h0ZVBBM1F6T2xjVjBxR3k0RzhYMmFtN1h4c2U4QW5YY096dndXcw?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청도 뚫렸다…정부기관 개인정보 보호망 비상 법치뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "6522d32e6ada4d35",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청마저 뚫렸다…여행자 86만명 개인정보 유출 추정 - https://www.ppss.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yVkhGV3JxcC1MT3F5Y1JNcUFXY2w2SEVFUjRpZGl1TkMwbENGXzJWR1lCbzJsNkN3LUJTMWR4ckhYLURZam9EZTRaczBfYzZjNndJVnV2OUdpblJSWUR1WktiXzk?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청마저 뚫렸다…여행자 86만명 개인정보 유출 추정 https://www.ppss.kr/",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "562788a366b00a44",
+      "publisher": "구글뉴스 검색",
+      "title": "‘관세청마저 뚫렸다’ AI 해킹에 여행자 86만명 개인정보 유출 추정 - 데일리안",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOdVdlcU1RWjRZdTEwOTBtLWd1ZUR5VHhIZDZlZDFMX1pIRFRkZWdvbnJSVVJrdGpEczU3c2M3anNvenJUX29ZNWlvRE4yNnJCMVJiQmVoWUt4QjRyNS1XVHZ2Nlg2Z2dDUTdZUHU5SU9hUHJWOFhWdXBsNG9Kd3RRVGVtZ2ZGODJlcWJZeThFZ3FpTGxobmJaN2pIUW9BNG9nUkozdkNnZUNfUkwxd3dWZmxzQ0RhTEtrcVp5elJZZG0tSEVHb2NQcXBxaUNqNlhvM0NOZzFTMW8yYjJBZmhyUGdXbURQY0FSZm50TWJJR183UGRjOUoyT1hXZmRSV2J6aXBYdVBfdl9VUUtlclE?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "‘관세청마저 뚫렸다’ AI 해킹에 여행자 86만명 개인정보 유출 추정 데일리안",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e57c2d4fc5cb9a80",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 사이트 해킹…약 86만명 개인정보 유출 - 제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16M3RJTWx0dE9qSUVuTldSUnpRVndKMW9JUEFvRVNlSkNpY01kdi1YZDJicENvVHFVd2REcDAtaERXcjBwYVhUckt1cVo4bmhWWmllQzVTRUVlU3hTVFVuMGJzZ0VGZjA?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 세관신고 사이트 해킹…약 86만명 개인정보 유출 제민일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2dcb72c3191e9a9c",
+      "publisher": "구글뉴스 검색",
+      "title": "한국 관세청 \"AI 활용 추정 해킹으로 여행객 86만명 정보 유출\" - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGVYOUpBWk9IQ1c3cGNuekFGMWg1c29rWnFvOVJDc0xLQnJ0SzBLbHI0akNrbDI5Y2E2RFh3MGJfRk5yalBhT1d0MkJsb3NyeS1zTUNUN2Z0VlJiLUxkUjV4M2ZFTEdZZzlDc0swVmtmdmxTZ245RmhYcm8tXzNMOUFocF85VHIwb0pxT25TMkdJaXlBdGlnd0RIazVRN09lSVpkZ05lYW1sSDVWNHhDaA?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "한국 관세청 \"AI 활용 추정 해킹으로 여행객 86만명 정보 유출\" CEO Economy",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2892f32457d1883c",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정” - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1icHhPZUxQbkZGWEM1SkpBTDJ6Ukg2NU11eDFZS1NneHc5cHRsSnRIZi1HM0g2S0FzcC1rZWozcnhPb3QzbkhQeFRib3FhR2VLVFE1Zw?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정” 매일경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d555a1b6521eb808",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…개인정보 86만명분 유출 추정 - 직썰",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iUExITFphZEI5VUhtNmJHZmc1c0dpS2t2bG8xRnBPSktUYmF4SXhtT182bmNLYThyNWdFNlNfUU9ZcGlUQWxLYjlQMmV0RDFDakIyYkR1ejIwem9OOVgtM3dNUlpETC020gFsQVVfeXFMT0VXOWtQdnhBaU1mMG9zUm9BVG9mUGNZZFZ0OTJCMFJYc1hEY1NyeWFvVXJmd3ZfNTFkNXpwX2VpcnZyQ1NtTm1iZjhGanpwaGwzOFdPajlQLVlvWThSeG9sNEI1QzBUN1YtUmZH?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 세관신고 웹 해킹…개인정보 86만명분 유출 추정 직썰",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a936975a91fa86ab",
+      "publisher": "구글뉴스 검색",
+      "title": "여행자 세관신고 웹 뚫려… 86만명 정보 유출 추정 - 대전일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xZmhBLVVQd05lbGtrUElnWDZBSzYzUG1RUEhiczNRT0hnWDhBNXhMNUdHamV4ZUhuWXJzeUs4SUNxdllUZ0c2U2p4YXhNQ0JRZ0lmcXlnWUp5bHJGOTJ1emFJSVlXbVFuLWNnVWpkRdIBc0FVX3lxTFBfTGk5WWliSy1LeTlUZFoyTVhjRVdGcGU2YXZmb2V1ZVp0ZmJqWXFVMUZ4dkZ5ZGFyY1J5ZkZXb3JRb0lqTWV5RWFvejI3XzNQSmZ3ekltbGtKTEUxd2ZRRHJJUG92b0FhNEdqMFdieXdXRVk?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "여행자 세관신고 웹 뚫려… 86만명 정보 유출 추정 대전일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "78e29cfbe76739c6",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청도 AI 해킹에 뚫렸다…86만명 정보 유출 추정 - 포쓰저널",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iVlZSTFZpZDVUV2RVYVlnLVdiM0lWU0VxTFVCRDRLbzVWX29hWlpTV1NTWnliTWxRaFEzZUVKUHRueFRHREkwZ1ppN3d5bjc1alowa0pQQml3U3ZHVWFPS1paWEI?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청도 AI 해킹에 뚫렸다…86만명 정보 유출 추정 포쓰저널",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "cae156411fcc726b",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정” - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyODZfdnllb0hjOFZ3YXgzbk9NalRKcHp3OTVYbDVlSHJZOUljN3Jxck5xUlAzUG5UUlpGQU9pWndXbzRFR3Vnb0UtTURBeHVJQ1HSAVNBVV95cUxQQUtGSzRfMTZLZjlKenhPT3k0QjhWdjJPSXo2YjVTYlotOEFwX2tDSmtOTEtSXzdkYmZCcXI0dl8tSFpJYlBXRzMycnIwRElCM2VxZw?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정” 서울경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "68c52f8055494b58",
+      "publisher": "구글뉴스 검색",
+      "title": "AI 해킹에 뚫린 관세청⋯여행자 86만명 개인정보 유출 추정 - 국민일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EN0hMRXJTWHRpYzVLWkpjakJyNG9uQS1SODUxSlVFOEloTnlYcm5va0sxbVVjaW9tdEdWZ2J5Q1EwWDFxSXJrLUFnWGpBZmU5Tm1DMWUyT3c?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "AI 해킹에 뚫린 관세청⋯여행자 86만명 개인정보 유출 추정 국민일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "36ed189e1177acaa",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청·한전·한국은행까지…공공부문 개인정보 유출 확산 - 데이터넷",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IV29MaW10dWRqa3Y4QWhYT3pJSm9SeFNqcXpWeWpieEgzcmVCOXhRMGxvSHRYVkZyMjNTUG9IVktxX1V0dXh2V0VhaHVzX2o5N1lneloweUZ1QTlRMWR4UlcycGI1U2RaZUU1Nw?oc=5",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "관세청·한전·한국은행까지…공공부문 개인정보 유출 확산 데이터넷",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d7290efcf63892e3",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청, 세관신고 웹 뚫렸다…86만명 이름, 여권번호 일부 등 유출 - 미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sNkd2YlBmRHVtY00xanVKaG8yUzVLcmxmUjFyXzNzZzdVWHhQOUNITlR1UlU2UVJodHd2YWc1OHhPbGQwZjdma2ttaGIzaFk3LVIzdzVZS1RISTEwWVhfdDhR?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청, 세관신고 웹 뚫렸다…86만명 이름, 여권번호 일부 등 유출 미주중앙일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "db6172ac742e0497",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청에 세관신고한 86만명 개인 정부 유출...세관신고 웹사이트 해킹 - BBS불교방송",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sckU1VkUxRWh2dUxNUlZSQWxKNmtUemJnMWEzOWE4cmlrbHpnNktQS3JQeXVONXNHbnF6aFI0YnlfalNUdWhPaTdjektYRE1USl84VWlGNzdXTnhWaENKenAxeE5PZjV4b3Uw?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청에 세관신고한 86만명 개인 정부 유출...세관신고 웹사이트 해킹 BBS불교방송",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "9c50a85efdf52f2f",
+      "publisher": "구글뉴스 검색",
+      "title": "‘韓 주민번호’ 격 日 마이넘버 30만명 개인정보 유출 - 국민일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ULTRMY0NqUUIwQzc0R2NfTkZWMEtVT3M3NUJtbnd0d0M3cXRfek10MWVmbVVyUFdoOHJqOFFVbTBmMjRpSEtzN3FtYmN4c3dLY3FVV0NzX2M?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "‘韓 주민번호’ 격 日 마이넘버 30만명 개인정보 유출 국민일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "27be0278e63cac57",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 “여행자 휴대품 세관신고 웹 해킹 피해…86만명 개인정보 유출 추정” - 세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15dE1JcldMcE55Y2JTeVQxbC1lNnVFdzhTVHZlMkNla2dLeVNfYzkwMEI1TWtRV1pXNHc1TGFOaVFhS0Y3OXAtNEk1ZjY4V2MxbzVDdEtrQkI?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 “여행자 휴대품 세관신고 웹 해킹 피해…86만명 개인정보 유출 추정” 세계일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "9e35a6edbef2aec7",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 \"여행자 세관신고 웹 AI 해킹… 86만명 정보 유출 추정\" - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ESlhFcUFEMktaUXZYcDd6STF5Ri1BeUc1RjFEdC1EN2lJeTNoUy1mbldNM3RRRXB0ZWZxTk1sT081NXVnbmQ0TDRUVUNKSXdIeGotUnRLa2NDTWl2dTlWR0tncF9xX3d5OGtHN2JB0gFzQVVfeXFMTndKZnNyR2ZEVktod1prQ0ZkbS1CUnR3WFQ1QUxieC1ndE42VUZFdEQ2LUkwSkhscnU1R1FfRmp2UnRRQWJWR204Q2Q4UTlIek5HRnNfN21OQ3BkYUpFbTFIM3VtUVk0U2dGSV9vMU5DLUdvMA?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 \"여행자 세관신고 웹 AI 해킹… 86만명 정보 유출 추정\" 한국일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a7ca111cb817d3e4",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정” - 미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqZFZjajhSb1NoU1RZS2ptSFpBa053YnpyMF9DUmJhbHpsSlI3MjJaZHZhUjhaZWh6Yk9aSDVPMTZzN2pLZlZnd25NeVU3UEtBc1hvV0RpNENWSlFEN1BfYjFn?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정” 미주중앙일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "56cd5d117169747e",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 세관신고 웹 해킹…여행자 86만명 개인정보 털렸다 - 세계비즈",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96U1ZVdkhWMW94c1VjUFpiTWNRcFJwYk11VzhROVpkcVpSQWdXQTV2RmQtZXNkMWxJN3VRVkRVb0ZJR0hnU0w1bS0yNERmaTE1aU5pWWRWaw?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 세관신고 웹 해킹…여행자 86만명 개인정보 털렸다 세계비즈",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ae17697dcf89e85c",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\" - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZYTVHLWJVYlFTalRvY0FFcklWZ3ZJYUJfWHFPMW80LUEyY2MtWi1HOHVqb1hLNnE5MXJfYlJjSGFkNFZFbDJQSHRXSHc1R1dkd0JVTFVR?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\" 위키트리",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "651229e2302196de",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 웹 해킹에 86만명 정보유출 추정…이름·여권번호 등(종합) - 국제신문",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVTJ4ZDlhQVN2MGZ0VVo0SVJ6NmpzVVpCWmhRNUxCcWk1NVdjRTN0c1RRTHNUWmx2Qkp0REZpUjNDeDdIdFI4UXdIcXdwelBDSkZySTBQeERXQVJ0M2ROV0gzaU9mTmxKNllsUk1zUDJYUS11RjVBQlB3SDJDMWxlMjhvMXRLbWRRNnFTTlNB?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 웹 해킹에 86만명 정보유출 추정…이름·여권번호 등(종합) 국제신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4f7f65d606059aa1",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청도 털렸다…86만명 개인정보 노출 추정 - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KdWM3bEhRZXhCVWlQMlRnVjZybHNaa1k3NXNuMWRNTkEycXRwOVdaelRvSEZ0Q0NIaVdKN1lIaXN1RWVWa25ZYkNscXh0VXNHb0ZDU1F4dG5xS092ZjFlMWUzdEtseFhSWFNJ0gFvQVVfeXFMT1EzcjJfX19NejRXVWRqVDE3cUdRZXZoMTJoTGlLaXpmNFpEZW5KcFFUVnVma0hSSVFlR3VDOENqNUVwMTZ2S1JsUnpYSmNsZWczNG8zSkg3cFI0WHhDU0JBdjN1ZHVNUEs4aHpYZjh3?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청도 털렸다…86만명 개인정보 노출 추정 한스경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "67ee3d8fbb2b93d3",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청, 세관신고 웹 뚫렸다…86만명 이름, 여권번호 일부 등 유출 - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UQUE2UFVJV2RlTTJpY3kwbkpYSUFmZHpuOXRfbjhMTV9YU2lMeU0zU2VxVFRHRWdJWFo1cFYzM2F0MnVRcm1tU0hCZXdHUkdBaHJhWlRn?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청, 세관신고 웹 뚫렸다…86만명 이름, 여권번호 일부 등 유출 중앙일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4228197edb5af6a9",
+      "publisher": "구글뉴스 검색",
+      "title": "여행자 세관신고 웹 해킹…관세청 “86만명 이름·여권번호 유출 추정” - 브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hMnRzM19oczFFZWh6eXRGbWNqVnVRT2xJS3lwb0VaN2JQUFRYSXRnbGdKWEIwakI5QUp3RklPT1p4WndLNnpoR3NBdVByT0FtT052WWJQY1NtZw?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "여행자 세관신고 웹 해킹…관세청 “86만명 이름·여권번호 유출 추정” 브릿지경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "cafc423c84bb0373",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 AI해킹… 86만명 개인정보 노출 추정 - IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15TTViVThPZmNER0t6QXhaMC1qOHJ5V2NITDQ1WjN0X05oaVgwUGVyRUMtNmVvYnZObE9hZTRWWXVfMGVhMFlLdHpSTmJ6QXZzMzI0NXpmNENyUUpNbW5SOWNiS1ZLbHVzOVJJSEJ2aUXSAXRBVV95cUxPcTNqQkRDaUpfTXRscTJEWWhwSGwtcDExXzBGaTNfV2FadVlnQlBveFZuSHpCblI4eWdCR3NpWXNzUmQ1aXRFT04wNTJJTTRCTVRLRW94WjF3a3lLSEpkTk01LU02Y1dCcml4UjV5SUhfOC1Fcg?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 세관신고 웹 AI해킹… 86만명 개인정보 노출 추정 IT조선",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3b6f7c25edfa167b",
+      "publisher": "구글뉴스 검색",
+      "title": "세관신고 웹 해킹…관세청 86만명 개인정보 유출 - 톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CQ3ZUdWlqQXRvZmJEcFlyV1ZRWWgwRWw2Y096MzVQOGl3YkxHWldRVExkeHJtbThxOTZHUjh3emhCMlE3TkNDMDk2b2FZV1dpd2ZhWjA0Z0ZqVUk3RDhiOE9YNEQwM1pIZW1Zdlg4Z3FWQQ?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "세관신고 웹 해킹…관세청 86만명 개인정보 유출 톱스타뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2f500e9f428be990",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iY0duUmFLcXBDSEhUVGpHYl9jT0p0RlZ6c3MzcFpxb25sNnc1RURIZjZRMVc0N3ZtejNMU1FiaENtWm5JWTQ0dXo3bXNId0s1TE1IQQ?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 이투데이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "87af8fc11932b64e",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 관세청 세관신고 웹도 뚫렸다⋯86만명 여권번호 등 유출 추정 - 아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3RERKN3BpemFyVUFTOWZLRWIyVHBIVHJxUFR0UktrdDdPellkUFpOVDk4NWc3WDFwUi1STlNQSDQ5dnlwenotRVZwSQ?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "[속보] 관세청 세관신고 웹도 뚫렸다⋯86만명 여권번호 등 유출 추정 아이뉴스24",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "36f228a0d2748e3b",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 '여행자 세관신고 웹', ‘AI 해킹’ 추정 공격에 86만명 개인정보 노출 - 조세금융신문",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OSk1Kb0V5WEQ5NTN1djdSaDRtTDNxOU82dFYzeFRwRXdWaUNpTlAwZUp2WmhLNTVUOGMzQ3pRYVdrRXR5ek5rX2ZkSS1VeGd0M2JYYWRWUUFsaGRfWjNUbVhDZw?oc=5",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "관세청 '여행자 세관신고 웹', ‘AI 해킹’ 추정 공격에 86만명 개인정보 노출 조세금융신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4297d3dd5289041a",
+      "publisher": "구글뉴스 검색",
+      "title": "해외여행객 86만명 정보 유출 추정…이름·생년월일에 세관신고 내역까지 - 콕스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RYkxVTFJ4TXZGZmtRTGFpVlg0cFhtODBmU2czNUlPcGUtNE1TT1hEYy0wWEtSajlabkFHZ01KbXpYVTlzcEhlcTMySnhMRWdjbEJmLWo0OEs4UHZ4REJBcUFJS1VnQUJjRVE?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "해외여행객 86만명 정보 유출 추정…이름·생년월일에 세관신고 내역까지 콕스뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "68eb199c08c52de3",
+      "publisher": "구글뉴스 검색",
+      "title": "세관신고 웹 해킹에 86만명 정보 유출…연말 해외여행객 비상 - 지피코리아",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iYV9hUWtkVS10Znp6N1dsd0hVX0NZa01QQW1LdkpaNlJYaXZTSlhqQ00tNG92QnEzZUhjVWd4QnR1emtKWXM3QjNHTXpnekJaVllndzlpMFQxc0NsbzlXUlpBUnVqa3BqRXfSAW5BVV95cUxPaGdaek1PM3VReHV0U1JGY3k2Um1ReFloSE40WlhJYXVHdlVtRWZabXVGeHM0alVvV3JVSE1JQkJkR3ZoSzJKS0ljMXVUZkt1bHBQcG16bGdqeWNhelAxR1dWdzlSTVdKU2wyU0ItZw?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "세관신고 웹 해킹에 86만명 정보 유출…연말 해외여행객 비상 지피코리아",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "415610578cb89644",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rblJMUGg4SlpyZ0pMNmxXRVQ1N2J2RmFqQVUydllPQTFHTkhiNU1CTFNuTDdscGhGbkJ1UFBBQ3p5VGdCRGxrQV9QVDN1c19YbEE?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정 매일경제 마켓",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "147a5445186ef481",
+      "publisher": "구글뉴스 검색",
+      "title": "현대카드 개인정보 유출 154만건?... ‘개발 실수’ 원인·해커 먹잇감 된 허술한 보안 시스템 - 이슈인팩트",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MdTByc0dlVkdOa0ZlOV95NlE2STdndjZKdmplSkdPNldGMjNqeWl6ei1xb3FYYXN4NXZfRElrMzhEREJpMUZFWU9NcUZKSjBGTHFwU1NnT2M5U2tueVZCQ0hfOVBzRFJQXzIwbQ?oc=5",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "현대카드 개인정보 유출 154만건?... ‘개발 실수’ 원인·해커 먹잇감 된 허술한 보안 시스템 이슈인팩트",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "36c63dba180e2939",
+      "publisher": "구글뉴스 검색",
+      "title": "일본 식품업체 후지코, 고객정보 243만여건 유출…경찰에 피해신고 방침 - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWJ6cGVPcEdPQTFmcVlDMFRYUkFFZ2wtNTZwelREbUdrWmdrX1J3ZGwyMmRfUzVTQWNHVTdJYTk3bGFHbl95NkxKOHpFUXN1ZmpLLUpteTQ4dE0yMWVHTWlubnJscVBJSzdrTlpQQjRGVHplUmVINzN6NnR6ZWFqYTFpUHhENGE1aDlFVVNXeUtzVE5odHNGQ1VEYmRZOEpqaFZvSVl5UktXdk5C?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "일본 식품업체 후지코, 고객정보 243만여건 유출…경찰에 피해신고 방침 CEO Economy",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b346061c00e55e01",
+      "publisher": "구글뉴스 검색",
+      "title": "조만호 무신사 총괄대표, 29CM 정보 19만건 유출…광고 재소환 - CEO저널",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIQjJyVkxPdVROMzE3RWE5QUYzQkdVaGNVWEZlSDVHWmt4Tl94UFpmaUMyVllsUU9LT2VobTZ4dkx0Si15TzcwZnJRRHFvWEowVWRiekhDVHFrTmtqS19TOWtOMTJzXzTSAWtBVV95cUxNNE4xZkxpMUo4bVFYbWhoVDlua3NQRVpkZkprbmZiQ0hJdnZURmtXRkFDbU9OSEtKYmNRX1RfT1A5cmV6aUtpOTAydTdRSE13MWNDWmRjTS1nM1FlLVVrbnpHeGRFODZsMmJkTQ?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "조만호 무신사 총괄대표, 29CM 정보 19만건 유출…광고 재소환 CEO저널",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "41fd6747b7981f84",
+      "publisher": "구글뉴스 검색",
+      "title": "[속보] 관세청도 뚫렸다…86만명 세관신고 정보 등 유출 - 한국경제TV",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3Y1BvQnF1OU1saGZESTl2MlQwV09ZRVVObjBjV211S1ZxTnd2XzktSkZYWTNCU0lOV3RvTkhtMjF2SXAwbFExamZTOGNqTkcxLU5VQXFieDBJNWdFYTUtSDg0a2RDNGhWemsyMk9TdzFYdFRhZHU0?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "[속보] 관세청도 뚫렸다…86만명 세관신고 정보 등 유출 한국경제TV",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "10057b5f6eced461",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹 정황…86만명 정보 유출 추정 - 스페셜타임스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JZnlLMXlITURWeGl2dUtGMXVHRGs0bUl3WVcwNzdnOUJwMjZKS0FKUm15em5vYnhPVmItN01HRHdiWlRMNFRvTVdPT1dYRHA0WEltbklMdTdWWl9xRnFtZHVfNDVQZVZ6Z1RfUHFtT2RYVWM?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 세관신고 웹 해킹 정황…86만명 정보 유출 추정 스페셜타임스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0e922f2a97ff2b27",
+      "publisher": "구글뉴스 검색",
+      "title": "日 마이나포털 신청 시스템 침해, 30만명 정보 유출 우려 - 토큰포스트",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HaWI5ZlZVVHRHc3VLQnBRUFllSF9jbXNnNS1kRmZTMExpcHRLX3pNNDA1aVJkRFJyX0NGM0p0RnA2SzJBQUxvVHo4dXd0a293OWhLR0I4c3XSAV5BVV95cUxNLUhBeGlVSjlyMnZmcHRocUJHTGw5OUU4SW41c25hZkcxWDREMzJDVVIyUEJlUldUTVI2UGU1VENJLUpNY21GajJoNi0wNHpMVkpPLUQ2UTFNSl9EUDZn?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "日 마이나포털 신청 시스템 침해, 30만명 정보 유출 우려 토큰포스트",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "6fcd9d2b15f5e5c4",
+      "publisher": "보안뉴스",
+      "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zNVRkaXpHTkllOEdGOXVwbjlvRmxxTV9sVjBESXE5ZzB6QTB0Y1FpeklFSGkyNkFraVFXQnpESm9JZnBwZ2hLTF9faW5jb0x2VnlIVDk2eEprZktkNVpjd0ozNVZpYmxsYlpB?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "12fd4cdf5adf3c01",
+      "publisher": "보안뉴스",
+      "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWElwekdRd3J5dDFyMEllenRidkhySkJYWGMwX2JDdVhlaUZxMUlFcVJtLVVuWnhDbm5qelpUeFJJUkRCeXRYQ0o0Z0RWYWZqckQ0UndsNW9id2NLb0Z4bjZmMUNJMnp0bGVj?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "71b34620171aba1c",
+      "publisher": "보안뉴스",
+      "title": "연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’ - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvcVA5dDBBdHh3b1N6ZEppakE2NThvMlloRlV2XzRJN3FmRlVfSk1ZNERnMDBvMUhRQ3l3eVI3ZWNyZWtYNkFVY1QwU3kzaUFtQWVneTVzT2VlMWtNZFN0eTZqaTloYjExYV9n?oc=5",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’ 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "55a0c7c620c7f472",
+      "publisher": "보안뉴스",
+      "title": "결제 버튼 누르면 카드 정보 빼돌려... 디지서트 장바구니에 탈취 코드 심겨 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZdThRQWppWHA2enZUYlpSWVBETk1VMVFrRXZWNHRaTXhYa2NBVk9YQnZjUEpWUncwMkx4NmE5OG5fTUQ3WFdqMU0zU2hhWE1KdjRqZUxwNDVpbXJoOGtZMGpfMVdoN3VhVkN3?oc=5",
+      "published": "2026-12-25",
+      "priority": "금융관련",
+      "excerpt": "결제 버튼 누르면 카드 정보 빼돌려... 디지서트 장바구니에 탈취 코드 심겨 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "4560e0dff9099e4a",
+      "publisher": "보안뉴스",
+      "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYb01aVzBaeWl0ZE5MNG91b192VUpPMFgtVjBsckJPU0N2SEZzY0VycDBwN1owUjM0QV9tSWhzc1FZTDk3QzBHN2loNF9hdm93ZWhfOTFKeEwtd2o3TjRtX0M0Wnp5bzUzUm9B?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "54bf555c81d5d0df",
+      "publisher": "데일리시큐",
+      "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92OHRFcXNIdHgtX1JJZ0oxb2IxbUowYUZRMlRMVVJocXc4Qk1iTHJSSnJIQUFSZWxXNFI5aVFGcDlfWE5tZG92cGE3OEM3WGRlYy1vWVE4Y3lYRTN5bjRBSklQSG1qczVJeFQtRA?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -984,6 +2057,17 @@
       "source_verified": true
     },
     {
+      "id": "7e66e8c96b752aa9",
+      "publisher": "구글뉴스 검색",
+      "title": "은행연합회도 해킹…대출모집인 5.9만명 개인정보 유출 - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GUk91dXNrSW5BVjN5TURDc01HQXhrcjl3aFpkdnlVZ2FoMDY3eHdlYlVxWnJPRGNRMDJxbmhHdTJUQ2l3VENWQ3lvSFBLbHdQVnp30gFTQVVfeXFMTUZST3V1c2tJbkFWM3lNRENzTUdBeGtyOXdoWmR2eVVnYWgwNjd4d2ViVXFack9EY1EwMnFuaEd1MlRDaXdUQ1ZDeW9IUEtsd1BWenc?oc=5",
+      "published": "2026-12-24",
+      "priority": "금융관련",
+      "excerpt": "은행연합회도 해킹…대출모집인 5.9만명 개인정보 유출 서울경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
       "id": "848c091d1b96cb1a",
       "publisher": "보안뉴스",
       "title": "[카드뉴스] \"비행기는 멀쩡한데 116편 결항?\"… 해킹 아닌 '단일 IT 시스템 오류'가 부른 일본항공 대란",
@@ -1536,6 +2620,17 @@
       "published": "2026-12-23",
       "priority": "기타",
       "excerpt": "152만명 개인정보 털린 한전…비공개 군사자료까지 유출 한국경제TV",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0335b919e2cc22c1",
+      "publisher": "구글뉴스 검색",
+      "title": "조동욱 티머니모빌리티 대표, 'PCI 최고등급'에도 8만건 유출 - CEO저널",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pTkh1WE1NVW5iRDJfYjJsODFvOExNZ2EtT3pHb0Vzay03M0Q5a2dvR3E3aVBoT1ZscUtLblE1WHJ5b2pqV0VqLVc3ZEQycFpfYUFRNUZWaWEyQUlVMFRoZWp2c3VYQVnSAWtBVV95cUxNUGtOUWxPRTlTd3NzX092cHJON1llcVFXb3h1czAyckdvdkJPb3pwbV9NQVVlWG9kc1dWRzFLT3MyZU16TjhqSEJsU3ZRcDQwSWozMk5FV004Um55R3NKdnU2SHUzUXBBY2ozcw?oc=5",
+      "published": "2026-12-23",
+      "priority": "기타",
+      "excerpt": "조동욱 티머니모빌리티 대표, 'PCI 최고등급'에도 8만건 유출 CEO저널",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -23711,6 +24806,17 @@
       "publisher": "데일리시큐",
       "title": "랜섬웨어 조직 에베레스트, 코스닥 상장사 \"고영테크놀러지 해킹\" 주장…28일 데이터 공개 예고",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=209763",
+      "published": "",
+      "priority": "기타",
+      "excerpt": "",
+      "review_status": "검토 대기",
+      "discovery_method": "데일리시큐 최근 기사 목록"
+    },
+    {
+      "id": "84aaab8b100fbce2",
+      "publisher": "데일리시큐",
+      "title": "LG그룹 해킹 비상…LG엔솔 생산 중단, LG CNS 클라우드PC 침해 여파로 LG그룹 주요 계열사 긴급 보안 대응",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210019",
       "published": "",
       "priority": "기타",
       "excerpt": "",
