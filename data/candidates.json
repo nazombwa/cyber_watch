@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-27T13:00+09:00",
+    "last_attempt": "2026-12-27T14:41+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 26,
+    "new_candidates": 5,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -36,7 +36,7 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 68
+        "matching_articles": 71
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
@@ -49,10 +49,10 @@
         "matching_articles": 24
       }
     ],
-    "search_last_attempt": "2026-12-27T13:00+09:00",
+    "search_last_attempt": "2026-12-27T14:41+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 25,
+    "search_added": 0,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -239,6 +239,61 @@
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
+    },
+    {
+      "id": "57055ecdf9651a3d",
+      "publisher": "구글뉴스 검색",
+      "title": "노동부 소속·산하기관서 4년간 43만명 개인정보 유출 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcW1ZRVh2dHVVQV90QTJLS2N4eUJ3enRKTVpCbmtsdWtIWlpvS1A0YWZTNHhfWWp5TmxRVWxzT2lhWU5VMHh4UXhSRE9sR0NUX0dfemtESFZXR2RKenY1ZkEtTnZrd1E5ck1xYWZqSmJZUndEd2F6WWFyb3hZSWlCaTJn?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "노동부 소속·산하기관서 4년간 43만명 개인정보 유출 조선일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0e3bc9ac1769b29f",
+      "publisher": "구글뉴스 검색",
+      "title": "1만명 정보 털린 지 두 달 만에…연세대, 이번엔 계좌번호도 유출 - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03b1ZtYXdNLWN4Wi12OHNDR3d2eGRBcGNxeVUwYmI5UTZTQWdCeHdueGY2am0xMkMtenF4Z0RFcTVoUUxzSFM2Zk1jZ3F1TkhuWjcyX3JpN1dDaUhHLTY1cg?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "1만명 정보 털린 지 두 달 만에…연세대, 이번엔 계좌번호도 유출 아시아경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7335bbc9e16f0186",
+      "publisher": "구글뉴스 검색",
+      "title": "오리온, 외부 공격에 개인정보 2440건 유출…주민번호 포함 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54QWRjemlpallkNWpwbkpla1FsdzA5a3kzdDFudjRlRm5HWWVwdGh0eHI4Y2xqampOYWZ1aU1pVVYtUTRZVWR4dVFEZlBXYXpzYTVjZVFB?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "오리온, 외부 공격에 개인정보 2440건 유출…주민번호 포함 지디넷코리아",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "13ad309adf4b15c1",
+      "publisher": "구글뉴스 검색",
+      "title": "홍콩 경찰, 소매업체 고객 100만명 이상 정보 유출 - 토큰포스트",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HVF9vdG9Fd3N1WFo1UzB4MHpLMUJRTkszU0kzOWdOU1RvRjFzS1ozNE51QnowS2ZwSmp6WFAwX3FKSlVuVGR5LW1xdVhXY3ZZX0Rn0gFYQVVfeXFMT2txRTRNX0hEN2ZXSFVsSzVfUWdvZWpnRjA2Q2RDRjVCUTh6OXJvLU9GZE00WDRyRWdqMkJ1aThDdjdyaWh5WEYxSm9LM0FScVN4X2E2eE42TA?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "홍콩 경찰, 소매업체 고객 100만명 이상 정보 유출 토큰포스트",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3eaf081bc8348d4b",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 86만명 개인정보 유출 쿠팡엔 6246억 과징금, 이번엔? - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5LeE1ERUREaEp2SlByZ1NvcThYT1FLaTBwMk1KNjFUZUVVTzFibUxINW5HUE5YcmVrSFJj?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "관세청 86만명 개인정보 유출 쿠팡엔 6246억 과징금, 이번엔? Howl.link",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
     },
     {
       "id": "3221871caa7d266f",
@@ -1898,13 +1953,13 @@
       "source_verified": true
     },
     {
-      "id": "54bf555c81d5d0df",
+      "id": "1f807277c050b6d1",
       "publisher": "데일리시큐",
-      "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수 - 데일리시큐",
+      "title": "[단독] 네이버클라우드, 12월 22일 사이버 침해사고 발생…KISA 조사 착수 - 데일리시큐",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92OHRFcXNIdHgtX1JJZ0oxb2IxbUowYUZRMlRMVVJocXc4Qk1iTHJSSnJIQUFSZWxXNFI5aVFGcDlfWE5tZG92cGE3OEM3WGRlYy1vWVE4Y3lYRTN5bjRBSklQSG1qczVJeFQtRA?oc=5",
       "published": "2026-12-25",
       "priority": "기타",
-      "excerpt": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수 데일리시큐",
+      "excerpt": "[단독] 네이버클라우드, 12월 22일 사이버 침해사고 발생…KISA 조사 착수 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -1930,18 +1985,6 @@
       "excerpt": "현대카드 개인정보 유출 154만건?... ‘개발 실수’ 원인·해커 먹잇감 된 허술한 보안 시스템 이슈인팩트",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
-    },
-    {
-      "id": "1f807277c050b6d1",
-      "publisher": "데일리시큐",
-      "title": "[단독] 네이버클라우드, 12월 22일 사이버 침해사고 발생…KISA 조사 착수 - 데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92OHRFcXNIdHgtX1JJZ0oxb2IxbUowYUZRMlRMVVJocXc4Qk1iTHJSSnJIQUFSZWxXNFI5aVFGcDlfWE5tZG92cGE3OEM3WGRlYy1vWVE4Y3lYRTN5bjRBSklQSG1qczVJeFQtRA?oc=5",
-      "published": "2026-12-25",
-      "priority": "기타",
-      "excerpt": "[단독] 네이버클라우드, 12월 22일 사이버 침해사고 발생…KISA 조사 착수 데일리시큐",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
     },
     {
       "id": "53b716c3bfdf0947",
