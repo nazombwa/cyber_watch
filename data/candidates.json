@@ -1,27 +1,32 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-27T14:41+09:00",
-    "successful_feeds": 6,
+    "last_attempt": "2026-12-27T19:00+09:00",
+    "successful_feeds": 5,
     "failed_feeds": [],
-    "new_candidates": 5,
+    "new_candidates": 12,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
-    "failed_sources": [],
+    "failed_sources": [
+      {
+        "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+        "error": "HTTP Error 429: Too Many Requests"
+      }
+    ],
     "source_stats": [
       {
         "source": "https://www.boannews.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 17
+        "matching_articles": 18
       },
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 31
+        "matching_articles": 33
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 40
+        "matching_articles": 42
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
@@ -29,30 +34,25 @@
         "matching_articles": 17
       },
       {
-        "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
-        "status": "ok",
-        "matching_articles": 99
-      },
-      {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 71
+        "matching_articles": 65
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 25
+        "matching_articles": 29
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 24
+        "matching_articles": 33
       }
     ],
-    "search_last_attempt": "2026-12-27T14:41+09:00",
+    "search_last_attempt": "2026-12-27T19:01+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 0,
+    "search_added": 9,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -294,6 +294,246 @@
       "excerpt": "관세청 86만명 개인정보 유출 쿠팡엔 6246억 과징금, 이번엔? Howl.link",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
+    },
+    {
+      "id": "bbe4b9bdc24bbb39",
+      "publisher": "보안뉴스",
+      "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출... 개인정보위 조사 착수",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148255",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "삼성전자 반도체 사업 부문의 외부 협력사가 해킹을 당하면서 삼성전자 임직원들의 개인정보가 외부로 유출되는 사고가 발생했다. 협력사가 보유한 개발 관련 자산이 침해된 데 이어 삼성전자 내부 업무 시스템에 접근할 수 있는 인증정보까지 탈취되면서 공급망 공격 위험성이 더욱 커지는 모양새다. 27일 개인정보보호위원회 등에 따르면 당국은 삼성전자 개인정보 유출 사고에 대한 조사에 착수한 것으로 알려졌다. 이번 사고로 외부에 노출된 정보는 삼성전자 임직원 등의 휴대전화 번호 975개와 회사 전화번호 642개 등 총 1625건이다. 사고의 출발",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d57a39962c1d6b43",
+      "publisher": "보안뉴스",
+      "title": "연세대, 해킹 정황 있더니 결국 개인정보 유출... 2달 새 또 유출사고",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148254",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "연세대에서 홈페이지 접속 장애 등 외부 사이버 공격 정황이 포착된 이후 개인정보가 유출된 것으로 확인됐다.연세대 정보통신처는 27일 교내 구성원들에게 문자메시지를 통해 “외부 비인가자가 본교 대표홈페이지, 연세포털 사이트에 불법적으로 접근해 일부 구성원 개인정보가 유출된 사실을 확인했다”고 밝혔다.현재까지 확인된 유출 항목은 △주민등록번호 △아이디(ID·학번 및 직번) △성명(국문·영문) △생년월일 △연락처 △이메일 △주소 △기본학적정보 △기본재직정보 △병역정보 △계좌번호 등이다.사고는 24일 오전 10시51분부터 오후 1시6분까지",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e16d6a6fd9580898",
+      "publisher": "보안뉴스",
+      "title": "美 보안업체 해킹에 토스 불똥... 임직원·제휴사 직원 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148253",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "토스가 이용하는 미국 보안 솔루션 업체 나이트폴이 해킹 공격을 당하면서 토스와 제휴사 임직원 4507명의 개인정보가 유출됐다. 토스의 내부 시스템이 침해된 정황이 확인되지는 않았다. 27일 토스는 공식 홈페이지를 통해 자사 계열사 및 제휴사 임직원들의 개인정보가 유출됐다고 밝혔다. 유출 항목은 토스 계열사 임직원의 이름, 성별, 회사명, 회사 및 개인 이메일 주소, 휴대전화번호, 프로필 사진, 내부 번호 등이다. 제휴업체의 경우에는 이름, 회사명, 회사 및 개인 이메일 주소, 휴대전화번호, 계정 ID 등이 유출된 것으로 파악됐다.",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "511d824aac3ba80d",
+      "publisher": "보안뉴스",
+      "title": "이메일 발송 창구가 뚫렸다... 피델리티인터내셔널 고객 정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148218",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "자산운용사 피델리티인터내셔널(Fidelity International)이 고객에게 이메일을 보낼 때 쓰는 플랫폼을 통해 일부 개인투자(Personal Investing) 고객의 개인정보가 새어 나갔다고 밝혔다. 피델리티는 영국 홈페이지에 고객 안내문을 올리고 권한 없는 제3자가 이 플랫폼을 거쳐 고객 정보를 손에 넣었다고 알렸다.유출된 정보는 이름과 이메일 주소, 생년월일, 우편번호다. 피델리티는 무단 접근 사실을 파악하고 곧바로 차단했으며 이후 조사를 진행했다고 밝혔다.피델리티는 투자 자산은 안전하다고 강조했다. 침입이 일어난 이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "85ac1aec5ea599a8",
+      "publisher": "데일리시큐",
+      "title": "의료기기 기업 스카이랩스 해킹…환자 리포트 343건 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210525",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "웨어러블 의료기기 전문기업 스카이랩스(Sky Labs)가 외부 비정상 접근으로 환자 리포트 343건이 유출되는 침해사고를 당했다. 회사는 침해 접속을 차단하고 관련 취약점에 대한 긴급 패치를 완료했으며 한국인터넷진흥원(KISA)에 신고했다.27일 데일리시큐가 확인한 스카이랩스의 ‘데이터 유출 사고 발생에 따른 사과의 말씀’ 공지에 따르면 회사는 지난 12월 23일 정기 보안 모니터링 과정에서 외부 비정상 접근으로 데이터가 유출된 사실을 확인했다.◇ 환자 리포트 343건 유출…2차 피해 가능성 추가 검증스카이랩스는 반지 형태의 웨어러",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "03076dbe5c5384a3",
+      "publisher": "데일리시큐",
+      "title": "일본 취리히생명, 고객·대리점 포털 침해…개인정보 최대 150만 건 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210524",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "일본 취리히생명보험은 계약자용 포털 ‘마이페이지/Z-Life’와 보험대리점용 포털 ‘Z-Navi’에서 무단 접근이 발생해 개인정보 일부가 유출됐다고 12월 25일 밝혔다. 회사가 24일 오후 8시 기준으로 집계한 유출 가능 규모는 최대 150만 건이다. 한 사람의 정보가 여러 기록에 포함될 수 있어 실제 피해 인원은 확정되지 않았다.취리히생명은 22일 무단 접근을 탐지하고 이를 차단한 뒤 두 포털의 서비스를 중단했다. 영향 범위에는 전·현 계약자와 피보험자, 보험금 수익자, 보험모집인이 포함됐다. 보험에 가입하지 않았더라도 가입을",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "9a2d5818bafb11e2",
+      "publisher": "데일리시큐",
+      "title": "공격자, 탈취 의심 계정으로 AI 로그인 시도…메일 도메인 344곳 ‘인증 성공’ 기록",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210523",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "공격자가 AI를 이용해 훔친 것으로 추정되는 아이디와 비밀번호로 메일 로그인을 시도한 정황이 드러났다. 보안기업 허드슨록(Hudson Rock)은 12월 25일, 외부에 노출된 아르텍스(ARTEX) 운영 서버 두 곳을 조사해 한 곳에서 이런 작업 기록을 발견했다고 밝혔다.12월 7일자 기록에는 아이디와 비밀번호 18만1,899쌍이 담긴 목록이 등장한다. 연구진에 따르면 AI 에이전트는 이 목록을 이용해 메일 서버에 로그인을 시도했다. 연구진은 공격자가 악성코드로 수집한 계정 정보 가운데 어떤 것이 여전히 통하는지 확인한 것으로 분석",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "86ad88a23b5240f3",
+      "publisher": "데일리시큐",
+      "title": "오리온 상생협력포털 해킹…주민등록번호·여권번호·계좌번호 등 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210522",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "국내 식품기업 오리온이 운영하는 상생협력포털이 외부 해킹 공격을 받아 협력사 관계자와 신규 거래 및 대리점 모집 신청자 등의 개인정보가 유출됐다. 유출 항목에는 주민등록번호와 운전면허번호, 여권번호, 계좌번호 등 민감한 개인 식별정보와 금융정보가 포함됐다.오리온이 상생협력포털을 통해 공개한 개인정보 유출 안내문에 따르면 지난 12월 23일부터 24일까지 외부 침입이 발생했으며, 조사 과정에서 권한 없는 제3자가 포털에 저장된 첨부파일을 내려받거나 게시글을 무단으로 조회한 사실이 확인됐다.◇ 협력사 등록·입찰·대리점 모집 서류 등 개",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b77cf7eb13bfda6f",
+      "publisher": "데일리시큐",
+      "title": "웅진, 임직원 개인정보 유출 이어 ERP 고객지원 서버도 악성코드 감염",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210521",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "웅진그룹 계열사들의 잇따른 개인정보 유출 사고에 이어 지주사인 ㈜웅진에서도 전·현직 임직원의 개인정보가 유출된 사실이 확인됐다. 기업용 전사적자원관리(ERP) 솔루션 고객지원 서비스 서버에서도 악성코드 감염이 발견돼 이용자 개인정보 유출 가능성에 대한 조사가 진행되고 있다.27일 현재 공개된 사고 안내 자료를 종합하면 웅진은 지난 12월 10일경 외부의 불법적인 접근으로 회사가 보유한 일부 전·현직 임직원의 개인정보가 유출된 사실을 확인하고 23일 공식 사과문을 게시했다.◇ 전·현직 임직원 개인정보 유출…서버 격리 및 관계기관 신고",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e5b88e2f6f643996",
+      "publisher": "데일리시큐",
+      "title": "레디스, 개발 시스템에서 노출된 인증정보로 무단 접속 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210520",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "레디스(Redis)는 개발 시스템 침해 당시 노출된 인증정보 가운데 일부가 실제 무단 접속에 사용됐다고 밝혔다. 회사는 노출된 인증정보의 사용 시도를 추적하던 중 접속에 성공한 사례를 확인해 접근을 차단했다. 이 사실을 공개한 시각은 12월 22일 오후 8시 33분(UTC·한국시간 23일 오전 5시 33분)이다. 개별 접속 시점과 대상 시스템은 공개하지 않았다. 레디스는 22일 발표 시점까지 추가 피해 고객을 식별하지 못했다고 밝혔다. 앞서 노출 사실을 알린 백업 이외에 고객 데이터베이스 내용이 추가로 노출됐다는 증거도 발견하지 못",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a0e9ab5a4cf0f07e",
+      "publisher": "데일리시큐",
+      "title": "토스, 美 보안기업 ‘나이트폴 AI’ 해킹 여파로 개인정보 유출…보안 솔루션 공급망 침해",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210519",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "금융권에서 사이버 침해사고가 잇따르는 가운데 토스가 이용하는 외부 보안 솔루션 업체가 해킹당하면서 토스 계열사와 제휴업체 임직원의 개인정보가 유출되는 사고가 발생했다. 개인정보 유출을 방지하기 위해 도입한 보안 솔루션이 오히려 외부 공격자의 침투 경로로 악용된 공급망 침해사고다.토스는 27일 홈페이지를 통해 외부 보안 솔루션 업체의 침해사고로 계열사 및 제휴업체 임직원의 개인정보가 유출됐다고 공지했다.이번 사고와 관련된 보안 솔루션 공급사로는 미국 데이터 유출 방지(DLP) 전문기업 나이트폴 AI(Nightfall AI)가 지목됐다",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "91625de190853791",
+      "publisher": "구글뉴스 검색",
+      "title": "노동부 소속-산하기관에서 4년간 43만명 개인정보 유출 - 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xUXpWaWtoZENtLXNMYzlFci1lY2NkUjZDTTdHZGQ2bG02cnpuTHduY0ozLWZ6N2pFTnIyWmhHZVcwMW44bUxtY3VFU3ZfV3hhVU5fZUZCbFhfVk52c21Yd1pjQlNIN2YtQUNUT21qNmlkbVA1VkHSAWZBVV95cUxQQ243akR5NnZRZUUwbkpXenhQTTBRb2VxTnZ6eWxwUDkyV0hoaGxmbzd6VVdhZUhrVEtjUWtWbzQ0d0h1b2JQUXJEaHdLRFNpQncxWUVGSGpObzY1dGxiSDRlUUZSdXc?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "노동부 소속-산하기관에서 4년간 43만명 개인정보 유출 동아일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2f7e8b76ded3117e",
+      "publisher": "보안뉴스",
+      "title": "연세대, 해킹 정황 있더니 결국 개인정보 유출... 2달 새 또 유출사고 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYUmFrdFdub1ZaMG9GOVdjYXhjX19JZElScEtYUkNqTTY1N2tnd1l6b2dTZm1wbDhoVjVOTi1JQ2hpZjJJeDUtYlNTRUZ0VGxPSUVnQnFFZ1RvMXFlbzc4SThNYXRaYmZFUWZz?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "연세대, 해킹 정황 있더니 결국 개인정보 유출... 2달 새 또 유출사고 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "263f8b43e1ab77f1",
+      "publisher": "보안뉴스",
+      "title": "美 보안업체 해킹에 토스 불똥... 임직원·제휴사 직원 개인정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JU2xXUlhZTjZqamFNR2k3cHhXbkZlRDJ1VGUxN2hmN01ZZkVMSEZsUGpEUFd0TDl6RGNaZGsyY2tCY01NYURmTEJyMnF6R0k1UDFkZnFFbmZYcUZHSmFWZmF5dkVmWGRMaGZZ?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "美 보안업체 해킹에 토스 불똥... 임직원·제휴사 직원 개인정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "e004be0c53fb625e",
+      "publisher": "보안뉴스",
+      "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출... 개인정보위 조사 착수 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TMjI1YnV0ZkppU2V5UFZ0Rjd1UFB5MnBabTVNcTZ5MW1XNWV1YXB2MWVKUEw1bWVpSzRpOXdMb1c5dzlhX0xOX0VSckNPc2lTWllYNjRsNVdsQ2pBbmJuU2FaVjRnM3RpNkdv?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출... 개인정보위 조사 착수 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "ae33155c5bfed5c2",
+      "publisher": "보안뉴스",
+      "title": "이메일 발송 창구가 뚫렸다... 피델리티인터내셔널 고객 정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pdnlvZ3AxYk1jQWNZaVBQd0o3Skk1aXB6T3JIQ3lLVlY4Z2haWG9QM2RGdDNRbTcydHEyLUozbjJ3SEk0N3ZQM3dLLWZLTVJGeTNGTzF1VjhaRlFjSDlwekVZWThyS3NMUEpZ?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "이메일 발송 창구가 뚫렸다... 피델리티인터내셔널 고객 정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "8774ef899902cf70",
+      "publisher": "데일리시큐",
+      "title": "토스, 美 보안기업 ‘나이트폴 AI’ 해킹 여파로 개인정보 유출…보안 솔루션 공급망 침해 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lYllkV3EzR1VlMm8zR0V1NjFhdWpzaUFTLXdud0NHQVl6b1pDLVZRc3BtOWRmWWJabTB4SzJzZGV3SUxvR2dmNkw3YXlrVVVtX3ZvSGtveFVubVJxeUdaS1BUTUlGUFZkOEtCYw?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "토스, 美 보안기업 ‘나이트폴 AI’ 해킹 여파로 개인정보 유출…보안 솔루션 공급망 침해 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "187ad791ce4641d5",
+      "publisher": "데일리시큐",
+      "title": "일본 취리히생명, 고객·대리점 포털 침해…개인정보 최대 150만 건 유출 가능성 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5ZWpUMUpBZjViN19LZzlvNFBjZHFaS1lrNjROWXUxR3BSMF9ITEVZVDdGUnE1TTU5Y3pWcFBjU2JmRmxVYXBvY3JGdGYwSTNKTUFreUczazVGNE9ZVEx1TlBLWGctbkZqcFVwOQ?oc=5",
+      "published": "2026-12-27",
+      "priority": "보험관련",
+      "excerpt": "일본 취리히생명, 고객·대리점 포털 침해…개인정보 최대 150만 건 유출 가능성 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "c49ebe93c260371f",
+      "publisher": "데일리시큐",
+      "title": "웅진, 임직원 개인정보 유출 이어 ERP 고객지원 서버도 악성코드 감염 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pTGEwLWxxUWtfdGJKSmxjMEZySHFhbDY1aDJmd2wwMHB6MHppRXlTTEg3clU1Tmc0LXo5YVBmdXdDVmZ6amQ3MGxoY3BqMnh0NEdzTEhUSGgzb1VrWENXMXdPTmJlYVhoemdWMA?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "웅진, 임직원 개인정보 유출 이어 ERP 고객지원 서버도 악성코드 감염 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "dc1ddecff292dae1",
+      "publisher": "데일리시큐",
+      "title": "오리온 상생협력포털 해킹…주민등록번호·여권번호·계좌번호 등 개인정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oZmU5eG5aU2VqQmwtdVg0cVQ5SFFwT3RielRtM0xDQm1mQlo4cnJ6VnZ3VGpaNnNiaW9tcTJSaWxIUzJPcmF3LTN1OG54X0V2Q2hfVGE1UmpYeVI4NDlOUFE1ZEVfb2xIZFJXYQ?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "오리온 상생협력포털 해킹…주민등록번호·여권번호·계좌번호 등 개인정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "c69fb0e39dba893b",
+      "publisher": "데일리시큐",
+      "title": "공격자, 탈취 의심 계정으로 AI 로그인 시도…메일 도메인 344곳 ‘인증 성공’ 기록 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zakhBOXpUUXRvS3JtVXBYYy0tajNIVWZuUm1WMXVZbUJBREh1VEQzTTJrU0ZsRmxqTGtkOEMtd0h1TDJXZWJiNjlXMUdjZzU4V004Y1lfN1owdUs0RlFBQWU0U0J1LVNnZVBqaw?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "공격자, 탈취 의심 계정으로 AI 로그인 시도…메일 도메인 344곳 ‘인증 성공’ 기록 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
     },
     {
       "id": "3221871caa7d266f",
