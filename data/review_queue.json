@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T19:01+09:00",
-    "candidate_count": 2227,
+    "generated_at": "2026-12-27T22:32+09:00",
+    "candidate_count": 2239,
     "counts": {
       "보험업권 검토": 25,
       "금융권 검토": 291,
       "공공기관 검토": 147,
-      "기타 검토": 1764
+      "기타 검토": 1776
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -10142,6 +10142,231 @@
       "suggested_action": "신규 사고 여부 검토",
       "possible_existing_incidents": [],
       "keyword_evidence": [],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "18209dc51947a44b",
+      "published": "2026-12-27",
+      "publisher": "데일리시큐",
+      "title": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210530",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "9fcdb08775e3febd",
+      "published": "2026-12-27",
+      "publisher": "데일리시큐",
+      "title": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210529",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "eaaf7bb6f8c44175",
+      "published": "2026-12-27",
+      "publisher": "데일리시큐",
+      "title": "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210528",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "2ae4433ed186bed3",
+      "published": "2026-12-27",
+      "publisher": "데일리시큐",
+      "title": "개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210527",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "4aacad476be68687",
+      "published": "2026-12-27",
+      "publisher": "데일리시큐",
+      "title": "플릿튠 해킹 불똥…푸드케어 고객 배송지·공동현관 출입정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210526",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "7809f02e37830ccf",
+      "published": "2026-12-27",
+      "publisher": "구글뉴스 검색",
+      "title": "日인구의 5배…AI해킹 기승에 개인정보 6억건 유출 우려 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQczhCM2dWeHE3U2VxQUs1OExhTnRDdUNLdFhib1FKMVlRSlRwWXNyd2xkajBUMm9nNmpYbTRuYkpaWWdKX2dfTldudzVnRDNtejF5TEJMUWNKck5OWDU4WDBpWmVCaERpWmpsckZ4bWtZcENPS3lRTTduaDU0LWFCSQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "5671cff066f8b606",
+      "published": "2026-12-27",
+      "publisher": "구글뉴스 검색",
+      "title": "입국때 써낸 내 정보도 털렸다…관세청 86만명분 해킹돼 유출(종합) - 국제신문",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZmZ3c0VvYkRvWWE2MDlCSTUyM1l2d1VaV0lsb1J0bDhQTW1QS3pQdkQ5bUtDYW9QVkgxd3VPbzRkWlRnX3BtZFZ2cHdscFNEYXgzMUtPWXlOUG1FRnRDRkVVX2JQeXZCVktNNEZ1X1F6MldDVTlhb3ZMQmdBRnZseXVCX2xQX3hKdU1QdVR3?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "bc9a8cc6ac6bf247",
+      "published": "2026-12-27",
+      "publisher": "데일리시큐",
+      "title": "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfU0lqQ3VHRDR1cGpJZnRtQmZDa2ZEZUpEVENqemxSWWhQaFhONmF6UmFma3JDTEg1RlBFY3RIZ05YeHhReVFyczFHNmFyUzBGWU0xMmkxazByOS1TVGVUelpydklUcTBWVHotLQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "1a3b90b84bdd8be7",
+      "published": "2026-12-27",
+      "publisher": "데일리시큐",
+      "title": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Fc1plbG15aHh0YTYyM1JJTFBFNGpoYUNaczlUbmw0VmRSUDFjYjY5a3dwSGpOY0lNQ3c3b3RvWEdOdmdFbDVPbW5Bc1pucnpOV0xINlU3S003S0cyQlcwSU5aLW9fU0JGdHg2cw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "d07dba4df1b46551",
+      "published": "2026-12-27",
+      "publisher": "데일리시큐",
+      "title": "개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13cVVnNUxGTlRqdFd3SVF5WXliSW1ZMk1GZnpwQWpJdUx5OW9sYkttR0Fzc05iZG9oNlE2NlQ3UVkzb1ozakhFc0hka2F1SVVGUDRHaDJSSzVvdWRuUTJMc2d3dDRLUlRndklrOA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "0118d0003b1f38db",
+      "published": "2026-12-27",
+      "publisher": "데일리시큐",
+      "title": "플릿튠 해킹 불똥…푸드케어 고객 배송지·공동현관 출입정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBycVpNTHVfMnY5VVlGbFQ5SGJrcWpnMGthcEtvZDV6OHNmOTFRZEJCOVdqTGFwODA3QlBLZEdWUktFenZSMWhTUEx6QkJyMzB6Z1J2MUx1WWQ3WjFrUnFnbVF4RXRYZ2FGUWdIUQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "848ebd450c1f063b",
+      "published": "2026-12-27",
+      "publisher": "데일리시큐",
+      "title": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yUlpOQjVGX0lQSUdrdEJiZkhoU3o0THpYWmxwTDlaRFJXYU5qRlZrWmJxZU1uUEg4NHBJRDBrekhVekNHQU5CeUVwczlaTWltWlBhYnlHb1pSdXFjR0JiTVlaMmhpMmdhbjdfWg?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },

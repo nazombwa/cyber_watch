@@ -1,17 +1,12 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-27T19:00+09:00",
-    "successful_feeds": 5,
+    "last_attempt": "2026-12-27T22:32+09:00",
+    "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 12,
+    "new_candidates": 7,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
-    "failed_sources": [
-      {
-        "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
-        "error": "HTTP Error 429: Too Many Requests"
-      }
-    ],
+    "failed_sources": [],
     "source_stats": [
       {
         "source": "https://www.boannews.com/rss/S1N2.xml",
@@ -26,33 +21,38 @@
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 42
+        "matching_articles": 45
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 17
+        "matching_articles": 20
+      },
+      {
+        "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+        "status": "ok",
+        "matching_articles": 100
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 65
+        "matching_articles": 63
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 29
+        "matching_articles": 32
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 33
+        "matching_articles": 31
       }
     ],
-    "search_last_attempt": "2026-12-27T19:01+09:00",
+    "search_last_attempt": "2026-12-27T22:32+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 9,
+    "search_added": 5,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -531,6 +531,143 @@
       "published": "2026-12-27",
       "priority": "기타",
       "excerpt": "공격자, 탈취 의심 계정으로 AI 로그인 시도…메일 도메인 344곳 ‘인증 성공’ 기록 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "18209dc51947a44b",
+      "publisher": "데일리시큐",
+      "title": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210530",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "국내 기업용 소프트웨어 전문기업 티맥스소프트(TmaxSoft)가 관계사에서 운영하는 서비스의 데이터베이스에 대한 비인가 조회로 개인정보가 유출됐을 가능성이 있다고 밝혔다.27일 데일리시큐가 티맥스소프트 공식 홈페이지에 게시된 개인정보 유출 가능성 안내 및 사과문을 확인한 결과, 회사는 지난 12월 22일 관계사로부터 침해사고 발생 사실을 전달받고 24일 관련 내용을 공식 공지했다.■ 웹 서비스 검색 기능 통한 비인가 DB 조회티맥스소프트에 따르면 침해사고 발생 의심 시점은 지난 12월 21일 오후 11시 3분경부터이며, 회사가 사고",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "9fcdb08775e3febd",
+      "publisher": "데일리시큐",
+      "title": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210529",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "생활가전 렌탈 전문 브랜드 교원웰스(Wells)가 고객 상담 솔루션 위탁업체인 스펙트라(Spectra)의 해킹 사고로 고객 개인정보 유출 가능성을 공식 안내한 사실이 확인됐다.27일 데일리시큐가 교원웰스 공식 홈페이지를 확인한 결과, 회사는 지난 12월 9일 스펙트라로부터 침해사고 관련 내용을 전달받고 11일 고객 개인정보 유출 가능성에 대한 안내문을 게시했다.■ 공식 카카오 채팅상담 이용 고객 대상이번 사고의 영향 가능 대상은 교원웰스 공식 카카오 채팅상담 서비스를 이용한 고객이다. 유출 가능 항목은 암호화된 고객 성명으로, 실제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "eaaf7bb6f8c44175",
+      "publisher": "데일리시큐",
+      "title": "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210528",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "네이버·야놀자·여기어때·에어비앤비 등 국내외 주요 숙박 예약 플랫폼과 연계해 숙박시설의 예약·판매를 관리하는 스테이매니지먼트(Stay Management)가 외부 해킹 공격을 받은 것으로 확인됐다.공격자가 내부 관리 시스템에 침입해 인공지능(AI) 서비스 무단 사용을 시도하고 고객 예약정보가 저장된 시스템에도 접근한 것으로 확인되면서 숙박 예약 서비스 전반의 공급망 보안 문제로 이어질 가능성이 제기된다.27일 데일리시큐가 스테이매니지먼트 공식 홈페이지를 확인한 결과, 회사는 지난 12월 13일 오전 11시 42분경 외부인의 내부 관",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2ae4433ed186bed3",
+      "publisher": "데일리시큐",
+      "title": "개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210527",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "개인정보 보호 관련 서비스를 제공하는 지키다(ZIKIDA)에서 외부 해킹 공격으로 개인정보가 유출되는 사고가 발생했다.지키다가 공식 홈페이지를 통해 공개한 개인정보 유출 안내 및 사과문에 따르면 지난 12월 23일 오전 2시 15분 전후 클라우드 환경에서 운영되는 시스템에 외부 비인가 접근이 발생했으며, 이 과정에서 개인정보가 유출됐다.회사는 사고 발생 약 14시간 뒤인 23일 오후 4시경 유출 사실을 인지했다.유출된 개인정보는 이름, 이메일 주소, 휴대전화번호 등 3개 항목이다. 개인별로 유출 항목은 다르며 전체 피해 인원과 유출",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4aacad476be68687",
+      "publisher": "데일리시큐",
+      "title": "플릿튠 해킹 불똥…푸드케어 고객 배송지·공동현관 출입정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210526",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "기업용 운송관리시스템(TMS) 플릿튠 해킹으로 이유식 전문기업 푸드케어 클레 고객들의 개인정보가 유출됐다. 배송지 주소와 함께 공동현관 비밀번호로 추정되는 정보와 출입 방법까지 유출된 것으로 확인됐다.27일 데일리시큐가 확인한 푸드케어의 개인정보 유출 사과문에 따르면, 지난 12월 24일 오후 2시 52분부터 3시 30분까지 약 38분간 외부 비인가자가 플릿튠 시스템에 무단 접근해 배송 앱 오류 기록을 내려받았다.유출된 자료는 2025년 2월 4일부터 2026년 8월 25일까지 배송 과정에서 발생한 앱 오류 기록이다. 푸드케어는 사",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7809f02e37830ccf",
+      "publisher": "구글뉴스 검색",
+      "title": "日인구의 5배…AI해킹 기승에 개인정보 6억건 유출 우려 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQczhCM2dWeHE3U2VxQUs1OExhTnRDdUNLdFhib1FKMVlRSlRwWXNyd2xkajBUMm9nNmpYbTRuYkpaWWdKX2dfTldudzVnRDNtejF5TEJMUWNKck5OWDU4WDBpWmVCaERpWmpsckZ4bWtZcENPS3lRTTduaDU0LWFCSQ?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "日인구의 5배…AI해킹 기승에 개인정보 6억건 유출 우려 이데일리",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5671cff066f8b606",
+      "publisher": "구글뉴스 검색",
+      "title": "입국때 써낸 내 정보도 털렸다…관세청 86만명분 해킹돼 유출(종합) - 국제신문",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZmZ3c0VvYkRvWWE2MDlCSTUyM1l2d1VaV0lsb1J0bDhQTW1QS3pQdkQ5bUtDYW9QVkgxd3VPbzRkWlRnX3BtZFZ2cHdscFNEYXgzMUtPWXlOUG1FRnRDRkVVX2JQeXZCVktNNEZ1X1F6MldDVTlhb3ZMQmdBRnZseXVCX2xQX3hKdU1QdVR3?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "입국때 써낸 내 정보도 털렸다…관세청 86만명분 해킹돼 유출(종합) 국제신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "bc9a8cc6ac6bf247",
+      "publisher": "데일리시큐",
+      "title": "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfU0lqQ3VHRDR1cGpJZnRtQmZDa2ZEZUpEVENqemxSWWhQaFhONmF6UmFma3JDTEg1RlBFY3RIZ05YeHhReVFyczFHNmFyUzBGWU0xMmkxazByOS1TVGVUelpydklUcTBWVHotLQ?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "1a3b90b84bdd8be7",
+      "publisher": "데일리시큐",
+      "title": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Fc1plbG15aHh0YTYyM1JJTFBFNGpoYUNaczlUbmw0VmRSUDFjYjY5a3dwSGpOY0lNQ3c3b3RvWEdOdmdFbDVPbW5Bc1pucnpOV0xINlU3S003S0cyQlcwSU5aLW9fU0JGdHg2cw?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "d07dba4df1b46551",
+      "publisher": "데일리시큐",
+      "title": "개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13cVVnNUxGTlRqdFd3SVF5WXliSW1ZMk1GZnpwQWpJdUx5OW9sYkttR0Fzc05iZG9oNlE2NlQ3UVkzb1ozakhFc0hka2F1SVVGUDRHaDJSSzVvdWRuUTJMc2d3dDRLUlRndklrOA?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "0118d0003b1f38db",
+      "publisher": "데일리시큐",
+      "title": "플릿튠 해킹 불똥…푸드케어 고객 배송지·공동현관 출입정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBycVpNTHVfMnY5VVlGbFQ5SGJrcWpnMGthcEtvZDV6OHNmOTFRZEJCOVdqTGFwODA3QlBLZEdWUktFenZSMWhTUEx6QkJyMzB6Z1J2MUx1WWQ3WjFrUnFnbVF4RXRYZ2FGUWdIUQ?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "플릿튠 해킹 불똥…푸드케어 고객 배송지·공동현관 출입정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "848ebd450c1f063b",
+      "publisher": "데일리시큐",
+      "title": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yUlpOQjVGX0lQSUdrdEJiZkhoU3o0THpYWmxwTDlaRFJXYU5qRlZrWmJxZU1uUEg4NHBJRDBrekhVekNHQU5CeUVwczlaTWltWlBhYnlHb1pSdXFjR0JiTVlaMmhpMmdhbjdfWg?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
