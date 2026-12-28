@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-27T22:32+09:00",
+    "last_attempt": "2026-12-28T09:46+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 7,
+    "new_candidates": 14,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -16,7 +16,7 @@
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 33
+        "matching_articles": 32
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
@@ -41,22 +41,238 @@
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 32
+        "matching_articles": 31
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 31
+        "matching_articles": 28
       }
     ],
-    "search_last_attempt": "2026-12-27T22:32+09:00",
+    "search_last_attempt": "2026-12-28T09:46+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 5,
+    "search_added": 8,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
   "candidates": [
+    {
+      "id": "1af4af9510b07d97",
+      "publisher": "데일리시큐",
+      "title": "티오리, 병원정보보안협회와 MOU 체결…AI 기반 의료기관 사이버보안 강화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210540",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "AI 기반 오펜시브 사이버보안 전문기업 티오리(Theori, 대표 박세준)가 병원정보보안협회(회장 김진응)와 의료 분야 정보보호 발전을 위한 업무협약(MOU)을 체결했다고 28일 밝혔다.이번 협약은 양 기관의 보안 전문성과 기술 역량을 결합해 의료기관의 정보보호 수준을 높이고 환자 안전과 민감한 의료 데이터를 보호하기 위해 추진됐다.의료기관은 환자의 개인정보와 진료기록 등 민감정보를 대량으로 보유하고 있어 랜섬웨어와 개인정보 탈취 등 사이버 공격의 주요 표적이 되고 있다. 특히 의료 시스템에 대한 사이버 공격은 정보유출뿐 아니라 진",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "22be79ffd6cf9ad9",
+      "publisher": "데일리시큐",
+      "title": "글로벌 커피 거래 플랫폼 티피카, 고객정보 2,101건 유출…계약 종료된 위탁업체에 개인정보 남아 있었다",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210539",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "한국에서도 사업을 운영하는 글로벌 커피 생두 직거래 플랫폼 티피카(TYPICA)가 이전 위탁업체의 해킹으로 고객정보 2,101건이 외부에 유출된 사실을 확인했다. 특히 위탁계약 종료 당시 삭제를 요청했던 고객정보가 위탁업체 시스템에 남아 있다가 유출된 것으로 드러났다.티피카 공식 한국어 홈페이지를 확인한 결과, 티피카는 지난 22일 개인정보 유출 안내문과 사과문을 게시하고 사고 경위와 피해 범위 등을 공개했다.■ 위탁업체 테스트 서버 취약점 악용…고객정보 8개 항목 유출티피카에 따르면 지난 11월 14일 이전 시스템 운영 위탁업체인",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4deb64f7cca14277",
+      "publisher": "데일리시큐",
+      "title": "[단독] 게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210538",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "국내 게임기업 웹젠(WEBZEN)이 모바일 게임 ‘뮤 모나크’에 이어 글로벌 온라인 게임 ‘뮤 온라인(MU Online)’에서도 외부 해킹 공격으로 이용자 개인정보가 유출된 사실을 확인했다.28일 데일리시큐가 글로벌 뮤 온라인 공식 홈페이지를 확인한 결과, 웹젠은 지난 25일 개인정보 유출 사실을 알리는 공지문을 게시하고 사고 경위와 유출 항목, 대응 조치 등을 공개했다.■ 12월 초 외부 침입 발생…계정 아이디·이메일 유출웹젠에 따르면 이달 초 외부인의 비인가 접근으로 보안 침해사고가 발생했다. 사고 인지 이후 긴급 보안조치와 조",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "297cedf8b4aee376",
+      "publisher": "데일리시큐",
+      "title": "한국수산회 수산식품 수출지원 플랫폼 침해…28일간 개인정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210537",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "국내 수산식품 기업의 해외시장 진출과 수출을 지원하는 한국수산회의 수산식품 수출지원 플랫폼에서 외부 침입 정황이 확인됐다.한국수산회는 지난 25일 수산식품 수출지원 플랫폼 공식 공지사항을 통해 개인정보 유출 가능성을 안내했다.28일 내외경제TV가 해당 공지를 인용해 보도한 내용에 따르면 한국수산회는 지난 23일 서버 점검 과정에서 외부 침입 정황을 발견했다.개인정보 유출 의심 기간은 11월 26일부터 12월 23일까지 총 28일간이다.유출 가능성이 있는 개인정보는 이용자 이름, 휴대전화번호, 이메일 주소 등 3개 항목이다. 현재까지",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d09739f6a0e3b093",
+      "publisher": "데일리시큐",
+      "title": "영화·드라마 소품 렌탈업체 더프롭 해킹…고객정보에 근무자 출근기록·근무표까지 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210536",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "영화와 드라마, 광고, 전시 등에 사용되는 촬영 소품 전문 렌탈기업 더프롭에서 개인정보 유출 사고가 발생했다. 대여 고객의 개인정보뿐 아니라 회사 근무자들의 출근 기록과 근무표 등 내부 업무정보도 유출된 사실이 추가로 확인됐다.28일 데일리시큐가 더프롭 공식 홈페이지에 게시된 개인정보 유출 안내문을 확인한 결과, 회사는 렌탈 관리 시스템의 일부 보안 설정 미흡으로 발생한 외부 비인가 접근 과정에서 고객정보가 외부로 전송됐다고 밝혔다.■ 촬영 작품명·소품 대여내역·근무자 정보 유출사고는 지난 12월 21일 오후 11시 53분부터 58",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c2a44b80c90b0d99",
+      "publisher": "데일리시큐",
+      "title": "서울전차 운영사 위라이드, 홈페이지 침해사고…6개월 전부터 비인가 파일 설치 흔적",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210535",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "서울 도심 관광 서비스 서울전차(Seoul Tram)를 운영하는 위라이드에서 홈페이지 서버 침해사고가 발생해 이용자 개인정보가 유출됐을 가능성이 제기됐다.28일 데일리시큐가 서울전차 공식 홈페이지를 확인한 결과, 위라이드는 지난 7일부터 한국어와 영어, 중국어 간체 및 번체로 개인정보 유출 가능성을 안내하고 있다.■ 6월부터 비인가 파일 흔적…일부 실행 정황 확인위라이드는 12월 4일 홈페이지 서버 점검 과정에서 허가받지 않은 파일이 설치된 사실을 확인했다.조사 결과 해당 파일의 가장 이른 설치 흔적은 올해 6월 무렵인 것으로 파악",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "6dfab05e84f82f2b",
+      "publisher": "데일리시큐",
+      "title": "블루칩스 기프트코인, 1년 넘게 세 차례 침해…회원 거래내역·매장 비밀키 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210534",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "카페와 음식점의 선결제 및 기프트카드 관리 플랫폼 기프트코인(GiftCoin)을 운영하는 블루칩스에서 외부인의 반복적인 시스템 무단 접근으로 회원과 매장 정보가 유출된 사실이 확인됐다.28일 데일리시큐가 블루칩스의 공식 개인정보 유출 안내문을 확인한 결과, 회사는 지난 26일 공지를 통해 2025년 9월부터 2026년 12월까지 세 차례에 걸쳐 외부인의 부정 접속이 발생했다고 밝혔다.■ 과거 관리자 계정까지 악용…회원 1,435명 거래정보 반출 추정올해 12월 23일 오전 11시 26분부터 오후 2시 54분까지 외부인이 회원 검색",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "80c763dc6092bef4",
+      "publisher": "데일리시큐",
+      "title": "LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹…개인정보 유출 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210533",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "LG CNS에서 기업용 인공지능과 스마트팩토리 등 주요 IT 서비스의 기술지원 시스템에 대한 외부 침해 정황이 확인됐다. 투썸플레이스 전·현직 임직원의 개인정보 유출 사고에 이어 LG CNS가 제공하는 다른 기업용 서비스에서도 개인정보 유출 가능성이 제기됐다.28일 데일리시큐가 LG CNS 공식 홈페이지에 게시된 개인정보 유출 및 유출 가능성 안내문을 확인한 결과, 회사는 다음 6개 서비스군 이용자를 대상으로 관련 사실을 안내하고 있다.▲팩토바(FACTOVA, Control·MES·View) ▲데브온(DevOn, BizActor·N",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "3b0f70929fa2ffc1",
+      "publisher": "구글뉴스 검색",
+      "title": "은행연합회, 대출모집인 5.9만명 개인정보 유출 : 네이버 블로그 - Naver Blog",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelVwMjFxeFhYNzNIZ0RIZUtCNGpxZmtKNUxFcTJYcUpQQ0Y2dWo5c3drNFJNUHRpSWpzVmtVWVlISFhySW5VNDBXRUFMSm1MQUVzR0lwbUItbE9zMlZ0cFJEb25vXzVhMUFuR3pucWhqVXBUbWVYYWdENVBZNExycUdveUM5aHIxYnYyZHJTcw?oc=5",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "은행연합회, 대출모집인 5.9만명 개인정보 유출 : 네이버 블로그 Naver Blog",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "edb5b6e3d0976cfa",
+      "publisher": "구글뉴스 검색",
+      "title": "[2026 유통결산①] 개인정보 유출 도미노… 보안 리스크 현실화 - 브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBRF9MdDdYakU0T095QTVNRXFHb09QMmRPNjdTbTF3TmlwckluQ1hzdUYwRklXM3Q4SEJweDVpa1hSd3dLM25OcUtsTllvRE1SOEhwT1lDcTk1UQ?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "[2026 유통결산①] 개인정보 유출 도미노… 보안 리스크 현실화 브릿지경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c8f9bd5d4d132017",
+      "publisher": "구글뉴스 검색",
+      "title": "보다폰, 영국 고객 최대 2만5,000명 계좌정보 유출 확인 - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0hoRDQ0aUNqUTlQMHRGd3Z6VDd4QzVnaUhJUGRFTDB4SF9tb283aEhjNjRiRlRxSURZSTNyZnZudVpQUVJjdGJLTkRWOWNMb0lGQWFSajBLNlVrVzVPU3U1ay1TX0tESjl4aFFKdDJLMXUwNTZvMThoQURLSGVNRnBzdWNMaVc0Rl9hRlVMQ3lzN24xYXdKSWdEY1B6dWM1UFpEd3N0U2t4YjlpQlZxakRfRQ?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "보다폰, 영국 고객 최대 2만5,000명 계좌정보 유출 확인 CEO Economy",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b288591aed440f0f",
+      "publisher": "구글뉴스 검색",
+      "title": "[금융권 해킹⑥] '보안투자 꼴찌' 현대차증권, 해킹경고에도 2만명 털려 - 데일리브리프",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNbWV0dmdZU2oxQTZBNFY5bWFCSEpDazVKQnI1MVVQa2xwT19ILXZ3b3lXYzhXVE9DQmZWeVZmMXBiUHE2Rk5lbUtJVFY1b2FDTkl6S1NwSWlHdk1qU2tER0kzVzV5cnM2SkpJd2xn?oc=5",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "[금융권 해킹⑥] '보안투자 꼴찌' 현대차증권, 해킹경고에도 2만명 털려 데일리브리프",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "deac0c4a7f4962b1",
+      "publisher": "데일리시큐",
+      "title": "LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹…개인정보 유출 우려 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uQWJhQzN3T1VlenY0UVNSeV9mbWtuNXdHNW10bVROdE16NmFzRXRlZGljeUtPUVI4NUJGalM2TnB6NGxWQ1dmeHUxVU40MEF6N05sTUVLdkZpcER3Q2lEYVBfLWFGTVdYazFHSw?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹…개인정보 유출 우려 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "3d91ef682cb735ba",
+      "publisher": "데일리시큐",
+      "title": "한국수산회 수산식품 수출지원 플랫폼 침해…28일간 개인정보 유출 가능성 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rMjRlTURXcTFJc3VnQnJleENnaXNfUVNaZFZxclNuX25IQU05cThhbGh2bVd6djc0cEZXX0dJMU9kMnBQSmg5WjlENXNRUVlEaXNEXzdEVVhtRE9wMTFsWnNOMFNjeTlqN0UxMg?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "한국수산회 수산식품 수출지원 플랫폼 침해…28일간 개인정보 유출 가능성 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "77009a5ab6bd08c4",
+      "publisher": "데일리시큐",
+      "title": "영화·드라마 소품 렌탈업체 더프롭 해킹…고객정보에 근무자 출근기록·근무표까지 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yemNpS1JkT1dkV1EwZ2N6M05YQjRQcGZkazFmajAwYnZpQlJ0ak1YRk1qX0lodFNoUTFyMnpaTnF4NE1ab1UwOGFtZHlROXgwaTVrTHk3Yy16YUpMSG52bE1mNHVFZ2FhLXRRcw?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "영화·드라마 소품 렌탈업체 더프롭 해킹…고객정보에 근무자 출근기록·근무표까지 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "a90d5efa8b6e1dea",
+      "publisher": "데일리시큐",
+      "title": "블루칩스 기프트코인, 1년 넘게 세 차례 침해…회원 거래내역·매장 비밀키 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QQTZzNW5EdVltdmlXVkE1cWZ0R05KaWNVaUJsVDFIdEdueHpGNDJyNG9uVkFOb3JBdEpINzk5VFM5bmhzQlo4LUliQndfUmJobzZEZkwtNFBfNlpOV0NnVFY2eUY3dndGQU9RbA?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "블루칩스 기프트코인, 1년 넘게 세 차례 침해…회원 거래내역·매장 비밀키 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "4025aa78fde0b7c5",
+      "publisher": "데일리시큐",
+      "title": "글로벌 커피 거래 플랫폼 티피카, 고객정보 2,101건 유출…계약 종료된 위탁업체에 개인정보 남아 있었다 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqaS0tc2Z1V3Ryc2pQSFBicC1IOS1paUpGUjF2ZVg1OEhYSjFNZXQ2ZjBkaWFLUG9yQWNtRk9SRDBCODFEMFppZlNyWHBKcEt1RHVwSHluelpkbHhxb0lGZHZvVk0wV3ZYYW5qMA?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "글로벌 커피 거래 플랫폼 티피카, 고객정보 2,101건 유출…계약 종료된 위탁업체에 개인정보 남아 있었다 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "abe9d67ff4af26bd",
+      "publisher": "데일리시큐",
+      "title": "[단독] 게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqQWxMYk1TVW9DakFxSDlWVEtraUM2V3lCS3ViZ1BLWTJxNWZzdk9PQkl0eV83dXh3T2o1SVcxMVBlYzdHYVp2TEJpOWlFc1VmS0JmQ2tfN25RSUs1ZU9RWEctUER1MUw3VXk3SA?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "[단독] 게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "7239205ba2986d93",
+      "publisher": "데일리시큐",
+      "title": "서울전차 운영사 위라이드, 홈페이지 침해사고…6개월 전부터 비인가 파일 설치 흔적 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qM09EVXZBLU95OVo5eDlISkpnSWJVakJ0X1FxSkRrVnMzbld2ZXBDLS1ZOWxjbF9NSUhBX3hZa0hNR250QUR2ekNaTE9ENjk4dEl4RTdtYzRTdjAwTVJWVGlvYzhrTnFUcjctMA?oc=5",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "서울전차 운영사 위라이드, 홈페이지 침해사고…6개월 전부터 비인가 파일 설치 흔적 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
     {
       "id": "b635c39abba1972b",
       "publisher": "보안뉴스",
@@ -668,6 +884,40 @@
       "published": "2026-12-27",
       "priority": "기타",
       "excerpt": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "7481fe37551b2da0",
+      "publisher": "데일리시큐",
+      "title": "티맥스티베로·티맥스소프트 개인정보 유출 가능성…관계사 시스템 침해 여파 주목",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210531",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "국내 데이터베이스관리시스템(DBMS) 전문기업 티맥스티베로(TmaxTibero)의 사내 업무시스템 침해사고와 관련해 기업용 소프트웨어 전문기업 티맥스소프트(TmaxSoft)도 개인정보 유출 가능성을 공식 안내한 사실이 확인됐다.27일 데일리시큐가 양사의 공식 홈페이지에 게시된 개인정보 유출 가능성 안내문을 비교한 결과, 사고 발생 시점과 침해 방식, 유출 가능 개인정보 항목이 일치하는 것으로 파악됐다. 양사가 동일한 침해사고의 영향을 받았을 가능성이 제기된다.■ 티맥스티베로 사내 업무시스템 침해…티맥스소프트도 피해 가능성 공지티맥스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d8bbb04b36054fd0",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹, 86만명 개인정보 유출 추정 - 바이라인네트워크",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xckJzeFRmelJaeUMtMUZnTmdkS1pnVTBpSlFSWmIxNzU4VXhtZUZxUlllZFpIbXFqckJUQVBCMWJkeDdWa3BtSUlncHgyN28?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 세관신고 웹 해킹, 86만명 개인정보 유출 추정 바이라인네트워크",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2161d396d5cd275c",
+      "publisher": "데일리시큐",
+      "title": "티맥스티베로·티맥스소프트 개인정보 유출 가능성…관계사 시스템 침해 여파 주목 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfaHNDaFhTb0ZBNE9MQ002ZVJBcXZtN0VhelpxSk1hREM4SUFNX0lYZndwSFV3emtqSGgtdl8xcURJTWV4QzZyenQ3aXNuUHBWaTdvWmViczYzZTZrWlo3b0ZrVVBoVjBJaDNkcg?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "티맥스티베로·티맥스소프트 개인정보 유출 가능성…관계사 시스템 침해 여파 주목 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true

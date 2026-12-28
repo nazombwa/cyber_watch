@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T22:32+09:00",
-    "candidate_count": 2239,
+    "generated_at": "2026-12-28T09:46+09:00",
+    "candidate_count": 2261,
     "counts": {
       "보험업권 검토": 25,
-      "금융권 검토": 291,
+      "금융권 검토": 293,
       "공공기관 검토": 147,
-      "기타 검토": 1776
+      "기타 검토": 1796
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -619,6 +619,41 @@
         }
       ],
       "keyword_evidence": [],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "3b0f70929fa2ffc1",
+      "published": "2026-12-28",
+      "publisher": "구글뉴스 검색",
+      "title": "은행연합회, 대출모집인 5.9만명 개인정보 유출 : 네이버 블로그 - Naver Blog",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelVwMjFxeFhYNzNIZ0RIZUtCNGpxZmtKNUxFcTJYcUpQQ0Y2dWo5c3drNFJNUHRpSWpzVmtVWVlISFhySW5VNDBXRUFMSm1MQUVzR0lwbUItbE9zMlZ0cFJEb25vXzVhMUFuR3pucWhqVXBUbWVYYWdENVBZNExycUdveUM5aHIxYnYyZHJTcw?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "b288591aed440f0f",
+      "published": "2026-12-28",
+      "publisher": "구글뉴스 검색",
+      "title": "[금융권 해킹⑥] '보안투자 꼴찌' 현대차증권, 해킹경고에도 2만명 털려 - 데일리브리프",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNbWV0dmdZU2oxQTZBNFY5bWFCSEpDazVKQnI1MVVQa2xwT19ILXZ3b3lXYzhXVE9DQmZWeVZmMXBiUHE2Rk5lbUtJVFY1b2FDTkl6S1NwSWlHdk1qU2tER0kzVzV5cnM2SkpJd2xn?oc=5",
+      "scope": "금융권 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹"
+      ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
@@ -9507,6 +9542,328 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
+      "candidate_id": "1af4af9510b07d97",
+      "published": "2026-12-28",
+      "publisher": "데일리시큐",
+      "title": "티오리, 병원정보보안협회와 MOU 체결…AI 기반 의료기관 사이버보안 강화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210540",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "랜섬웨어",
+        "개인정보",
+        "사이버 공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "22be79ffd6cf9ad9",
+      "published": "2026-12-28",
+      "publisher": "데일리시큐",
+      "title": "글로벌 커피 거래 플랫폼 티피카, 고객정보 2,101건 유출…계약 종료된 위탁업체에 개인정보 남아 있었다",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210539",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보",
+        "취약점 악용",
+        "고객정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "4deb64f7cca14277",
+      "published": "2026-12-28",
+      "publisher": "데일리시큐",
+      "title": "[단독] 게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210538",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "297cedf8b4aee376",
+      "published": "2026-12-28",
+      "publisher": "데일리시큐",
+      "title": "한국수산회 수산식품 수출지원 플랫폼 침해…28일간 개인정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210537",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "d09739f6a0e3b093",
+      "published": "2026-12-28",
+      "publisher": "데일리시큐",
+      "title": "영화·드라마 소품 렌탈업체 더프롭 해킹…고객정보에 근무자 출근기록·근무표까지 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210536",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보",
+        "고객정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "c2a44b80c90b0d99",
+      "published": "2026-12-28",
+      "publisher": "데일리시큐",
+      "title": "서울전차 운영사 위라이드, 홈페이지 침해사고…6개월 전부터 비인가 파일 설치 흔적",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210535",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "6dfab05e84f82f2b",
+      "published": "2026-12-28",
+      "publisher": "데일리시큐",
+      "title": "블루칩스 기프트코인, 1년 넘게 세 차례 침해…회원 거래내역·매장 비밀키 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210534",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "80c763dc6092bef4",
+      "published": "2026-12-28",
+      "publisher": "데일리시큐",
+      "title": "LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹…개인정보 유출 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210533",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "edb5b6e3d0976cfa",
+      "published": "2026-12-28",
+      "publisher": "구글뉴스 검색",
+      "title": "[2026 유통결산①] 개인정보 유출 도미노… 보안 리스크 현실화 - 브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBRF9MdDdYakU0T095QTVNRXFHb09QMmRPNjdTbTF3TmlwckluQ1hzdUYwRklXM3Q4SEJweDVpa1hSd3dLM25OcUtsTllvRE1SOEhwT1lDcTk1UQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "c8f9bd5d4d132017",
+      "published": "2026-12-28",
+      "publisher": "구글뉴스 검색",
+      "title": "보다폰, 영국 고객 최대 2만5,000명 계좌정보 유출 확인 - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0hoRDQ0aUNqUTlQMHRGd3Z6VDd4QzVnaUhJUGRFTDB4SF9tb283aEhjNjRiRlRxSURZSTNyZnZudVpQUVJjdGJLTkRWOWNMb0lGQWFSajBLNlVrVzVPU3U1ay1TX0tESjl4aFFKdDJLMXUwNTZvMThoQURLSGVNRnBzdWNMaVc0Rl9hRlVMQ3lzN24xYXdKSWdEY1B6dWM1UFpEd3N0U2t4YjlpQlZxakRfRQ?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "deac0c4a7f4962b1",
+      "published": "2026-12-28",
+      "publisher": "데일리시큐",
+      "title": "LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹…개인정보 유출 우려 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uQWJhQzN3T1VlenY0UVNSeV9mbWtuNXdHNW10bVROdE16NmFzRXRlZGljeUtPUVI4NUJGalM2TnB6NGxWQ1dmeHUxVU40MEF6N05sTUVLdkZpcER3Q2lEYVBfLWFGTVdYazFHSw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "3d91ef682cb735ba",
+      "published": "2026-12-28",
+      "publisher": "데일리시큐",
+      "title": "한국수산회 수산식품 수출지원 플랫폼 침해…28일간 개인정보 유출 가능성 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rMjRlTURXcTFJc3VnQnJleENnaXNfUVNaZFZxclNuX25IQU05cThhbGh2bVd6djc0cEZXX0dJMU9kMnBQSmg5WjlENXNRUVlEaXNEXzdEVVhtRE9wMTFsWnNOMFNjeTlqN0UxMg?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "77009a5ab6bd08c4",
+      "published": "2026-12-28",
+      "publisher": "데일리시큐",
+      "title": "영화·드라마 소품 렌탈업체 더프롭 해킹…고객정보에 근무자 출근기록·근무표까지 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yemNpS1JkT1dkV1EwZ2N6M05YQjRQcGZkazFmajAwYnZpQlJ0ak1YRk1qX0lodFNoUTFyMnpaTnF4NE1ab1UwOGFtZHlROXgwaTVrTHk3Yy16YUpMSG52bE1mNHVFZ2FhLXRRcw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "고객정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "a90d5efa8b6e1dea",
+      "published": "2026-12-28",
+      "publisher": "데일리시큐",
+      "title": "블루칩스 기프트코인, 1년 넘게 세 차례 침해…회원 거래내역·매장 비밀키 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QQTZzNW5EdVltdmlXVkE1cWZ0R05KaWNVaUJsVDFIdEdueHpGNDJyNG9uVkFOb3JBdEpINzk5VFM5bmhzQlo4LUliQndfUmJobzZEZkwtNFBfNlpOV0NnVFY2eUY3dndGQU9RbA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "4025aa78fde0b7c5",
+      "published": "2026-12-28",
+      "publisher": "데일리시큐",
+      "title": "글로벌 커피 거래 플랫폼 티피카, 고객정보 2,101건 유출…계약 종료된 위탁업체에 개인정보 남아 있었다 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqaS0tc2Z1V3Ryc2pQSFBicC1IOS1paUpGUjF2ZVg1OEhYSjFNZXQ2ZjBkaWFLUG9yQWNtRk9SRDBCODFEMFppZlNyWHBKcEt1RHVwSHluelpkbHhxb0lGZHZvVk0wV3ZYYW5qMA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보",
+        "고객정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "abe9d67ff4af26bd",
+      "published": "2026-12-28",
+      "publisher": "데일리시큐",
+      "title": "[단독] 게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqQWxMYk1TVW9DakFxSDlWVEtraUM2V3lCS3ViZ1BLWTJxNWZzdk9PQkl0eV83dXh3T2o1SVcxMVBlYzdHYVp2TEJpOWlFc1VmS0JmQ2tfN25RSUs1ZU9RWEctUER1MUw3VXk3SA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "7239205ba2986d93",
+      "published": "2026-12-28",
+      "publisher": "데일리시큐",
+      "title": "서울전차 운영사 위라이드, 홈페이지 침해사고…6개월 전부터 비인가 파일 설치 흔적 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qM09EVXZBLU95OVo5eDlISkpnSWJVakJ0X1FxSkRrVnMzbld2ZXBDLS1ZOWxjbF9NSUhBX3hZa0hNR250QUR2ekNaTE9ENjk4dEl4RTdtYzRTdjAwTVJWVGlvYzhrTnFUcjctMA?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "침해/공격 언급 · 정보유출 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "침해"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
       "candidate_id": "b635c39abba1972b",
       "published": "2026-12-27",
       "publisher": "보안뉴스",
@@ -10365,6 +10722,63 @@
       "keyword_evidence": [
         "해킹",
         "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "7481fe37551b2da0",
+      "published": "2026-12-27",
+      "publisher": "데일리시큐",
+      "title": "티맥스티베로·티맥스소프트 개인정보 유출 가능성…관계사 시스템 침해 여파 주목",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210531",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "d8bbb04b36054fd0",
+      "published": "2026-12-27",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹, 86만명 개인정보 유출 추정 - 바이라인네트워크",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xckJzeFRmelJaeUMtMUZnTmdkS1pnVTBpSlFSWmIxNzU4VXhtZUZxUlllZFpIbXFqckJUQVBCMWJkeDdWa3BtSUlncHgyN28?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "해킹",
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "2161d396d5cd275c",
+      "published": "2026-12-27",
+      "publisher": "데일리시큐",
+      "title": "티맥스티베로·티맥스소프트 개인정보 유출 가능성…관계사 시스템 침해 여파 주목 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfaHNDaFhTb0ZBNE9MQ002ZVJBcXZtN0VhelpxSk1hREM4SUFNX0lYZndwSFV3emtqSGgtdl8xcURJTWV4QzZyenQ3aXNuUHBWaTdvWmViczYzZTZrWlo3b0ZrVVBoVjBJaDNkcg?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "침해",
         "개인정보"
       ],
       "verification": "미검증",
