@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-28T15:24+09:00",
+    "last_attempt": "2026-12-28T18:59+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
     "new_candidates": 21,
@@ -11,22 +11,22 @@
       {
         "source": "https://www.boannews.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 20
+        "matching_articles": 17
       },
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 33
+        "matching_articles": 35
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 38
+        "matching_articles": 36
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 19
+        "matching_articles": 18
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
@@ -36,23 +36,23 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 65
+        "matching_articles": 68
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 18
+        "matching_articles": 19
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 26
+        "matching_articles": 27
       }
     ],
-    "search_last_attempt": "2026-12-28T15:24+09:00",
+    "search_last_attempt": "2026-12-28T18:59+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 9,
+    "search_added": 13,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -586,6 +586,393 @@
       "published": "2026-12-28",
       "priority": "금융관련",
       "excerpt": "한국결제네트웍스 해킹…카드번호·유효기간 포함 거래정보 35만4537건 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "ee558cf9678f30e5",
+      "publisher": "보안뉴스",
+      "title": "이랜드몰 고객 문의용 챗봇 해킹... 고객 개인정보 유출 가능성",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148286",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "이랜드월드 온라인 플랫폼 이랜드몰 내 고객 문의용 챗봇 시스템이 해킹 공격을 당해 개인정보가 유출됐을 가능성이 제기됐다. 28일 이랜드몰에 따르면 지난 24일 오전 회원 개별 번호와 ID 등에 외부 비인가 접근으로 고객 일부 개인정보가 조회됐을 가능성이 제기됐다. 현재 이랜드몰은 고객문의용 챗봇 시스템을 차단하고 보안 조치를 진행하고 있다. 유출 항목, 규모 등은 정확히 파악되지 않았다. 이랜드몰은 고객에게 자사나 공공기관을 사칭해 개인정보나 금융정보, 인증번호를 요구하는 전화나 문자, 이메일에 응하지 말고 출처가 불분명한 링크는",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5427197f162074f1",
+      "publisher": "보안뉴스",
+      "title": "CU 점주·근무자 4만8000명 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148285",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "BGF리테일이 운영하는 편의점 CU의 점주 및 근무자 4만8000여명의 개인정보가 유출됐다. 28일 BGF리테일에 따르면, CU 점포 관리 앱 ‘CU스쿨’ 서버에 외부 침입이 발생, 점주 3만3122명과 점포 근무자 1만5317명, 교육 관리자 30명 등 4만8469명의 개인정보가 유출된 것으로 나타났다. 유출된 정보는 이름과 휴대전화번호, 회원번호, 점포명, 점포 주소 등이다. 일부 근무자는 근무 시작·종료일과 급여액 등도 노출된 것으로 파악됐다. 대부분 마스킹(비식별화)된 데이터이지만, 1690건의 경우 마스킹 처리되지 않은 정",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a7a429646eb0769c",
+      "publisher": "보안뉴스",
+      "title": "성탄절 아침 악용된 입금 처리 버그... 코인베이스, 회사 보유 현금 일부 탈취당해",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148258",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "미국 가상자산 거래소 코인베이스가 성탄절인 25일(현지시각) 플랫폼 버그를 노린 공격에 회사 자금 일부를 탈취당했다. 다만 코인베이스는 버그를 이미 고쳤으며 고객 자금과 회사 운영엔 영향이 없다고 강조했다.코인베이스 고객지원 계정은 엑스(X)에 플랫폼 버그로 회사 현금 소액이 빠져나갔다며 코인베이스 시스템이나 계정 침입은 없었다고 밝혔다. 제프 렁글호퍼(Jeff Lunglhofer) 최고보안책임자(CSO)는 이날 아침 회사가 입금 처리 버그를 탐지했으며, 공격자가 이를 악용해 회사 현금 일부를 빼 갔다고 설명했다.블록체인 연구자 M",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1bd4b9d5ded167d5",
+      "publisher": "보안뉴스",
+      "title": "LG CNS 해킹, 고객사로 번졌다... 투썸플레이스 임직원 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148284",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "LG CNS를 통해 인사시스템을 위탁해 운영하던 투썸플레이스에서 LG CNS의 침해사고로 개인정보가 유출되는 사고가 발생했다. 투썸플레이스는 27일 공지사항을 통해 “당사 인사시스템 위탁 운영사 LG CNS의 지원 서비스(G-CSS)가 외부 불법 접근으로 인해 당사를 포함한 복수 고객사 임직원 개인정보가 유출됐다”며 “당사는 LG CNS로부터 해당 사실을 통보받은 즉시, LG CNS에 경위·피해 범위 소명과 차단 조치를 요구하고, 관계기관 신고 등 추가 피해 방지 조치를 진행하고 있다”고 밝혔다. LG CNS에서 발생한 침해사고가",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "74103d2afb7cf22b",
+      "publisher": "보안뉴스",
+      "title": "트루엔, 지자체 CCTV 원본 영상 활용해 엣지 AI 기술 고도화",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148287",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "AI 영상보안 전문기업 트루엔(대표 안재천)이 지방자치단체 CCTV 원본 영상을 활용해 AI 영상분석 기술 고도화에 나선다.트루엔은 과학기술정보통신부의 ICT 규제샌드박스 실증특례에 따라 추진되는 ‘데이터안심구역을 활용한 지자체 CCTV 원본 데이터 분석·활용’ 사업에 참여한다고 28일 밝혔다. 이번 사업에는 트루엔과 한국지능정보사회진흥원(NIA), 부산진구청, 부산테크노파크, 원데이터기술이 공동 참여한다.그동안 영상보안 기업들은 개인정보 보호 규제로 인해 지자체 CCTV 원본 영상을 AI 학습에 활용하는 데 어려움을 겪어왔다. 특",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7cf33e882419ffef",
+      "publisher": "보안뉴스",
+      "title": "[특별기고] AI 해킹 시대, 시스템이 멈춰도 국민의 일상은 지켜야 한다",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148289",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "어느 날 아침, 은행 앱이 먹통이고 편의점에서는 카드 결제가 되지 않는다고 상상해 보자. 가족에게 연락하려 해도 통신망이 불안정하고, 병원에서는 전산 장애로 진료와 처방이 지연된다. 모바일 신분증과 간편인증마저 멈춰 행정서비스도 이용할 수 없다. AI 해킹 시대에 우리가 대비해야 할 것은 전산시스템의 장애 그 자체만이 아니다. 그 시스템에 의존하는 국민의 일상까지 멈추는 사태다.AI가 공격의 속도와 규모를 키우고 해킹의 진입장벽마저 낮추는 시대에 모든 공격을 막겠다는 목표만으로는 충분하지 않다. 공격을 받더라도 금융·통신·의료 등",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b4b984ee83b4ac66",
+      "publisher": "보안뉴스",
+      "title": "이노티움, 데이터 가치 기반 AI DLP ‘지키온’ 1월 출시",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148283",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "이노티움이 데이터 가치 기반 AI DLP 솔루션을 2027년 1월 1일 정식 출시한다.이노티움은 28일 ‘innoAI ZIKION’(지키온)의 초기 상용화 핵심 기능 개발을 완료했다고 밝혔다. 지키온은 4단계 데이터 자동 등급분류와 자동 태깅, 프롬프트 실시간 검사·민감정보 마스킹, AI 감사 항목을 탑재했다. 생성형 AI 확산으로 파일 업로드 외에 프롬프트 직접 입력에 따른 유출 위험에 대비해 파일 중심 보안을 데이터 가치 기반 체계로 넓혔다.핵심인 4단계 하이브리드 분류는 규칙·기존 분류 엔진과 INC 지능형 분석 엔진, 내부",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "f71e0553403c506d",
+      "publisher": "보안뉴스",
+      "title": "[2027 AI-DLP 솔루션 리포트] 생성형 AI 확산에 맞서는 새로운 방패 ‘AI-DLP’",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148256",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "AI를 사용하는 사람들이 늘면서 AI로 인한 개인정보 침해를 우려하는 사람들도 늘고 있다. 미국 성인의 절반이 AI 챗봇을 사용하고 있으며, 직장인의 53%가 업무에 AI를 사용한다는 설문조사가 있을 만큼 AI 활용도가 늘고 있다. 하지만 그만큼 AI로 인한 개인정보 침해와 기업 기밀유출에 대한 고민도 커지고 있다. 실제로 임직원의 비인가 AI 사용으로 인한 기업 유출 사건은 계속 발생하고 있다. 때문에 기업과 기관의 보안담당자들은 AI의 정보유출에 대한 확실한 대책 마련에 고심하고 있다.파일·경계 넘은 ‘AI-DLP’ 부상...정",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "05b4dc4918cf4683",
+      "publisher": "데일리시큐",
+      "title": "교보증권도 해킹…비로그인 조회 서비스 통해 고객·임직원 992명 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210565",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "국내 증권사를 대상으로 한 해킹 사고가 잇따르는 가운데 교보증권에서도 고객과 임직원 992명의 개인정보가 유출됐다. 홈페이지에서 로그인 없이 이용할 수 있는 조회 서비스를 통해 개인정보가 유출된 것으로 확인됐다.28일 교보증권에 따르면 지난 25일 오전 1시 54분경 외부 인터넷주소(IP)를 통한 반복적인 접속이 발생하면서 홈페이지 비로그인 조회 서비스를 통해 고객과 임직원의 개인정보가 외부로 유출됐다.교보증권은 사고 발생 약 14시간 29분이 지난 당일 오후 4시 23분경 개인정보 유출 사실을 인지했다.◇고객 고유식별번호부터 임직",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d15aa254c09e6c90",
+      "publisher": "데일리시큐",
+      "title": "동원F&B, 고객센터 위탁업체 해킹으로 고객 전화번호 5,168개 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210564",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "동원F&B의 고객센터 상담 시스템을 운영하는 외부 위탁업체가 해킹당해 고객 전화번호 5,168개와 통화 관련 정보가 유출됐다.동원F&B는 28일 공식 홈페이지에 ‘개인정보 유출 사실 안내 및 사과문’을 게시하고 고객센터 상담 시스템 운영업체의 서버 해킹으로 일부 고객의 개인정보가 유출된 사실을 확인했다고 밝혔다. 이번 침해사고가 발생한 업체는 동원F&B의 콜센터 서비스를 대행하는 매트릭스클라우드다. ◇외부 공격자, 녹취 파일 목록 무단 조회동원F&B에 따르면 이번 사고는 지난 12월 25일 오전 11시 36분경 외부 공격자가 위탁업",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "83098693024bb1f1",
+      "publisher": "데일리시큐",
+      "title": "일본 카드사 크레디세존, 내부 시스템 로그 탈취…인증 토큰 등 5,919건 노출 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210563",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "일본 카드사 크레디세존은 시스템 가동 상태를 감시하는 내부 모니터링 시스템에 외부인이 침입해 로그 등 운영 기록을 가져갔다고 12월 27일 밝혔다. 회사가 무단 접근을 확인한 날은 24일이다.회사 조사에 따르면 유출 가능성이 있는 정보에는 서비스·시스템 인증에 쓰이는 토큰 등 5,919건과 세존카드·UC카드 고객 1,562명의 식별번호가 포함됐다. 5,919건은 토큰 등을 집계한 수치여서 고객 식별번호 대상 인원과 합산해 전체 피해자 수를 산정할 수 없다.인증 토큰은 이용자가 로그인한 뒤 서비스가 인증 상태를 확인하는 데 쓰인다.",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "6509108c3786eb99",
+      "publisher": "데일리시큐",
+      "title": "미 올랜도헬스, AI 해킹 도구 ‘아르텍스’ 공격 통제 판단…전자의무기록 복구 계획 공개",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210561",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "미국 플로리다주 의료기관 올랜도헬스(Orlando Health)가 사이버 공격으로 중단한 전자의무기록 시스템 ‘에픽(Epic)’의 복구 계획을 12월 27일(현지시간) 공개했다. 병원은 에픽 기술진과 함께 입원 환자 현황을 시스템에 다시 반영한 뒤 산하 의료시설 한 곳에서 기능과 안정성을 점검하기로 했다.올랜도헬스는 20일 저녁 환자와 직원을 보호하고 공격 확산을 막기 위해 일부 IT 시스템을 차단했다. 24일에는 AI 기반 해킹 도구 ‘아르텍스(ARTEX)’를 이용한 공격에 대응하고 있다고 밝혔다. 병원은 26일까지의 조사 결과를",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "9f29c130735c3e3f",
+      "publisher": "데일리시큐",
+      "title": "일본무역진흥기구 해킹, 6,358개 기업 경영정보 유출…한국 진출 기업 87곳도 조사 참여",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210560",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "일본 정부 산하 무역투자 지원기관인 일본무역진흥기구(JETRO·제트로)가 해외 진출 일본 기업 실태조사를 맡긴 외부 위탁업체의 서버가 해킹당해 2만9,122명의 개인정보와 6,358개 기업의 설문 응답자료가 유출됐다.이번 사고로 기업 담당자의 개인정보를 비롯해 기업별 매출 규모와 공장 주소, 제품명, 경영 현황 등이 담긴 조사자료까지 외부로 유출된 것으로 확인됐다.특히 데일리시큐가 해당 조사보고서를 확인한 결과, 한국에 진출한 일본 기업 87개사도 이번 조사에 참여한 것으로 나타나 국내 사업장과 임직원 정보의 유출 여부에도 관심이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "456a942dcc2479ec",
+      "publisher": "데일리시큐",
+      "title": "플레인비트·성균관대, 디지털 증거인멸 대응 연구 성과…국내외 논문 5편 발표",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210559",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "디지털 포렌식 및 침해사고 대응 전문기업 플레인비트(Plainbit. 대표 김진국)는 자사 위협연구팀과 성균관대학교 연구진이 공동으로 참여하고 있는 ‘디지털 환경에서의 증거인멸행위 증명 및 대응 기술 개발’ 연구사업에서 성균관대 연구진이 2026년 국내외 논문 5편을 발표했다고 밝혔다.이번 연구사업은 과학기술정보통신부 재원으로 정보통신기획평가원(IITP)이 지원하는 정부 연구개발 사업(RS-2024-00398745)이다. 디지털 환경에서 발생하는 증거 삭제와 은닉, 위조, 변조 등의 행위를 탐지하고 이를 입증할 수 있는 기술 개발과",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5106bdaa0a9438fd",
+      "publisher": "데일리시큐",
+      "title": "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210558",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "네이버클라우드의 공공기관용 클라우드 서비스에서 발생한 해킹 사고로 국내 대학에 생성형 인공지능 플랫폼을 공급하는 마인드로직(Mindlogic)도 정보유출 피해를 입은 것으로 확인됐다. 마인드로직은 전국 100여 개 대학에 멀티 대규모 언어모델(Multi-LLM) 기반 AI 서비스를 공급하고 있는 기업으로, 이번 사고가 대학 정보시스템의 공급망 보안 문제로 확대될 가능성이 제기되고 있다.최근 국내 대학에서 해킹과 개인정보 유출 사고가 잇따르는 가운데 대학이 이용하는 외부 솔루션 공급업체뿐 아니라 해당 업체가 사용하는 클라우드 인프라까",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7650dbd87f5136d4",
+      "publisher": "데일리시큐",
+      "title": "마이크로소프트 \"공격자, AI 추론 비용 30달러로 금융기관 25곳 표적 삼았다\"",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210555",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "마이크로소프트가 사이버 공격자와 인공지능(AI) 에이전트 간의 대화 기록을 분석한 결과를 28일 공개했다. 분석에 따르면 공격자들은 AI 에이전트에 공격 작업과 의사결정을 맡기며 적은 비용으로 빠르게 공격을 수행하고 있다.마이크로소프트 보안 리서치와 위협 인텔리전스 팀은 에이전틱 공격 프레임워크(AOF)를 구동하면서 외부에 노출된 공격자 통제 서버 수백 대를 확인했다. 이들 서버의 작업 파일과 설정 정보, AI 에이전트와의 대화 기록을 살핀 결과 네 가지 공통점이 드러났다. 여러 AI 에이전트에 작업과 운영상 의사결정을 위임하고,",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ad46078cdb31d276",
+      "publisher": "데일리시큐",
+      "title": "[단독] 월 2만원 쓰던 구글 클라우드 이용자에 하루 2천만원 이상 청구…구글 “API 키 관리 책임은 고객에게”, 이상 사용 차단·피해 구제 체계 개선 시급",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210553",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "구글 클라우드(Google Cloud)를 이용하던 국내 개인 사용자가 외부에 노출된 제미나이(Gemini) API 키의 제3자 무단 사용으로 약 2,970만원을 청구받고 4개월 넘게 환불 분쟁을 겪고 있는 것으로 파악됐다.특히 구글이 수금 중지를 요청하고 있다고 안내한 지 이틀 만에 1,000만원이 자동결제됐으며, 무단 사용을 검증하기 위한 접속 IP와 API 호출 기록 제공 요청도 거절당했다는 것이 제보자의 주장이다.구글 클라우드는 데일리시큐의 취재에 자사 시스템의 보안 취약점이나 침해로 발생한 사고가 아니며, API 키를 안전하",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d528ca505320d3d6",
+      "publisher": "데일리시큐",
+      "title": "GC녹십자 해킹으로 내부 문서 유출…인크랜섬 “신약 개발·제조 관련 자료 1.72TB 탈취” 주장",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210552",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "국내 주요 제약·바이오 기업인 GC녹십자가 외부 해킹 공격으로 내부 업무 문서가 유출되는 피해를 입었다. 랜섬웨어 조직 '인크랜섬(INC Ransom)'은 GC녹십자의 신약 개발과 의약품 제조·품질관리 관련 자료를 포함해 1.72TB 규모의 데이터를 탈취했다고 주장했다.28일 데일리시큐가 해외 사이버 위협 인텔리전스 플랫폼 브랜디펜스 ATLAS 등을 조사한 결과, 인크랜섬은 GC녹십자의 공식 도메인인 ‘gcbiopharma.com’을 공개하고 총 239만1,157개 파일과 8,252개 폴더를 확보했다고 주장했다.랜섬룩(RansomL",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "517a1b2b3e44c246",
+      "publisher": "구글뉴스 검색",
+      "title": "(설명) 동아일보, \"노동부 소속-산하기관서 4년간 43만명 개인정보 유출\" 기사 등 관련 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZnFpR2lKeEZoWlNGZElJTFhZX3ByVFBFbldQOHE1SkdxdEZlVXNJTDQwbmQ5ZTc1eW92QXotSTRTLTlzaTFrN0RtNURrVk1HQkVYeFRnUmhDWXktY1NndDh4eUlfcWVwSkNveVptMzNvam1SMnNFaFZuRW5LLWtxaEhTT2Z1UWc2VUdjYUhvVQ?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "(설명) 동아일보, \"노동부 소속-산하기관서 4년간 43만명 개인정보 유출\" 기사 등 관련 대한민국 정책브리핑",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0fdf003bef41813c",
+      "publisher": "구글뉴스 검색",
+      "title": "한국 세관신고 웹 해킹... 86만명 이름·여권 유출 - 미주한국일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42UnVERmZpMmNzNDJhVUMxSVhXVFctYW9XTldOaUt2STRzbkhFVmswTDlqbEZ4Q0JDdGFiUFpqcGZBeEhWREFVVDlFMzN3WE4tZXlfN0p3?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "한국 세관신고 웹 해킹... 86만명 이름·여권 유출 미주한국일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4ad4d3165740c6dc",
+      "publisher": "구글뉴스 검색",
+      "title": "[2026 유통총수 경영결산] 정보유출·노동 논란에 신뢰 휘청…쿠팡 김범석, 역주행 성적표 - 스트레이트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhNVNYUFN4MHg5Rk1kbXVVWGh2aTRZUXZERWo1Q0syOENoS2p3N09jWTBrQjlyZ3pnckphOFRQZFJqWnE2Q1ZhWEpmOENNOWdpb3VZeldNWm1aMHZ2VkdzOGZTVk9OQW14NGFPU2RLbHl0RmfSAXdBVV95cUxOVlN1NUVWWERoal9LMEF2bE00YnJOaEZQaXI4bGxOX2tUOVJNVlBNM0JJMFdBRlVxNk9Penk5cmRZNFJ5QWlsUVJhbjJmeWZRZ015Sk0tWS0yNFc1UXRqdGVORUR3OUg2UTVZdGQ5ejJMaEduajFobw?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "[2026 유통총수 경영결산] 정보유출·노동 논란에 신뢰 휘청…쿠팡 김범석, 역주행 성적표 스트레이트뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "dcb198efb9bdc091",
+      "publisher": "보안뉴스",
+      "title": "LG CNS 해킹, 고객사로 번졌다... 투썸플레이스 임직원 개인정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02XzhYcmt0RXpvOFNZQnhHVXlOamJXQ3hnMFdnbHJlaHl4TmFDRHJwN1VEUUoyRXNiRE45SFlGbno1WmROX2Jlamh6SDhlWjFZQW94UWtDSk50eV9IYnFqbTJwemZWSzMwcHNF?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "LG CNS 해킹, 고객사로 번졌다... 투썸플레이스 임직원 개인정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "0270639ffeb323fe",
+      "publisher": "보안뉴스",
+      "title": "[특별기고] AI 해킹 시대, 시스템이 멈춰도 국민의 일상은 지켜야 한다 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uVVYtT3ZicVpMc3hYS2tucXdWSk9BLVVGWnVmczhDcENzOHhHSEk2aGx3WGtERkRqNFE0V1NTMkFKb05QV2F0S3lUdnBDQnQ4eWt3RU5ENVlpS3NyQmdXbml1aHI1NHBtWERz?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "[특별기고] AI 해킹 시대, 시스템이 멈춰도 국민의 일상은 지켜야 한다 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "e69de2c39a854919",
+      "publisher": "보안뉴스",
+      "title": "CU 점주·근무자 4만8000명 개인정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QOWZOMDRBX3J3WHBGMFAyMlVlQl9McXZjMVJRa1FLVS1aMW42dnhycjJPSGs3VEphUi1zdGRPMUVQSHJWcFlidzN5NVZ1Q1NTdmlKeW9oNzh3ZlhrVHZWeTk4ZWtUUXlLUXlv?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "CU 점주·근무자 4만8000명 개인정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "b5d7bc97922d819d",
+      "publisher": "보안뉴스",
+      "title": "성탄절 아침 악용된 입금 처리 버그... 코인베이스, 회사 보유 현금 일부 탈취당해 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VTnhDekJUcktQSXZTY09makpocXJYMzVqVGpZcFJoYUFWOEdhZWJDMUZmYXJYOE5rczU5TnU3aFpjTmZhWWhFRjhrQXVERmo0V1l1dWN2YVhiYnVhY3RuOVduOENQRXd4ZnA4?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "성탄절 아침 악용된 입금 처리 버그... 코인베이스, 회사 보유 현금 일부 탈취당해 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "967383276b04f922",
+      "publisher": "데일리시큐",
+      "title": "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rakNRSDN0ZjMyZjJlaW45ZEdMU1NnY1NLYUExRmpnMkFPb1pJdmoxV0c1OGV0b0sxV3JoNFFlYUtCUURFVG5tTW5nUjcyN09sYkVLQmFOWTlLVW1qWXp5amo3ek1JZzV3a2N5dA?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "4210cad2aab055c1",
+      "publisher": "데일리시큐",
+      "title": "GC녹십자 해킹으로 내부 문서 유출…인크랜섬 “신약 개발·제조 관련 자료 1.72TB 탈취” 주장 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yT3E0alBwM0prdmxzektFSC1JdExHb3JRaGpXaTRia1dyZHFCM3IxVlFtNHVRbnNQeVlwempVZlU1azV0Z3EzRk9hZkNPMHQzelRRZWJBWVA0VWdrZ0tUd19URFF3NFAwVmQzNw?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "GC녹십자 해킹으로 내부 문서 유출…인크랜섬 “신약 개발·제조 관련 자료 1.72TB 탈취” 주장 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "b2615b8b50977bb1",
+      "publisher": "데일리시큐",
+      "title": "일본무역진흥기구 해킹, 6,358개 기업 경영정보 유출…한국 진출 기업 87곳도 조사 참여 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92em5QdDVZcWVwWjhqSURmQktVaDQ0NDE0Q2hjd1hDSFRKMFB0dVVnaE93dEltREtxaDI3Yks4cnNZcV9jZE1aZlkySjFrLVQwT2V6QktVeWM2cnJLOTF2eDRSQ0lGaGNPSVhHUA?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "일본무역진흥기구 해킹, 6,358개 기업 경영정보 유출…한국 진출 기업 87곳도 조사 참여 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "4ac5ca19f8946a59",
+      "publisher": "데일리시큐",
+      "title": "교보증권도 해킹…비로그인 조회 서비스 통해 고객·임직원 992명 개인정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1veEFEWmFZTF9oT29VVWRVT2p0c3JzV0VsOFJXMXhfTU5ZZGM3ZG5wRFZmaEFkYWVXdXY0YlpiNkQwVXNwNlpfRUFFZFJXWTczMExqME5ma1VBRUpOZEpkcDBOa2I2eDNNR1VucA?oc=5",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "교보증권도 해킹…비로그인 조회 서비스 통해 고객·임직원 992명 개인정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "944b32b1fb1d82a6",
+      "publisher": "데일리시큐",
+      "title": "동원F&B, 고객센터 위탁업체 해킹으로 고객 전화번호 5,168개 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81N1dwYUcxQjcyTkh2NGxIQXVpODJ0R2JnSU50Mm95UFN1OU5uUE4zSlBqYXlXaWM1dUNVU3ZydmVvTUVfSzc0ZHFkNUhLTVNBTzVTanR6YnFxVXgtT1FqWlZ4dmVLNW0wUTRNYg?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "동원F&B, 고객센터 위탁업체 해킹으로 고객 전화번호 5,168개 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "c1a468017eee5cdf",
+      "publisher": "데일리시큐",
+      "title": "미 올랜도헬스, AI 해킹 도구 ‘아르텍스’ 공격 통제 판단…전자의무기록 복구 계획 공개 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MU2VJZDJBSW9LVEI0TGJZRDJIaVNTZDFBMDdrcHc4V0lKdGZCYTNrMHRYNEZHZVNWdFlud2dEbGdkQm9PbXctLUJTZk9PLVhtV2VTV1hyZkNUNEdNOVBEdzhoUEdLMlI5cjlheA?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "미 올랜도헬스, AI 해킹 도구 ‘아르텍스’ 공격 통제 판단…전자의무기록 복구 계획 공개 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "a0a969959876c244",
+      "publisher": "데일리시큐",
+      "title": "마이크로소프트 \"공격자, AI 추론 비용 30달러로 금융기관 25곳 표적 삼았다\" - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iRGJVWnRBdXVSQjhwb05OeHZydVJVUUpQZXNPaktIdnlHaUNzX2dLaWxhMFd5RFdmVXlCUGJHa2IxRVFnX1V5SnRLZ2FGcy1LQTJiTjU1LXZZRUJwalFTVFN2akRUXzhxeExTeA?oc=5",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "마이크로소프트 \"공격자, AI 추론 비용 30달러로 금융기관 25곳 표적 삼았다\" 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "d242dab4f599a010",
+      "publisher": "데일리시큐",
+      "title": "일본 카드사 크레디세존, 내부 시스템 로그 탈취…인증 토큰 등 5,919건 노출 우려 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fM1V0SVhuS0hqRUhKaE15czdYV282anEwWnc2ZlVpZi1FbmZoUzVOU1lvaHVHbW0xRXhEVlVxczlDOEpzNThnYXJicXNpMG5ycVpFa24xdUo5Q0dSNEZKaEs5NGFLMS1GOEJDTg?oc=5",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "일본 카드사 크레디세존, 내부 시스템 로그 탈취…인증 토큰 등 5,919건 노출 우려 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "af03de2a6f1b65a1",
+      "publisher": "데일리시큐",
+      "title": "[전문가 칼럼] AI는 공격을 싸게 만들었다...안전한 소프트웨어는 공격을 다시 비싸게 만들 수 있다 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41dTljck5OaHpMSWxvVGY3OW9HYVE1cENjc1dHclB3U3ZLMzhKMmlrMVVYbnp4R2NucDc5eHJBdmRLOGw1VzZ5T2pmM2IyaW1HSkVCdEYxRGxsTzNUYVhwbmtrdUIxLWxYSmVjMQ?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "[전문가 칼럼] AI는 공격을 싸게 만들었다...안전한 소프트웨어는 공격을 다시 비싸게 만들 수 있다 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
