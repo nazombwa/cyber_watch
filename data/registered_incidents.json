@@ -1,7 +1,34 @@
 {
   "version": 16,
-  "built_at": "2026-12-28T09:46:19+09:00",
+  "built_at": "2026-12-28T15:24:40+09:00",
   "incidents": [
+    {
+      "id": "news-026746d35002c246",
+      "name": "교보증권",
+      "group": "finance",
+      "sector": "증권",
+      "disclosed": "2026-12-28",
+      "updated": "2026-12-28",
+      "size": "알 수 없음",
+      "cause": "알 수 없음",
+      "summary": "개인정보 유출 보도 확인. 유출 정보 항목: 이메일, 전화번호. 피해 규모와 경위는 별도 확인 필요.",
+      "status": "상세 미검증 · 기사 일부 사실 확인",
+      "auto_registered": true,
+      "articles": [
+        {
+          "publisher": "보안뉴스",
+          "title": "교보증권, 외부 IP 비정상 접근으로 고객 857명 정보 유출",
+          "date": "2026-12-28",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148280"
+        }
+      ],
+      "impact": "기사에서 언급된 유출 정보 항목: 이메일, 전화번호",
+      "change_at": "2026-12-28T15:24:40+09:00",
+      "change_fields": [
+        "impact",
+        "summary"
+      ]
+    },
     {
       "id": "news-1c1527c2b815b1e0",
       "name": "은행연합회",

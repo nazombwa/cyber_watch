@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-28T09:46+09:00",
+    "last_attempt": "2026-12-28T15:24+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 14,
+    "new_candidates": 21,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -11,22 +11,22 @@
       {
         "source": "https://www.boannews.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 18
+        "matching_articles": 20
       },
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 32
+        "matching_articles": 33
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 45
+        "matching_articles": 38
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 20
+        "matching_articles": 19
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
@@ -36,23 +36,23 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 63
+        "matching_articles": 65
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 31
+        "matching_articles": 18
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 28
+        "matching_articles": 26
       }
     ],
-    "search_last_attempt": "2026-12-28T09:46+09:00",
+    "search_last_attempt": "2026-12-28T15:24+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 8,
+    "search_added": 9,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -269,6 +269,323 @@
       "published": "2026-12-28",
       "priority": "금융관련",
       "excerpt": "서울전차 운영사 위라이드, 홈페이지 침해사고…6개월 전부터 비인가 파일 설치 흔적 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "5325215d0d5e61f7",
+      "publisher": "보안뉴스",
+      "title": "교보증권, 외부 IP 비정상 접근으로 고객 857명 정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148280",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "교보증권 홈페이지 비로그인 웹 서비스에서 고객 857명의 개인(신용)정보가 유출됐다.교보증권은 28일 공지를 통해 지난 25일 외부 IP의 비정상 접근을 인지해 자체 조사를 벌인 결과 유출 사실을 확인했다고 밝혔다. 유출 대상 고객에게는 문자와 이메일로 개별 안내를 마쳤다.유출 항목은 대상자 전원에 공통 포함된 ID와 전화번호다. 일부 고객은 △고객명 △암호화된 고유식별번호 △계좌명 △주소 △이메일 등도 함께 포함된 것으로 파악됐다. 최초 침입 시점과 구체적 취약점 유형, 관계기관 신고 여부는 공지에 명시되지 않았다.교보증권은 유출",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c247be34414ff1dc",
+      "publisher": "보안뉴스",
+      "title": "성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148265",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "뉴질랜드 경찰은 외부 업체가 공급한 시스템이 성탄절 전날인 24일(현지시각) 사이버 공격을 받아 내부 정보 일부가 빠져나간 것으로 보고 있다.경찰은 24일 이 시스템에서 수상한 활동을 탐지했고, 업체와 경찰 사이버보안센터가 시스템을 차단했다고 밝혔다. 매트 윈터(Matt Winter) 경찰 최고정보책임자(CIO)는 이 조치로 공격 확산을 막았으며 경찰 핵심 시스템엔 피해가 없었다고 설명했다. 그는 “초기에 공격을 막은 것으로 판단하지만, 그사이 공격자가 일부 정보를 빼 간 것으로 보인다”고 말했다.윈터 CIO는 시스템 이름을 밝히지",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "734f0fe6faf76445",
+      "publisher": "보안뉴스",
+      "title": "랜섬웨어 인크랜섬, “GC녹십자 내부 문서 1.72TB 탈취” 주장",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148270",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "랜섬웨어 그룹 ‘인크랜섬’(INCRansom)이 1.72TB 규모의 GC녹십자 내부 문서를 탈취했다는 주장이 나왔다. 이들은 공격 성공을 증명하기 위해 제조기록서, 교정성적서 등 GC녹십자 내부 문서로 보이는 파일을 캡처해 업로드했다. 다만 GC녹십자 측은 공격 시도가 있었던 것은 맞지만, 중요 정보의 유출 정황은 확인되지 않았다는 입장이다.28일 취재를 종합하면 인크랜섬은 이날 자신들의 다크웹 유출 전용 사이트(DLS)에 GC녹십자를 피해 기업으로 등록하며 1.72TB에 달하는 내부 문서를 탈취했다고 주장했다. 이들은",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e30aeba20691b341",
+      "publisher": "보안뉴스",
+      "title": "랜섬웨어 옵소프트 “연세대 구성원 361만건 기록 탈취했다” 주장",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148267",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "연세대에서 올해 두 차례의 해킹으로 인한 개인정보 유출사고가 발생한 가운데, 랜섬웨어 그룹의 420GB 내부 데이터 탈취 주장이 나왔다. 28일 취재를 종합하면 랜섬웨어 그룹 ‘옵소프트’(obsoft)는 자신들의 다크웹 유출 전용 사이트(DLS)에 연세대를 피해 기관으로 등록하고 420GB의 데이터 탈취를 주장했다. 이들은 “연세대의 여러 서버를 해킹해 전체 데이터베이스를 확보했다”며 “이 데이터베이스에는 졸업생, 현직 교수 및 직원, 재학 중인 모든 학생 등을 포함해 360만9505건 이상의 기록이 수록돼 있다”고 밝",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ca85b8b883dfd34d",
+      "publisher": "보안뉴스",
+      "title": "국제송금 웹사이트에 외부인 무단 접속... 일본 유초은행, 송금인·수취인 739명 정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148259",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "일본 유초은행(Japan Post Bank)은 국제송금 웹 서비스에 외부인이 무단 접속해 고객 정보가 빠져나갔다고 25일 밝혔다. 현재까지 유출이 확인된 사람은 송금인과 수취인을 합쳐 739명이다. 은행은 침입을 확인한 날 바로 서비스를 멈췄다.유초은행에 따르면 지난 12월 20~21일, 정체불명의 외부인이 ‘유초 국제송금’ 웹사이트 시스템에 무단으로 접속했다. 은행은 24일 이를 발견하고 외부와의 통신을 끊은 뒤 서비스를 일시 중단했다. 은행은 원인과 정확한 피해 범위를 아직 조사하고 있다.유출 인원은 송금인 379명, 수취인 3",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "07c4e7c2dabf7a08",
+      "publisher": "보안뉴스",
+      "title": "AI 에이전트가 개인정보 침해하면?... “개발사·도입사 책임”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148271",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "AI 에이전트가 사람을 대신해 예약·문의·쇼핑 등 과업을 자율적으로 수행하는 과정에서 개인정보를 과다 조회하거나 잘못 전송하는 침해사고가 발생할 경우, 그 책임은 에이전트를 개발·제공하거나 업무에 도입해 활용하는 ‘개인정보처리자’에게 있다.개인정보보호위원회(위원장 송경희)는 28일 ‘에이전틱 AI 개인정보 처리 안내서’를 새롭게 발간하고, ‘AI 프라이버시 리스크 관리모델’을 에이전틱 AI 환경에 맞춰 개정·공개했다고 밝혔다. 이번 제·개정은 올해 2월부터 진행된 AI 프라이버시 민·관 정책협의회(전문가 36명 참여) 논의와 국내외",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1155a3a0211eadf5",
+      "publisher": "보안뉴스",
+      "title": "금융보안원 2027년 조직개편, 침해조사 2팀·모의해킹 부서 승격",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148275",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "금융보안원이 AI 보안 위협에 맞서 2027년 조직개편과 정기 인사를 28일 단행했다.금융보안원은 기존 사이버대응본부를 보안위협대응본부와 금융보안평가본부로 분리해 2개 본부 체제로 확대했다. 보안위협대응본부는 침해사고 조사와 보안관제, 원내 정보보호, ISMS-P 인증을 맡는다. 신설 금융보안평가본부는 취약점 분석·평가와 모의해킹, AI 기반 소스코드 점검, 보안성 검토, 개인정보 상시평가를 전담한다.금융권 침해사고 급증에 맞춰 침해사고조사팀은 침해사고조사분석1·2팀으로 늘렸다. 모의해킹 조직인 ‘RED IRIS실’은 ‘RED IR",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c0d599ae69739d95",
+      "publisher": "보안뉴스",
+      "title": "세이퍼존, 기존 DLP에 ‘AI DLP’ 기본 탑재해 무상 제공",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148272",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "세이퍼존이 기존 내부정보 유출 방지(DLP)에 AI 보안 기능을 무상 탑재한다고 밝혔다.기존·신규 고객사는 별도 라이선스 비용 없이 매체·인터넷 통제 환경에서 ‘생성형 AI 정보유출방지’(AI DLP)를 통합 운영한다. 업데이트 기능은 생성형 AI 서비스별 접근·사용 제어와 프롬프트 내 민감정보·개인정보 탐지·차단을 지원한다. 파일 업로드 통제와 이력 감사 기능도 기존 DLP 환경에서 바로 가동한다.이 같은 기본 탑재는 기업·금융·공공기관의 생성형 AI 업무 활용이 늘면서 커진 보안 공백에 대응한 조치다. 특히 파일 업로드로 소스코",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e97be448c706b39d",
+      "publisher": "데일리시큐",
+      "title": "한국결제네트웍스 해킹…카드번호·유효기간 포함 거래정보 35만4537건 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210544",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "한국결제네트웍스(KPN)의 가맹점 중계 시스템인 스마트RPA가 외부 해킹 공격을 받아 카드번호와 유효기간을 포함한 거래정보 35만4537건이 유출된 것으로 확인됐다.한국결제네트웍스는 지난 21일 공식 홈페이지에 ‘스마트RPA 시스템 침해 및 개인정보 유출 사고 안내’라는 제목의 공지를 게시하고 일부 개인정보 및 개인신용정보가 유출됐다고 밝혔다.한국결제네트웍스는 가맹점과 금융기관 등을 연결하는 결제 관련 서비스를 제공하는 기업이다. 이번 사고는 가맹점 거래정보를 처리하는 중계 시스템에서 발생했다는 점에서 주목된다.■ 약 35시간 동안",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d72f6e64088810ee",
+      "publisher": "데일리시큐",
+      "title": "금융보안원, 침해사고 조사 2개 팀으로 확대…금융권 위협 대응·보안평가 분리",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210543",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "금융보안원(원장 박상원)이 2027년 조직개편을 통해 기존 사이버대응본부를 보안위협대응본부와 금융보안평가본부로 나눈다. 금융권 침해사고를 탐지·조사하는 기능과 금융회사의 시스템에서 취약점을 찾아 점검하는 기능을 각각 별도 본부가 맡는다. 인공지능(AI)을 악용한 공격과 금융권 침해사고 증가에 대응하기 위한 조치다.보안위협대응본부는 침해사고 조사와 보안관제를 담당한다. 기존 침해사고조사팀은 침해사고조사분석1팀과 2팀으로 확대한다. 새로 만드는 위협선제대응팀은 금융회사의 시스템 가운데 외부 공격에 노출된 자산을 파악하는 공격표면관리(A",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "debb63e959bce08c",
+      "publisher": "구글뉴스 검색",
+      "title": "CU, 잇단 개인정보 유출…이번엔 점주·근무자 4.8만명 피해 - 신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ydUNaaU1XMnZWa0swd2lUS3VTSjFpV0p2eHRpVHVnU3RWQndfcF81eTdBT3cyY2dzSVVLWmZ0X25Bb1F1TW5sdG9FeUVYTDNoVEVDdGFReWlkRl9tSUdHSVZxUzJoLVVMMVlxWDNaNTI?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "CU, 잇단 개인정보 유출…이번엔 점주·근무자 4.8만명 피해 신아일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "5b42680e51c802be",
+      "publisher": "구글뉴스 검색",
+      "title": "노동부 산하기관 개인정보 '43만명분 유출' 관리 엉망 - 세이프타임즈",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3djcxNEVpbDZWVy1YXzNBZmNDX2VkR3hoTE50emZibEJ0WDdxWGhrYzdzc3U5Z3lvRVg5bVd3OUZ0S3BfWFpsSzJzeVNpVXBrYndtd01LbW1zSTZNa0VQNk1tTE90Sjk2dXFLamtya9IBc0FVX3lxTE1fNzRaVDVSaGY2U2RqSjNxSGsydWNoX01lNmh3NWtHeVpwcVVSaHBTcUxTRFdsS1F6QVQzNDZYRURDc3A4UE1LelQ1QXVIWTlxU1l3c1dFVUNYa0tNenhGN29iUmNwV29oVmVKaEpvaUcwc3c?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "노동부 산하기관 개인정보 '43만명분 유출' 관리 엉망 세이프타임즈",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "508879da2a6daa10",
+      "publisher": "구글뉴스 검색",
+      "title": "CU, 가맹점주·근무자 4.8만명 개인정보 유출… 이 달들어 두 번째 정보 유출 - 브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mSFUzWE5hQndWS2l3NjdlOHBBRUE1RGlUZkZIWENMYzc5Zks0bHRLREhEVEE5d3g1bXcyQlBVNmZxaURUdklwd0FQVHhmQ0tsMHZRNmVUdjBhQQ?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "CU, 가맹점주·근무자 4.8만명 개인정보 유출… 이 달들어 두 번째 정보 유출 브릿지경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0e190af7f6d0ea88",
+      "publisher": "구글뉴스 검색",
+      "title": "`CU 스쿨` 4.8만명 개인정보 유출…BGF리테일 \"전사 보안 정책 재검토\" - 디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mSkhfZkJwckVQX24xalVCVGQxanVfR3pLa0Y3WlJ5bmtYYmVfQ0RQY0VXenl5Q0RnRFpkYkRQVm9YVzIyQzNwaEEtSGJUaGVXdGRPeWRVUW16aHlzSzgzYnZLY1U?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "`CU 스쿨` 4.8만명 개인정보 유출…BGF리테일 \"전사 보안 정책 재검토\" 디지털데일리",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c96c0af876d4a402",
+      "publisher": "구글뉴스 검색",
+      "title": "CU 점주·근무자 약 5만명 개인정보 유출…이달 들어 두 번째 - 금융소비자뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MUWUwam9FbHBNUDBpLW5xRkU2VzZZMDl0Y2dRTmltMjJmbFp4YmJzUWpWdWtmaC1lZVNXTzdjOHVNM3RDMzRmR1Zub0NCQnlFenhIclZDV2gxQWN5M2hwVGExOHdQSUNJSUE?oc=5",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "CU 점주·근무자 약 5만명 개인정보 유출…이달 들어 두 번째 금융소비자뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b2cfadf1b49769ec",
+      "publisher": "구글뉴스 검색",
+      "title": "과자업계도 예외 없이 털려...오리온, 주민번호 등 개인정보 2440건 유출 - 뉴스워커",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Fb2RXYnluZHZ0UnhGZnNXLVViVUlxRFExRnJXODRUNFVLSFBwRnBkdTJoUS1fQUpCYU51NldfbkQyUVNNT0hmbG1DZGMtLWZ0d3ZGZnhNeWNPYjRCbjBXamxCV0pjd3dRdGZfenhwd07SAXRBVV95cUxQRGE1NGtYRG1nT0htTDRIdy1OSlp2Qkwtd3ZzYkRDYW5RQzNJVzRCQ0tFWkpOaGF4eGY2dWNrbXNCTC1abVVKMTNjS0lhdXZMdWZxZ01fSGhpQzlMaWphT0U1MkNOckQwaEd0U0VQb0pzM1RfYw?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "과자업계도 예외 없이 털려...오리온, 주민번호 등 개인정보 2440건 유출 뉴스워커",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "47ad6b03a1994533",
+      "publisher": "구글뉴스 검색",
+      "title": "성탄 연휴 AI 해킹 잇따라…관세청·일본 디지털청 유출 비상 - AMEET MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85dFFza1ZmSHV4Rjh2Z2NGNmE4S3BsTWxhUkN1elRUMVQzb0NRRi01TWhhZkg5cktfYVpTZzZDTXM2aXlZR1daalVUV09hcTJ3NHRpLTFYb2lqRldKUW91aElWclVXSnVIaEJTTHR3QXhnOVc4S2gw?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "성탄 연휴 AI 해킹 잇따라…관세청·일본 디지털청 유출 비상 AMEET MEDIA",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "58c0eafb4ec39221",
+      "publisher": "구글뉴스 검색",
+      "title": "日, 30만명 개인정보 유출 우려… 다카이치 “양자내성암호 전환 시급” - 헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NUzRrQWRtOVptOWV0RXBmNTNsSTYxd3o5bkV5b1JfSm5pUGxDT08zN0FKMXM0TllOX1pBNFFBOWRsQVlKb0xEdVlETllpaWNrRlBPY09B?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "日, 30만명 개인정보 유출 우려… 다카이치 “양자내성암호 전환 시급” 헤럴드경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "68a048bec1ac3266",
+      "publisher": "구글뉴스 검색",
+      "title": "‘고객 정보 유출’ CU, 이번엔 점주·알바 4.8만명 털렸다... BGF 보안사고 올해만 세 번째 - 인사이트",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53UE5lUHRXdkdvejFvZU5HOTRVTHZONHBseVlBRVJiZThadTZLc2JoYWJYSm1MVGszX19SRTlMODZQRXpYdTVuSWxrUC16QQ?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "‘고객 정보 유출’ CU, 이번엔 점주·알바 4.8만명 털렸다... BGF 보안사고 올해만 세 번째 인사이트",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e7def1e4d0676dfd",
+      "publisher": "보안뉴스",
+      "title": "랜섬웨어 옵소프트 “연세대 구성원 361만건 기록 탈취했다” 주장 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HamEwajVVTGpPM3hZaHdvLU12eDE5dW9hc2ptTkhORkZHeWp4LXFzZUxuZlBiRFdLSmJVcEM5dXZ5ZWZ6YXp3VTNrT1d0cE9ad05ld1BDb0V6REdxQUFzUlBCVUVPOGEtV2c4?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "랜섬웨어 옵소프트 “연세대 구성원 361만건 기록 탈취했다” 주장 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "1e72df13cbe4701c",
+      "publisher": "보안뉴스",
+      "title": "랜섬웨어 인크랜섬, “GC녹십자 내부 문서 1.72TB 탈취” 주장 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4QkVVYV9Ldk5OUUNmOVNubUpBOWNVNnhqaUFaZWFEUWcxczE2QTk2U0pVWVprRGYzaUQ2ZnRHbkVyeUk5VUp3eUtrdF9DY2NqZzFURlhFYTZzYkZFYVFodEJMX2tZSmpTSS1v?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "랜섬웨어 인크랜섬, “GC녹십자 내부 문서 1.72TB 탈취” 주장 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "d6792e20657cba2a",
+      "publisher": "보안뉴스",
+      "title": "금융보안원 2027년 조직개편, 침해조사 2팀·모의해킹 부서 승격 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZ08wWEUzeXNrNWpyZENfZ0Rfc2JfQ2dQdjNkTHBVMnN3Tnk2bFQwUFkxa2djZGFES2toZTRVWlFlN2ZPdmpBXzNzRHlLR0R2a1hrM1B3NVFFUGloUUhlYXlnbk9wRmRrMFI0?oc=5",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "금융보안원 2027년 조직개편, 침해조사 2팀·모의해킹 부서 승격 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "1f8c2cca746880c9",
+      "publisher": "보안뉴스",
+      "title": "AI 에이전트가 개인정보 침해하면?... “개발사·도입사 책임” - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GN0wzUmhESjh6czJnN2pWaU9CVGRhTXA5cU9tVm96NVUxZkMybl9tXzd5dmpLaXZQbGxqaU1IOFhURlYxS0xHTFpneTdGbXNUZDhod0tyVEM3ME9lbFQ0clBzUjNOMHZmTDVr?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "AI 에이전트가 개인정보 침해하면?... “개발사·도입사 책임” 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "be15696ff2e768dd",
+      "publisher": "보안뉴스",
+      "title": "성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zZlo3WFFEalpEWmZ0eWZERWdGcWp3a2JvQU9IQ0t3cU0yUkdQTlkwbW80U29zcC1YNTZ5Q0MwQzJrTFNpZDlxcDJMTVlLZm1qZ01yNHdMMmJPNzVhcFhoZE5UalM5Qk5QeTBN?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "64dac089585ffd03",
+      "publisher": "보안뉴스",
+      "title": "교보증권, 외부 IP 비정상 접근으로 고객 857명 정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CQXh3NXFFOFZCQndrV29YZVRGU2R6NVBzcDc1aWJlQUVsMEZjWk5rSXVuamd0R1dGQVlaQ3pkRk51X09SX2tqbUVxaDh6ck1FVVZmTnFuQjF6SG1WYWZlVHYzSHdNT0FvOHZz?oc=5",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "교보증권, 외부 IP 비정상 접근으로 고객 857명 정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "220eca63a4094a7f",
+      "publisher": "보안뉴스",
+      "title": "국제송금 웹사이트에 외부인 무단 접속... 일본 유초은행, 송금인·수취인 739명 정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DZ2NzRzlETDE3d2tlR1otajA3UktmYXhMRnBLMnJ2MG9Jcjgtc1pyN0RGZkV6MDVWLU1QRUYzenN2Sl9jU0pScWh1cGhpN2ptcWFRVFNHUF9Jd215dWJmS2Q0V2R6Qkw3RlZB?oc=5",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "국제송금 웹사이트에 외부인 무단 접속... 일본 유초은행, 송금인·수취인 739명 정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "5f85e0dec9398c65",
+      "publisher": "데일리시큐",
+      "title": "금융보안원, 침해사고 조사 2개 팀으로 확대…금융권 위협 대응·보안평가 분리 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xOUM4UHNscnFvNV8xdGN1UU5fMlp5MEFWcjBHLXAyWURMTk95Rmk1M01sSDdDQXptTlhCaFpscnhTY29teUJvbk5qQTREZ2p5TVpvLUc3eEVrTmdCV0oyMkxBcC1fN05haGVxRg?oc=5",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "금융보안원, 침해사고 조사 2개 팀으로 확대…금융권 위협 대응·보안평가 분리 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "56b9e23cb571eab5",
+      "publisher": "데일리시큐",
+      "title": "한국결제네트웍스 해킹…카드번호·유효기간 포함 거래정보 35만4537건 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HUHlCemtSbThHdnJBN3dGVmpqdFptQWRkR0xSNV9EMHJtTFV4bzZmRHZPeTNGc0U4NjhyWFV2VmRGdFFFbTk3Y0VXMjZMQ2x2V1QtSUJ6QUVTRDdBYVFqamRYeEU1Zk05S25ZQw?oc=5",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "한국결제네트웍스 해킹…카드번호·유효기간 포함 거래정보 35만4537건 유출 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -921,6 +1238,28 @@
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
+    },
+    {
+      "id": "72a5496c1ec685ff",
+      "publisher": "구글뉴스 검색",
+      "title": "야지오 데이터 유출 사고… 2,650만명 건강정보 노출 가능성 - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUhta3F3MFJTTkZEMzA0ZjVFdTZWX1p3YmZlMWpMckxqcnJYUGprTlJHTHgyOFllOGdUbkEyemlUN1o5b2x6MWt2aXp2TzZHR3hVLUZObmdiWXBqLUhURURqbkd1TVFIQ2xqODFIVkNHM3Y0M2tHekdYcDFNMlRMTlVSR1UzdEQwcl9FVzRtckMzem8zOW5VdzM5S3VaN0VUaEdVTWFnUlFKRW8xbk9OdVU2dw?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "야지오 데이터 유출 사고… 2,650만명 건강정보 노출 가능성 CEO Economy",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0e4527b7fdefcb6a",
+      "publisher": "구글뉴스 검색",
+      "title": "[AI시대 보안 비상]③ 개인정보 유출 대처법… 과징금부터 차단 5단계까지 - 뉴스클레임",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtdXpybGlHbmVPNUg5NjVXLWw1U2RldGtUTXBqcVBVNXVMSnpES1BTdUZrdFpVbkxrd1RtZ2hiRUxDa3pObzFaOUNmYkpWLXBoZnVHaVhoa1N1VTN4WFMzYVp1cExuel9CNEh0akpBbVHSAXRBVV95cUxNWjh6d29sT3VLT3c4MzNFVURBcTl2UXY2T0MzaEgwNGRNOE1scWp4RS1nb3lTdmY0RXR6RzR6TkltVVdmdlhyb3YzWTNvMDlsemk2VTBXSXliWXAwM0E0Wno0dmpPdmdKOTZUc3c4T3hFSUlNQw?oc=5",
+      "published": "2026-12-27",
+      "priority": "기타",
+      "excerpt": "[AI시대 보안 비상]③ 개인정보 유출 대처법… 과징금부터 차단 5단계까지 뉴스클레임",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
     },
     {
       "id": "3221871caa7d266f",
