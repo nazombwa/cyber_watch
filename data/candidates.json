@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-29T12:11+09:00",
+    "last_attempt": "2026-12-29T16:02+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 31,
+    "new_candidates": 15,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -16,7 +16,7 @@
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 34
+        "matching_articles": 32
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
@@ -31,12 +31,12 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 100
+        "matching_articles": 99
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 65
+        "matching_articles": 64
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
@@ -49,10 +49,10 @@
         "matching_articles": 16
       }
     ],
-    "search_last_attempt": "2026-12-29T12:11+09:00",
+    "search_last_attempt": "2026-12-29T16:02+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 16,
+    "search_added": 10,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -328,6 +328,291 @@
       "published": "2026-12-29",
       "priority": "금융관련",
       "excerpt": "금융보안원, 금융권 AI 서비스 23개 보안 점검…AI 에이전트 공격 대응 강화 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "95900bb0a7f4c503",
+      "publisher": "보안뉴스",
+      "title": "학술연구정보서비스, 회원 정보·소셜 로그인 정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148324",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "한국교육학술정보원이 운영하는 학술연구정보서비스(RISS)가 홈페이지 악성코드 삽입 공격으로 회원 정보 및 소셜 로그인 정보가 유출됐다. RISS는 29일 공지사항을 통해 “26일 오후 7시38분 교육부 사이버안전센터에서 침해사고를 탐지, 사고 원인 및 피해 범위에 대한 조사 과정에서 27일 오전 1시 개인정보 유출 사실을 최초로 인지했다”며 “외부 공격자가 홈페이지에 악성코드를 삽입해 회원정보와 소셜로그인정보를 유출한 것으로 확인됐다”고 밝혔다.유출 항목은 △이름 △영문이름 △ID △일방향 암호화된 비밀번호 △주소 △핸드폰번호 △이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "59d0e57ee0de24ce",
+      "publisher": "보안뉴스",
+      "title": "매트릭스클라우드 해킹, 오뚜기로 번졌다... 고객 개인정보 1621건 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148320",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "콜센터 솔루션 운영사 매트릭스클라우드 침해 사고 여파가 오뚜기로 번졌다. 오뚜기에서 개인정보 1621건이 유출됐다.오뚜기는 매트릭스클라우드 서버 해킹으로 25일 오뚜기 1023건, 오뚜기라면 598건 등 총 1621건의 개인정보가 유출됐다고 29일 밝혔다. 유출된 개인정보는 전화번호와 통화 식별번호, 통화 날짜 등 3개 항목이다. 고객 이름과 주소, 상담 내용, 통화 녹음 음성 등은 유출되지 않은 것으로 확인됐다.앞서 매트릭스클라우드는 29일 공지사항을 통해 “당사 서버에 대한 외부 침입으로 일부 고객사에 전화 상담을 이용한 고객의",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "eb57279d0c64e7d0",
+      "publisher": "보안뉴스",
+      "title": "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148318",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "의료인 커뮤니티 플랫폼 ‘메디스태프’에서 외부 공격에 의한 개인정보 유출 사고가 발생했다. 메디스태프는 25일 공지사항을 통해 “23일 외부 공격자가 시스템 취약점을 이용해 일부 회원 계정에 접근해 정보를 조회했다”며 “12월 24일 오전 4시 23분부터 7시 43분까지 회원 정보를 대량으로 조회한 것으로 파악됐다”고 밝혔다.메디스태프는 같은 날 오전 5시 13분 이상 징후를 포착했으며, 오전 7시 44분경 앱 서버를 중지했다. 이후 조사 과정에서 개인정보 유출 사실이 확인됐다.유출이 확인된 항목은 △암호화된 이름(6만4984명)",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "2a567e4fbe79cfc4",
+      "publisher": "보안뉴스",
+      "title": "토스증권 개인정보 유출... 업무 대금 지급 대상자 명단 노출 탓",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148316",
+      "published": "2026-12-29",
+      "priority": "금융관련",
+      "excerpt": "토스증권에서 거래처 개인정보가 유출됐다. 업무상 대금 지급 대상자 명단 관리 시스템이 외부와 연결되면서 이 명단에 포함된 개인정보를 비인가자가 조회, 유출한 것으로 확인됐다. 29일 토스증권 공지에 따르면, 외부에 설문을 공개하는 과정에서 급여와 대금 등 업무상 지급할 금액을 정산하기 위해 관리하는 지급 대상자 명단을 조회하는 기능이 잘못 연결됐고, 외부에서 명단을 조회할 수 있는 상태가 되면서 이번 사고가 발생한 것으로 파악됐다.17일 외부 비정상적 접근 및 정보조회가 발생했고 26일 이를 차단하기까지 외부 IP에서 반복적으로 명",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0901ed5918b29ff7",
+      "publisher": "보안뉴스",
+      "title": "의협, 홈페이지 해킹에 협회원 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148314",
+      "published": "2026-12-29",
+      "priority": "금융관련",
+      "excerpt": "대한의사협회에서 해킹 공격으로 인해 개인정보가 유출되는 사고가 발생했다. 협회는 29일 공지사항을 통해 “해커가 협회 홈페이지에 24일 침입해 회원정보를 유출한 사실을 확인했다”며 “협회는 27일 구축업체의 연락으로 유출 사실을 인지했다”고 공지했다. 유출 항목은 △성명 △면허번호 △성별 △생년월일 △휴대전화 △자택전화 △이메일 △자택주소 △면허 취득일 △전문 과목 △출신 의대 △신고 상태 △소속 의사회 △근무 정보 △입회비 내역 △징계 여부 △개인정보 동의 여부 △의협신문 구독번호 △발송처 등이다. 협회는 해킹 사고 인지 진후 공",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "96ba383eefa4f562",
+      "publisher": "보안뉴스",
+      "title": "‘네이처’도 접속 불가... 스프링거네이처, 공격 탐지 나흘 지나도 학술지 접속 차질",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148303",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "학술 출판사 스프링거네이처가 사이버 공격을 받아 이 회사 플랫폼에 올라 있는 방대한 과학 연구 자료를 볼 수 없게 됐다. 성탄절 전날인 24일(현지시각) 공격을 탐지한 지 나흘이 지났지만 접속이 언제 정상으로 돌아올지는 알 수 없다.스프링거네이처는 27일 보도자료를 내 사고 사실을 알렸다. 회사는 침입 사실을 알자마자 “데이터를 보호하려고 즉각 조치했다”며 여러 시스템과 플랫폼을 선제적으로 닫았다고 밝혔다. 회사는 외부 사이버 보안 전문가를 불러 조사하고 있으며 연구 기록에 피해가 있었다는 증거는 없다고 설명했다.스프링거네이처는 과",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "52f0c8581ddabbe5",
+      "publisher": "보안뉴스",
+      "title": "임시 작업 공간 속 코드 노출됐을 수도... 미스트랄AI, ‘바이브’ 샌드박스 침해 공개",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148304",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "프랑스 AI 기업 미스트랄AI가 코딩·업무 도구 ‘바이브(Vibe)’의 클라우드 작업 공간 일부가 침해됐다고 공개했다. 고객의 소스코드와 파일, AI 세션 기록이 노출됐을 수 있다. 미스트랄은 24일(현지시각)부터 피해 고객에게 사고를 알리기 시작했고, 27일 사고 사실을 인정했다.침해된 곳은 바이브가 쓰는 클라우드 샌드박스다. 샌드박스는 작업할 때 잠시 만들어 쓰는 격리된 작업 공간이다. 정체가 밝혀지지 않은 공격자가 이 가운데 회사 표현으로 ‘제한된 수’의 샌드박스에 무단 접근했다. 피해 샌드박스는 11월 3~4일 만들어져 공격",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "97113ae8cb43ad5d",
+      "publisher": "보안뉴스",
+      "title": "미국 와이오밍 주지사, 주 정부 겨냥 사이버 공격에 비상사태 선포",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148305",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "마크 고든 미국 와이오밍 주지사가 28일(현지시각) 주 정부 웹 서버와 시스템을 겨냥한 잇단 사이버 공격에 비상사태를 선포했다. 행정명령은 12월 8일께부터 25일께까지 공격 4건이 있었다고 기록했다. 주지사실은 이번 선포로 주 정부 부처인 기업기술서비스부(ETS)가 주 방위군 등의 지원을 받아 대응 작업을 이어 갈 수 있다고 설명했다.행정명령에 따르면 12월 8일께 주 재무 시스템 공급업체 CGI가 데이터센터에서 수상한 활동이 나타나자 시스템을 닫으면서 주 재무 시스템과 관련 업무가 차질을 빚었다. 주 당국은 9일께 크라우드스트라",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1012d5d118c7e3fa",
+      "publisher": "보안뉴스",
+      "title": "라온시큐리티, ‘핵스피언’으로 재출발... 인스피언, 공격·방어 결합",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148326",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "인스피언이 인수 자회사 라온시큐리티의 사명을 ‘핵스피언’으로 바꾸고 공격자 관점 보안 사업을 본격화한다.인스피언은 모의해킹 자회사 라온시큐리티가 사명을 ‘핵스피언’(HAXPIEN)으로 변경하고 공격자 관점 보안(오펜시브 시큐리티)에 나선다고 28일 밝혔다. 지난 11월 지분 80% 인수 계약을 맺은 지 한 달여 만의 새 출발이다. 신동하 인스피언 솔루션1사업본부장이 핵스피언 대표를 겸직해 양사 기술 연계와 공동 사업 발굴을 이끈다.핵심 사업 축은 인스피언의 통합보안관리 솔루션 ‘BizInsider SIEM’과 모의해킹 기술의 결합이",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "6b4b24ffee21e486",
+      "publisher": "보안뉴스",
+      "title": "과기정통부, 클라우드사 보안점검책 긴급마련... CSP들과 간담회",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148319",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "과학기술정보통신부(부총리 겸 장관 배경훈)는 최근 국내 클라우드 서비스 제공기업(CSP)의 침해사고가 지속됨에 따라, CSP 보안점검 계획을 긴급 마련했다.과기정통부는 29일 오후 서울 양재 타임스페이스에서 ‘클라우드 서비스 제공기업(CSP) 보안 간담회’를 개최했다. 이번 간담회는 과기정통부 정보보호네트워크정책실장 주재로 열렸으며, 한국인터넷진흥원(KISA) 및 국내 주요 CSP 정보보호최고책임자(CISO) 등 15여 명이 참석했다.최근 국내 클라우드 서비스에서 침해사고와 정보 유출이 지속적으로 발생하면서 클라우드 보안 전반에 대",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "0e8e87359702a147",
+      "publisher": "보안뉴스",
+      "title": "사이버차르 속도... “국가안보실 중심 사이버 보안 전담기구 구성 중”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148315",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "류제명 과학기술정보통신부 제2차관이 “국가안보실을 중심으로 사이버 보안 전담기구 구성 작업이 진행 중”이라고 밝혔다.류 차관은 29일 국회 과학기술정보방송통신위원회 전체회의에서 진행된 ‘개인정보 유출 등 대규모 사이버 침해사고 관련 현안보고’에 출석해 이같이 답변했다.이 날 회의에서 류 차관은 최근 잇따른 사이버 침해사고들에 대한 범정부 대응체계 개편 상황에 대해 밝혔다. 특히 정부가 침해 사고 대응을 위한 ‘사이버차르’ 구성을 논의해 온 가운데 류 차관이 사이버 보안 전담기구에 대해 언급해 눈길을 끌었다.사이버차르는 부처와 기관별",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "31a198ecd309f2a2",
+      "publisher": "보안뉴스",
+      "title": "“묻기 전 스스로 생각하고, 개인정보 입력 금지”... 학교 생성형 AI 활용 기준 나와",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148311",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "학생은 AI에게 묻기전에 먼저 생각하고, 본인이나 친구의 이름·생일·주소 같은 개인정보는 입력하지 않는다. 교사는 학생의 핵심수행을 AI가 대신하지 않도록 수행평가 단계와 범위를 구분하도록 한다. 유출이나 오류·편향·환각 등 문제 발생 시 즉시 사용을 멈추고 교사·보호자에게 도움을 요청한다.이 같은 내용이 학교 현장의 생성형 AI 활용 기준으로 제시됐다.과학기술정보통신부(부총리 겸 장관 배경훈)와 교육부(장관 직무대행 최은옥)는 30일 ‘학교에서의 안전한 생성형 AI 활용 가이드’를 배포한다. 최근 학교에서도 생성형 AI 활용이 확",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "9f5c64b42846e5de",
+      "publisher": "구글뉴스 검색",
+      "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정 - Korea Times Chicago",
+      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPTkwtQUNXNlNlbGVvSDJjWF9vUVpVelRVTXpnYXJaS3FJbXRtRm1nSm9FSlhyWmpCYndVZTdlenltTDc1dDNQeFBQLU1JV2gwamRTYUVpRlhfMlJoaWZzbjB3QkpVNW1RSXRMR0V0N3ppT0NMQmxoaDBaUzVMZ3c2WG5nOHRmRUc5NWdpemFDa3NrZU1HYTYtSUtwWlhvbG5KYXFweWZyeW0tN3paLVkzTm5mT0JxUzlLU2pGTVZRTXVfU3cxdURHZlQ4TlhCY19jdDJNcGVMVDVINlYyTFctdzhkMU9kQnQtdU5RQ0ppTlk3WFdycDg0SV9xZkh6TDFzdkJDaUs4UktzeWRGY1d6UkppWWNsRzRTMk5KZW5JMUZCeko3cFRqbVBRSDlZN2RjTk9EdTlzT3lOZmdRcm1TTGlXOWdHVXR4dlgxNjBadzMwTzMwOUJXU1p0ekNYT3EzOXFmd3AwMEtrOEVCVEp4YzQ0Z3VCNUJLS2RzN1FIN3E?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정 Korea Times Chicago",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c7ab3c7cfa70e97d",
+      "publisher": "구글뉴스 검색",
+      "title": "GS그룹, 파르나스호텔 이어 GS리테일까지 개인정보 유출 잇따라...'이번엔 고객 아닌 점주' - 데일리팝",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94TzRRUmFiT0VlZlRxUllseDRQNl9CV2U4NUZGQmxjWC0tazN3THhVZ0Eya2FXYjUtejRaejNiYmFqeVh4am5hcUFrc21KMXhTbzlkcHM5RUNLTklKTG50c0h6cGRmYy12?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "GS그룹, 파르나스호텔 이어 GS리테일까지 개인정보 유출 잇따라...'이번엔 고객 아닌 점주' 데일리팝",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "12ee743d184a49b8",
+      "publisher": "구글뉴스 검색",
+      "title": "논문 창고 'RISS' 이용자 55만명 해킹 피해…\"중국發 추정\" - 노컷뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yOF9ZSHBRY0dqbG52emg4UGxfMUlJUjhseVVHUTF6bzdxb1ZTcXZ1UVYwN1ZZaHVXU05SMS1jR1lmVmhLMkJBT0F2d1pqMFFDMkE?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "논문 창고 'RISS' 이용자 55만명 해킹 피해…\"중국發 추정\" 노컷뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4868a20814033b15",
+      "publisher": "보안뉴스",
+      "title": "매트릭스클라우드 해킹, 오뚜기로 번졌다... 고객 개인정보 1621건 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oQ2stNzhGeDc2NTRHeXY1R1p3RWhKY19Mc1l1UWFTVzhMT3FKOG5JWHZ1d2hBVTViTFQ4TkROTkJmTC1KS2ZnbS1VU3lRdWNfV19XRVA5NVoza1VqQm94dHpFMFRaR0Zwc3Fv?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "매트릭스클라우드 해킹, 오뚜기로 번졌다... 고객 개인정보 1621건 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "486f64942100d083",
+      "publisher": "보안뉴스",
+      "title": "의협, 홈페이지 해킹에 협회원 개인정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HME13VGUtUUFIQk5jYXRvTy1oemJKeXhOb3hMSUthM0k4elFLeHdYRXlRV0xsdVFRc3oyWi1NTXVSTmR4Q3ZSZUlMV1RONXZQeDl5ak45aUlnUmtoRjZKVnhUVWpNY0Y5ZXdZ?oc=5",
+      "published": "2026-12-29",
+      "priority": "금융관련",
+      "excerpt": "의협, 홈페이지 해킹에 협회원 개인정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "0cc479e975236ce7",
+      "publisher": "보안뉴스",
+      "title": "임시 작업 공간 속 코드 노출됐을 수도... 미스트랄AI, ‘바이브’ 샌드박스 침해 공개 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhdnlqRjhKLVhJR2NENmJ1LWdKeF9UNG9FVmNPdnRTRVVTYXp6UXZWdzEyWkZnOGZaVkVodjI4eWJIYUcyOF9IWkNIU3M3RUlVX2lPZ25tMzVjUmdaTHE0VXJPUDJ6SmhLZXg4?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "임시 작업 공간 속 코드 노출됐을 수도... 미스트랄AI, ‘바이브’ 샌드박스 침해 공개 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "cb18ed14ffc1b0d4",
+      "publisher": "보안뉴스",
+      "title": "라온시큐리티, ‘핵스피언’으로 재출발... 인스피언, 공격·방어 결합 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5NVI4eWYwWG5ST3ltaTdwRS1YamxoWGxac1Z0amxtSnplaWgwREhidzJpZ3hiLWZJOXBJOUk4aE9hSkt2ckVNbkMxelF5Y0R3OFlaS0hBX0hzUkRnQmxsdWd4MVdtWFlrMlM4?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "라온시큐리티, ‘핵스피언’으로 재출발... 인스피언, 공격·방어 결합 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "fde0a50d52f2351a",
+      "publisher": "보안뉴스",
+      "title": "‘네이처’도 접속 불가... 스프링거네이처, 공격 탐지 나흘 지나도 학술지 접속 차질 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3NWhzaF9UWjlreVQwYWZKbHlMamhYT2g4QlFWbFJMVUlPV1F1aTdEak9Hc0dBWWNSMzAzYmNSNUJSdWMtek1ZVWtsa1JkejBCU2w5bllNaWpSMXNiQ0EzMHVFQ2xvNEpGTmxz?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "‘네이처’도 접속 불가... 스프링거네이처, 공격 탐지 나흘 지나도 학술지 접속 차질 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "0abd58d99c1f9595",
+      "publisher": "보안뉴스",
+      "title": "학술연구정보서비스, 회원 정보·소셜 로그인 정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13cWhvcTJZeVQxNnRMVkcwOFNiSE9FZHY4OWxSZUJmM3I4b1lQZ2t4N2twTHJSLXFmeTJ4aFpORGg5bWZ2SWlaRXpqUGhhLWMwTmJaV2Q5ZDBBdzRQcERRTGprX1l2RDJMUjNR?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "학술연구정보서비스, 회원 정보·소셜 로그인 정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "07511abf24383466",
+      "publisher": "보안뉴스",
+      "title": "미국 와이오밍 주지사, 주 정부 겨냥 사이버 공격에 비상사태 선포 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0Z3F2bXQzdXJfVWg0OVQ2S3RLcHhXWjlFZkNlNE9lNGY1OWxub1dCQ3VfNUFaRWhTYVcySHp1Y3VSekZEb0hucVh6MXJxN1o5SGN5QllYZDA4UGZXd2tabHFwVXppSzZGdF9B?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "미국 와이오밍 주지사, 주 정부 겨냥 사이버 공격에 비상사태 선포 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "06209ffc07d6f4d1",
+      "publisher": "보안뉴스",
+      "title": "“묻기 전 스스로 생각하고, 개인정보 입력 금지”... 학교 생성형 AI 활용 기준 나와 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUV3pETnpLOENiZF84anF6Z05vSU9CQkdtMUtrUDlGZmcxVW80Q05iZl9TX0pqdHljWHpBaVlaSkwzVDR6ZF93Z2trZ3FUTm1qd0plUmdVT201S2dHM3ZhbElPOWNwcEFtVFc4?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "“묻기 전 스스로 생각하고, 개인정보 입력 금지”... 학교 생성형 AI 활용 기준 나와 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "eda150b0765bfb79",
+      "publisher": "보안뉴스",
+      "title": "토스증권 개인정보 유출... 업무 대금 지급 대상자 명단 노출 탓 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCd0ZYTDAxTnpqLWUySG5SQVZDS1RLUTh0aU42QXpBOHdYcTZaeHp1LVd0UExGU1lSc01MVFZvZ19kYWpuSUtBUkRaUUZfXzRzR21YZXg4RG5ZSnlRXzJBUklqeGpSWFRuVkdF?oc=5",
+      "published": "2026-12-29",
+      "priority": "금융관련",
+      "excerpt": "토스증권 개인정보 유출... 업무 대금 지급 대상자 명단 노출 탓 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "624e456f5a8f12c4",
+      "publisher": "보안뉴스",
+      "title": "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wT3U1aHVQTmtYRVlScnYyVWdaN3F4STVHRllfWC10LTlPYXNrVXYxTEdDZDhaX2pjdTZiQU1oOHdlVmRiZ0Y4U3Nrd214QURSdlJ2ME1nZVM1SDRIQk8yVFNCeUlKcnlDYWZN?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출 보안뉴스",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
