@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-28T18:59+09:00",
+    "last_attempt": "2026-12-29T12:11+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 21,
+    "new_candidates": 31,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -16,17 +16,17 @@
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 35
+        "matching_articles": 34
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 36
+        "matching_articles": 34
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 18
+        "matching_articles": 17
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
@@ -36,27 +36,302 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 68
+        "matching_articles": 65
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 19
+        "matching_articles": 25
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 27
+        "matching_articles": 16
       }
     ],
-    "search_last_attempt": "2026-12-28T18:59+09:00",
+    "search_last_attempt": "2026-12-29T12:11+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 13,
+    "search_added": 16,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
   "candidates": [
+    {
+      "id": "259cbde4d4de5e2d",
+      "publisher": "보안뉴스",
+      "title": "카카오클라우드 개인정보 유출... 접근 키·관리자 계정 탈취 정황도",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148307",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "카카오엔터프라이즈가 운영하는 카카오클라우드에서 개인정보 유출 사고가 발생했다. 특히 관리자 계정이 탈취되고 접근키 등 인증 정보 역시 유출된 정황이 확인돼 우려를 더하고 있다. 심지어 암호화된 비밀번호를 복호화한 정황도 확인됐다. 29일 카카오클라우드 운영사 카카오엔터프라이즈는 공지사항을 통해 “24일 오후 8시께 외부에서 카카오클라우드로 비정상적 접근을 통해 관리자 계정을 탈취한 정황이 확인됐다”며 “추가 분석 결과 당사 내부 시스템으로 비인가자가 접근한 사실을 파악했다”고 밝혔다.공격자는 이뿐만 아니라 내부 시스템 접근을 통해",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "186dbad15ddad384",
+      "publisher": "보안뉴스",
+      "title": "‘콜센터 솔루션’ 기업 매트릭스클라우드 서버 해킹... 공급망 여파",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148301",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "기업에 콜센터 솔루션을 제공하고 있는 매트릭스클라우드 서버에 해킹 공격이 발생하면서 고객사 전화상담을 이용한 고객의 전화번호가 유출되는 공급망 사고가 발생했다. 매트릭스클라우드는 29일 공지사항을 통해 “당사 서버에 대한 외부 침입으로 일부 고객사에 전화 상담을 이용한 고객의 전화번호가 유출됐다”며 “공격자는 25일 오전 서버의 웹 프로그램 취약점을 이용해 침입, 음성콜백 녹음 파일의 이름 목록을 가져갔으며 파일 이름에 전화번호가 포함돼 있었다”고 설명했다.회사는 27일 유출 사실을 인지하고 고객사에 유출 사실을 알렸으며, 침입 경",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1a5c467f411e8b2f",
+      "publisher": "보안뉴스",
+      "title": "GS25 교육 플랫폼 운영사 ‘겟스마트’ 해킹에 GS25 가맹점주 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148306",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "GS리테일이 운영하는 편의점 GS25의 가맹점주 개인정보 일부가 유출됐다. GS25 점주들이 이용하는 온라인 교육 플랫폼 ‘겟스마트’가 해킹으로 인해 개인정보가 유출되면서다. 29일 업계에 따르면 GS25 점주들이 이용하는 온라인 교육 플랫폼 ‘GS클래스’에서 회원들의 아이디, 이름, 휴대전화번호, 수강 신청 내역 등이 유출된 것으로 나타났다. GS클래스를 운영하는 겟스마트가 해킹으로 인해 회원 정보가 유출된 데 따른 공급망 보안 사고다. 가 앞서 보도한 것처럼, 겟스마트는 지난 13일 외부 공격자가 교육 플랫폼 관리자",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "8baec80038cb2573",
+      "publisher": "보안뉴스",
+      "title": "동원F&B 고객 전화번호 유출... ‘매트릭스 클라우드’ 해킹 탓",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148299",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "동원F&B의 상담 시스템을 운영하는 ‘매트릭스 클라우드’의 서버 침해사고로 동원 F&B 고객 전화번호 5168개가 유출된 것으로 나타났다. 동원F&B는 29일 공지사항을 통해 외부 공격자가 매트릭스 클라우드 서버에 무단 침입하면서 이같은 유출 사고가 발생했다고 밝혔다. 유출된 항목은 휴대전화번호 또는 유선전화번호, 통화 식별번호, 통화 날짜 등이다. 이름, 주소, 상담 내용 등은 현재까지 유출이 확인되지 않았다는 설명이다. 회사는 침입 경로를 차단하고 공격에 쓰인 취약점을 수정하는 등 보안 조치를 완료했다. 이후 한국인터넷진흥원(K",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "79978d6b479270d9",
+      "publisher": "보안뉴스",
+      "title": "국정원 “’해킹하는 AI‘ 확산... 국민 일상 위협한다”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148309",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "올해 인공지능(AI) 기반 자동화 도구를 악용한 해킹 사고가 민간·공공·금융 등 분야를 막론하고 연쇄적인 피해를 낳은 가운데 내년에는 국민 일상까지도 위협할 수 있다는 국가정보원(국정원)의 전망이 나왔다. 국정원은 29일 사이버위협을 종합적으로 분석하고 전문가 의견 등을 수렴해, 올해 사이버위협의 주요 특징 및 2027년 예상되는 5대 위협을 발표했다.국정원은 올해 ‘해킹하는 AI’가 본격화되고 각국의 안보, 경제 분야 이익 확보를 위한 사이버 첩보전이 한층 심화됐다고 평가했다. 이에 올해 사이버 위협은 구조적 변곡점에 진입했으며,",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "193e45f384a5cdde",
+      "publisher": "보안뉴스",
+      "title": "[2027 출입 안전 제품&솔루션 리포트] 빗장 넘어 ‘선별의 기술’로... 학교·다중이용시설 보안검색 어디까지 왔나",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148277",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "2026년 11월 30일 세종시 소담동의 한 중학교에서 전직 세종시교육청 공무원이 흉기를 휘둘러 교직원 1명이 숨지고 1명이 중상을 입었다. 피의자는 해당 학교 교직원을 스토킹한 혐의로 파면된 지 일주일 만에 범행을 저질렀다. 범행 당일 오전 학교에 무단침입한 뒤 행정실 직원과 보건교사를 공격했으며, 경찰은 보복살인과 살인미수 등 5개 혐의를 적용해 구속 송치했다.이 사건은 학교의 외부인 출입통제와 교직원 보호체계의 허점을 드러냈다. 특히 수업 중인 학교에 외부인이 무단침입해 인명피해까지 발생하자 학교 구성원 전반의 안전을 위협하는",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e932e65e4ef7d60f",
+      "publisher": "데일리시큐",
+      "title": "국정원, 2027년 5대 사이버위협 전망…‘자율해킹 AI’ 확산·대규모 연쇄 피해 경고",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210580",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "국가정보원이 인공지능(AI)을 활용한 사이버 공격이 본격화하면서 사이버위협이 구조적 변곡점에 진입했다고 평가했다. 특히 2027년에는 자율해킹 AI 확산과 국가배후 해킹조직의 첩보전 심화, AI 서비스의 보안 취약점을 노린 연쇄 공격 등으로 공공과 민간 분야의 피해가 더욱 확대될 수 있다고 전망했다.국정원은 국내외 사이버위협을 종합적으로 분석하고 전문가 의견을 수렴해 ‘2026년 사이버위협 평가 및 2027년 5대 위협 전망’을 발표했다.◇ 2026년 사이버위협, AI 기반 공격 확대와 공급망 침투 심화국정원에 따르면 올해 국가배후",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "55886e0314349a15",
+      "publisher": "데일리시큐",
+      "title": "[이슈 체크] 카카오클라우드 기반 전북 공공기관 9곳 업무시스템 해킹...카카오클라우드 침해 정황 확인보다 6일 앞서 발생",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210579",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "전북특별자치도 산하 공공기관 9곳이 사용하는 공통업무시스템에서 사이버 침해사고가 발생한 가운데, 해당 시스템이 카카오클라우드를 기반으로 운영되고 있는 것으로 확인됐다.전북도 공통업무시스템 침해사고가 인지된 시점은 지난 12월 18일로, 카카오엔터프라이즈가 카카오클라우드 관리자 계정 탈취 정황을 확인한 12월 24일보다 6일 앞선다.◇ 공공기관 9곳 공동 사용…데이터베이스 비인가 조회 정황전북도는 지난 18일 오후 8시 53분경 산하 공공기관이 이용하는 공통업무시스템에서 외부인의 비인가 접근 정황을 확인했다.해당 시스템은 도 산하 출",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ee6ec1f06a634d68",
+      "publisher": "데일리시큐",
+      "title": "인스피언, 라온시큐리티 ‘핵스피언’으로 사명 변경…오펜시브 시큐리티 사업 본격화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210578",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "AI 기반 엔터프라이즈 IT 솔루션 전문기업 인스피언(대표 최정규)은 지난 11월 인수를 결정한 모의해킹 및 보안컨설팅 전문기업 라온시큐리티가 ‘핵스피언 주식회사(HAXPIEN)’로 사명을 변경하고 오펜시브 시큐리티(Offensive Security) 사업을 본격화한다고 밝혔다.이번 사명 변경은 라온시큐리티가 축적해 온 모의해킹 및 보안컨설팅 기술을 기반으로 사업 영역을 확대하고, 인스피언의 보안 솔루션과 연계해 사이버보안 시장에서 경쟁력을 강화하기 위한 전략이다.핵스피언 대표이사는 인스피언 신동하 솔루션1사업본부장이 겸직한다. 핵",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "758ec9d6d4507079",
+      "publisher": "데일리시큐",
+      "title": "카카오클라우드 해킹…개인정보 유출, 관리자 계정 탈취·인증키 유출 정황",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210575",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "카카오엔터프라이즈가 운영하는 카카오클라우드에서 사이버 침해사고가 발생해 개인정보가 유출됐다. 외부 공격자의 관리자 계정 탈취 정황과 내부 시스템에 대한 비인가 접근이 확인됐으며, 클라우드 서비스 접근에 사용되는 인증정보까지 유출된 정황이 파악됐다.카카오엔터프라이즈가 지난 27일 공개한 침해사고 및 개인정보 유출 안내에 따르면, 24일 오후 8시 16분경 외부에서 카카오클라우드에 비정상적으로 접근해 관리자 계정을 탈취한 정황이 확인됐다. 추가 분석 과정에서는 비인가자가 내부 시스템에 접근한 사실도 확인됐다.유출된 개인정보는 이메일 주",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "17051860358782b0",
+      "publisher": "데일리시큐",
+      "title": "세이브더칠드런 부모 교육 사이트 개인정보 유출…외부 무단 접근·파일 전송 정황 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210574",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "국제아동권리 비정부기구(NGO) 세이브더칠드런이 운영하는 부모 교육 프로그램 ‘긍정적으로 아이키우기(PDEP)’ 홈페이지에서 개인정보 유출 사고가 발생했다.29일 데일리시큐가 세이브더칠드런의 공식 홈페이지 공지를 확인한 결과, 세이브더칠드런은 지난 12월 1일 새벽 외부에서 해당 사이트의 일부 파일에 무단으로 접근하고 이를 전송한 정황을 발견했다.세이브더칠드런은 12월 4일 최초 공지를 통해 개인정보 유출 가능성과 사고 경위, 피해 범위를 조사하고 있다고 밝혔다. 이후 21일 추가 공지를 게시하고 이용자들이 자신의 개인정보 유출 항",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "1472b3a73a25ac2b",
+      "publisher": "데일리시큐",
+      "title": "콜센터 솔루션 기업 매트릭스클라우드 해킹…금융·공공기관 등 고객사 추가 피해 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210573",
+      "published": "2026-12-29",
+      "priority": "금융관련",
+      "excerpt": "클라우드 기반 고객상담센터 솔루션 전문기업 매트릭스클라우드(MatrixCloud)가 해킹 공격을 받아 일부 고객사의 전화 상담 이용자 개인정보가 유출된 것으로 확인됐다. 현재 동원F&B 고객 전화번호 5,168개가 유출된 사실이 공개됐으나 전체 피해 고객사 명단과 개인정보 유출 규모는 밝혀지지 않았다.매트릭스클라우드 공식 홈페이지를 확인한 결과, 회사는 28일 개인정보 유출 안내 및 사과문을 게시하고 침해사고 경위와 대응 조치를 공개했다.◇웹 프로그램 취약점 악용…전화번호 포함된 녹음 파일명 탈취매트릭스클라우드에 따르면 지난 12월",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d93cc23058f3713e",
+      "publisher": "구글뉴스 검색",
+      "title": "[특징주] 해킹 사고 잇따르자 보안주 강세…파라택시스이더리움 상한가 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lMUlfdUx2WmNHZXgzbE45SWpwV2wxdk5IeUNERHlBdTdGdmJjQ3BhWWU4V1Z4ci1LbW1ubkVfb0NBeDkxY3owVTVSc0QydmR6ZWYyaC03OTVpMzFG?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "[특징주] 해킹 사고 잇따르자 보안주 강세…파라택시스이더리움 상한가 뉴스핌",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d0c75188b02ab908",
+      "publisher": "보안뉴스",
+      "title": "국정원 “’해킹하는 AI‘ 확산... 국민 일상 위협한다” - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85S2RvYXBESC10UXpQR2xSZzFWMm12bExZcU9QaGdEWlQ2aWtXZVVCT01UWFFKazNmb250d1hodlgzWGh4RXNadGw2cHJfX3pwOXFLdEEtZzNnR1MxbVpIelhMbnNvTG1mRFlz?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "국정원 “’해킹하는 AI‘ 확산... 국민 일상 위협한다” 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "96c6ca507ab2646c",
+      "publisher": "보안뉴스",
+      "title": "‘콜센터 솔루션’ 기업 매트릭스클라우드 서버 해킹... 공급망 여파 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1saDYzd0lBaWVoTnJ1QlVRX1FQWFJISFV0X0x6MkZjMnFOUW1vU1lKbnBobVlCM2dRZEhOSHFpSTZwaGNsNnBWbjh3MjA2bEhOM0NIRnRGZ2xSV2F1bXcyZ2tmM2N6NmxUdjg0?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "‘콜센터 솔루션’ 기업 매트릭스클라우드 서버 해킹... 공급망 여파 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "ea0caf9c37782c9e",
+      "publisher": "보안뉴스",
+      "title": "GS25 교육 플랫폼 운영사 ‘겟스마트’ 해킹에 GS25 가맹점주 개인정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44Y1BHQ3o1c0dBQzBPTkNRNDQtU1hfbUpKLVNBS3hVR1dWWWpHNHdfOHpUUk5GZ3dQNjlIUmdsa2J4R05MNEhTRWZLQ1ZVSmlGRzNSd0N6cVpiekhqM25qbk1od1drUVBWMWxr?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "GS25 교육 플랫폼 운영사 ‘겟스마트’ 해킹에 GS25 가맹점주 개인정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "6073664792bd8161",
+      "publisher": "보안뉴스",
+      "title": "동원F&B 고객 전화번호 유출... ‘매트릭스 클라우드’ 해킹 탓 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNOThsc0tmSWZCd21EYTNxMVdIbWJvVXFwVk5YaGlNWkVQb1BBTWgxa0lmSFdTNnZsTW5xU29lRjR0a0FTeWQ1TFJBLVB4NmYySV9fLXRfZDdzbmN1SnpmZGRoZHJESHFhUjl3?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "동원F&B 고객 전화번호 유출... ‘매트릭스 클라우드’ 해킹 탓 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "7ca41f1b7b57957b",
+      "publisher": "보안뉴스",
+      "title": "카카오클라우드 개인정보 유출... 접근 키·관리자 계정 탈취 정황도 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaWmpoczR0eVZtWUFPWjZSZWVTd01PQnZhMXZIcmJWbG5PMkF0UW1OWGF3cUpyUzZ1LU96dXlIcVBmLUJaT2E0TTd3NlpIRmNGYTE3dGFpSUU5eENrNnRmc29rOTlrSGNLdG1V?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "카카오클라우드 개인정보 유출... 접근 키·관리자 계정 탈취 정황도 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "32abfc5e5946fa9c",
+      "publisher": "데일리시큐",
+      "title": "카카오클라우드 해킹…개인정보 유출, 관리자 계정 탈취·인증키 유출 정황 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tMnhMWVE3aDR0cWJOVFZfRzBaU0tyaWIzRmdTRFJBX2RpcVozaFVFM2JnQXBjdXJ4M01DRXdYaVAzUDAwMzRCMV9OVW5iVkFDNENfUWhxMm91bE1RWGUtbGE1NmY0VF9FcVBVNQ?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "카카오클라우드 해킹…개인정보 유출, 관리자 계정 탈취·인증키 유출 정황 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "1beea81e736a10c4",
+      "publisher": "데일리시큐",
+      "title": "콜센터 솔루션 기업 매트릭스클라우드 해킹…금융·공공기관 등 고객사 추가 피해 우려 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tRG9KRlZsSlF0WkhFT3J2U21YSjNmdDJhakx2R29oWVBRSjk5TnJuX08weW1kMjRjaHVfbk1GSWIzZHpmU3pweGFoUnhUZkFYOE9QckV4Q0RTMW9aNlBfZ0RwYjRzVXRnSDc1WA?oc=5",
+      "published": "2026-12-29",
+      "priority": "금융관련",
+      "excerpt": "콜센터 솔루션 기업 매트릭스클라우드 해킹…금융·공공기관 등 고객사 추가 피해 우려 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "4d4561ec136a3fda",
+      "publisher": "데일리시큐",
+      "title": "[이슈 체크] 카카오클라우드 기반 전북 공공기관 9곳 업무시스템 해킹...카카오클라우드 침해 정황 확인보다 6일 앞서 발생 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jMXIwVnlQZ184Ykpva2RIX0tnTktIRUxiYUhQVV83T01LV3kzU1Fyck1VTll1b25mNlQ1THZWMHVObEVobGpZbUZyZ3hPekZacHhVY1MxWmZLa1Jqb19SQnpDWFZCdTN2aVE3Mg?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "[이슈 체크] 카카오클라우드 기반 전북 공공기관 9곳 업무시스템 해킹...카카오클라우드 침해 정황 확인보다 6일 앞서 발생 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "e5ae07be6ed0ff3d",
+      "publisher": "데일리시큐",
+      "title": "국정원, 2027년 5대 사이버위협 전망…‘자율해킹 AI’ 확산·대규모 연쇄 피해 경고 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41MzBIZTI1VWZESkUwa1B3RGktRGRnekdEQW5TNzZXZVBKbkdPR3JINmZCMlNacUo4TVUxd2JxU2cwTGxkZzVuS0p2S3gyN2tsS2otb2VkRi1CNlhBVFMyT2ZiVkltY05BNEZiTg?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "국정원, 2027년 5대 사이버위협 전망…‘자율해킹 AI’ 확산·대규모 연쇄 피해 경고 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "3321930e9f4a0d8d",
+      "publisher": "데일리시큐",
+      "title": "세이브더칠드런 부모 교육 사이트 개인정보 유출…외부 무단 접근·파일 전송 정황 확인 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xRXhOZHVDQWlCcUV2U0NFd1JXZno1ZWhWZHJCNjNjZ3h3ZXQwVGhHMHBCZGVUdmhQMWlMM0Z4QUJlaWo0bXlEZzFZWVJ5dkx4RFZZV0k1V3VQLTJwcE94TUw5OUp4b2kwLTkyZA?oc=5",
+      "published": "2026-12-29",
+      "priority": "기타",
+      "excerpt": "세이브더칠드런 부모 교육 사이트 개인정보 유출…외부 무단 접근·파일 전송 정황 확인 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "8df268a4edde1531",
+      "publisher": "데일리시큐",
+      "title": "금융보안원, 금융권 AI 서비스 23개 보안 점검…AI 에이전트 공격 대응 강화 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HTGRQaGlKRkVfWk9LcGFUckhfXzYwMjFIUEVWekg2RW1sTzVheHJJdDdiRER5S3JublQwZmtPR1p6X3BRQWp5ZXpmRHFzWnMydnJ0bHl2TFVmLVdqZVB5U2VpQzNYTk4zczBEUw?oc=5",
+      "published": "2026-12-29",
+      "priority": "금융관련",
+      "excerpt": "금융보안원, 금융권 AI 서비스 23개 보안 점검…AI 에이전트 공격 대응 강화 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
     {
       "id": "1af4af9510b07d97",
       "publisher": "데일리시큐",
@@ -973,6 +1248,209 @@
       "published": "2026-12-28",
       "priority": "기타",
       "excerpt": "[전문가 칼럼] AI는 공격을 싸게 만들었다...안전한 소프트웨어는 공격을 다시 비싸게 만들 수 있다 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "5ed051d75eea16f2",
+      "publisher": "데일리시큐",
+      "title": "국세청, 국정원·행안부와 3중 보안관제 운영…AI 기반 정보보호체계 구축 추진",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210571",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "국세청이 국가정보원, 행정안전부와 연계한 3중 보안관제 체계를 운영하고 인공지능 기반 정보보호 체계 구축을 추진한다.국세청이 공개한 정보보호 체계는 외부 사이버 공격 차단과 3중 보안관제, 보안 취약점 상시점검, 개인정보 보호 활동 강화 등 4개 분야로 구성됐다.◇내부 업무망과 외부 인터넷망 완전 분리국세청은 외부 사이버 공격으로부터 내부 업무시스템을 보호하기 위해 업무망과 외부 인터넷망을 완전히 분리해 운영하고 있다고 밝혔다.업무와 관련이 없는 외부 웹사이트 접속을 차단하고 해킹메일을 통한 악성코드 감염 등 사이버 위협에 대응하고",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ced43a4d9b0ab9f1",
+      "publisher": "데일리시큐",
+      "title": "TTA, AI 에이전트 해킹·권한 오남용 대응 국제표준화 추진",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210570",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "한국정보통신기술협회(TTA·회장 송상훈)가 인공지능(AI) 에이전트의 해킹과 권한 오남용에 대응하기 위한 신원인증 및 권한위임 기술의 국제표준화를 추진한다.TTA는 향후 3년간 디지털 핵심기술의 국제표준화 추진 방향을 담은 ‘ICT 표준화전략맵 2027년판’을 발간했다고 28일 밝혔다.이번 전략맵에는 12개 디지털 핵심기술 분야에서 총 185개 표준화 대상이 선정됐다.지난 3월부터 산업계와 학계, 연구기관, 정부 전문가 200여 명이 참여했으며 67차례의 전문가 회의와 공청회 등을 거쳐 정부 정책과의 연계성, 표준화의 시급성, 국내",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "40bdaefee40680d9",
+      "publisher": "데일리시큐",
+      "title": "국내 가상자산 거래소 4곳에 해킹 협박 메일 8건…금감원, 긴급 보고체계 구축",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210569",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "국내 가상자산 거래소 4곳이 지난 11월부터 총 8건의 해킹 협박 이메일을 받은 것으로 나타났다. 금융감독원은 실제 침해사고가 발생하기 전이라도 해킹 협박 등 이상징후를 신속하게 보고받기 위한 핫라인을 구축했다.28일 더불어민주당 박상혁 의원이 금융감독원으로부터 제출받은 자료에 따르면 올해 11월부터 국내 가상자산사업자 4개사가 총 8건의 해킹 협박 이메일을 수신했다.협박 이메일을 받은 사업자들은 원화마켓 또는 코인마켓을 운영하는 가상자산 거래소들로 알려졌다.이번에 공개된 8건은 거래소가 수신한 협박 이메일 건수다. 실제 시스템 침",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ae1175376b4f025a",
+      "publisher": "데일리시큐",
+      "title": "개인정보위, AI 에이전트 개인정보 처리기준 마련…자율적으로 처리해도 사업자 책임",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210568",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "인공지능 에이전트가 이용자를 대신해 상품을 구매하거나 숙소를 예약하는 과정에서 개인정보를 자율적으로 처리하더라도 개인정보 보호에 대한 책임은 해당 정보를 처리하는 사업자에게 있다는 정부의 기준이 마련됐다.개인정보보호위원회(위원장 송경희)는 28일 ‘에이전틱 AI 개인정보 처리 안내서’를 발간하고 기존 ‘AI 프라이버시 리스크 관리모델’을 AI 에이전트 환경에 맞게 개정했다고 밝혔다.에이전틱 AI는 이용자가 요청한 목표를 달성하기 위해 AI가 스스로 작업 순서를 계획하고 외부 서비스와 연계해 업무를 수행하는 기술이다.AI가 이메일과",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a83505afd4b8f7c6",
+      "publisher": "데일리시큐",
+      "title": "고용노동부, 개인정보 유출 급증에 12개 산하기관 긴급 보안점검",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210567",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "고용노동부가 인공지능을 활용한 사이버 공격 위협과 개인정보 유출사고 증가에 대응하기 위해 12개 산하기관을 대상으로 정보보호 긴급점검에 나선다.고용노동부는 28일 오후 정부세종청사에서 권창준 차관 주재로 12개 산하기관의 기관장 등이 참석한 가운데 ‘정보보호 긴급대응 대책회의’를 개최했다.이번 회의에서는 각 산하기관이 올해 추진한 개인정보 보호 활동과 내년도 정보보호 계획을 공유하고 최근 개인정보 유출사고 사례를 바탕으로 기관별 대응체계를 점검했다.고용노동부와 산하기관은 회의 결과에 따라 2027년 1월부터 2월까지 두 달간 개인정",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "b640f9321864c0d7",
+      "publisher": "구글뉴스 검색",
+      "title": "'회원 14만명' 의협 털렸다…의사 개인정보 유출 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBES29tU2kzbWFHZVRqdUFGUjVsbjhQTmVBYXJ4bHdyS0VOVmlxcHZ6Ni1ja0VwTnVJbGtsM3V1SDhIVzl0Qjg1SzdDc2FwTGhXVGZLYWJEdkYzSGdZazl0aUdNeV96MlFlMEE0bTZRNVYwbWduNWJLQdIBeEFVX3lxTFBES29tU2kzbWFHZVRqdUFGUjVsbjhQTmVBYXJ4bHdyS0VOVmlxcHZ6Ni1ja0VwTnVJbGtsM3V1SDhIVzl0Qjg1SzdDc2FwTGhXVGZLYWJEdkYzSGdZazl0aUdNeV96MlFlMEE0bTZRNVYwbWduNWJLQQ?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "'회원 14만명' 의협 털렸다…의사 개인정보 유출 뉴시스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "faf660a25ef878b0",
+      "publisher": "구글뉴스 검색",
+      "title": "(설명) 동아일보, \"노동부 소속-산하기관서 4년간 43만명 개인정보 유출\" 기사 등 관련 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc2NmbmdlY3pDeGZQMGRKR0NfUU5hN2d3Y2hESmVVNlJPeHlrdzk5ZEhZZkdsVV9IT2FadWF3YVgyTXltY2VSbk5uR2JpdVZ5UmNNenVqN2pHaU5SVmF3SWx4TmY0czJJRFBSWUk1ZWplU0pnOVgyd1ZGNEFLQk1IbjRQUlBGSTV6WS1zT1FFVQ?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "(설명) 동아일보, \"노동부 소속-산하기관서 4년간 43만명 개인정보 유출\" 기사 등 관련 대한민국 정책브리핑",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "bc32c6c7e77d019a",
+      "publisher": "구글뉴스 검색",
+      "title": "'회원 14만명' 의협 홈페이지 털렸다 … 면허번호·징계 정보까지 유출 - 뉴데일리 경제",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RcFowRjg0cmxiX08yMWdGWlphZGh0cjNDazN1M3ZhYWpFZktwNzhsUG84TzhhcDRyakZyWEItWFlWVEg0alJQN2lmS0dadXJWYUM2RWRNazBwdzdfX0ZmeHF5WURpb0hjUWdXT1FWdVJfcHAzSWxNdkQyc9IBgAFBVV95cUxNbGg3cDJRQjZxZzBRNGhFQ1RvMFg0cHRXcHRiUXotekFTb3UxVDlEM3dINllYQUZ4VktkUWU1WU5BZzlQU3pkTnRiNlVFT1dGMFRRdGRoa04tbWo2ZXRJdHBxQWl3OXZRZUdaMFNQbXRBQlBibEhBZVc5alVJeUZiLQ?oc=5",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "'회원 14만명' 의협 홈페이지 털렸다 … 면허번호·징계 정보까지 유출 뉴데일리 경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "cc8b5656cf3d902f",
+      "publisher": "구글뉴스 검색",
+      "title": "동원F&B·CU 개인정보 유출 잇따라…외부 위탁업체 서버 뚫려 - 뉴시안",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WeE80Sy1hVk1hY29SNEtoMk5oRU1PemFyMGVfc0R6LU1TdHJxS3hnLThLaThfUmNpV2swdC1EZTNTSnBBa184ZW9vWnc0MWc3aDRfaml3cU4yRXc0cVBlcTFxWjl6bmhaSDg4Vw?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "동원F&B·CU 개인정보 유출 잇따라…외부 위탁업체 서버 뚫려 뉴시안",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e99f0427dbfa94b1",
+      "publisher": "구글뉴스 검색",
+      "title": "4대 은행에 토스까지 뚫렸다…올해 개인정보 유출만 759만건 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZTmdpQ0taWXVHaHpPVXNYVXpDdzNOT1hkTnlWVjFCN05yNGhIaGt5NHdydGxYbHJiWUVhaGs5TFBFcVVkRDR3aUZ1Nlp5RmJnRkVDTE5mLU50UQ?oc=5",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "4대 은행에 토스까지 뚫렸다…올해 개인정보 유출만 759만건 한국경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ea684c94f0c6c813",
+      "publisher": "구글뉴스 검색",
+      "title": "'회원 14만명' 의협 털렸다…의사 개인정보 유출 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MQW80RG1KOWxqdGVhMWNyQU1KQkVsd0VycHpFY09pSU1TMk5GRWJoSDg1bnR4eXlxLVZxLUV0RmE5VHhpMS1tSmw2d1NOM1g0b2dhZUJfOUgyVnN0LWhkMtIBeEFVX3lxTFBES29tU2kzbWFHZVRqdUFGUjVsbjhQTmVBYXJ4bHdyS0VOVmlxcHZ6Ni1ja0VwTnVJbGtsM3V1SDhIVzl0Qjg1SzdDc2FwTGhXVGZLYWJEdkYzSGdZazl0aUdNeV96MlFlMEE0bTZRNVYwbWduNWJLQQ?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "'회원 14만명' 의협 털렸다…의사 개인정보 유출 뉴시스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "dfbfa752bdef1e17",
+      "publisher": "구글뉴스 검색",
+      "title": "'회원 14만명' 의협 털렸다…의사 개인정보 유출 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiSHFUQmswWkhUSzJza0xpYkdYV0NOeEwtUGdwU0RzZEppOWxmQ1hhQmVwb3lEckJyUE9LTlRWdnFKSFo3OVoxZDhSbUtiUmpRWjBubERxdWFlY2VOWVYtXzJB?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "'회원 14만명' 의협 털렸다…의사 개인정보 유출 뉴시스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "4253eda31d43cb50",
+      "publisher": "구글뉴스 검색",
+      "title": "4대 은행에 토스까지 뚫렸다…올해 개인정보 유출만 759만건 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50aGlUZkthb3VKZEhDRkFuNjRxclpDRldLTDNvNDN2UkZwVl85ZmlBNFFCR012M2JjU2tJcmZJMGhFZWw4Z09KbnpZTkcyYnZNLUJmc3hUY2xtTlYyampELXhYSk1Jb3Z3?oc=5",
+      "published": "2026-12-28",
+      "priority": "금융관련",
+      "excerpt": "4대 은행에 토스까지 뚫렸다…올해 개인정보 유출만 759만건 TradingView",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "7ef62e8fb7d32eb1",
+      "publisher": "보안뉴스",
+      "title": "이랜드몰 고객 문의용 챗봇 해킹... 고객 개인정보 유출 가능성 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1Nmd2eXJ0MmRDSV9QTjdxVldNQk1zYzFNWWZreTlSbzBvdFBjLVNqQzhKMUhFNWN3RWhVbFhpdkYtV2NDTUJTR3VaQ0pzSjVtYS1TTEk4dXR3aHA3ZHNPbUI3Qm5QbTduSjBN?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "이랜드몰 고객 문의용 챗봇 해킹... 고객 개인정보 유출 가능성 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "82d8dcefacd61b8b",
+      "publisher": "데일리시큐",
+      "title": "TTA, AI 에이전트 해킹·권한 오남용 대응 국제표준화 추진 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zX2tnaUNrbVkyOWdfUktwa0FBVXZGRTJvbVFEWFVBMk5wMThucktnMjh6c0h5eHFiSktta2loZnJ1WktsQTFxLXhwbmtuUUF2N2VoOVc3bUgzT2FidS02MmxkYy0zMXpDZjNiWg?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "TTA, AI 에이전트 해킹·권한 오남용 대응 국제표준화 추진 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "9529a0339fbc0aff",
+      "publisher": "데일리시큐",
+      "title": "국내 가상자산 거래소 4곳에 해킹 협박 메일 8건…금감원, 긴급 보고체계 구축 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PcWJFY20zYk5CX2hhNDA4OW1lZVZOX1pCeU1HVjNPWVR2cTRHdGhWdGlleXdNc1ZIeV9GcFZOZkpfaUM1U0F2alVFZFBETjZpVzV1U1daVHhnZ21uUnlVRlBDZnJlRDU1S3JadQ?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "국내 가상자산 거래소 4곳에 해킹 협박 메일 8건…금감원, 긴급 보고체계 구축 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "e38de7ba1bdd91dc",
+      "publisher": "데일리시큐",
+      "title": "개인정보위, AI 에이전트 개인정보 처리기준 마련…자율적으로 처리해도 사업자 책임 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zQ1pRQ0QwdDdqYXhxaTF2VTRSMmZrNm9tWV8tcWcyd2V5V0NuMXJOaFJwbllIdktVNnoxRUhSbHhUeDA3dlZmUTZlTXBhcXlCNEJHdmQ4SGF6QlhJemszWV9Xdy1KVVVYLVVZVw?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "개인정보위, AI 에이전트 개인정보 처리기준 마련…자율적으로 처리해도 사업자 책임 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "482dbcfe3af891b9",
+      "publisher": "데일리시큐",
+      "title": "고용노동부, 개인정보 유출 급증에 12개 산하기관 긴급 보안점검 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50WlZCUzlXZXZuZkxoSVdvTTdGUktTLTB1UmVtWm9EelAwMnpoVzk4ZVJhdnJsSmpBSl9DWklVTmVpc3VEMGRGTEVnZHZLTUtNSXFyU2t0bTU3dTFyS1lUZ0E5a0ZKdERfMjJJRA?oc=5",
+      "published": "2026-12-28",
+      "priority": "기타",
+      "excerpt": "고용노동부, 개인정보 유출 급증에 12개 산하기관 긴급 보안점검 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -3336,6 +3814,61 @@
       "published": "2026-12-25",
       "priority": "금융관련",
       "excerpt": "현대카드 개인정보 유출 154만건?... ‘개발 실수’ 원인·해커 먹잇감 된 허술한 보안 시스템 이슈인팩트",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "6a600075b8510935",
+      "publisher": "구글뉴스 검색",
+      "title": "'AI 해킹'에 뚫린 관세청, 86만명 개인정보 유출 추정 - 프라임경제",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PMHVWeEdUZE9NYUFSTUxtQ1Ryb2lIX0YxTzlDVnpnMkNVZXBkOTdIYldaejNwT3EtVE5NUnlxcjRLT21hSGkwVlJsdF9YREh0S2RORFN3cXVlZjlYZEhING4tVjFQTGxVdFlBOVBkbDRkUQ?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "'AI 해킹'에 뚫린 관세청, 86만명 개인정보 유출 추정 프라임경제",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "684eaa2d2fd34b4f",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 “여행자 휴대품 세관신고 웹 해킹 피해…86만명 개인정보 유출 추정” - 세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15dE1JcldMcE55Y2JTeVQxbC1lNnVFdzhTVHZlMkNla2dLeVNfYzkwMEI1TWtRV1pXNHc1TGFOaVFhS0Y3OXAtNEk1ZjY4V2MxbzVDdEtrQkLSAVRBVV95cUxQeV9URTlUUDNIbWlSSUxlMVZnY01DVFdWMDVkYUJYODVKSWc1Q2xlTFRwSWIwT19ldHc1dnZkLWlMcl9OTTVBM2FKcThkS21UZEQ1MHU?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 “여행자 휴대품 세관신고 웹 해킹 피해…86만명 개인정보 유출 추정” 세계일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "32ce8c7cd409477f",
+      "publisher": "구글뉴스 검색",
+      "title": "여행자 휴대품 세관신고 앱 해킹...86만명 정보 유출 - 파이낸셜포스트",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xYXYxeGVaNFRZRFBrVTh5NlFCWkpFQVhYSkhNSURTS2otQ242VFRyeTBlZ3ZSWHhfLTBydDBpUnJYMWE4bnZDc21STUxQY0F3dHo3aHFVSkxOWU9fQXJqM2h2c3VFQzRtTHlCR21DQUM3VC1H?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "여행자 휴대품 세관신고 앱 해킹...86만명 정보 유출 파이낸셜포스트",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "09b5d05b5d05b5c1",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청, 해킹 발견 이틀 뒤 대책회의·사흘 뒤 공개…피해자 개별 통지는 아직도 ‘예정’ - 녹색경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWTWk0OWxTUGdSdWphbUtlTTB0dnpHVEFlSXVvNzJJQlFXaTFPZlVQa3JSR3NxZ2dLbHpmc25NQVI4MXhoYU1YTTNwZlFsbEtnR0RBakc4T1kyc1NHTE5FbFVIVng3N3M1?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청, 해킹 발견 이틀 뒤 대책회의·사흘 뒤 공개…피해자 개별 통지는 아직도 ‘예정’ 녹색경제신문",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d6c06210a8873ca4",
+      "publisher": "구글뉴스 검색",
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 노출된 듯 - 세정일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1icmZEc0tGUnZUY3R6d2hHTF9COUM2OEdwc2hLUjRndlREUDlEbTNoS0t2di1LNkt5dERHenJtbHI1SGltZ3ItbDdJUldLVWJGRU1qZmlyNVdwQmxGVnMtdWI3SldkNnZ5dWItVg?oc=5",
+      "published": "2026-12-25",
+      "priority": "기타",
+      "excerpt": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 노출된 듯 세정일보",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
