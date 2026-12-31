@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2026-12-31T15:16+09:00",
+    "last_attempt": "2026-12-31T20:54+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 22,
+    "new_candidates": 13,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -11,22 +11,22 @@
       {
         "source": "https://www.boannews.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 14
+        "matching_articles": 13
       },
       {
         "source": "https://www.boannews.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 26
+        "matching_articles": 29
       },
       {
         "source": "https://www.dailysecu.com/rss/allArticle.xml",
         "status": "ok",
-        "matching_articles": 39
+        "matching_articles": 43
       },
       {
         "source": "https://www.dailysecu.com/rss/S1N2.xml",
         "status": "ok",
-        "matching_articles": 18
+        "matching_articles": 19
       },
       {
         "source": "https://news.google.com/rss/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
@@ -36,23 +36,23 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 72
+        "matching_articles": 71
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
         "status": "ok",
-        "matching_articles": 29
+        "matching_articles": 30
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=2&view_type=sm",
         "status": "ok",
-        "matching_articles": 26
+        "matching_articles": 27
       }
     ],
-    "search_last_attempt": "2026-12-31T15:16+09:00",
+    "search_last_attempt": "2026-12-31T20:54+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 9,
+    "search_added": 10,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -578,6 +578,258 @@
       "published": "2026-12-31",
       "priority": "금융관련",
       "excerpt": "아이폰 정보탈취 악성코드 ‘P7’, 나이키·페이스북 로고에 공격 서버 주소 숨겨 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "c744ca7f6b83f3c4",
+      "publisher": "보안뉴스",
+      "title": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148383",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "KFC를 운영하는 주식회사 케이에프씨코리아(KFC코리아)에서 외부 공격으로 전현직 임직원과 협력사 관계자 개인정보가 유출되는 사고가 났다.KFC코리아는 31일 “내부 그룹웨어 시스템이 외부 비인가 접근을 받아 일부 개인정보가 유출된 사실을 확인했다”며 “정확한 사고 원인 및 전체 유출 범위를 파악하고 있다”고 공지했다. 26-28일 외부에서 계정정보를 이용해 사내 그룹웨어에 무단 접속, 문서를 다운로드했다는 설명이다. 유출된 일부 문서에 전현직 임직원과 협력사 관계자 개인정보가 포함돼 있었다. 이번 사고로 유출된 임직원 개인정보는",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "a6f1b5cc66e040c9",
+      "publisher": "보안뉴스",
+      "title": "소노인터내셔널 고객 정보 유출... 내부 설정 오류가 원인",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148382",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "소노 호텔과 리조트를 운영하는 소노인터내셔널에서 고객 개인정보가 유출됐다. 내부 시스템 설정 오류 때문이다. 소노인터내셔널은 31일 소노호텔앤리조트 홈페이지에 올린 공지에서 “시스템 설정 오류로 고객 개인정보 유출이 확인돼 사과 말씀을 드린다”고 밝혔다. 유출된 개인정보 항목은 입·퇴실일자, 호텔·리조트명, 일부 차량번호와 온라인 회원번호, 이름 등이다. 비밀번호 등 인증 정보는 유출되지 않았다는 설명이다. 구체적 유출 규모와 기간은 밝히지 않았다. 소노인터내셔널은 시스템 운영 과정에서 권한 설정 오류로 일정 기간 일부 고객 정보가",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "90bec656a68b3eb9",
+      "publisher": "보안뉴스",
+      "title": "구글 이어 앤트로픽도 해킹 표적... 아모데이 CEO “내년 보안을 최우선으로”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148381",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "구글 인공지능(AI) 모델 소스코드 탈취 사고가 알려진 지 하루 만에 앤트로픽을 겨냥한 유사 해킹 시도가 있었던 사실이 드러났다. 다리오 아모데이 앤트로픽 CEO는 “이번 공격을 방어하는 데 성공했으나 운이 작용했다”며 “2027년엔 개발 속도가 늦어지더라도 보안을 최우선 순위에 두겠다”고 밝혔다.30일(현지시간) 로이터 등 외신에 따르면, 앤트로픽은 구글이 발표한 침해 사고와 비슷한 시기에 자사 시스템에 침투하려는 시도를 탐지해 차단했다. 익명의 소식통은 소스코드, 고객 및 임직원 데이터, AI 모델, 모델 가중치 등 유출이나 피",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "dd8bafea6afbcd26",
+      "publisher": "보안뉴스",
+      "title": "美 NSA, “P-256·DSA 등 조속히 PQC 전환해야”... AI 해킹 위협에 취약한 암호화 알고리즘 지목",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148380",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "미국 정부가 디지털 서명에 쓰이는 P-256 타원곡선암호(ECC) 등을 취약한 알고리즘으로 지목하고, 양자내성암호(PQC)로 전환하라고 권고했다.미국 국가안보국(NSA)은 30일(현지시간) 사이버보안및인프라보안국(CISA), 국립 표준기술연구소(NIST) 등과 발표한 ‘양자내성암호에 대한 후속 공동 성명’에서 인공지능(AI) 기반의 새로운 공격에 취약한 암호화 알고리즘을 지목하며, 기업과 기관들에 더 강력한 차세대 암호 체계로 신속히 전환하라고 촉구했다. 이 발표는 2일 NSA가 첨단 AI 기업들이 암호 체계에 대한 ‘중대한 위협’",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "de7eb5aeddc0baaf",
+      "publisher": "데일리시큐",
+      "title": "[단독] 현대차·기아 협력사, 다크웹에 등장…해커 “5.3TB 데이터 탈취” 주장",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210638",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "현대자동차와 기아의 협력사인 자동차 부품 제조기업 신영을 대상으로 대규모 데이터 탈취 주장이 제기됐다. 해킹 조직 ‘EXFS Team’은 신영에서 5.3TB 규모의 데이터를 확보했다고 주장했다.31일 데일리시큐가 해외 사이버 위협 인텔리전스 플랫폼 에스오씨레이더(SOCRadar)와 랜섬피드(Ransomfeed)의 공개 자료를 확인한 결과, 신영이 EXFS Team의 공격 주장 대상 기업으로 등재된 사실을 확인했다.에스오씨레이더는 지난 12월 26일(UTC 기준) 해당 공격 주장을 탐지했다. 게시물에 명시된 기업 도메인은 신영의 공식",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "df9c47474b17167f",
+      "publisher": "데일리시큐",
+      "title": "KFC코리아 해킹…전·현직 임직원 급여·계좌번호·주민등록번호 일부 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210636",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "국내 치킨·버거 프랜차이즈 KFC코리아에서 해킹 사고가 발생해 전·현직 임직원의 인사정보와 급여 내역, 은행 계좌번호, 주민등록번호 일부 등이 외부로 유출됐다. 협력사 관계자의 개인정보도 유출된 것으로 파악됐다.KFC코리아는 지난 12월 26일부터 28일까지 외부 공격자가 계정정보를 이용해 사내 그룹웨어에 무단 접속하고 내부 문서를 내려받은 사실을 확인했다.■ 급여·퇴직금·계좌번호 등 인사정보 유출현재까지 파악된 유출 항목은 ▲이름 ▲주민등록번호 일부 ▲직책 및 근무지 ▲입사일·퇴사일·근속기간 ▲인사발령 내역 ▲급여 및 퇴직급여 지",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "22fae258b8264056",
+      "publisher": "데일리시큐",
+      "title": "[단독] 구글 클라우드 국내 총판 에이클런 해킹…파트너사 정보 유출·포털 접속 전면 제한",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210635",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "구글 클라우드(Google Cloud) 국내 공식 총판인 에이클런(AICLRUN)이 외부 해킹 공격을 받아 파트너사 관련 정보가 유출된 것으로 확인됐다. 회사는 추가 피해를 방지하기 위해 자체 운영하는 파트너 포털의 접속을 전면 제한하고 사고 경위와 피해 범위를 조사하고 있다.에이클런 공식 홈페이지를 확인한 결과, 회사는 지난 29일 ‘개인정보 유출 사고 및 파트너 포털 접속 제한 안내’라는 제목의 공지문을 게시했다.■ 파트너 포털 비인가 접근…협력사 담당자 개인정보 유출에이클런에 따르면 회사가 자체 운영하는 파트너 포털에 외부 공",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "661d159b044d6571",
+      "publisher": "데일리시큐",
+      "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210634",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "LG CNS에서 발생한 사이버 침해사고의 여파가 LG그룹의 핵심 인공지능(AI) 연구기관인 LG AI연구원으로까지 확산됐다. 전·현직 임직원의 주민등록번호와 연봉, 계좌번호는 물론 건강상태와 진료기록, 임신정보 등 민감한 개인정보까지 유출된 것으로 확인됐다.31일 데일리시큐가 LG AI연구원 공식 홈페이지를 확인한 결과, 연구원은 지난 29일 ‘임직원(전·현직) 개인정보 유출 안내’라는 제목의 공지문을 게시하고 사고 경위와 유출 항목, 대응 조치 등을 공개했다.■ LG CNS 기술지원 시스템 해킹…LG AI연구원 27일 피해 인지L",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "6bb64a08638e3529",
+      "publisher": "데일리시큐",
+      "title": "[단독] 세아그룹 보안 포털 해킹…계열사 임직원·퇴직자 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210633",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "세아그룹의 정보보안 업무를 지원하는 그룹 보안 포털 ‘시큐센터’가 외부 해킹 공격을 받아 계열사 임직원과 퇴직자의 개인정보가 유출된 것으로 확인됐다. 특히 임직원의 악성메일 모의훈련 결과 등 기업 내부 정보보호 활동과 관련된 정보까지 외부로 유출됐다.31일 데일리시큐가 세아그룹 계열 IT 전문기업 브이엔티지(VNTG)의 공식 홈페이지를 확인한 결과, 회사는 지난 30일 그룹 보안 포털 침해사고에 따른 개인정보 유출 안내문을 게시했다.■ 개발 서버 인증정보 악용…운영 서버 관리자 권한으로 정보 탈취브이엔티지는 지난 12월 28일 오후",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "d4868db90ccd1d38",
+      "publisher": "데일리시큐",
+      "title": "데일리시큐, 2027년 CISO 조찬세미나 및 네트워킹 확대…각 분야 CISO, 정보보호부서장 초청 등록 진행",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210632",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "정보보안 전문매체 데일리시큐가 2027년에도 국내 정보보호최고책임자(CISO)를 대상으로 조찬세미나와 다양한 네트워킹 프로그램을 개최한다. 특히 보다 많은 산업 분야의 CISO에게 참여 기회를 제공하기 위해 초청 대상자 사전등록을 진행한다.데일리시큐는 2026년 매월 각 분야 CISO가 참석하는 조찬세미나를 개최하며 최신 사이버 위협과 보안 기술, 정보보호 정책, 산업별 보안 전략 등을 공유해 왔다.2027년에도 CISO 초청 조찬세미나를 지속적으로 개최하고 AI 보안, 랜섬웨어 대응, 공급망 보안, 클라우드 보안, 제로트러스트,",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "9aaccaaf5ad77d53",
+      "publisher": "구글뉴스 검색",
+      "title": "풀무원도 털렸다…고객 57만명 개인정보 유출 - SBS Biz",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ab0JJOURSR19CV0dpZkhjaDBTaFdJNHV1UE1oZ2JRUG5TWF9aVnFKVXlBV29vMmxxWUhTRjRKS1U5dldtR1pQWlREMEFHR3JZdTJqUUVQV0tHTS0zNE44TndKUExFblZEV0txSUYwY1BuYXNPS19ONU16N0zSAVhBVV95cUxPNXJSbm9yLTZUOGdDTlB1WDBEdS1RWXJKU1Y2eGQ1S2R0b2pYNmJDa0VGXzNieVhCMW9ISTRxY0dZcjBvYkU1eDJXRmpFOEt0QVA5VUl3Vnc0?oc=5",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "풀무원도 털렸다…고객 57만명 개인정보 유출 SBS Biz",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "c52897e0661b7d02",
+      "publisher": "구글뉴스 검색",
+      "title": "[2026 유통결산 ③] 뚫린 개인정보, 흔들리는 유통업계 신뢰 - 우먼타임스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjTFVXQmg0azMzM0JJT29vb1ZRQUdGbEtWbTg3Yk5nWnczZ0hrTjhKRDM0VnpIYXMtMU9wZjZOOUNTa1ZKUUlDaXFqRXJxaTJ2Q1JjVGQ3R3lkWG1FVGJrcE9Xa1BfM2lWOWMxT0pXR03SAXRBVV95cUxPMWw5YmdPU3ZKcC1PUVF1OURicko1VVIyZmxXREZBeWRLaG5KQldhU0t5QjVQaWg0SlYtcHluQVYwSTBJazc5cDF3TjVjRzJpTXktc0xsU2pnRFp6eTZyeVhrdDNUbXhEU1FYd1c0NWhka1UxYw?oc=5",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "[2026 유통결산 ③] 뚫린 개인정보, 흔들리는 유통업계 신뢰 우먼타임스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "64903977fec0bd9b",
+      "publisher": "보안뉴스",
+      "title": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMDZUd2o2X195V2dva2dFUS13ZzBmR19Ed1MwMDFqWE5iQXo4dG5EQUtZeGZ1WXVHTWl4aDFJUTFMUTNneWk0X1RQWDFDY2JOME1xOWs1cWVKUXdBdm1vYlNNb050YWpXajNF?oc=5",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "ebefdf9fa33b994a",
+      "publisher": "보안뉴스",
+      "title": "구글 이어 앤트로픽도 해킹 표적... 아모데이 CEO “내년 보안을 최우선으로” - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UbndEYUM0b29ueUZSUDdMSy0wN0FYUGNHNDRieGpPUFpFcTNFNGZTVjlsTEVDOUFZVVRlMy1NcGVNMWxfbWQyLUdHd0FOSkZHb0x3MmhadUpUczBkSEZnY0p4UHVWUlQ5d0k0?oc=5",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "구글 이어 앤트로픽도 해킹 표적... 아모데이 CEO “내년 보안을 최우선으로” 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "d4b80ddc185e3b00",
+      "publisher": "보안뉴스",
+      "title": "美 NSA, “P-256·DSA 등 조속히 PQC 전환해야”... AI 해킹 위협에 취약한 암호화 알고리즘 지목 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tNGdSODFXaGw3eGF5R3pKU2xPUGhvamhKRS1ybFA5NXktQ1N6UmE4cWhaZGpRTmMzSmZuX1JCTkF0US1oLXBldERXOGw1VFFuQjJtUjFpOHhFT2ZNOERieF85VVp4YTFXYnNn?oc=5",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "美 NSA, “P-256·DSA 등 조속히 PQC 전환해야”... AI 해킹 위협에 취약한 암호화 알고리즘 지목 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "93b049b3349c0eac",
+      "publisher": "보안뉴스",
+      "title": "소노인터내셔널 고객 정보 유출... 내부 설정 오류가 원인 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94Q0RVVFpFbGtXUGd5c0U4WW1kUEtubDNpNF9iYXZoekkwTTIxendzdWMzU0VySFJaMUJDSnFYcml5UDhLUDFyb0xDT2dneGtKNmFqR0hvVVZSekV4WDFpZjVidloySGVRV0Fz?oc=5",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "소노인터내셔널 고객 정보 유출... 내부 설정 오류가 원인 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "86d26eb58065b068",
+      "publisher": "보안뉴스",
+      "title": "트렐릭스·페이퍼컷·VM웨어 결함 실제 공격에 쓰였다... CISA, 8건 조치 기한 못박아 - 보안뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TNjc3SlNKX0V5NERoU3V0RUhXZU01NnpBM3RhdVplVkczQmpBaXA3akJYLXVQRl83SF8yWUNYZHFTYVV0Z1BYcU5sSVZBeUhBb0MwTkRpLUxieFB6TEotQTVaU1lyUEZfVGNJ?oc=5",
+      "published": "2026-12-31",
+      "priority": "금융관련",
+      "excerpt": "트렐릭스·페이퍼컷·VM웨어 결함 실제 공격에 쓰였다... CISA, 8건 조치 기한 못박아 보안뉴스",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "1f06988ce13acbd7",
+      "publisher": "데일리시큐",
+      "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ENFd3TXpPQ3NVTV9YUHBGNVNiTEFJbEF2dHBKWE9nVUI4Z2tjQkRkSGRzanVTQVlfek5BWFVESnZFUTRlM0FqVlZPT1hmR2wyWFlVUHlMMXJRWjJvRlAzd0psZHI1LXNaRGl2cA?oc=5",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "829d32549ea4cc7d",
+      "publisher": "데일리시큐",
+      "title": "[단독] 세아그룹 보안 포털 해킹…계열사 임직원·퇴직자 개인정보 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xNmJoMDNmbDh5WDFuU1hiYWZ6VWk1RGVYcksxc2FJSzFPN01icmFuRHRqRF85MTc3ZGZRSzAwcEdUTkZBZGdhLTQ4aTJBaGxFbWlMajZ5VUE0Y2ZoTk44Q0Q3QzJDZU8wT1oweg?oc=5",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "[단독] 세아그룹 보안 포털 해킹…계열사 임직원·퇴직자 개인정보 유출 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "13ada0f8956f1e66",
+      "publisher": "데일리시큐",
+      "title": "[단독] 현대차·기아 협력사, 다크웹에 등장…해커 “5.3TB 데이터 탈취” 주장 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aVF9TeC1Sa3JmWHgtalZxN2pPZ0UwWHFoeC1wajZNY1VSc01IcXFJVGQ3MkU5cU1vc2NiODREaERiWk45a21FUGpLYjE2RzRMSjhRWi1pVUJQUmRna2psU0xJZEdEeHJSVlowVg?oc=5",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "[단독] 현대차·기아 협력사, 다크웹에 등장…해커 “5.3TB 데이터 탈취” 주장 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "5747de5001c4fa05",
+      "publisher": "데일리시큐",
+      "title": "[단독] 구글 클라우드 국내 총판 에이클런 해킹…파트너사 정보 유출·포털 접속 전면 제한 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFN1lKQlY5NlNTUG9RODJGcHNFcE1vMHpQR0d3VDVEYVBkdnFPdXFnOE1IaWpaaEpqVXR6X2RBTVRUbXYzMC1vXzV1Nkpqbnd3NE1penZtSHlqUHVzVDU2ODV2U1JDMl9sOFd0cw?oc=5",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "[단독] 구글 클라우드 국내 총판 에이클런 해킹…파트너사 정보 유출·포털 접속 전면 제한 데일리시큐",
+      "review_status": "검토 대기",
+      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
+      "source_verified": true
+    },
+    {
+      "id": "323447e85ee4a8b8",
+      "publisher": "데일리시큐",
+      "title": "KFC코리아 해킹…전·현직 임직원 급여·계좌번호·주민등록번호 일부 유출 - 데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SMS16MHcySkhCYThUcTVKQl9LQ3RJWldXWFVhdXg5TVc3MGRMM3NWQjhXeHBnWlExWXpKazZmbFJaWjh4UThlR3lqbGpzZENQQmJNT3JXcWI3ZmN1ZWF1bkVnWHBMY2tXY1I0ZQ?oc=5",
+      "published": "2026-12-31",
+      "priority": "기타",
+      "excerpt": "KFC코리아 해킹…전·현직 임직원 급여·계좌번호·주민등록번호 일부 유출 데일리시큐",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -28524,270 +28776,6 @@
       "published": "2026-10-08",
       "priority": "금융관련",
       "excerpt": "씨티아이랩 “금융권 AI 기반 공격, 개인정보 유출 전 이상행위 탐지 가능” 데일리시큐",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "d47dfebe02eae2a5",
-      "publisher": "데일리시큐",
-      "title": "코로나19 연구·이메일 노린 해킹…美, 중국 해커 소재 추적, 현상금 1천만 달러 - 데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBRnF3YTNTVTFMZ1RwcTRlWDdDNk5MYUtsdnBmX3JEbzdEbWd3ZFBTZXZaWDVDZWRSUUg1N1FlanFzMV84cDh1N3l4Z1NDTXdjLWFUdUxUS2w5YUNzd2RtaDhUSlJUdEY2MXVMWA?oc=5",
-      "published": "2026-10-08",
-      "priority": "기타",
-      "excerpt": "코로나19 연구·이메일 노린 해킹…美, 중국 해커 소재 추적, 현상금 1천만 달러 데일리시큐",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "59758abe786bc42b",
-      "publisher": "데일리시큐",
-      "title": "파이오링크, AI 기반 자동화 공격 대응하는 보안 체계 제시 - 데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jQUFtcWdGLWRQRTdKUk5LNlJBRFZ2ckNneVd4aG1pTWVzRDI3LW03OENRTjdvRC16dERYYWE5ODR2RWR5OWpIOEVIWnZCLTUtRnFoZldPQy00S2RNaXlSZk9vbFNUdE92LTBWSg?oc=5",
-      "published": "2026-10-08",
-      "priority": "기타",
-      "excerpt": "파이오링크, AI 기반 자동화 공격 대응하는 보안 체계 제시 데일리시큐",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "dbf0c4bd390e8f09",
-      "publisher": "데일리시큐",
-      "title": "국민권익위 개인정보 10만여 명 유출…시스템 교체 후 기존 자료 미파기가 원인 - 데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oai1hMzlEdkxZZ2NIMXJ5WGE2QldoUEw2akNiUzdnRDdXM0pRQUY4MlFEb3ZMazBnVzE4YTN2SFFtUVp0aHZhYlF6THByWGs2bXRvbkF5WEotaHdDTTFkYWptalRTaWNJTUxUQw?oc=5",
-      "published": "2026-10-08",
-      "priority": "기타",
-      "excerpt": "국민권익위 개인정보 10만여 명 유출…시스템 교체 후 기존 자료 미파기가 원인 데일리시큐",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "32bad41b65f91319",
-      "publisher": "데일리시큐",
-      "title": "[이슈 분석] 한국 금융사 공격 서버서 ‘ARTEX·AI 대화 기록’ 발견…해커, 유출정보 판매처도 물었다 - 데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCVG9oZ0JWM0d0THlManhRWC1VNkh3VXllT3dKcnBPQUNkWmcxSjZuQmZQQUVXSTg2bW52N1IydFVsUXZlcjFzS3JVNFVnV0ZWSWVCazBhZXFnLWxnYXdWc3NCVTdiZFIwbWxqag?oc=5",
-      "published": "2026-10-08",
-      "priority": "금융관련",
-      "excerpt": "[이슈 분석] 한국 금융사 공격 서버서 ‘ARTEX·AI 대화 기록’ 발견…해커, 유출정보 판매처도 물었다 데일리시큐",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "455052765663c398",
-      "publisher": "데일리시큐",
-      "title": "‘AI가 공격하는 시대’ 보안 해법 공유…‘AIS 2026 인공지능 보안 컨퍼런스’ 11월 3일 개최 - 데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xaVl5MVBBc1NWZE9kVi1fX09NZWg5cXZ0dUp3bndnRWNDbFdZVTZrQTBRRWN1UnFrUkY0Z2dwelQ3eGhnLWlqeU5LMFFITmFZcVB3YXNuczB6U1hVT25WdkQxUVpSTURhMWZ6aQ?oc=5",
-      "published": "2026-10-08",
-      "priority": "기타",
-      "excerpt": "‘AI가 공격하는 시대’ 보안 해법 공유…‘AIS 2026 인공지능 보안 컨퍼런스’ 11월 3일 개최 데일리시큐",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "c216b8c1b79b58f5",
-      "publisher": "데일리시큐",
-      "title": "\"내 대출정보까지 알고 접근\"…금융권 정보유출 악용한 보이스피싱 주의보 - 데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxdTBYV2JjYVJ5STh1bzhDbHNMendFX3lFTm1VNW9YaEFlLW4wTEt5cE9YWEpPQ19NYm9yY2NTY0V2bzdacUJNdUZobjlFMzFtTHR3OElTUjVJVGJQNUtuc2xTQ242eEs4VTBoag?oc=5",
-      "published": "2026-10-08",
-      "priority": "금융관련",
-      "excerpt": "\"내 대출정보까지 알고 접근\"…금융권 정보유출 악용한 보이스피싱 주의보 데일리시큐",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "f3d9adceea8cde45",
-      "publisher": "데일리시큐",
-      "title": "인스피언, SAP·웹 통합 개인정보 접속기록 솔루션 조달 등록 - 데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlT0Z2OTVfOUZMR3JvOUduQUtoVHQxN1I5dW8yRGVVUHNNTmw2OEUxSVk5d0w1N3JCaUtkakRleHI1bjBYdUlaUEFvWUc4RGJWUG9JTWtFcWpISWx3STVteUxqUFZCaDc3eDJXZQ?oc=5",
-      "published": "2026-10-08",
-      "priority": "기타",
-      "excerpt": "인스피언, SAP·웹 통합 개인정보 접속기록 솔루션 조달 등록 데일리시큐",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "77ce0ffdca3d63e4",
-      "publisher": "보안뉴스",
-      "title": "[은행이 뚫린다] “해킹 툴 아닌 AI 도구”... ‘아르텍스’가 한글판으로 공개된 이유는? - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xZGRrRGdtVnZKMXRFZ1VTUXE4S0hvR0ppd0VUejU4MWI1MlBYbTBPQTVqYklRcmxpTmNGaUtGanFTZlRtaDQ3Yy04Q19SNTk2WTE0eXlFbzJoSHRuSFV3bDBfeUJWQ0h5bmJ3?oc=5",
-      "published": "2026-10-07",
-      "priority": "금융관련",
-      "excerpt": "[은행이 뚫린다] “해킹 툴 아닌 AI 도구”... ‘아르텍스’가 한글판으로 공개된 이유는? 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "6c0fb198753173e9",
-      "publisher": "보안뉴스",
-      "title": "“개인정보 유출 보상금 드립니다” KISA, 금융권 해킹 악용 피싱 주의보 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hM3ZlM3ZFWmNCcDdfN0RMaVUwS09DcGNCQ0ZxbF9VRXJvODc0Zi10eGVIRFpfMXdCU1VWdHV3dmpqV3lRTVhaNGNPbld5OHpOTDVsOElLQzNval9aRUdqbU1sOEw2WlFMSmFB?oc=5",
-      "published": "2026-10-07",
-      "priority": "금융관련",
-      "excerpt": "“개인정보 유출 보상금 드립니다” KISA, 금융권 해킹 악용 피싱 주의보 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "ab14183b58fd7134",
-      "publisher": "보안뉴스",
-      "title": "“사이버 공격에 성역은 없다”… 종교계 겨냥한 해킹 공격 비상 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42X3hUX3pOQVg5QWV0cGsyWlBqeTBlQlVYZDJSbFc0ZHBuTFpwXzdUVE4tQVVVSUpUc0tFTUtWZkVCdlRJdnZONUozX0hkLVVDdkVLQXp3MVB1SUxpdW0yc0dQckVnc0pXeWdB?oc=5",
-      "published": "2026-10-07",
-      "priority": "기타",
-      "excerpt": "“사이버 공격에 성역은 없다”… 종교계 겨냥한 해킹 공격 비상 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "f6a1baa021e59d6a",
-      "publisher": "보안뉴스",
-      "title": "[카드뉴스] \"공장 멈춘 주범이 5년 전 공유기?\"… 제조업 랜섬웨어 64% 뚫은 '구형 VPN' 실태 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vV3luWnpPYUVjcGRSVi1DdXVKTEt6WFQ0dkwyN3k5Snh3OE9sSm1LYTE4bUQ0dV9iNUVGSEtnU1Nsc3NtUFhEUm1BYUlqTkotWjlPWlItM3ZXMDVhLXcxS0tXbV82Z2dqNVBJ?oc=5",
-      "published": "2026-10-07",
-      "priority": "금융관련",
-      "excerpt": "[카드뉴스] \"공장 멈춘 주범이 5년 전 공유기?\"… 제조업 랜섬웨어 64% 뚫은 '구형 VPN' 실태 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "4bc1570327c0bc1e",
-      "publisher": "보안뉴스",
-      "title": "이름·주소·식별번호 한꺼번에... 덴마크 주민등록부 뚫려 880만명 정보 유출 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CT2FEVkFmQVBSQllZaVFKdHBaa2djeGs5RGxucklMVF82S20yaEg3YV9tMEw2aVJYaHJEX2tFVloyeWZlaFdybkVCa2ZWZ3BnVjUzWnVRS0dScTJlNmFSTlc3WklTamxqZktj?oc=5",
-      "published": "2026-10-07",
-      "priority": "기타",
-      "excerpt": "이름·주소·식별번호 한꺼번에... 덴마크 주민등록부 뚫려 880만명 정보 유출 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "9bdd3df66954d874",
-      "publisher": "보안뉴스",
-      "title": "협력사가 누락한 보안 패치 한 건에 FBI 직원 정보 유출 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iWkRJQm5GUno4c2c5N0dBRy1YTklJT0pfb05MaUdObFB0Z25tZWh6QmpiRU9keElKeWhJUENMaEdRRDE0cDk3enVfemxZUnlpZFA1cGJsU0pPUnptZkEzNV9Rd09ZeGNyMjdV?oc=5",
-      "published": "2026-10-07",
-      "priority": "기타",
-      "excerpt": "협력사가 누락한 보안 패치 한 건에 FBI 직원 정보 유출 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "ca767f2131c6ffb6",
-      "publisher": "보안뉴스",
-      "title": "“공격자가 토큰 더 쓰게 만든다”... 에버스핀, AI 자동화 공격 대응 전략 제시 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBobFN5ZVpDR1ZTcHRtNHNNQnVQSXFCaE1GNG1TNDBVU3FYWDlBaFk0cVVlOUhURnI4a2xKckJiQ2RaMzI0UUtIdEFCMmROZ1dvc2NhSy1ZS2JLcUtSNmpWbC1fQ1k4MzdhLW4w?oc=5",
-      "published": "2026-10-07",
-      "priority": "기타",
-      "excerpt": "“공격자가 토큰 더 쓰게 만든다”... 에버스핀, AI 자동화 공격 대응 전략 제시 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "49123d08ff7bc22b",
-      "publisher": "보안뉴스",
-      "title": "[인사] 개인정보보호위원회 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBENzRqZXBjUjR4b2FJVTRva0pyU0dscl8xMXhIdXpXZ2wzOHJ4RjZnVjBWejFzeXFDQUt6Qm95ZnV6LTJ6VHUyVFhINEpoWDJ1aDRyVmxMNHc1OEZxX0xFWDl2N2V5djY3QUtr?oc=5",
-      "published": "2026-10-07",
-      "priority": "기타",
-      "excerpt": "[인사] 개인정보보호위원회 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "b7e7a80dd713ddb3",
-      "publisher": "데일리시큐",
-      "title": "[금융권 연쇄 침해사고 종합분석] “코어뱅킹 아닌 주변 시스템·인증·인가 허점 노렸다” - 데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwVnVDMzR1LU1McUtGSkhWMW5jVmxFQS1tRllSUUUzNnZwQXRDWUFheksycjJlUnRxbnN6eHpPNlM2YTE4Qk1wcEFqRXhXbkpJR0RWMndQcHptdnRPdUxCMlE0YmNZOVZrLXd5OQ?oc=5",
-      "published": "2026-10-07",
-      "priority": "금융관련",
-      "excerpt": "[금융권 연쇄 침해사고 종합분석] “코어뱅킹 아닌 주변 시스템·인증·인가 허점 노렸다” 데일리시큐",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "38c44cb3bf9dba2c",
-      "publisher": "데일리시큐",
-      "title": "에버스핀, AI 자동화 공격 도구 'ARTEX' 탐지...웹 보안 역량 입증 - 데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXOXlvWU1GOW4tQVhDZmFJWC00dEJYeUx5RDdvSi1tQ3NMdnpIbU5mc0FvaW91QUFkOXgtQXZRWkQ5bzFkZHYxVVA3QXNtd1Z0dXc5UEhFeE9VT0F3Smk1OTR6b3JvSFBKY1NEcA?oc=5",
-      "published": "2026-10-07",
-      "priority": "기타",
-      "excerpt": "에버스핀, AI 자동화 공격 도구 'ARTEX' 탐지...웹 보안 역량 입증 데일리시큐",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "ed7b1369ee2a7009",
-      "publisher": "데일리시큐",
-      "title": "아태 중소중견기업 10곳 중 9곳 사이버공격 경험…취약점·피싱 집중 - 데일리시큐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02X09EZnNpNWJrUy1BZjlaaHpDVHFjT0NjdkxEeWgtMDRNRHJmLTNqWlZQRTZjZ0J5MnlRLVc3YnNDRTRNb0RYbmxibE10dW51WlBqbHF6WUFndFNQNkxBWEszalltQ080eF9GXw?oc=5",
-      "published": "2026-10-07",
-      "priority": "기타",
-      "excerpt": "아태 중소중견기업 10곳 중 9곳 사이버공격 경험…취약점·피싱 집중 데일리시큐",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "1f3485a317fb993e",
-      "publisher": "보안뉴스",
-      "title": "“대한민국이 공격당하고 있다”... 국정감사 달군 사이버보안 공백 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zaXBiOUNRc2sxMVRvWkxtdVJYWTZmalhBYlpqc3FBazBEYTI1YWo5Q1FwS0s3ZlJVU0xudDZJOWJrN1hmd3FKQjFoZ01pTE1uOXBycmIyUkNFbGRHQkJJWV9COWduQlVxaTF3?oc=5",
-      "published": "2026-10-06",
-      "priority": "기타",
-      "excerpt": "“대한민국이 공격당하고 있다”... 국정감사 달군 사이버보안 공백 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "b95769c682d82e13",
-      "publisher": "보안뉴스",
-      "title": "API 경로 바꾸고 요청 암호화... 스틸리언, 최신 AI 해킹 방어 청사진 제시 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TUWF4dWdVNl81MEVwMjdQVWE4aG56UXA5RVZaeUo1dHE1cDFtR21SdmFnU0RkQWwybTBVYlllVTJhRE1NMzBCcVlweUg3QWloalRyMkd5NmkxMzZ0TWFJb3NNbXRQMFN4WHFN?oc=5",
-      "published": "2026-10-06",
-      "priority": "기타",
-      "excerpt": "API 경로 바꾸고 요청 암호화... 스틸리언, 최신 AI 해킹 방어 청사진 제시 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "173bf55822c6093d",
-      "publisher": "보안뉴스",
-      "title": "이 대통령 “국가 보안망 즉각 점검”·한 총리 “전면 개편”... 정부, AI 해킹 총력 대응 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nQy1kUjI3WHdaaklhWktGQ2oxS0JJRmFCSXMwY0NOdTltRlp2MW00cERqamY3eGpGdTBuVGRENU4yc3hndlIzbWkyaFBObnpEWnp2UllVQ0FDdk5kMklhdUFaNjAxZjhhVjlF?oc=5",
-      "published": "2026-10-06",
-      "priority": "기타",
-      "excerpt": "이 대통령 “국가 보안망 즉각 점검”·한 총리 “전면 개편”... 정부, AI 해킹 총력 대응 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "c9e88c8214b36841",
-      "publisher": "보안뉴스",
-      "title": "[이슈칼럼] AI 해킹 시대, 서버가 뚫려도 디지털 키는 보호되어야 한다 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzWG01ZWVMQ1lYVFNzaHVRTDcwZU9ZRTdFQzRKaEtQM1BJbWVvczRpWlRhWTBEckNGeW1qXzBiemNPUDFEU3JTZkozRnJ4RlB6OVUzaVZGVDlOWEoyVVZrYlJzaWFxTTl0dGsw?oc=5",
-      "published": "2026-10-06",
-      "priority": "기타",
-      "excerpt": "[이슈칼럼] AI 해킹 시대, 서버가 뚫려도 디지털 키는 보호되어야 한다 보안뉴스",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
