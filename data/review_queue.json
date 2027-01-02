@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2027-01-02T15:02+09:00",
+    "generated_at": "2027-01-02T15:06+09:00",
     "candidate_count": 2500,
     "counts": {
       "보험업권 검토": 25,
-      "금융권 검토": 293,
+      "금융권 검토": 291,
       "공공기관 검토": 176,
-      "기타 검토": 2006
+      "기타 검토": 2008
     },
     "notice": "검토 후보 기사이며 사고 확정·자동 게시 자료가 아닙니다."
   },
@@ -6789,55 +6789,6 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
-      "candidate_id": "cebacf44af7dac6f",
-      "published": "2026-10-17",
-      "publisher": "보안뉴스",
-      "title": "OK저축은행, 계좌번호 등 고객 268명 정보 추가 유출 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JQTNRaERreXVJOG1RM1dITUlQV0hTa05fckE1d3dIQk5lSTFmUThvMl9Sa09qbTVQTFczNmpNYjhJSEtpM1ZFaTFEWnk1alRJN0ZxOEhCcXNnQmpwcVpINU82QXNfRnN0NmRN?oc=5",
-      "scope": "금융권 검토",
-      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
-      "mentioned_organizations": [],
-      "suggested_action": "기존 사고 후속 여부 검토",
-      "possible_existing_incidents": [
-        {
-          "incident_id": "ok-savings-202610",
-          "name": "OK저축은행"
-        },
-        {
-          "incident_id": "ok-savings-deposit-20261015",
-          "name": "OK저축은행"
-        }
-      ],
-      "keyword_evidence": [
-        "유출"
-      ],
-      "verification": "미검증",
-      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
-    },
-    {
-      "candidate_id": "ad49a8de89415d0c",
-      "published": "2026-10-17",
-      "publisher": "보안뉴스",
-      "title": "탈취한 개인정보로 대출한도 조회... DB저축은행, 142명 개인정보 유출 추정 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtc29Gek9Ed1ZtNEpWalJzdHl2MVpQcTB2V1doZmxmcVh0VXdlWF91enY5YzB6bnU1cEx4STNZME43Z1I2RVp4TklDbFhZMFYwZ1Z2emdMM1E3TkpYQlJ0bjFBSWNsNkFPR1B3?oc=5",
-      "scope": "금융권 검토",
-      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
-      "mentioned_organizations": [],
-      "suggested_action": "기존 사고 후속 여부 검토",
-      "possible_existing_incidents": [
-        {
-          "incident_id": "db-savings-202610",
-          "name": "DB저축은행"
-        }
-      ],
-      "keyword_evidence": [
-        "유출",
-        "개인정보"
-      ],
-      "verification": "미검증",
-      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
-    },
-    {
       "candidate_id": "4b6b0a97c2ce60fd",
       "published": "2027-01-02",
       "publisher": "데일리시큐",
@@ -10716,17 +10667,18 @@
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
     },
     {
-      "candidate_id": "2d66a6a1e8c2b036",
+      "candidate_id": "024c69123ed5a10a",
       "published": "2027-01-01",
       "publisher": "보안뉴스",
-      "title": "LG CNS 여파 확산에 볼보차코리아까지 뚫렸다... 연말 하루 새 기업·대학·공공 침해 공지 ‘줄줄이’ - 보안뉴스",
+      "title": "LG CNS 추가 유출 가능성에다 볼보차코리아까지 뚫렸다... 연말 하루 새 기업·대학·공공 침해 공지 ‘줄줄이’ - 보안뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfamllUjRZNm9QcmxDMnp6aEFmLW0zWW1sdDVLQjZKVDZyX1BRV1ZlNjJ4anE5bkstdXA2YThYaEQ5UXdJYWpOVDJKMlBBNG1paXVyTjZKWmlDa2lEelpiT2IzN2tvbmRybHdn?oc=5",
       "scope": "기타 검토",
-      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
       "mentioned_organizations": [],
       "suggested_action": "신규 사고 여부 검토",
       "possible_existing_incidents": [],
       "keyword_evidence": [
+        "유출",
         "침해"
       ],
       "verification": "미검증",
@@ -10917,24 +10869,6 @@
       "possible_existing_incidents": [],
       "keyword_evidence": [
         "랜섬웨어"
-      ],
-      "verification": "미검증",
-      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
-    },
-    {
-      "candidate_id": "024c69123ed5a10a",
-      "published": "2027-01-01",
-      "publisher": "보안뉴스",
-      "title": "LG CNS 추가 유출 가능성에다 볼보차코리아까지 뚫렸다... 연말 하루 새 기업·대학·공공 침해 공지 ‘줄줄이’ - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfamllUjRZNm9QcmxDMnp6aEFmLW0zWW1sdDVLQjZKVDZyX1BRV1ZlNjJ4anE5bkstdXA2YThYaEQ5UXdJYWpOVDJKMlBBNG1paXVyTjZKWmlDa2lEelpiT2IzN2tvbmRybHdn?oc=5",
-      "scope": "기타 검토",
-      "incident_language": "유출 여부 조사/의혹 · 원문 확인 필요",
-      "mentioned_organizations": [],
-      "suggested_action": "신규 사고 여부 검토",
-      "possible_existing_incidents": [],
-      "keyword_evidence": [
-        "유출",
-        "침해"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
@@ -13050,6 +12984,58 @@
       "keyword_evidence": [
         "유출",
         "사이버공격"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "f4092070c4567913",
+      "published": "2026-12-30",
+      "publisher": "구글뉴스 검색",
+      "title": "[2026 결산-유통①] 개인정보 유출·먹거리 담합…소비자 울린 유통가 - 컨슈머타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zbGIyRVpnQkhvWXplbHZQcjVGc2VvQ0xiem9Yb2Y3RFNnNHpMYjI2MkNSclk3ZE5HRzBITTFxZDRHSUpvd0Jhd1ZwZ2I3V2ZSSzBCWWU5UDJNOWhFc2E1dV8zZHBXeURBdFE?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "정보유출 언급 · 사실관계 확인 필요",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출",
+        "개인정보"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "e537c300005c657f",
+      "published": "2026-12-30",
+      "publisher": "구글뉴스 검색",
+      "title": "방미통위, '연계정보 1323만건 유출' 티빙에 과태료 1125만원 - 더팩트",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VbkFFNFhVYVpuTVBQVEhWQ1pQQUFJLTQ4aTFqd3J1R0NVTGVFRWF2b3B4SXVCR0FsWWwxd1dKWWpaVHNIOFJvS3lKWDRjbnFuNkFOYnhTbUdxZ9IBVEFVX3lxTE5qZU1pbklRMngtS2c5N3d2MjhSVkM5TEZmWUgtMzhCMkt0ampzUlZhYk5NM21KWVNKc2dUUzAzcEEtczdUZ1F1ODJYZXBSOTRnTm5yXw?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "유출"
+      ],
+      "verification": "미검증",
+      "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."
+    },
+    {
+      "candidate_id": "ff7499455b73d06d",
+      "published": "2026-12-30",
+      "publisher": "구글뉴스 검색",
+      "title": "[2026 보안 결산] 개인정보부터 생산시설까지…사이버 보안 사고 '몸살' - SR타임스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tbzAyM1NjNEo2c05vQ3YyRkNpOC02S09XbWhrUVVxdzlOMXhSRk9fdWNrOU9XZGRXR21KM3g1aTFmRFNoUEt1X05uQkkxaTNIX1JacER0TUZHSFdqSzB3RV9Bc1dlc2Fx0gFrQVVfeXFMUFh4WmpyREFpQVdVNUlJdm5JdURrSHlPanByZkJoUnNRVm1Mc0RCWWo0eUgzdlY1SWZPcnVhYXNVT2w5TjczVHVkR3FNa1ZaTzRDeXpLSTBBUGJkanp2QnNOaWd5WWhVVUNvdHM?oc=5",
+      "scope": "기타 검토",
+      "incident_language": "일반 보안 기사 또는 사고 여부 미확인",
+      "mentioned_organizations": [],
+      "suggested_action": "신규 사고 여부 검토",
+      "possible_existing_incidents": [],
+      "keyword_evidence": [
+        "개인정보"
       ],
       "verification": "미검증",
       "review_note": "제목·요약만으로 사고 당사자, 피해규모, 유출 사실을 확정하지 않음."

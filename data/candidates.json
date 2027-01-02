@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_attempt": "2027-01-02T15:02+09:00",
+    "last_attempt": "2027-01-02T15:06+09:00",
     "successful_feeds": 6,
     "failed_feeds": [],
-    "new_candidates": 27,
+    "new_candidates": 3,
     "note": "기사 후보. 사고 여부 검증 없이 공개 사고로 자동 게시하지 않음.",
     "successful_index_pages": 2,
     "failed_sources": [],
@@ -36,7 +36,7 @@
       {
         "source": "https://news.google.com/rss/search?q=%EA%B3%A0%EA%B0%9D%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%22%EB%A7%8C%EB%AA%85%22%20OR%20%22%EB%A7%8C%EA%B1%B4%22%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
         "status": "ok",
-        "matching_articles": 51
+        "matching_articles": 53
       },
       {
         "source": "https://www.dailysecu.com/news/articleList.html?page=1&view_type=sm",
@@ -49,10 +49,10 @@
         "matching_articles": 28
       }
     ],
-    "search_last_attempt": "2027-01-02T15:02+09:00",
+    "search_last_attempt": "2027-01-02T15:06+09:00",
     "search_requests_succeeded": 4,
     "search_errors": [],
-    "search_added": 12,
+    "search_added": 0,
     "historical_search_attempted": false,
     "search_note": "검색 결과는 전수조사/사고확인이 아니며 사고 공개 데이터와 분리됩니다."
   },
@@ -599,13 +599,13 @@
       "source_verified": true
     },
     {
-      "id": "2d66a6a1e8c2b036",
+      "id": "024c69123ed5a10a",
       "publisher": "보안뉴스",
-      "title": "LG CNS 여파 확산에 볼보차코리아까지 뚫렸다... 연말 하루 새 기업·대학·공공 침해 공지 ‘줄줄이’ - 보안뉴스",
+      "title": "LG CNS 추가 유출 가능성에다 볼보차코리아까지 뚫렸다... 연말 하루 새 기업·대학·공공 침해 공지 ‘줄줄이’ - 보안뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfamllUjRZNm9QcmxDMnp6aEFmLW0zWW1sdDVLQjZKVDZyX1BRV1ZlNjJ4anE5bkstdXA2YThYaEQ5UXdJYWpOVDJKMlBBNG1paXVyTjZKWmlDa2lEelpiT2IzN2tvbmRybHdn?oc=5",
       "published": "2027-01-01",
       "priority": "기타",
-      "excerpt": "LG CNS 여파 확산에 볼보차코리아까지 뚫렸다... 연말 하루 새 기업·대학·공공 침해 공지 ‘줄줄이’ 보안뉴스",
+      "excerpt": "LG CNS 추가 유출 가능성에다 볼보차코리아까지 뚫렸다... 연말 하루 새 기업·대학·공공 침해 공지 ‘줄줄이’ 보안뉴스",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
@@ -752,18 +752,6 @@
       "excerpt": "연세대학교 내부 데이터를 탈취했다고 주장한 랜섬웨어 조직 옵소프트(OBSOFT)의 다크웹 게시물이 지난 12월 30일 공개 예고 상태에서 공개(Published) 상태로 변경된 것으로 파악됐다. 다만 공격 조직이 탈취했다고 주장한 420.86GB 규모의 데이터 전체가 실제 공개됐는지는 확인되지 않았다.■ 다크웹 게시물 상태 변경…파일 수 7,000개 이상 표시해외 사이버 위협 인텔리전스 플랫폼 쓰렛클러스터(ThreatCluster)의 수집 기록에 따르면, 옵소프트의 연세대 관련 게시물에 표시된 파일 수와 공개 상태가 지난 12월 3",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
-    },
-    {
-      "id": "024c69123ed5a10a",
-      "publisher": "보안뉴스",
-      "title": "LG CNS 추가 유출 가능성에다 볼보차코리아까지 뚫렸다... 연말 하루 새 기업·대학·공공 침해 공지 ‘줄줄이’ - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfamllUjRZNm9QcmxDMnp6aEFmLW0zWW1sdDVLQjZKVDZyX1BRV1ZlNjJ4anE5bkstdXA2YThYaEQ5UXdJYWpOVDJKMlBBNG1paXVyTjZKWmlDa2lEelpiT2IzN2tvbmRybHdn?oc=5",
-      "published": "2027-01-01",
-      "priority": "기타",
-      "excerpt": "LG CNS 추가 유출 가능성에다 볼보차코리아까지 뚫렸다... 연말 하루 새 기업·대학·공공 침해 공지 ‘줄줄이’ 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
     },
     {
       "id": "bfb4d4e287d230bd",
@@ -2334,6 +2322,39 @@
       "published": "2026-12-30",
       "priority": "기타",
       "excerpt": "법무부 출입국 사이버공격에 39만건 유출…320억 투입 개편 재경일보",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "f4092070c4567913",
+      "publisher": "구글뉴스 검색",
+      "title": "[2026 결산-유통①] 개인정보 유출·먹거리 담합…소비자 울린 유통가 - 컨슈머타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zbGIyRVpnQkhvWXplbHZQcjVGc2VvQ0xiem9Yb2Y3RFNnNHpMYjI2MkNSclk3ZE5HRzBITTFxZDRHSUpvd0Jhd1ZwZ2I3V2ZSSzBCWWU5UDJNOWhFc2E1dV8zZHBXeURBdFE?oc=5",
+      "published": "2026-12-30",
+      "priority": "기타",
+      "excerpt": "[2026 결산-유통①] 개인정보 유출·먹거리 담합…소비자 울린 유통가 컨슈머타임스",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "e537c300005c657f",
+      "publisher": "구글뉴스 검색",
+      "title": "방미통위, '연계정보 1323만건 유출' 티빙에 과태료 1125만원 - 더팩트",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VbkFFNFhVYVpuTVBQVEhWQ1pQQUFJLTQ4aTFqd3J1R0NVTGVFRWF2b3B4SXVCR0FsWWwxd1dKWWpaVHNIOFJvS3lKWDRjbnFuNkFOYnhTbUdxZ9IBVEFVX3lxTE5qZU1pbklRMngtS2c5N3d2MjhSVkM5TEZmWUgtMzhCMkt0ampzUlZhYk5NM21KWVNKc2dUUzAzcEEtczdUZ1F1ODJYZXBSOTRnTm5yXw?oc=5",
+      "published": "2026-12-30",
+      "priority": "기타",
+      "excerpt": "방미통위, '연계정보 1323만건 유출' 티빙에 과태료 1125만원 더팩트",
+      "review_status": "검토 대기",
+      "discovery_method": "RSS"
+    },
+    {
+      "id": "ff7499455b73d06d",
+      "publisher": "구글뉴스 검색",
+      "title": "[2026 보안 결산] 개인정보부터 생산시설까지…사이버 보안 사고 '몸살' - SR타임스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tbzAyM1NjNEo2c05vQ3YyRkNpOC02S09XbWhrUVVxdzlOMXhSRk9fdWNrOU9XZGRXR21KM3g1aTFmRFNoUEt1X05uQkkxaTNIX1JacER0TUZHSFdqSzB3RV9Bc1dlc2Fx0gFrQVVfeXFMUFh4WmpyREFpQVdVNUlJdm5JdURrSHlPanByZkJoUnNRVm1Mc0RCWWo0eUgzdlY1SWZPcnVhYXNVT2w5TjczVHVkR3FNa1ZaTzRDeXpLSTBBUGJkanp2QnNOaWd5WWhVVUNvdHM?oc=5",
+      "published": "2026-12-30",
+      "priority": "기타",
+      "excerpt": "[2026 보안 결산] 개인정보부터 생산시설까지…사이버 보안 사고 '몸살' SR타임스",
       "review_status": "검토 대기",
       "discovery_method": "RSS"
     },
@@ -28692,30 +28713,6 @@
       "published": "2026-10-17",
       "priority": "기타",
       "excerpt": "[배종찬의 보안 빅데이터] 스마트 TV가 해킹당하면 무슨 일이 벌어질까 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "cebacf44af7dac6f",
-      "publisher": "보안뉴스",
-      "title": "OK저축은행, 계좌번호 등 고객 268명 정보 추가 유출 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JQTNRaERreXVJOG1RM1dITUlQV0hTa05fckE1d3dIQk5lSTFmUThvMl9Sa09qbTVQTFczNmpNYjhJSEtpM1ZFaTFEWnk1alRJN0ZxOEhCcXNnQmpwcVpINU82QXNfRnN0NmRN?oc=5",
-      "published": "2026-10-17",
-      "priority": "금융관련",
-      "excerpt": "OK저축은행, 계좌번호 등 고객 268명 정보 추가 유출 보안뉴스",
-      "review_status": "검토 대기",
-      "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
-      "source_verified": true
-    },
-    {
-      "id": "ad49a8de89415d0c",
-      "publisher": "보안뉴스",
-      "title": "탈취한 개인정보로 대출한도 조회... DB저축은행, 142명 개인정보 유출 추정 - 보안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtc29Gek9Ed1ZtNEpWalJzdHl2MVpQcTB2V1doZmxmcVh0VXdlWF91enY5YzB6bnU1cEx4STNZME43Z1I2RVp4TklDbFhZMFYwZ1Z2emdMM1E3TkpYQlJ0bjFBSWNsNkFPR1B3?oc=5",
-      "published": "2026-10-17",
-      "priority": "금융관련",
-      "excerpt": "탈취한 개인정보로 대출한도 조회... DB저축은행, 142명 개인정보 유출 추정 보안뉴스",
       "review_status": "검토 대기",
       "discovery_method": "Google News RSS 검색 (비공식·누락 가능)",
       "source_verified": true
